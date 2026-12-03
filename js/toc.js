@@ -6,6 +6,10 @@
 
   if (!tocContent || !tocContainer) return;
 
+  // 挪到 body 下：外层 #content-body 带 filter，fixed 定位会被困在正文框里，
+  // 目录就会盖住正文右侧、也不跟着页面滚动
+  document.body.appendChild(tocContainer);
+
   // 收集文章中的标题
   var articleEntry = document.querySelector('.article-entry');
   if (!articleEntry) return;
@@ -45,7 +49,10 @@
   tocContent.innerHTML = html;
 
   // 切换目录显示/隐藏
-  var isOpen = window.innerWidth >= 1400;
+  // 正文右边的空白放得下目录时才默认展开，放不下就收起，免得压住正文
+  var mainGrid = document.getElementById('main-grid');
+  var room = mainGrid ? window.innerWidth - mainGrid.getBoundingClientRect().right : 0;
+  var isOpen = room >= 320;
 
   function applyState() {
     if (isOpen) {
