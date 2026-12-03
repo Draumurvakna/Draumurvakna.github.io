@@ -31,22 +31,22 @@
     <category term="LAW" scheme="https://draumurvakna.github.io/categories/LAW/"/>
     
     
-    <category term="全球合规" scheme="https://draumurvakna.github.io/tags/%E5%85%A8%E7%90%83%E5%90%88%E8%A7%84/"/>
-    
-    <category term="产品合规" scheme="https://draumurvakna.github.io/tags/%E4%BA%A7%E5%93%81%E5%90%88%E8%A7%84/"/>
-    
     <category term="监管" scheme="https://draumurvakna.github.io/tags/%E7%9B%91%E7%AE%A1/"/>
     
     <category term="欧盟" scheme="https://draumurvakna.github.io/tags/%E6%AC%A7%E7%9B%9F/"/>
+    
+    <category term="全球合规" scheme="https://draumurvakna.github.io/tags/%E5%85%A8%E7%90%83%E5%90%88%E8%A7%84/"/>
+    
+    <category term="产品合规" scheme="https://draumurvakna.github.io/tags/%E4%BA%A7%E5%93%81%E5%90%88%E8%A7%84/"/>
     
   </entry>
   
   <entry>
     <title>《深空当铺：可能是偷的》笔记</title>
-    <link href="https://draumurvakna.github.io/RJQCdK9Q3owXRJxtMBPcqNOPnyb/"/>
-    <id>https://draumurvakna.github.io/RJQCdK9Q3owXRJxtMBPcqNOPnyb/</id>
+    <link href="https://draumurvakna.github.io/NOTES-8-%E6%B7%B1%E7%A9%BA%E5%BD%93%E9%93%BA%E7%AC%94%E8%AE%B0/"/>
+    <id>https://draumurvakna.github.io/NOTES-8-%E6%B7%B1%E7%A9%BA%E5%BD%93%E9%93%BA%E7%AC%94%E8%AE%B0/</id>
     <published>2026-11-04T20:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.735Z</updated>
+    <updated>2026-12-03T11:23:19.131Z</updated>
     
     
     <summary type="html">关于《深空当铺：可能是偷的》的玩法、设备、经营与探索体验的游戏笔记。</summary>
@@ -56,18 +56,18 @@
     <category term="NOTES" scheme="https://draumurvakna.github.io/categories/NOTES/"/>
     
     
-    <category term="游戏设计" scheme="https://draumurvakna.github.io/tags/%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1/"/>
-    
     <category term="游戏" scheme="https://draumurvakna.github.io/tags/%E6%B8%B8%E6%88%8F/"/>
+    
+    <category term="游戏设计" scheme="https://draumurvakna.github.io/tags/%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1/"/>
     
   </entry>
   
   <entry>
     <title>全球未成年人保护合规指引：监管范式、六大模块与落地框架</title>
-    <link href="https://draumurvakna.github.io/BW7ddzRggo2cpDxuLRWcMjIDndD/"/>
-    <id>https://draumurvakna.github.io/BW7ddzRggo2cpDxuLRWcMjIDndD/</id>
+    <link href="https://draumurvakna.github.io/LAW-89-%E5%85%A8%E7%90%83%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E4%BF%9D%E6%8A%A4%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95/"/>
+    <id>https://draumurvakna.github.io/LAW-89-%E5%85%A8%E7%90%83%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E4%BF%9D%E6%8A%A4%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95/</id>
     <published>2026-10-28T00:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.695Z</updated>
+    <updated>2026-12-03T11:23:19.127Z</updated>
     
     
     <summary type="html">按六个模块梳理各法域未成年人网络保护的规则要求、执法动向和落地框架。</summary>
@@ -89,10 +89,10 @@
   
   <entry>
     <title>电商常见运营事故处理手册</title>
-    <link href="https://draumurvakna.github.io/MFktddzRwops8Vxn2iYcpaVTneg/"/>
-    <id>https://draumurvakna.github.io/MFktddzRwops8Vxn2iYcpaVTneg/</id>
+    <link href="https://draumurvakna.github.io/LAW-88-%E7%94%B5%E5%95%86%E5%B8%B8%E8%A7%81%E8%BF%90%E8%90%A5%E4%BA%8B%E6%95%85%E5%A4%84%E7%90%86%E6%89%8B%E5%86%8C/"/>
+    <id>https://draumurvakna.github.io/LAW-88-%E7%94%B5%E5%95%86%E5%B8%B8%E8%A7%81%E8%BF%90%E8%90%A5%E4%BA%8B%E6%95%85%E5%A4%84%E7%90%86%E6%89%8B%E5%86%8C/</id>
     <published>2026-10-14T00:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.711Z</updated>
+    <updated>2026-12-03T11:23:19.127Z</updated>
     
     
     <summary type="html">围绕电商运营事故的止损、事实固定、责任判断、用户沟通与二次客诉处置，梳理法务可执行的应急处理方法。</summary>
@@ -102,9 +102,9 @@
     <category term="LAW" scheme="https://draumurvakna.github.io/categories/LAW/"/>
     
     
-    <category term="广告" scheme="https://draumurvakna.github.io/tags/%E5%B9%BF%E5%91%8A/"/>
-    
     <category term="电商" scheme="https://draumurvakna.github.io/tags/%E7%94%B5%E5%95%86/"/>
+    
+    <category term="广告" scheme="https://draumurvakna.github.io/tags/%E5%B9%BF%E5%91%8A/"/>
     
     <category term="合规" scheme="https://draumurvakna.github.io/tags/%E5%90%88%E8%A7%84/"/>
     
@@ -114,10 +114,10 @@
   
   <entry>
     <title>电商黑话指南</title>
-    <link href="https://draumurvakna.github.io/FU26dBeGWoNNuaxQwRIcg8K1nrc/"/>
-    <id>https://draumurvakna.github.io/FU26dBeGWoNNuaxQwRIcg8K1nrc/</id>
+    <link href="https://draumurvakna.github.io/BUSINESS-10-%E7%94%B5%E5%95%86%E9%BB%91%E8%AF%9D%E6%8C%87%E5%8D%97/"/>
+    <id>https://draumurvakna.github.io/BUSINESS-10-%E7%94%B5%E5%95%86%E9%BB%91%E8%AF%9D%E6%8C%87%E5%8D%97/</id>
     <published>2026-10-10T00:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.699Z</updated>
+    <updated>2026-12-03T11:23:19.127Z</updated>
     
     
     <summary type="html">面向通用电商与手机渠道场景，解释渠道、价格、促销、投放、直播、售后和数据等常用业务术语及其适用口径。</summary>
@@ -127,22 +127,22 @@
     <category term="BUSINESS" scheme="https://draumurvakna.github.io/categories/BUSINESS/"/>
     
     
-    <category term="营销" scheme="https://draumurvakna.github.io/tags/%E8%90%A5%E9%94%80/"/>
+    <category term="电商" scheme="https://draumurvakna.github.io/tags/%E7%94%B5%E5%95%86/"/>
     
-    <category term="内容运营" scheme="https://draumurvakna.github.io/tags/%E5%86%85%E5%AE%B9%E8%BF%90%E8%90%A5/"/>
+    <category term="营销" scheme="https://draumurvakna.github.io/tags/%E8%90%A5%E9%94%80/"/>
     
     <category term="渠道" scheme="https://draumurvakna.github.io/tags/%E6%B8%A0%E9%81%93/"/>
     
-    <category term="电商" scheme="https://draumurvakna.github.io/tags/%E7%94%B5%E5%95%86/"/>
+    <category term="内容运营" scheme="https://draumurvakna.github.io/tags/%E5%86%85%E5%AE%B9%E8%BF%90%E8%90%A5/"/>
     
   </entry>
   
   <entry>
     <title>欧盟《人工智能法案》（AI Act）九步适用框架</title>
-    <link href="https://draumurvakna.github.io/U3aUdM6U3o6n6LxZRw0c6Rc4nrf/"/>
-    <id>https://draumurvakna.github.io/U3aUdM6U3o6n6LxZRw0c6Rc4nrf/</id>
+    <link href="https://draumurvakna.github.io/LAW-87-%E6%AC%A7%E7%9B%9F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95%E6%A1%88%E4%B9%9D%E6%AD%A5%E9%80%82%E7%94%A8%E6%A1%86%E6%9E%B6/"/>
+    <id>https://draumurvakna.github.io/LAW-87-%E6%AC%A7%E7%9B%9F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95%E6%A1%88%E4%B9%9D%E6%AD%A5%E9%80%82%E7%94%A8%E6%A1%86%E6%9E%B6/</id>
     <published>2026-10-09T00:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.735Z</updated>
+    <updated>2026-12-03T11:23:19.127Z</updated>
     
     
     <summary type="html">以九个步骤梳理欧盟《人工智能法案》的合规要点</summary>
@@ -156,18 +156,18 @@
     
     <category term="涉外" scheme="https://draumurvakna.github.io/tags/%E6%B6%89%E5%A4%96/"/>
     
-    <category term="欧盟" scheme="https://draumurvakna.github.io/tags/%E6%AC%A7%E7%9B%9F/"/>
-    
     <category term="AI" scheme="https://draumurvakna.github.io/tags/AI/"/>
+    
+    <category term="欧盟" scheme="https://draumurvakna.github.io/tags/%E6%AC%A7%E7%9B%9F/"/>
     
   </entry>
   
   <entry>
     <title>增值电信业务经营许可证与 B11 互联网数据中心业务指南</title>
-    <link href="https://draumurvakna.github.io/KlpJdVdXjo3R9mxv4h3cWh4wnbh/"/>
-    <id>https://draumurvakna.github.io/KlpJdVdXjo3R9mxv4h3cWh4wnbh/</id>
+    <link href="https://draumurvakna.github.io/LAW-86-B11%E4%BA%92%E8%81%94%E7%BD%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E4%B8%9A%E5%8A%A1%E6%8C%87%E5%8D%97/"/>
+    <id>https://draumurvakna.github.io/LAW-86-B11%E4%BA%92%E8%81%94%E7%BD%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E4%B8%9A%E5%8A%A1%E6%8C%87%E5%8D%97/</id>
     <published>2026-08-31T00:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.699Z</updated>
+    <updated>2026-12-03T11:23:19.127Z</updated>
     
     
     <summary type="html">从增值电信业务许可体系出发，系统梳理 B11 互联网数据中心业务的适用场景、判断标准、申请条件、办理流程及持证后的持续合规义务。</summary>
@@ -189,10 +189,10 @@
   
   <entry>
     <title>日常营销审核的物料类别有哪些？</title>
-    <link href="https://draumurvakna.github.io/QrQEdlYsVoJvdcx4x89csnWGnhc/"/>
-    <id>https://draumurvakna.github.io/QrQEdlYsVoJvdcx4x89csnWGnhc/</id>
+    <link href="https://draumurvakna.github.io/LAW-85-%E6%97%A5%E5%B8%B8%E8%90%A5%E9%94%80%E5%AE%A1%E6%A0%B8%E7%9A%84%E7%89%A9%E6%96%99%E7%B1%BB%E5%88%AB/"/>
+    <id>https://draumurvakna.github.io/LAW-85-%E6%97%A5%E5%B8%B8%E8%90%A5%E9%94%80%E5%AE%A1%E6%A0%B8%E7%9A%84%E7%89%A9%E6%96%99%E7%B1%BB%E5%88%AB/</id>
     <published>2026-08-10T00:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.723Z</updated>
+    <updated>2026-12-03T11:23:19.127Z</updated>
     
     
     <summary type="html">以触点类别与素材形态为双维框架，梳理法务日常营销审核中会遇到的物料类型。</summary>
@@ -202,9 +202,9 @@
     <category term="LAW" scheme="https://draumurvakna.github.io/categories/LAW/"/>
     
     
-    <category term="广告" scheme="https://draumurvakna.github.io/tags/%E5%B9%BF%E5%91%8A/"/>
-    
     <category term="营销" scheme="https://draumurvakna.github.io/tags/%E8%90%A5%E9%94%80/"/>
+    
+    <category term="广告" scheme="https://draumurvakna.github.io/tags/%E5%B9%BF%E5%91%8A/"/>
     
     <category term="合规" scheme="https://draumurvakna.github.io/tags/%E5%90%88%E8%A7%84/"/>
     
@@ -212,10 +212,10 @@
   
   <entry>
     <title>Siddhartha and the River</title>
-    <link href="https://draumurvakna.github.io/DjH9dJd5PoBi6axHeroc5aojnfb/"/>
-    <id>https://draumurvakna.github.io/DjH9dJd5PoBi6axHeroc5aojnfb/</id>
+    <link href="https://draumurvakna.github.io/READING-15-Siddhartha-and-the-River/"/>
+    <id>https://draumurvakna.github.io/READING-15-Siddhartha-and-the-River/</id>
     <published>2026-07-23T00:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.699Z</updated>
+    <updated>2026-12-03T11:23:19.131Z</updated>
     
     
     <summary type="html">A Reader&#39;s Companion to Hermann Hesse&#39;s 1922 Novel</summary>
@@ -225,9 +225,9 @@
     <category term="READING" scheme="https://draumurvakna.github.io/categories/READING/"/>
     
     
-    <category term="读书" scheme="https://draumurvakna.github.io/tags/%E8%AF%BB%E4%B9%A6/"/>
-    
     <category term="LITERATURE" scheme="https://draumurvakna.github.io/tags/LITERATURE/"/>
+    
+    <category term="读书" scheme="https://draumurvakna.github.io/tags/%E8%AF%BB%E4%B9%A6/"/>
     
     <category term="哲学" scheme="https://draumurvakna.github.io/tags/%E5%93%B2%E5%AD%A6/"/>
     
@@ -235,10 +235,10 @@
   
   <entry>
     <title>欧洲电商无障碍合规指引：EAA、EN 301 549 与 WCAG 适用框架</title>
-    <link href="https://draumurvakna.github.io/Itgpd6arBoilEYxcERIcu52Gnyb/"/>
-    <id>https://draumurvakna.github.io/Itgpd6arBoilEYxcERIcu52Gnyb/</id>
+    <link href="https://draumurvakna.github.io/LAW-84-%E6%AC%A7%E6%B4%B2%E7%94%B5%E5%95%86%E6%97%A0%E9%9A%9C%E7%A2%8D%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95/"/>
+    <id>https://draumurvakna.github.io/LAW-84-%E6%AC%A7%E6%B4%B2%E7%94%B5%E5%95%86%E6%97%A0%E9%9A%9C%E7%A2%8D%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95/</id>
     <published>2026-06-20T00:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.699Z</updated>
+    <updated>2026-12-03T11:23:19.127Z</updated>
     
     
     <summary type="html">面向跨境电商网站、移动端商城和数字服务，梳理 EAA、EN 301 549 与 WCAG 的适用关系、核心义务和落地要求。</summary>
@@ -258,10 +258,10 @@
   
   <entry>
     <title>某厂巴西经销商劳动关系认定案</title>
-    <link href="https://draumurvakna.github.io/VzRddoSdToSOEVxyCMgcWyUMneg/"/>
-    <id>https://draumurvakna.github.io/VzRddoSdToSOEVxyCMgcWyUMneg/</id>
+    <link href="https://draumurvakna.github.io/LAW-83-%E5%B7%B4%E8%A5%BF%E7%BB%8F%E9%94%80%E5%95%86%E5%8A%B3%E5%8A%A8%E5%85%B3%E7%B3%BB%E8%AE%A4%E5%AE%9A%E6%A1%88/"/>
+    <id>https://draumurvakna.github.io/LAW-83-%E5%B7%B4%E8%A5%BF%E7%BB%8F%E9%94%80%E5%95%86%E5%8A%B3%E5%8A%A8%E5%85%B3%E7%B3%BB%E8%AE%A4%E5%AE%9A%E6%A1%88/</id>
     <published>2026-04-01T00:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.735Z</updated>
+    <updated>2026-12-03T11:23:19.127Z</updated>
     
     
     <summary type="html">从巴西劳动关系与经济集团认定标准出发，分析品牌方与经销商界限模糊引发的连带用工风险及合规措施。</summary>
@@ -284,7 +284,7 @@
     <link href="https://draumurvakna.github.io/NOTES-7-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/"/>
     <id>https://draumurvakna.github.io/NOTES-7-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/</id>
     <published>2026-03-26T00:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.719Z</updated>
+    <updated>2026-12-03T11:23:19.123Z</updated>
     
     
     <summary type="html">大模型技术基础与应用通识</summary>
@@ -304,10 +304,10 @@
   
   <entry>
     <title>《直播电商监督管理办法》解读</title>
-    <link href="https://draumurvakna.github.io/ZPwTdqtodoUe13xF2bZcbUmFnec/"/>
-    <id>https://draumurvakna.github.io/ZPwTdqtodoUe13xF2bZcbUmFnec/</id>
+    <link href="https://draumurvakna.github.io/LAW-82-%E7%9B%B4%E6%92%AD%E7%94%B5%E5%95%86%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%E8%A7%A3%E8%AF%BB/"/>
+    <id>https://draumurvakna.github.io/LAW-82-%E7%9B%B4%E6%92%AD%E7%94%B5%E5%95%86%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%E8%A7%A3%E8%AF%BB/</id>
     <published>2026-03-20T00:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.735Z</updated>
+    <updated>2026-12-03T11:23:19.127Z</updated>
     
     
     <summary type="html">结合平台、直播运营者、MCN、主播及品牌方的主体义务，梳理《直播电商监督管理办法》下直播电商的合规责任与业务场景。</summary>
@@ -328,7 +328,7 @@
     <link href="https://draumurvakna.github.io/LAW-81-%E5%A4%A7%E9%99%86%E5%B1%85%E6%B0%91%E5%9B%A0%E9%9D%9E%E6%B3%95%E6%8C%96%E8%A7%92%E8%A2%AB%E5%8F%B0%E5%8F%91%E5%B8%83%E9%80%9A%E7%BC%89%E4%BB%A4%E5%AF%B9%E5%87%BA%E8%A1%8C%E6%9C%89%E4%BD%95%E5%BD%B1%E5%93%8D/"/>
     <id>https://draumurvakna.github.io/LAW-81-%E5%A4%A7%E9%99%86%E5%B1%85%E6%B0%91%E5%9B%A0%E9%9D%9E%E6%B3%95%E6%8C%96%E8%A7%92%E8%A2%AB%E5%8F%B0%E5%8F%91%E5%B8%83%E9%80%9A%E7%BC%89%E4%BB%A4%E5%AF%B9%E5%87%BA%E8%A1%8C%E6%9C%89%E4%BD%95%E5%BD%B1%E5%93%8D/</id>
     <published>2026-03-15T00:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.711Z</updated>
+    <updated>2026-12-03T11:23:19.127Z</updated>
     
     
     <summary type="html">台湾通缉令对大陆居民出行的法律影响分析</summary>
@@ -351,7 +351,7 @@
     <link href="https://draumurvakna.github.io/LAW-80-%E9%9F%A9%E5%9B%BD%E7%94%B5%E5%AD%90%E5%95%86%E5%8A%A1%E6%B6%88%E8%B4%B9%E8%80%85%E4%BF%9D%E6%8A%A4%E6%B3%952026%E5%B9%B4%E6%8B%9F%E8%AE%AE%E4%BF%AE%E6%AD%A3%E6%A1%88%E5%85%AC%E5%BC%80%E5%BE%81%E8%AF%A2%E6%84%8F%E8%A7%81/"/>
     <id>https://draumurvakna.github.io/LAW-80-%E9%9F%A9%E5%9B%BD%E7%94%B5%E5%AD%90%E5%95%86%E5%8A%A1%E6%B6%88%E8%B4%B9%E8%80%85%E4%BF%9D%E6%8A%A4%E6%B3%952026%E5%B9%B4%E6%8B%9F%E8%AE%AE%E4%BF%AE%E6%AD%A3%E6%A1%88%E5%85%AC%E5%BC%80%E5%BE%81%E8%AF%A2%E6%84%8F%E8%A7%81/</id>
     <published>2026-03-13T00:00:00.000Z</published>
-    <updated>2026-12-02T12:35:54.711Z</updated>
+    <updated>2026-12-03T11:23:19.123Z</updated>
     
     
     <summary type="html">韩国电子商务消费者保护法2026修正案重点内容解读</summary>
@@ -409,11 +409,11 @@
     <category term="LAW" scheme="https://draumurvakna.github.io/categories/LAW/"/>
     
     
-    <category term="欧盟" scheme="https://draumurvakna.github.io/tags/%E6%AC%A7%E7%9B%9F/"/>
-    
     <category term="反垄断" scheme="https://draumurvakna.github.io/tags/%E5%8F%8D%E5%9E%84%E6%96%AD/"/>
     
     <category term="诉讼" scheme="https://draumurvakna.github.io/tags/%E8%AF%89%E8%AE%BC/"/>
+    
+    <category term="欧盟" scheme="https://draumurvakna.github.io/tags/%E6%AC%A7%E7%9B%9F/"/>
     
   </entry>
   
