@@ -1,0 +1,9 @@
+/* 雨窗小展（amayado）主题字体，均为 SIL OFL 1.1，许可文本见主题 fonts/ 目录。
+   朱雀仿宋：构建时取出全站共用的字；文章小标题另有的字由文章页自己声明。
+   Cormorant Garamond：拉丁字母子集。 */
+@font-face { font-family: "Zhuque Fangsong"; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/zhuque.woff2) format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/cormorant-garamond-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/cormorant-garamond-latin-400-italic.woff2) format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 500; font-display: swap; src: url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2"); }

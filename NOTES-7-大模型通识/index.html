@@ -1,27 +1,12 @@
 <!DOCTYPE html>
 
-
-<html lang="zh-CN" theme="light" showBanner="true" hasBanner="false" > 
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css" rel="stylesheet">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/brands.min.css" rel="stylesheet">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/solid.min.css" rel="stylesheet">
-<script src="/js/color.global.min.js" ></script>
-<script src="/js/load-settings.js" ></script>
+<html lang="zh-CN" data-theme="light" data-hero="margin" data-root="/">
 <head>
-  <meta charset="utf-8">
-  
-  
-  
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>大模型通识 · Migao&#39;s Blog</title>
 
-  
-  <title>大模型通识 | Migao&#39;s Blog</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-  <link rel="preload" href="/css/fonts/Roboto-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/css/fonts/Roboto-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  
-
-  <meta name="description" content="大模型技术基础与应用通识">
+<meta name="description" content="大模型技术基础与应用通识">
 <meta property="og:type" content="article">
 <meta property="og:title" content="大模型通识">
 <meta property="og:url" content="https://draumurvakna.github.io/NOTES-7-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/index.html">
@@ -55,428 +40,60 @@
 <meta property="article:tag" content="大模型">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://draumurvakna.github.io/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/DH1EbYUovow9JzxfLNXcjw6dnQf.png">
-  
-  
-    <link rel="shortcut icon" href="/icecream.icon.ico">
-  
-  
-  
-<link rel="stylesheet" href="/css/style.css">
-
-<meta name="generator" content="Hexo 7.3.0"><link rel="alternate" href="/atom.xml" title="Migao's Blog" type="application/atom+xml">
-</head>
-
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/icecream.icon.ico">
+<link rel="alternate" type="application/atom+xml" title="Migao&#39;s Blog" href="/atom.xml">
+<script>(function(){var r=document.documentElement,s=null,q=null;try{s=window.localStorage}catch(e){}try{q=new URLSearchParams(location.search)}catch(e){}var t=(q&&q.get('theme'))||(s&&s.getItem('aw-theme'))||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');r.setAttribute('data-theme',t==='dark'?'dark':'light');if(q&&q.has('static'))r.setAttribute('data-static','');r.classList.add('js')})();</script>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/zhuque.woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/h/0f9a249e96bc.woff2" crossorigin>
+<style>@font-face{font-family:"Zhuque Fangsong";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/h/0f9a249e96bc.woff2) format("woff2");unicode-range:U+501F,U+533A,U+5347,U+5584,U+5782,U+5DE7,U+5F84,U+63A8,U+6539,U+6548,U+6620,U+7B54,U+8A00,U+8BCA,U+8DEF,U+9886}</style>
+<meta name="generator" content="Hexo 7.3.0"></head>
 <body>
-  
-   
-  <div id="main-grid" class="  ">
-    <div id="nav" class=""  >
-      <navbar id="navbar">
-  <nav id="title-nav">
-    <a href="/">
-      <div id="vivia-logo">
-        <div class="dot"></div>
-        <div class="dot"></div>
-        <div class="dot"></div>
-        <div class="dot"></div>
-      </div>
-      <div>Migao's Blog </div>
-    </a>
-  </nav>
-  <nav id="main-nav">
-    
-      <a class="main-nav-link" href="/">Home</a>
-    
-      <a class="main-nav-link" href="/archives">Archives</a>
-    
-      <a class="main-nav-link" href="/search/">Search</a>
-    
-      <a class="main-nav-link" href="/about">About</a>
-    
-  </nav>
-  <nav id="sub-nav">
-    <a id="theme-btn" class="nav-icon">
-      <span class="light-mode-icon"><svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 -960 960 960" width="20"><path d="M438.5-829.913v-48q0-17.452 11.963-29.476 11.964-12.024 29.326-12.024 17.363 0 29.537 12.024t12.174 29.476v48q0 17.452-11.963 29.476-11.964 12.024-29.326 12.024-17.363 0-29.537-12.024T438.5-829.913Zm0 747.826v-48q0-17.452 11.963-29.476 11.964-12.024 29.326-12.024 17.363 0 29.537 12.024t12.174 29.476v48q0 17.452-11.963 29.476-11.964 12.024-29.326 12.024-17.363 0-29.537-12.024T438.5-82.087ZM877.913-438.5h-48q-17.452 0-29.476-11.963-12.024-11.964-12.024-29.326 0-17.363 12.024-29.537t29.476-12.174h48q17.452 0 29.476 11.963 12.024 11.964 12.024 29.326 0 17.363-12.024 29.537T877.913-438.5Zm-747.826 0h-48q-17.452 0-29.476-11.963-12.024-11.964-12.024-29.326 0-17.363 12.024-29.537T82.087-521.5h48q17.452 0 29.476 11.963 12.024 11.964 12.024 29.326 0 17.363-12.024 29.537T130.087-438.5Zm660.174-290.87-34.239 32q-12.913 12.674-29.565 12.174-16.653-.5-29.327-13.174-12.674-12.673-12.554-28.826.12-16.152 12.794-28.826l33-35q12.913-12.674 30.454-12.674t30.163 12.847q12.709 12.846 12.328 30.826-.38 17.98-13.054 30.653ZM262.63-203.978l-32 34q-12.913 12.674-30.454 12.674t-30.163-12.847q-12.709-12.846-12.328-30.826.38-17.98 13.054-30.653l33.239-31q12.913-12.674 29.565-12.174 16.653.5 29.327 13.174 12.674 12.673 12.554 28.826-.12 16.152-12.794 28.826Zm466.74 33.239-32-33.239q-12.674-12.913-12.174-29.565.5-16.653 13.174-29.327 12.673-12.674 28.826-13.054 16.152-.38 28.826 12.294l35 33q12.674 12.913 12.674 30.454t-12.847 30.163q-12.846 12.709-30.826 12.328-17.98-.38-30.653-13.054ZM203.978-697.37l-34-33q-12.674-12.913-13.174-29.945-.5-17.033 12.174-29.707t31.326-13.293q18.653-.62 31.326 13.054l32 34.239q11.674 12.913 11.174 29.565-.5 16.653-13.174 29.327-12.673 12.674-28.826 12.554-16.152-.12-28.826-12.794ZM480-240q-100 0-170-70t-70-170q0-100 70-170t170-70q100 0 170 70t70 170q0 100-70 170t-170 70Zm-.247-82q65.703 0 111.475-46.272Q637-414.544 637-480.247t-45.525-111.228Q545.95-637 480.247-637t-111.475 45.525Q323-545.95 323-480.247t45.525 111.975Q414.05-322 479.753-322ZM481-481Z"/></svg></span>
-      <span class="dark-mode-icon"><svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 -960 960 960" width="20"><path d="M480.239-116.413q-152.63 0-258.228-105.478Q116.413-327.37 116.413-480q0-130.935 77.739-227.435t206.304-125.043q43.022-9.631 63.87 10.869t3.478 62.805q-8.891 22.043-14.315 44.463-5.424 22.42-5.424 46.689 0 91.694 64.326 155.879 64.325 64.186 156.218 64.186 24.369 0 46.978-4.946 22.609-4.945 44.413-14.076 42.826-17.369 62.967 1.142 20.142 18.511 10.511 61.054Q807.174-280 712.63-198.206q-94.543 81.793-232.391 81.793Zm0-95q79.783 0 143.337-40.217 63.554-40.218 95.793-108.283-15.608 4.044-31.097 5.326-15.49 1.283-31.859.805-123.706-4.066-210.777-90.539-87.071-86.473-91.614-212.092-.24-16.369.923-31.978 1.164-15.609 5.446-30.978-67.826 32.478-108.282 96.152Q211.652-559.543 211.652-480q0 111.929 78.329 190.258 78.329 78.329 190.258 78.329ZM466.13-465.891Z"/></svg></span>
-    </a>
-    
-      <a id="nav-rss-link" class="nav-icon mobile-hide" href="/atom.xml" title="RSS 订阅">
-        <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 -960 960 960" width="20"><path d="M198-120q-25.846 0-44.23-18.384-18.384-18.385-18.384-44.23 0-25.846 18.384-44.23 18.384-18.385 44.23-18.385 25.846 0 44.23 18.385 18.384 18.384 18.384 44.23 0 25.845-18.384 44.23Q223.846-120 198-120Zm538.385 0q-18.846 0-32.923-13.769-14.076-13.769-15.922-33.23-8.692-100.616-51.077-188.654-42.385-88.039-109.885-155.539-67.5-67.501-155.539-109.885Q283-663.462 182.385-672.154q-19.461-1.846-33.23-16.23-13.769-14.385-13.769-33.846t14.076-32.922q14.077-13.461 32.923-12.23 120.076 8.692 226.038 58.768 105.961 50.077 185.73 129.846 79.769 79.769 129.846 185.731 50.077 105.961 58.769 226.038 1.231 18.846-12.538 32.922Q756.461-120 736.385-120Zm-252 0q-18.231 0-32.423-13.461t-18.653-33.538Q418.155-264.23 348.886-333.5q-69.27-69.27-166.501-84.423-20.077-4.462-33.538-18.961-13.461-14.5-13.461-33.346 0-19.076 13.884-33.23 13.884-14.153 33.115-10.922 136.769 15.384 234.384 112.999 97.615 97.615 112.999 234.384 3.231 19.23-10.538 33.115Q505.461-120 484.385-120Z"/></svg>
-      </a>
-    
-    <div id="nav-menu-btn" class="nav-icon">
-      <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 -960 960 960" width="20"><path d="M177.37-252.282q-17.453 0-29.477-11.964-12.024-11.963-12.024-29.326t12.024-29.537q12.024-12.174 29.477-12.174h605.26q17.453 0 29.477 11.964 12.024 11.963 12.024 29.326t-12.024 29.537q-12.024 12.174-29.477 12.174H177.37Zm0-186.218q-17.453 0-29.477-11.963-12.024-11.964-12.024-29.326 0-17.363 12.024-29.537T177.37-521.5h605.26q17.453 0 29.477 11.963 12.024 11.964 12.024 29.326 0 17.363-12.024 29.537T782.63-438.5H177.37Zm0-186.217q-17.453 0-29.477-11.964-12.024-11.963-12.024-29.326t12.024-29.537q12.024-12.174 29.477-12.174h605.26q17.453 0 29.477 11.964 12.024 11.963 12.024 29.326t-12.024 29.537q-12.024 12.174-29.477 12.174H177.37Z"/></svg>
-    </div>
-  </nav>
-</navbar>
-<div id="nav-dropdown" class="hidden">
-  <div id="dropdown-link-list">
-    
-      <a class="nav-dropdown-link" href="/">Home</a>
-    
-      <a class="nav-dropdown-link" href="/archives">Archives</a>
-    
-      <a class="nav-dropdown-link" href="/search/">Search</a>
-    
-      <a class="nav-dropdown-link" href="/about">About</a>
-    
-    
-      <a class="nav-dropdown-link" href="/atom.xml" title="RSS 订阅">RSS</a>
-     
-    </div>
-</div>
-<script>
-  let dropdownBtn = document.getElementById("nav-menu-btn");
-  let dropdownEle = document.getElementById("nav-dropdown");
-  dropdownBtn.onclick = function() {
-    dropdownEle.classList.toggle("hidden");
-  }
-</script>
-    </div>
-    <div id="sidebar-wrapper">
-      <sidebar id="sidebar">
-  
-    <div class="widget-wrap">
-  <div class="info-card">
-    <div class="avatar">
-      
-        <image src=/images/avatar.jpg></image>
-      
-      <div class="img-dim"></div>
-    </div>
-    <div class="info">
-      <div class="username">林雪糕 </div>
-      <div class="dot"></div>
-      <div class="subtitle">所谓人生，是由度过多少忘我的时光而决定的 </div>
-      <div class="link-list">
-        
-          <a class="link-btn" target="_blank" rel="noopener" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk0MTEyODUyMA==&action=getalbum&album_id=2537255885711048705#wechat_redirect" title="公众号"><i class="fa-brands fa-weixin"></i></a>
-        
-          <a class="link-btn" target="_blank" rel="noopener" href="https://www.instagram.com/migaosama0211/" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        
-          <a class="link-btn" target="_blank" rel="noopener" href="https://weibo.com/u/6409598688" title="Weibo"><i class="fa-brands fa-weibo"></i></a>
-         
-      </div>  
+
+<header class="nav" id="top">
+  <div class="nav-in wrap">
+    <a class="brand" href="/"><em>Migao's</em> Blog</a>
+    <nav class="nav-links" aria-label="主导航"><a href="/">首页</a><a href="/archives/">归档</a><a href="/search/">搜索</a><a href="/about/">关于</a></nav>
+    <div class="nav-tools">
+      <a class="round-btn rss-btn" href="/atom.xml" title="RSS 订阅"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.5" cy="17.5" r="1.8" fill="currentColor"/><path d="M5 11a8 8 0 0 1 8 8M5 5.5A13.5 13.5 0 0 1 18.5 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="sr-only">RSS 订阅</span></a>
+      <button class="round-btn theme-btn" type="button" data-theme-toggle aria-label="切换日间或夜间"><span class="t-day">夜</span><span class="t-night">昼</span></button>
+      <button class="round-btn menu-btn" type="button" data-menu aria-label="打开菜单"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
     </div>
   </div>
+</header>
+<div class="nav-sheet" role="dialog" aria-label="菜单">
+  <button class="round-btn sheet-close" type="button" data-menu aria-label="关闭菜单"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <a href="/">首页<span>Home</span></a><a href="/archives/">归档<span>Archive</span></a><a href="/search/">搜索<span>Search</span></a><a href="/about/">关于<span>About</span></a><a href="/atom.xml">RSS<span>Feed</span></a>
 </div>
 
-  
-    
-  <div class="widget-wrap">
-    <div class="widget">
-      <h3 class="widget-title">最新文章</h3>
-      <ul>
-        
-          <a class="recent-link" href="/%E6%B0%A7%E5%8C%96%E4%BA%9A%E6%B0%AE%EF%BC%88N%E2%82%82O%EF%BC%89%E6%AC%A7%E7%9B%9F%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95/" title="氧化亚氮（N₂O）欧盟合规指引" >
-            <div class="recent-link-text">
-              氧化亚氮（N₂O）欧盟合规指引
-            </div>
-          </a>
-        
-          <a class="recent-link" href="/NOTES-8-%E6%B7%B1%E7%A9%BA%E5%BD%93%E9%93%BA%E7%AC%94%E8%AE%B0/" title="《深空当铺：可能是偷的》笔记" >
-            <div class="recent-link-text">
-              《深空当铺：可能是偷的》笔记
-            </div>
-          </a>
-        
-          <a class="recent-link" href="/LAW-89-%E5%85%A8%E7%90%83%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E4%BF%9D%E6%8A%A4%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95/" title="全球未成年人保护合规指引：监管范式、六大模块与落地框架" >
-            <div class="recent-link-text">
-              全球未成年人保护合规指引：监管范式、六大模块与落地框架
-            </div>
-          </a>
-        
-          <a class="recent-link" href="/LAW-88-%E7%94%B5%E5%95%86%E5%B8%B8%E8%A7%81%E8%BF%90%E8%90%A5%E4%BA%8B%E6%95%85%E5%A4%84%E7%90%86%E6%89%8B%E5%86%8C/" title="电商常见运营事故处理手册" >
-            <div class="recent-link-text">
-              电商常见运营事故处理手册
-            </div>
-          </a>
-        
-          <a class="recent-link" href="/BUSINESS-10-%E7%94%B5%E5%95%86%E9%BB%91%E8%AF%9D%E6%8C%87%E5%8D%97/" title="电商黑话指南" >
-            <div class="recent-link-text">
-              电商黑话指南
-            </div>
-          </a>
-        
-      </ul>
-    </div>
+
+<main data-pagefind-body>
+<span hidden data-pagefind-meta="no:118"></span>
+<span hidden data-pagefind-meta="cat:笔记"></span>
+<span hidden data-pagefind-meta="date:2026.03.26"></span>
+
+<header class="post-head wrap grid12">
+  <div class="ph-main">
+    <p class="lbl-top"><span class="lbl-no">No. 118</span><a class="lbl-cat" href="/categories/NOTES/">笔记<i>NOTES</i></a></p>
+    <h1 class="post-title">大模型通识</h1>
+    <p class="post-lede">大模型技术基础与应用通识</p>
   </div>
+  <aside class="ph-label">
+    <div class="museum-label"><dl>
+      <dt>发布</dt><dd class="num">2026.03.26</dd>
+      <dt>字数</dt><dd>约 1.1 万字</dd>
+      <dt>阅读</dt><dd>约 28 分钟</dd>
+      <dt>标签</dt><dd>技术 / AI / 大模型</dd>
+    </dl></div>
+  </aside>
+</header>
 
-  
-  <div class="sticky">
-    
-      
-
-
-  <div class="widget-wrap">
-    <div class="widget">
-      <h3 class="widget-title">分类</h3>
-      <div class="category-box">
-            <a class="category-link" href="/categories/BUSINESS/">
-                BUSINESS
-                <div class="category-count">10</div>
-            </a>
-        
-            <a class="category-link" href="/categories/ESSAY/">
-                ESSAY
-                <div class="category-count">7</div>
-            </a>
-        
-            <a class="category-link" href="/categories/LAW/">
-                LAW
-                <div class="category-count">90</div>
-            </a>
-        
-            <a class="category-link" href="/categories/NOTES/">
-                NOTES
-                <div class="category-count">8</div>
-            </a>
-        
-            <a class="category-link" href="/categories/READING/">
-                READING
-                <div class="category-count">13</div>
-            </a>
-        </div>
-    </div>
-  </div>
-
-
-    
-      
-  <div class="widget-wrap">
-    <div class="widget">
-      <h3 class="widget-title">标签</h3>
-      <ul class="widget-tag-list" itemprop="keywords"><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/AI/" rel="tag">AI</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/DATA/" rel="tag">DATA</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/GDPR/" rel="tag">GDPR</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/IP/" rel="tag">IP</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/LITERATURE/" rel="tag">LITERATURE</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/Self-Help/" rel="tag">Self-Help</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/UA/" rel="tag">UA</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E4%BA%A7%E5%93%81%E5%90%88%E8%A7%84/" rel="tag">产品合规</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E4%BA%BA%E6%9D%83/" rel="tag">人权</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E4%BB%A5%E8%89%B2%E5%88%97/" rel="tag">以色列</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E4%BB%B2%E8%A3%81/" rel="tag">仲裁</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E4%BC%A0%E8%AE%B0/" rel="tag">传记</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%81%A5%E5%BA%B7/" rel="tag">健康</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%85%A8%E7%90%83%E5%90%88%E8%A7%84/" rel="tag">全球合规</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%85%AC%E5%8F%B8%E6%B3%95/" rel="tag">公司法</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%85%BB%E7%94%9F/" rel="tag">养生</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%86%85%E5%AE%B9%E8%BF%90%E8%90%A5/" rel="tag">内容运营</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%88%86%E9%94%80/" rel="tag">分销</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%88%91%E4%BA%8B/" rel="tag">刑事</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%8A%A0%E5%AF%86/" rel="tag">加密</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%8A%B3%E5%8A%A8%E6%B3%95/" rel="tag">劳动法</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%8F%8D%E4%B8%8D%E6%AD%A3%E5%BD%93%E7%AB%9E%E4%BA%89/" rel="tag">反不正当竞争</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%8F%8D%E5%9E%84%E6%96%AD/" rel="tag">反垄断</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%8F%91%E8%A1%8C/" rel="tag">发行</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%8F%B0%E6%B9%BE/" rel="tag">台湾</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%90%88%E5%90%8C%E6%B3%95/" rel="tag">合同法</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%90%88%E8%A7%84/" rel="tag">合规</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%93%B2%E5%AD%A6/" rel="tag">哲学</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%9B%BD%E9%99%85%E5%85%B3%E7%B3%BB/" rel="tag">国际关系</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/" rel="tag">大模型</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%A4%A7%E9%99%86/" rel="tag">大陆</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%A5%B3%E6%80%A7%E4%B8%BB%E4%B9%89/" rel="tag">女性主义</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%A9%9A%E5%A7%BB/" rel="tag">婚姻</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%B7%B4%E8%A5%BF/" rel="tag">巴西</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%B9%BF%E5%91%8A/" rel="tag">广告</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%BC%80%E5%8F%91/" rel="tag">开发</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%84%8F%E5%A4%A7%E5%88%A9/" rel="tag">意大利</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%89%8B%E6%9C%BA/" rel="tag">手机</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%89%A7%E8%A1%8C/" rel="tag">执行</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%8A%80%E6%9C%AF/" rel="tag">技术</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%8A%96%E9%9F%B3/" rel="tag">抖音</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%95%99%E8%82%B2%E5%AD%A6/" rel="tag">教育学</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%96%87%E5%8C%96/" rel="tag">文化</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%96%87%E5%A8%B1/" rel="tag">文娱</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%97%A5%E6%9C%AC/" rel="tag">日本</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%97%B6%E5%B0%9A/" rel="tag">时尚</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E4%BF%9D%E6%8A%A4/" rel="tag">未成年人保护</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%AC%A7%E7%9B%9F/" rel="tag">欧盟</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B3%95%E5%BE%8B%E6%B3%95%E8%A7%84/" rel="tag">法律法规</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B3%95%E5%BE%8B%E9%A3%8E%E9%99%A9/" rel="tag">法律风险</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B6%88%E8%B4%B9%E8%80%85%E4%BF%9D%E6%8A%A4/" rel="tag">消费者保护</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B6%89%E5%A4%96/" rel="tag">涉外</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B8%A0%E9%81%93/" rel="tag">渠道</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B8%B8%E6%88%8F/" rel="tag">游戏</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1/" rel="tag">游戏设计</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%89%88%E6%9D%83/" rel="tag">版权</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%94%9F%E6%B4%BB%E6%84%9F%E6%82%9F/" rel="tag">生活感悟</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%94%B5%E5%95%86/" rel="tag">电商</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%94%B5%E5%BD%B1/" rel="tag">电影</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%9B%91%E7%AE%A1/" rel="tag">监管</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%A4%BE%E4%BC%9A/" rel="tag">社会</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%A4%BE%E4%BC%9A%E5%AD%A6/" rel="tag">社会学</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%A8%8B%E5%BA%8F%E6%B3%95/" rel="tag">程序法</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%A8%8E%E6%B3%95/" rel="tag">税法</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%B3%95sama/" rel="tag">糕sama</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%BB%8F%E6%B5%8E%E5%8F%B2/" rel="tag">经济史</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%BB%8F%E6%B5%8E%E5%AD%A6/" rel="tag">经济学</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%BE%8E%E5%9B%BD/" rel="tag">美国</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%81%8C%E5%9C%BA/" rel="tag">职场</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%90%A5%E5%85%BB%E5%AD%A6/" rel="tag">营养学</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%90%A5%E9%94%80/" rel="tag">营销</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%A1%8C%E6%94%BF%E4%BA%8B%E5%8A%A1/" rel="tag">行政事务</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%AE%BE%E8%AE%A1/" rel="tag">设计</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%AF%89%E8%AE%BC/" rel="tag">诉讼</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%AF%BB%E4%B9%A6/" rel="tag">读书</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%AF%BB%E4%B9%A6%E4%BC%9A/" rel="tag">读书会</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A/" rel="tag">调查报告</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%B0%83%E8%A7%A3/" rel="tag">调解</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%94%80%E5%94%AE/" rel="tag">销售</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%9A%90%E7%A7%81/" rel="tag">隐私</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%9A%90%E7%A7%81%E4%B8%8E%E6%95%B0%E6%8D%AE%E4%BF%9D%E6%8A%A4/" rel="tag">隐私与数据保护</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%9D%9E%E8%99%9A%E6%9E%84/" rel="tag">非虚构</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%9F%A9%E5%9B%BD/" rel="tag">韩国</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%9F%B3%E4%B9%90/" rel="tag">音乐</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%A6%99%E6%B8%AF/" rel="tag">香港</a></li></ul>
-    </div>
-  </div>
-
-
-    
-      
-  <div class="widget-wrap">
-    <div class="widget">
-      <h3 class="widget-title">归档</h3>
-      
-      
-        <a class="archive-link" href="/archives/2026/11 ">
-          十一月 2026 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/10 ">
-          十月 2026 
-          <div class="archive-count">4 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/08 ">
-          八月 2026 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/07 ">
-          七月 2026 
-          <div class="archive-count">1 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/06 ">
-          六月 2026 
-          <div class="archive-count">1 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/04 ">
-          四月 2026 
-          <div class="archive-count">1 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/03 ">
-          三月 2026 
-          <div class="archive-count">4 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/02 ">
-          二月 2026 
-          <div class="archive-count">1 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/12 ">
-          十二月 2025 
-          <div class="archive-count">1 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/11 ">
-          十一月 2025 
-          <div class="archive-count">1 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/08 ">
-          八月 2025 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/07 ">
-          七月 2025 
-          <div class="archive-count">5 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/06 ">
-          六月 2025 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/05 ">
-          五月 2025 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/04 ">
-          四月 2025 
-          <div class="archive-count">4 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/03 ">
-          三月 2025 
-          <div class="archive-count">10 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/02 ">
-          二月 2025 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/01 ">
-          一月 2025 
-          <div class="archive-count">5 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/12 ">
-          十二月 2024 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/11 ">
-          十一月 2024 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/09 ">
-          九月 2024 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/08 ">
-          八月 2024 
-          <div class="archive-count">9 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/07 ">
-          七月 2024 
-          <div class="archive-count">7 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/06 ">
-          六月 2024 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/05 ">
-          五月 2024 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/04 ">
-          四月 2024 
-          <div class="archive-count">5 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/03 ">
-          三月 2024 
-          <div class="archive-count">10 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/02 ">
-          二月 2024 
-          <div class="archive-count">8 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/01 ">
-          一月 2024 
-          <div class="archive-count">11 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2023/12 ">
-          十二月 2023 
-          <div class="archive-count">10 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2023/11 ">
-          十一月 2023 
-          <div class="archive-count">6 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2023/10 ">
-          十月 2023 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2022/09 ">
-          九月 2022 
-          <div class="archive-count">1 </div>
-        </a>
-      
-    </div>
-  </div>
-
-
-    
-  </div>
-</sidebar>
-    </div>
-    <div id="content-body">
-       
-
-
-<article id="post-NOTES-7-大模型通识" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting" data-pagefind-body>
-  
-    
-   
-  <div class="article-inner">
-    <div class="article-main">
-      <header class="article-header">
-        
-<div class="main-title-bar">
-  <div class="main-title-dot"></div>
-  
-    
-      <h1 class="p-name article-title" itemprop="headline name">
-        大模型通识
-      </h1>
-    
-  
-</div>
-
-        <div class='meta-info-bar'>
-          <div class="meta-info">
-  <time class="dt-published" datetime="2026-03-26T00:00:00.000Z" itemprop="datePublished">2026-03-26</time>
-</div>
-          <div class="need-seperator meta-info">
-            <div class="meta-cate-flex">
-  
-  <a class="meta-cate-link" href="/categories/NOTES/">NOTES</a>
-   
-</div>
-  
-          </div>
-          <div class="wordcount need-seperator meta-info">
-            15k 词 
-          </div>
-        </div>
-        
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/AI/" rel="tag">AI</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/" rel="tag">大模型</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%8A%80%E6%9C%AF/" rel="tag">技术</a></li></ul>
-
-      </header>
-      <div class="e-content article-entry" itemprop="articleBody">
-        
-          <h1><span id="第-1-章-大模型通识">第 1 章 大模型通识</span></h1><h2><span id="一-关于大模型">一、关于大模型</span></h2><ul>
+<div class="post-layout wrap grid12">
+  <p class="running-head" aria-hidden="true" data-pagefind-ignore><b>大模型通识</b><span id="running-sec">第一节</span></p>
+  <article class="prose" data-toc>
+<h1><span id="第-1-章-大模型通识">第 1 章 大模型通识</span></h1><h2><span id="一-关于大模型">一、关于大模型</span></h2><ul>
 <li>机器学习：研究计算机如何在没有明确编程的情况下，通过对数据进行分析、学习，自动改进其行为或做出预测。</li>
 <li>监督学习：拿着一个苹果和一个香蕉，告诉孩子：“这是苹果，它的形状是圆的，颜色通常是红色或绿色；这是香蕉，它的形状是长条形，颜色通常是黄色。”孩子会学习到特征与类别的对应关系，预测出新拿出的水果是苹果还是香蕉。</li>
 <li>无监督学习：让孩子观察一堆水果，没有直接告诉他每一个水果的名称，而是鼓励他自己找出如何根据形状、颜色等属性将这些水果分组的方法。</li>
@@ -487,13 +104,13 @@
 </li>
 </ul>
 <p>2021 年，斯坦福大学的研究员团队发表了一篇论文，提出了 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2108.07258">Foundational Models</a>（基础模型，即大模型）的概念。简单来说，它是一类具有大量参数（通常在十亿以上），能在极为广泛的数据上进行训练，并适用于多种任务和应用的预训练深度学习模型。</p>
-<p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/DH1EbYUovow9JzxfLNXcjw6dnQf.png"></p>
+<p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/DH1EbYUovow9JzxfLNXcjw6dnQf.png"></p>
 <p>大模型通过广泛数据集的训练后，可以适用于多种多样的需求</p>
 <p>2022 年 11 月，OpenAI 公司发布了 ChatGPT——一种先进的人工智能语言模型，专为对话交互而设计，具有强大的自然语言理解和生成能力，可以完成撰写论文、邮件、脚本、文案、翻译、代码等任务。ChatGPT 的发布标志着 AI 大模型在语言理解与生成能力上的重大突破，对全球 AI 产业产生了深远影响，开启了人工智能大模型应用的新篇章。</p>
 <p>2023 年 3 月，国内厂商纷纷发布各自研发的大语言模型产品。百度发布文心一言、阿里巴巴集团千问大模型开始企业内测、商汤科技带来了商量 SenseChat、360 启动 360 智脑企业内测、华为盘古大模型、科大讯飞 1+N 认知大模型、昆仑万维的天工大模型、以及京东言犀、腾讯混元……百模大战一触即发。</p>
 <p>无论是语言模型还是多模态模型，均在大规模多语言和多模态数据上进行预训练，并通过高质量数据进行后期微调以贴近人类偏好。</p>
 <p>大模型的训练整体上分为三个阶段：<strong>预训练</strong>、<strong>监督微调</strong>（SFT）以及 <strong>对齐偏好</strong>（如 RLHF）。</p>
-<p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/Ruy0bxy56o9AzQxgJ7WcGXZRnrb.png"></p>
+<p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/Ruy0bxy56o9AzQxgJ7WcGXZRnrb.png"></p>
 <p>预训练（Pre-training）：在这个阶段大模型会从海量的互联网文本中学习，掌握语言的统计规律、事实性知识以及上下文关联能力。但它本质上只是学会了“预测下一个词“或“补全句子”，并没有真正理解人类提问的意图。例如，如果我们向一个仅经过预训练的模型提问：埃菲尔铁塔在哪个国家？”，它可能不会直接回答法国”，而是延续语料中的常见模式，输出类似东方明珠在哪个城市？”这样的无关内容。这说明它虽然“知道很多”，却还不懂得如何回应人的请求。因此，我们需要通过监督微调（SFT）来教会它遵循指令。</p>
 <p>监督微调（SFT,Supervised Fine Tuning）：大模型会学习大量由人类精心构造的指令-回答”样本，涵盖日常对话、逻辑推理、专业问答等多种场景。通过这些示范，模型学会将用户的输入理解为明确的指令，并给出有针对性的回应。此时，如果我们再问它：“埃菲尔铁塔在哪个国家？”，它就能正确回答“法国”，而不是机械地续写句子。经过 SFT，模型已经具备了基本的指令遵循能力和任务完成能力。但它仍可能输出不恰当的内容——比如包含偏见、虚假信息、不安全言论等，因为它只学会了“怎么答”，还没学会“什么该答、什么不该答”。</p>
 <p>对齐偏好（Preference Alignment）：、对于大模型来说，在这个阶段，它会针对同一个问题生成多个不同的回答，由人类评估者根据有用性、安全性、礼貌性、事实准确性等标准进行比较和选择。模型通过学习这些人类更喜欢哪个回答的信号，逐渐调整自己的输出方式，使得回答不仅正确，而且更符合人类的价值观和交流习惯。</p>
@@ -504,7 +121,7 @@
 </ol>
 <p>无论采用哪种方法，目标都是一致的：让模型不仅能答对问题”，还能答得“让人放心”，避免有害、歧视、违法或令人不适的内容。</p>
 <p>基础模型（大模型）主要有以下四个特点：</p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="410">
 <col width="410">
@@ -513,15 +130,15 @@
 <tr><td><p>规模和参数量大<br>大模型通过其庞大的规模（拥有从数亿到数千亿级别的参数数量）来捕获复杂的数据模式，使得它们能够理解和生成极其丰富的信息。</p></td><td><p>适应性和灵活性强<br>模型具有很强的适应性和灵活性，能够通过微调（fine-tune）或少样本学习高效地迁移到各种下游任务，有很强的跨域能力。</p></td></tr>
 <tr><td><p>广泛数据集的预训练<br>大模型使用大量多样化的数据进行预训练，以学习广泛的知识表示，能够掌握语言、图像等数据的通用特征。</p></td><td><p>计算资源需求大<br>巨大的模型规模带来了高昂的计算和资源需求，包括但不限于数据存储、训练时间、能量消耗和硬件设施。</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <p>按照应用场景，大模型可以大致分为：</p>
-<p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/CLkzbwHTkoEQWGxmbIIcIUWCnCg.png"></p>
+<p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/CLkzbwHTkoEQWGxmbIIcIUWCnCg.png"></p>
 <ul>
 <li>大语言模型（LLM）：这类大模型专注于自然语言处理（NLP），旨在处理语言、文章、对话等自然语言文本。它们通常基于深度学习架构（如 Transformer 模型），经过大规模文本数据焦训练而成，能够捕捉语言的复杂性，包括语法、语义、语境以及蕴含的文化和社会知识。语言大模型典型应用包括文本生成、问答系统、文本分类、机器翻译、对话系统等。示例包括：</li>
 <li>多模态模型：多模态大模型能够同时处理和理解来自不同感知通道（如文本、图像、音频、视频等）的数据，并在这些模态之间建立关联和交互。它们能够整合不同类型的输入信息，进行跨模态推理、生成和理解任务。多模态大模型的应用涵盖视觉问答、图像描述生成、跨模态检索、多媒体内容理解等领域。</li>
 </ul>
-<p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/M8xvbSExNo6tiGx2gb4cWCwbnkg.png"></p>
+<p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/M8xvbSExNo6tiGx2gb4cWCwbnkg.png"></p>
 <h2><span id="二-大模型是如何工作的">二、大模型是如何工作的</span></h2><p>大模型处理提示词的工作流程可以分为两部分，第一部分是分词化与词表映射，第二部分为生成文本。</p>
 <h3><span id="一分词化tokenization与词表映射">（一）分词化（Tokenization）与词表映射</span></h3><p>分词化（Tokenization）是自然语言处理（NLP）中的重要概念，它是将段落和句子分割成更小的分词（token）的过程。以下是一个英文句子：</p>
 <blockquote>
@@ -538,12 +155,12 @@
 <li>子词粒度（Subword-Level）分词化，它将单词分解成更小的单位，比如词根、词缀等。这种方法对于处理新词（比如专有名词、网络用语等）特别有效，因为即使是新词，它的组成部分（子词）很可能已经存在于词表中了。</li>
 </ul>
 <p>每一个 token 都会通过预先设置好的词表，映射为一个 token id，这是 token 的“身份证”，一句话最终会被表示为一个元素为 token id 的列表，供计算机进行下一步处理。</p>
-<p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/Xr76bO7Mcoe5WbxUWm9cJlBPnwf.png"></p>
+<p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/Xr76bO7Mcoe5WbxUWm9cJlBPnwf.png"></p>
 <p>上面这两句话包含了 16 个 tokens。</p>
-<p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/Kg0ObZJEvo8pSQxqpmdckPOXnmd.png"></p>
+<p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/Kg0ObZJEvo8pSQxqpmdckPOXnmd.png"></p>
 <h3><span id="二大语言模型生成文本的过程">（二）大语言模型生成文本的过程</span></h3><p>大语言模型的工作概括来说是根据给定的文本预测下一个 token。对我们来说，看似像在对大模型提问，但实际上是给了大模型一串提示文本，让它可以对后续的文本进行推理。</p>
 <p>大模型的推理过程不是一步到位的，当大模型进行推理时，它会基于现有的 token，根据概率最大原则预测出下一个最有可能的 token，然后将该预测的 token 加入到输入序列中，并将更新后的输入序列继续输入大模型预测下一个 token，这个过程叫做自回归。直到输出特殊 token（如&lt;EOS&gt;，end of sentence，专门用来控制推理何时结束）或输出长度达到阈值，</p>
-<p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/FoGPbiOGYoc8NZxul70c9VZKnkc.png"></p>
+<p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/FoGPbiOGYoc8NZxul70c9VZKnkc.png"></p>
 <h1><span id="第-2-章-大模型使用">第 2 章 大模型使用</span></h1><h2><span id="一-借助-api-让大模型自动化地处理任务">一、借助 API 让大模型自动化地处理任务</span></h2><ul>
 <li>需求介绍：产品需要对客户发起一次产品调研，需统计出用户认为产品哪些方面有待改进，如价格过高、售后支持不足、产品使用体验不佳等。</li>
 <li>现状：收集到 1 万多份主观反馈，并未结构化。</li>
@@ -569,7 +186,7 @@
 <li>提供进一步推理的参考，比如让大模型学会数学运算或按照示例方式进行逻辑推理。</li>
 </ul>
 <p>在英文缩写比较多的专业技术文档翻译场景，我们可以尽可能地为 LLM 提供一些缩写的翻译示例，然后再让 LLM 完成后续的翻译工作：</p>
-<p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/LrC4bUMaOoNYu4xhKFUcDD2AnKf.png"></p>
+<p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/LrC4bUMaOoNYu4xhKFUcDD2AnKf.png"></p>
 <p>值得一提的是，这种方式比较适合翻译量不大，且示例的数量可穷举的场景，可以轻量、快速地完成翻译工作。但是当需要成千上万的专业术语词条示例辅助翻译的场景，这种方式就不够了，也不够方便，我们可以让大语言模型接入专业的术语库，来增强大语言模型的能力，也即 <strong>检索增强生成（Retrieval-Augmented Generation），简称 RAG</strong>。</p>
 <p>示例的质量和数量会直接影响回答的结果，增加示例时可参考以下技巧：</p>
 <ul>
@@ -634,11 +251,11 @@
 <li><strong>特殊要求</strong>：针对特定场景，如邮件、信函、通知、海报、简历等，规定相应的格式标准，如“按照商务电子邮件的标准格式撰写邀请函，包括收件人、抄送人、主题、问候语、正文、结束语、签名档等部分”。</li>
 </ol>
 <p>当然，我们还可以让大语言模型帮助我们生成限定内容 <strong>风格</strong>和 <strong>格式</strong>的提示词：</p>
-<p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/AqPNbVxTMoIy92xJdHVcQ5DRnqf.png"></p>
+<p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/AqPNbVxTMoIy92xJdHVcQ5DRnqf.png"></p>
 <h4><span id="拆解复杂任务">拆解复杂任务</span></h4><p>把一个复杂的任务，拆解成多个稍微简单的任务，让大语言模型 <strong>分步</strong>来思考问题，称为 <strong>思维链（Chain-of-Thought Prompting, CoT）</strong>提示，这种方式可让大语言模型像人类一样逐步解释或进行推理，从而极大地提升 LLM 的能力。与前面介绍的标准提示不同，该方法不仅寻求答案，还 <strong>要求模型解释其得出答案的步骤</strong>。</p>
 <p>标准提示只给出了答案，而且答案明显是错误的，而思维链提示会展开推理过程，通常通过思维链提示的方式会产生更为准确和可校验的结果。</p>
 <p>没有给 LLM 提供问题解析示例的可以称为 <strong>零样本思维链（Zero-shot CoT）</strong>，相对应地在增加了示例后就变成了 <strong>少样本思维链（Few-shot Cot）。</strong></p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="820">
 </colgroup>
@@ -646,11 +263,11 @@
 <tr><td><p> <strong>零样本思维链 Zero-shot CoT</strong><br><em>提示词：</em>小宝有三盒糖果，每盒糖果有 10 颗糖，小宝一共有多少颗糖果？<br>答案：给出 <strong>逐步思考</strong>过程<em>输出：</em>小宝有三盒糖果，每盒糖果有 10 颗，那么他一共有的糖果数量就是：3 盒 × 10 颗/盒 = 30 颗答案：小宝一共有 30 颗糖果。</p></td></tr>
 <tr><td><p> <strong>少样本思维链 Few-shot CoT</strong><br><em>提示词：</em><br>问题：小宝有三盒糖果，每盒糖果有 10 颗糖，小宝一共有多少颗糖果？<br>答案：小宝有三盒糖果，每盒糖果有 10 颗，那么他一共有的糖果数量就是：3 盒 × 10 颗/盒 = 30 颗，小宝一共有 30 颗糖果。<br>问题：小明有 20 个苹果，吃了 2 个苹果，又买了 5 个苹果，小明一共有多少颗苹果？<br>答案：给出 <strong>逐步思考</strong>过程<em>输出：</em>小明原本有 20 个苹果，吃了 2 个，所以剩下：20 个 - 2 个 = 18 个接着他又买了 5 个苹果，那么他现在总共有：18 个 + 5 个 = 23 个答案：小明一共有 23 个苹果。</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <p>有时 LLM 通过 <strong>零样本思维链可能会得到错误的答案</strong>，可以通过增加示例的方式，即 <strong>少样本思维链</strong>，帮助 LLM 理解相关任务并正确执行，如下面的例子中，明显在使用零样本思维链来分析问题后还是获得了错误的答案：</p>
-<p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/A7ixbX7gEor3m9xsCYlc0Qffnmg.png"></p>
-<p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/VoIpbuvjLouG35xtrx8c2w1InEb.png"></p>
+<p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/A7ixbX7gEor3m9xsCYlc0Qffnmg.png"></p>
+<p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/VoIpbuvjLouG35xtrx8c2w1InEb.png"></p>
 <p>可以根据任务的复杂度来设计提示词，具体有以下几种情况：</p>
 <ol>
 <li><strong>纯指令型</strong>：最直接的互动方式，仅通过简明指令向模型提出需求，适合于寻求快速、基本答案的场景。</li>
@@ -660,7 +277,7 @@
 </ol>
 <h3><span id="二推理模型技巧">（二）推理模型技巧</span></h3><p>除了通用大模型，目前还有一类专门为“推理”设计的模型——<strong>推理模型</strong>。</p>
 <p>推理模型通常指专门优化用于逻辑推理、问题解决、多步推断等任务的模型（如 DeepSeek-R1、o1），它们通常在数学解题、代码生成、逻辑分析等方面有更好的表现。与通用模型相比，推理模型拥有更强的逻辑能力，因为它经过了大量的专项训练，能够更好地理解复杂的问题，并且在解答时更有条理。但并不是说就一定比通用模型更好。</p>
-<table header_row="1">
+<div class="table-wrap"><table header_row="1">
 <colgroup>
 <col width="100">
 <col width="360">
@@ -675,7 +292,7 @@
 <tr><td><p>典型输出特征</p></td><td><p>输出包含完整推导步骤，注重逻辑链条的完整性</p></td><td><p>输出简洁直接，侧重结果的自然语言表达</p></td></tr>
 <tr><td><p>响应速度</p></td><td><p>复杂推理任务响应较慢（需多步计算）</p></td><td><p>常规任务响应更快（单步生成为主）</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <p>推理模型还是通用模型？如何选择？</p>
 <ul>
@@ -699,8 +316,8 @@
 <li><strong>根据模型响应调整提示词</strong>：直接提问推理模型通常能够产生良好的响应，但如果你有更复杂精细的要求，可以在提示词中明确，比如有 <strong>明确的输入信息和输出要求</strong>时，你可以通过 <strong>增加示例</strong>明确这些信息，还可以通过 <strong>分隔符</strong>帮助推理模型区分不同的信息模块。这个过程可以是重复多次的，不断尝试调整提示，让模型不断推理迭代，直到符合你的要求。</li>
 </ul>
 <h2><span id="三-插件增强">三、插件增强</span></h2><p>大模型应用使用插件的决策流程和人类使用工具的流程是一样的。首先接收输入，判断是否需要使用工具及选择合适的工具，然后使用工具并获得返回结果进行后续推理生成。</p>
-<p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/Xuj8bTV7uoyWRxx0ChPc9P3on2f.png"></p>
-<h2><span id="四-rag-增强">四、RAG 增强</span></h2><h3><span id="一原理">（一）原理</span></h3><p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/YS6AbvlnLoxZ8kxZHwYc5uOJnic.png"></p>
+<p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/Xuj8bTV7uoyWRxx0ChPc9P3on2f.png"></p>
+<h2><span id="四-rag-增强">四、RAG 增强</span></h2><h3><span id="一原理">（一）原理</span></h3><p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/YS6AbvlnLoxZ8kxZHwYc5uOJnic.png"></p>
 <p>RAG（的核心实现原理分为三个阶段：索引、检索和生成。</p>
 <ol>
 <li><strong>索引（Indexing）</strong>：原始文档经过清洗后被切分为固定长度或基于语义的文本块（Chunks）。随后，嵌入模型（Embedding Model）将文本块转换为数值向量。这些向量捕捉了文本的深层语义信息，并最终存储在向量数据库中。</li>
@@ -708,19 +325,18 @@
 <li><strong>生成（Generation）</strong>：检索到的文本块与用户原始问题被拼接成一段完整的提示词。大模型接收这段包含背景知识的指令，生成最终回答。</li>
 </ol>
 <h3><span id="二量化-rag-应用的表现">（二）量化 RAG 应用的表现</span></h3><h4><span id="第一层检索模块评测retrieval">第一层：检索模块评测（Retrieval）</span></h4><p>这一层主要评估系统“找资料”的能力，看它能不能从海量文档中精准定位相关信息。</p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="223">
 <col width="274">
 <col width="323">
 </colgroup>
-<tbody>
-<tr><td><p> <strong>指标名称</strong></p></td><td><p> <strong>定义</strong></p></td><td><p> <strong>业务意义</strong></p></td></tr>
+<thead><tr><th><p> <strong>指标名称</strong></p></th><th><p> <strong>定义</strong></p></th><th><p> <strong>业务意义</strong></p></th></tr></thead><tbody>
 <tr><td><p> <strong>准确率（Precision）</strong></p></td><td><p>检索到的文档片段中，真正相关的比例。</p></td><td><p>减少噪音干扰，防止模型被无关信息误导。</p></td></tr>
 <tr><td><p> <strong>召回率（Recall）</strong></p></td><td><p>知识库中所有相关的片段，被检索到了多少。</p></td><td><p>确保信息完整，避免遗漏核心答案。</p></td></tr>
 <tr><td><p> <strong>MRR / Hit Rate</strong></p></td><td><p>正确答案排在搜索结果前几名的概率。</p></td><td><p>评估排序算法是否把最相关的放到了最前面。</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <h4><span id="第二层生成模块评测generation">第二层：生成模块评测（Generation）</span></h4><p>这一层评估大模型在拿到资料后，“解读和组织语言”的能力。</p>
 <ul>
@@ -729,7 +345,7 @@
 <li><strong>完整性（Completeness）</strong>：是否涵盖了资料中所有有助于回答问题的关键点。</li>
 </ul>
 <h4><span id="第三层端到端评测end-to-end">第三层：端到端评测（End-to-End）</span></h4><p>这是从用户视角进行的整体评估，最核心的指标是 <strong>问题解决率</strong>和 <strong>用户满意度</strong>。</p>
-<h3><span id="三rag-效果归因六步诊断法">（三）RAG 效果归因：六步诊断法</span></h3><p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/DIzNbDayXoYbWYxiNeDcuhBunMb.png"></p>
+<h3><span id="三rag-效果归因六步诊断法">（三）RAG 效果归因：六步诊断法</span></h3><p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/DIzNbDayXoYbWYxiNeDcuhBunMb.png"></p>
 <p>当 RAG 应用表现不如预期时，应按以下逻辑链条逐一排查，定位故障点：</p>
 <ol>
 <li>最终回答校验</li>
@@ -771,7 +387,7 @@
 <li>3-5 步异常：重点优化检索算法、Embedding 模型或排序模型（ReRank）。</li>
 <li>6 步异常：重点治理数据源。</li>
 </ul>
-<h3><span id="四改善-rag-效果">（四）改善 RAG 效果</span></h3><p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/JLcBbSijcod2GPxjQJEcucy5nOe.png"></p>
+<h3><span id="四改善-rag-效果">（四）改善 RAG 效果</span></h3><p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/JLcBbSijcod2GPxjQJEcucy5nOe.png"></p>
 <h4><span id="提升索引准确性数据处理层">提升索引准确性（数据处理层）</span></h4><p>索引质量决定了召回内容的上限。</p>
 <ul>
 <li><p><strong>优化文本解析</strong>：在构建知识库时，通过清洗 HTML 标签（如页眉页脚、广告位）保留核心文本和表格，确保语料纯净。</p>
@@ -863,7 +479,7 @@
 <li><strong>原理</strong>：调整模型内部所有层的所有参数。</li>
 <li><strong>优缺点</strong>：性能提升全面，但计算资源消耗巨大，训练成本极高。</li>
 </ul>
-<h4><span id="高效微调peft技术">高效微调（PEFT）技术</span></h4><h5><span id="lora-low-rank-adaptation"><strong>LoRA (Low-Rank Adaptation)</strong></span></h5><p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/TB5GbVtdmoZLNZx9YUbcVNXvneH.png"></p>
+<h4><span id="高效微调peft技术">高效微调（PEFT）技术</span></h4><h5><span id="lora-low-rank-adaptation"><strong>LoRA (Low-Rank Adaptation)</strong></span></h5><p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/TB5GbVtdmoZLNZx9YUbcVNXvneH.png"></p>
 <ul>
 <li><p><strong>原理</strong>：在原始权重矩阵旁增加一个旁路，通过低秩矩阵 A（降维）和 B（升维）的乘积来近似参数更新。</p>
 </li>
@@ -878,51 +494,49 @@
 <li><p><strong>特性</strong>：目前最通用的方法，效果接近全参微调。</p>
 </li>
 </ul>
-<h5><span id="adapter-tuning"><strong>Adapter Tuning</strong></span></h5><p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/FckrbtZUOoDRrexSQP0cC8nzn1f.png"></p>
+<h5><span id="adapter-tuning"><strong>Adapter Tuning</strong></span></h5><p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/FckrbtZUOoDRrexSQP0cC8nzn1f.png"></p>
 <ul>
 <li><strong>原理</strong>：在 Transformer 结构中插入 Adapter 层，仅训练该层，原始参数冻结。</li>
 <li><strong>特性</strong>：仅需额外增加约 3.6% 的参数即可达到接近全参微调的效果，但会引入推理延迟。</li>
 </ul>
-<h5><span id="prefix-tuning"><strong>Prefix Tuning</strong></span></h5><p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/Mpt8b6CiYoMjN8xKo5Ncvq4fngg.png"></p>
+<h5><span id="prefix-tuning"><strong>Prefix Tuning</strong></span></h5><p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/Mpt8b6CiYoMjN8xKo5Ncvq4fngg.png"></p>
 <ul>
 <li><strong>原理</strong>：在输入 Token 前构造固定长度的任务相关虚拟 Token 作为前缀（Prefix），且作用于每一层 Transformer 隐藏层。</li>
 <li><strong>特性</strong>：避免灾难性遗忘，长序列生成表现优异，但会占用上下文窗口长度。</li>
 </ul>
-<h5><span id="prompt-tuning"><strong>Prompt Tuning</strong></span></h5><p><img src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/JE98bSP4AoF7WVxs27ccHaAVnzb.png"></p>
+<h5><span id="prompt-tuning"><strong>Prompt Tuning</strong></span></h5><p><img loading="lazy" decoding="async" src="/images/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%80%9A%E8%AF%86/JE98bSP4AoF7WVxs27ccHaAVnzb.png"></p>
 <ul>
 <li><strong>原理</strong>：仅在输入层加入可训练的 Prompt Tokens 向量。</li>
 <li><strong>特性</strong>：极其轻量，随模型规模增大（如 T5）效果逼近全参微调，适合多任务适配。</li>
 </ul>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="205">
 <col width="205">
 <col width="205">
 <col width="205">
 </colgroup>
-<tbody>
-<tr><td><p> <strong>方法</strong></p></td><td><p> <strong>推理延迟</strong></p></td><td><p> <strong>参数规模相关性</strong></p></td><td><p> <strong>主要局限</strong></p></td></tr>
+<thead><tr><th><p> <strong>方法</strong></p></th><th><p> <strong>推理延迟</strong></p></th><th><p> <strong>参数规模相关性</strong></p></th><th><p> <strong>主要局限</strong></p></th></tr></thead><tbody>
 <tr><td><p> <strong>Adapter</strong></p></td><td><p>有明显延迟</p></td><td><p>不敏感</p></td><td><p>推理效率受限</p></td></tr>
 <tr><td><p> <strong>Prefix Tuning</strong></p></td><td><p>无延迟</p></td><td><p>随参数规模非单调变化</p></td><td><p>难以优化，占用 Token 空间</p></td></tr>
 <tr><td><p> <strong>Prompt Tuning</strong></p></td><td><p>无延迟</p></td><td><p>模型越大效果越好</p></td><td><p>不适合复杂生成任务</p></td></tr>
 <tr><td><p> <strong>LoRA</strong></p></td><td><p>无延迟</p></td><td><p>表现出极佳的可扩展性</p></td><td><p>需合理选择秩 r 的大小</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <h2><span id="六-借助-agent-让大模型应用思考-决策并执行任务">六、借助 Agent 让大模型应用思考、决策并执行任务</span></h2><p>大模型 Agent 是基于大语言模型，能够使用工具与外部世界进行交互的计算机程序。一个典型的 Agent 通常由 <strong>感知、思考、行动</strong>三个环节组成，并具备 <strong>规划</strong>与 <strong>记忆</strong>能力。</p>
 <p>记忆是 Agent 生成计划、决策和内容的基础辅助。</p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="136">
 <col width="274">
 <col width="410">
 </colgroup>
-<tbody>
-<tr><td><p> <strong>记忆类型</strong></p></td><td><p> <strong>对应技术概念</strong></p></td><td><p> <strong>特点与局限</strong></p></td></tr>
+<thead><tr><th><p> <strong>记忆类型</strong></p></th><th><p> <strong>对应技术概念</strong></p></th><th><p> <strong>特点与局限</strong></p></th></tr></thead><tbody>
 <tr><td><p> <strong>短期记忆</strong></p></td><td><p>上下文（Context）、历史对话、搜索反馈。</p></td><td><p>随会话结束而消失；受限于模型上下文长度。可能存在“近邻信息敏感（Recency 问题）”，即对提示词末尾信息更敏感。</p></td></tr>
 <tr><td><p> <strong>长期记忆</strong></p></td><td><p>外部向量数据库、文档库、持久化业务记录。</p></td><td><p>可长期存储私有知识或专业领域信息，供 Agent 随时检索。</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <p>Agent 有规划能力，将复杂任务分解为可管理的步骤，是 Agent 处理高难度任务的核心。</p>
 <h3><span id="一任务分解方式">（一）任务分解方式</span></h3><ul>
@@ -968,103 +582,57 @@
 <li><strong>专业性</strong>：通过接入特定领域的知识库和工具，完成垂直领域的深度任务。</li>
 </ol>
 
-        
-      </div>
-
-         
+  </article>
+  
+  <aside class="toc" aria-label="文章目录" data-pagefind-ignore>
+    <div class="toc-panel">
+      <div class="toc-head"><p class="toc-title">目录<i>Contents</i></p><div class="toc-ring" title="阅读进度"><svg viewBox="0 0 36 36" aria-hidden="true"><circle class="track" cx="18" cy="18" r="15.9155"/><circle class="bar" cx="18" cy="18" r="15.9155" stroke-dasharray="100" stroke-dashoffset="100"/></svg><span>0</span></div></div>
+      <ol class="toc-list"><li><a href="#第-1-章-大模型通识">第 1 章 大模型通识</a><ol><li><a href="#一-关于大模型">一、关于大模型</a></li><li><a href="#二-大模型是如何工作的">二、大模型是如何工作的</a></li></ol></li><li><a href="#第-2-章-大模型使用">第 2 章 大模型使用</a><ol><li><a href="#一-借助-api-让大模型自动化地处理任务">一、借助 API 让大模型自动化地处理任务</a></li><li><a href="#二-通过优化提示词来提升回答质量">二、通过优化提示词来提升回答质量</a></li><li><a href="#三-插件增强">三、插件增强</a></li><li><a href="#四-rag-增强">四、RAG 增强</a></li><li><a href="#五-通过微调改善大模型在垂直领域的表现">五、通过微调改善大模型在垂直领域的表现</a></li><li><a href="#六-借助-agent-让大模型应用思考-决策并执行任务">六、借助 Agent 让大模型应用思考、决策并执行任务</a></li></ol></li></ol>
     </div>
-    
-     
-  </div>
+  </aside>
+  <button class="round-btn toc-fab" type="button" aria-label="打开目录">目</button>
   
-    
-<nav id="article-nav">
-  <a class="article-nav-btn left "
-    
-      href="/LAW-83-%E5%B7%B4%E8%A5%BF%E7%BB%8F%E9%94%80%E5%95%86%E5%8A%B3%E5%8A%A8%E5%85%B3%E7%B3%BB%E8%AE%A4%E5%AE%9A%E6%A1%88/"
-      title="某厂巴西经销商劳动关系认定案"
-     >
-    <i class="fa-solid fa-angle-left"></i>
-    <p class="title-text">
-      
-        某厂巴西经销商劳动关系认定案
-        
-    </p>
-  </a>
-  <a class="article-nav-btn right "
-    
-      href="/LAW-82-%E7%9B%B4%E6%92%AD%E7%94%B5%E5%95%86%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%E8%A7%A3%E8%AF%BB/"
-      title="《直播电商监督管理办法》解读"
-     >
-
-    <p class="title-text">
-      
-        《直播电商监督管理办法》解读
-        
-    </p>
-    <i class="fa-solid fa-angle-right"></i>
-  </a>
-</nav>
-
-
-  
-</article>
-
-
-<div id="toc-container">
-  <div id="toc-toggle" title="目录">
-    <i class="fa-solid fa-list"></i>
-  </div>
-  <nav id="toc-nav">
-    <div class="toc-title">目录</div>
-    <div id="toc-content"></div>
-  </nav>
 </div>
-<script src="/js/toc.js"></script>
-<script src="/js/article-tables.js"></script>
-
-
-
-
-
-
-
+<section class="post-end wrap" aria-label="文章信息与相邻文章" data-pagefind-ignore>
+  <div class="end-grid">
+    <div class="museum-label end-label">
+      <h2>文章信息<i>Details</i></h2>
+      <dl>
+        <dt>编号</dt><dd class="num">No. 118</dd>
+        <dt>分类</dt><dd>笔记 NOTES</dd>
+        <dt>发布</dt><dd class="num">2026.03.26</dd>
+        <dt>标签</dt><dd><ul class="chips"><li><a href="/tags/%E6%8A%80%E6%9C%AF/">技术</a></li><li><a href="/tags/AI/">AI</a></li><li><a href="/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/">大模型</a></li></ul></dd>
+        <dt>链接</dt><dd class="permalink">draumurvakna.github.io/NOTES-7-大模型通识/</dd>
+      </dl>
     </div>
-    <div id="footer-wrapper">
-      <footer id="footer">
-  
-  <div id="footer-info" class="inner">
-    
-    &copy; 2026 林雪糕<br>
-    Powered by <a href="https://hexo.io/" target="_blank">Hexo</a> & Theme <a target="_blank" rel="noopener" href="https://github.com/saicaca/hexo-theme-vivia">Vivia</a>
+    <nav class="adjacent" aria-label="相邻文章">
+      
+      <a class="adj work" href="/LAW-82-%E7%9B%B4%E6%92%AD%E7%94%B5%E5%95%86%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%E8%A7%A3%E8%AF%BB/">
+        <span class="plate is-empty"><span class="plate-no">No. 117</span></span>
+
+        <span class="lbl-top"><span class="lbl-no">No. 117</span><span>上一篇 · 法律</span></span>
+        <span class="lbl-title">《直播电商监督管理办法》解读</span>
+      </a>
+      
+      <a class="adj work" href="/LAW-83-%E5%B7%B4%E8%A5%BF%E7%BB%8F%E9%94%80%E5%95%86%E5%8A%B3%E5%8A%A8%E5%85%B3%E7%B3%BB%E8%AE%A4%E5%AE%9A%E6%A1%88/">
+        <span class="plate is-empty"><span class="plate-no">No. 119</span></span>
+
+        <span class="lbl-top"><span class="lbl-no">No. 119</span><span>下一篇 · 法律</span></span>
+        <span class="lbl-title">某厂巴西经销商劳动关系认定案</span>
+      </a>
+      
+    </nav>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <nav class="foot-links" aria-label="外部链接"><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk0MTEyODUyMA==&amp;action=getalbum&amp;album_id=2537255885711048705#wechat_redirect" target="_blank" rel="noopener">公众号</a><a href="https://www.instagram.com/migaosama0211/" target="_blank" rel="noopener">Instagram</a><a href="https://weibo.com/u/6409598688" target="_blank" rel="noopener">微博</a><a href="/atom.xml">RSS</a></nav>
+    <a class="foot-top" href="#top">回到顶部 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </div>
 </footer>
 
-    </div>
-    <div class="back-to-top-wrapper">
-    <button id="back-to-top-btn" class="back-to-top-btn hide" onclick="topFunction()">
-        <i class="fa-solid fa-angle-up"></i>
-    </button>
-</div>
-
-<script>
-    function topFunction() {
-        window.scroll({ top: 0, behavior: 'smooth' });
-    }
-    let btn = document.getElementById('back-to-top-btn');
-    function scrollFunction() {
-        if (document.body.scrollTop > 600 || document.documentElement.scrollTop > 600) {
-            btn.classList.remove('hide')
-        } else {
-            btn.classList.add('hide')
-        }
-    }
-    window.onscroll = function() {
-        scrollFunction();
-    }
-</script>
-
-  </div>
-  <script src="/js/light-dark-switch.js"></script>
+<script src="/assets/app.js" defer></script>
 </body>
 </html>

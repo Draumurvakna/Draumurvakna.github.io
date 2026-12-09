@@ -1,27 +1,12 @@
 <!DOCTYPE html>
 
-
-<html lang="zh-CN" theme="light" showBanner="true" hasBanner="false" > 
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css" rel="stylesheet">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/brands.min.css" rel="stylesheet">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/solid.min.css" rel="stylesheet">
-<script src="/js/color.global.min.js" ></script>
-<script src="/js/load-settings.js" ></script>
+<html lang="zh-CN" data-theme="light" data-hero="margin" data-root="/">
 <head>
-  <meta charset="utf-8">
-  
-  
-  
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>欧洲电商无障碍合规指引：EAA、EN 301 549 与 WCAG 适用框架 · Migao&#39;s Blog</title>
 
-  
-  <title>欧洲电商无障碍合规指引：EAA、EN 301 549 与 WCAG 适用框架 | Migao&#39;s Blog</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-  <link rel="preload" href="/css/fonts/Roboto-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/css/fonts/Roboto-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  
-
-  <meta name="description" content="面向跨境电商网站、移动端商城和数字服务，梳理 EAA、EN 301 549 与 WCAG 的适用关系、核心义务和落地要求。">
+<meta name="description" content="面向跨境电商网站、移动端商城和数字服务，梳理 EAA、EN 301 549 与 WCAG 的适用关系、核心义务和落地要求。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="欧洲电商无障碍合规指引：EAA、EN 301 549 与 WCAG 适用框架">
 <meta property="og:url" content="https://draumurvakna.github.io/LAW-84-%E6%AC%A7%E6%B4%B2%E7%94%B5%E5%95%86%E6%97%A0%E9%9A%9C%E7%A2%8D%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95/index.html">
@@ -37,436 +22,67 @@
 <meta property="article:tag" content="欧盟">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://draumurvakna.github.io/images/KyYBbBvC5o6xzJxCLxAc9dGznge.png">
-  
-  
-    <link rel="shortcut icon" href="/icecream.icon.ico">
-  
-  
-  
-<link rel="stylesheet" href="/css/style.css">
-
-<meta name="generator" content="Hexo 7.3.0"><link rel="alternate" href="/atom.xml" title="Migao's Blog" type="application/atom+xml">
-</head>
-
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/icecream.icon.ico">
+<link rel="alternate" type="application/atom+xml" title="Migao&#39;s Blog" href="/atom.xml">
+<script>(function(){var r=document.documentElement,s=null,q=null;try{s=window.localStorage}catch(e){}try{q=new URLSearchParams(location.search)}catch(e){}var t=(q&&q.get('theme'))||(s&&s.getItem('aw-theme'))||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');r.setAttribute('data-theme',t==='dark'?'dark':'light');if(q&&q.has('static'))r.setAttribute('data-static','');r.classList.add('js')})();</script>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/zhuque.woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/h/4d00dc5a7198.woff2" crossorigin>
+<style>@font-face{font-family:"Zhuque Fangsong";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/h/4d00dc5a7198.woff2) format("woff2");unicode-range:U+4E13,U+51B5,U+5219,U+5404,U+56F4,U+5883,U+603B,U+60C5,U+79CD,U+7F5A,U+8DE8,U+9644,U+987B}</style>
+<meta name="generator" content="Hexo 7.3.0"></head>
 <body>
-  
-   
-  <div id="main-grid" class="  ">
-    <div id="nav" class=""  >
-      <navbar id="navbar">
-  <nav id="title-nav">
-    <a href="/">
-      <div id="vivia-logo">
-        <div class="dot"></div>
-        <div class="dot"></div>
-        <div class="dot"></div>
-        <div class="dot"></div>
-      </div>
-      <div>Migao's Blog </div>
-    </a>
-  </nav>
-  <nav id="main-nav">
-    
-      <a class="main-nav-link" href="/">Home</a>
-    
-      <a class="main-nav-link" href="/archives">Archives</a>
-    
-      <a class="main-nav-link" href="/search/">Search</a>
-    
-      <a class="main-nav-link" href="/about">About</a>
-    
-  </nav>
-  <nav id="sub-nav">
-    <a id="theme-btn" class="nav-icon">
-      <span class="light-mode-icon"><svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 -960 960 960" width="20"><path d="M438.5-829.913v-48q0-17.452 11.963-29.476 11.964-12.024 29.326-12.024 17.363 0 29.537 12.024t12.174 29.476v48q0 17.452-11.963 29.476-11.964 12.024-29.326 12.024-17.363 0-29.537-12.024T438.5-829.913Zm0 747.826v-48q0-17.452 11.963-29.476 11.964-12.024 29.326-12.024 17.363 0 29.537 12.024t12.174 29.476v48q0 17.452-11.963 29.476-11.964 12.024-29.326 12.024-17.363 0-29.537-12.024T438.5-82.087ZM877.913-438.5h-48q-17.452 0-29.476-11.963-12.024-11.964-12.024-29.326 0-17.363 12.024-29.537t29.476-12.174h48q17.452 0 29.476 11.963 12.024 11.964 12.024 29.326 0 17.363-12.024 29.537T877.913-438.5Zm-747.826 0h-48q-17.452 0-29.476-11.963-12.024-11.964-12.024-29.326 0-17.363 12.024-29.537T82.087-521.5h48q17.452 0 29.476 11.963 12.024 11.964 12.024 29.326 0 17.363-12.024 29.537T130.087-438.5Zm660.174-290.87-34.239 32q-12.913 12.674-29.565 12.174-16.653-.5-29.327-13.174-12.674-12.673-12.554-28.826.12-16.152 12.794-28.826l33-35q12.913-12.674 30.454-12.674t30.163 12.847q12.709 12.846 12.328 30.826-.38 17.98-13.054 30.653ZM262.63-203.978l-32 34q-12.913 12.674-30.454 12.674t-30.163-12.847q-12.709-12.846-12.328-30.826.38-17.98 13.054-30.653l33.239-31q12.913-12.674 29.565-12.174 16.653.5 29.327 13.174 12.674 12.673 12.554 28.826-.12 16.152-12.794 28.826Zm466.74 33.239-32-33.239q-12.674-12.913-12.174-29.565.5-16.653 13.174-29.327 12.673-12.674 28.826-13.054 16.152-.38 28.826 12.294l35 33q12.674 12.913 12.674 30.454t-12.847 30.163q-12.846 12.709-30.826 12.328-17.98-.38-30.653-13.054ZM203.978-697.37l-34-33q-12.674-12.913-13.174-29.945-.5-17.033 12.174-29.707t31.326-13.293q18.653-.62 31.326 13.054l32 34.239q11.674 12.913 11.174 29.565-.5 16.653-13.174 29.327-12.673 12.674-28.826 12.554-16.152-.12-28.826-12.794ZM480-240q-100 0-170-70t-70-170q0-100 70-170t170-70q100 0 170 70t70 170q0 100-70 170t-170 70Zm-.247-82q65.703 0 111.475-46.272Q637-414.544 637-480.247t-45.525-111.228Q545.95-637 480.247-637t-111.475 45.525Q323-545.95 323-480.247t45.525 111.975Q414.05-322 479.753-322ZM481-481Z"/></svg></span>
-      <span class="dark-mode-icon"><svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 -960 960 960" width="20"><path d="M480.239-116.413q-152.63 0-258.228-105.478Q116.413-327.37 116.413-480q0-130.935 77.739-227.435t206.304-125.043q43.022-9.631 63.87 10.869t3.478 62.805q-8.891 22.043-14.315 44.463-5.424 22.42-5.424 46.689 0 91.694 64.326 155.879 64.325 64.186 156.218 64.186 24.369 0 46.978-4.946 22.609-4.945 44.413-14.076 42.826-17.369 62.967 1.142 20.142 18.511 10.511 61.054Q807.174-280 712.63-198.206q-94.543 81.793-232.391 81.793Zm0-95q79.783 0 143.337-40.217 63.554-40.218 95.793-108.283-15.608 4.044-31.097 5.326-15.49 1.283-31.859.805-123.706-4.066-210.777-90.539-87.071-86.473-91.614-212.092-.24-16.369.923-31.978 1.164-15.609 5.446-30.978-67.826 32.478-108.282 96.152Q211.652-559.543 211.652-480q0 111.929 78.329 190.258 78.329 78.329 190.258 78.329ZM466.13-465.891Z"/></svg></span>
-    </a>
-    
-      <a id="nav-rss-link" class="nav-icon mobile-hide" href="/atom.xml" title="RSS 订阅">
-        <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 -960 960 960" width="20"><path d="M198-120q-25.846 0-44.23-18.384-18.384-18.385-18.384-44.23 0-25.846 18.384-44.23 18.384-18.385 44.23-18.385 25.846 0 44.23 18.385 18.384 18.384 18.384 44.23 0 25.845-18.384 44.23Q223.846-120 198-120Zm538.385 0q-18.846 0-32.923-13.769-14.076-13.769-15.922-33.23-8.692-100.616-51.077-188.654-42.385-88.039-109.885-155.539-67.5-67.501-155.539-109.885Q283-663.462 182.385-672.154q-19.461-1.846-33.23-16.23-13.769-14.385-13.769-33.846t14.076-32.922q14.077-13.461 32.923-12.23 120.076 8.692 226.038 58.768 105.961 50.077 185.73 129.846 79.769 79.769 129.846 185.731 50.077 105.961 58.769 226.038 1.231 18.846-12.538 32.922Q756.461-120 736.385-120Zm-252 0q-18.231 0-32.423-13.461t-18.653-33.538Q418.155-264.23 348.886-333.5q-69.27-69.27-166.501-84.423-20.077-4.462-33.538-18.961-13.461-14.5-13.461-33.346 0-19.076 13.884-33.23 13.884-14.153 33.115-10.922 136.769 15.384 234.384 112.999 97.615 97.615 112.999 234.384 3.231 19.23-10.538 33.115Q505.461-120 484.385-120Z"/></svg>
-      </a>
-    
-    <div id="nav-menu-btn" class="nav-icon">
-      <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 -960 960 960" width="20"><path d="M177.37-252.282q-17.453 0-29.477-11.964-12.024-11.963-12.024-29.326t12.024-29.537q12.024-12.174 29.477-12.174h605.26q17.453 0 29.477 11.964 12.024 11.963 12.024 29.326t-12.024 29.537q-12.024 12.174-29.477 12.174H177.37Zm0-186.218q-17.453 0-29.477-11.963-12.024-11.964-12.024-29.326 0-17.363 12.024-29.537T177.37-521.5h605.26q17.453 0 29.477 11.963 12.024 11.964 12.024 29.326 0 17.363-12.024 29.537T782.63-438.5H177.37Zm0-186.217q-17.453 0-29.477-11.964-12.024-11.963-12.024-29.326t12.024-29.537q12.024-12.174 29.477-12.174h605.26q17.453 0 29.477 11.964 12.024 11.963 12.024 29.326t-12.024 29.537q-12.024 12.174-29.477 12.174H177.37Z"/></svg>
-    </div>
-  </nav>
-</navbar>
-<div id="nav-dropdown" class="hidden">
-  <div id="dropdown-link-list">
-    
-      <a class="nav-dropdown-link" href="/">Home</a>
-    
-      <a class="nav-dropdown-link" href="/archives">Archives</a>
-    
-      <a class="nav-dropdown-link" href="/search/">Search</a>
-    
-      <a class="nav-dropdown-link" href="/about">About</a>
-    
-    
-      <a class="nav-dropdown-link" href="/atom.xml" title="RSS 订阅">RSS</a>
-     
-    </div>
-</div>
-<script>
-  let dropdownBtn = document.getElementById("nav-menu-btn");
-  let dropdownEle = document.getElementById("nav-dropdown");
-  dropdownBtn.onclick = function() {
-    dropdownEle.classList.toggle("hidden");
-  }
-</script>
-    </div>
-    <div id="sidebar-wrapper">
-      <sidebar id="sidebar">
-  
-    <div class="widget-wrap">
-  <div class="info-card">
-    <div class="avatar">
-      
-        <image src=/images/avatar.jpg></image>
-      
-      <div class="img-dim"></div>
-    </div>
-    <div class="info">
-      <div class="username">林雪糕 </div>
-      <div class="dot"></div>
-      <div class="subtitle">所谓人生，是由度过多少忘我的时光而决定的 </div>
-      <div class="link-list">
-        
-          <a class="link-btn" target="_blank" rel="noopener" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk0MTEyODUyMA==&action=getalbum&album_id=2537255885711048705#wechat_redirect" title="公众号"><i class="fa-brands fa-weixin"></i></a>
-        
-          <a class="link-btn" target="_blank" rel="noopener" href="https://www.instagram.com/migaosama0211/" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        
-          <a class="link-btn" target="_blank" rel="noopener" href="https://weibo.com/u/6409598688" title="Weibo"><i class="fa-brands fa-weibo"></i></a>
-         
-      </div>  
+
+<header class="nav" id="top">
+  <div class="nav-in wrap">
+    <a class="brand" href="/"><em>Migao's</em> Blog</a>
+    <nav class="nav-links" aria-label="主导航"><a href="/">首页</a><a href="/archives/">归档</a><a href="/search/">搜索</a><a href="/about/">关于</a></nav>
+    <div class="nav-tools">
+      <a class="round-btn rss-btn" href="/atom.xml" title="RSS 订阅"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.5" cy="17.5" r="1.8" fill="currentColor"/><path d="M5 11a8 8 0 0 1 8 8M5 5.5A13.5 13.5 0 0 1 18.5 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="sr-only">RSS 订阅</span></a>
+      <button class="round-btn theme-btn" type="button" data-theme-toggle aria-label="切换日间或夜间"><span class="t-day">夜</span><span class="t-night">昼</span></button>
+      <button class="round-btn menu-btn" type="button" data-menu aria-label="打开菜单"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
     </div>
   </div>
+</header>
+<div class="nav-sheet" role="dialog" aria-label="菜单">
+  <button class="round-btn sheet-close" type="button" data-menu aria-label="关闭菜单"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <a href="/">首页<span>Home</span></a><a href="/archives/">归档<span>Archive</span></a><a href="/search/">搜索<span>Search</span></a><a href="/about/">关于<span>About</span></a><a href="/atom.xml">RSS<span>Feed</span></a>
 </div>
 
-  
-    
-  <div class="widget-wrap">
-    <div class="widget">
-      <h3 class="widget-title">最新文章</h3>
-      <ul>
-        
-          <a class="recent-link" href="/%E6%B0%A7%E5%8C%96%E4%BA%9A%E6%B0%AE%EF%BC%88N%E2%82%82O%EF%BC%89%E6%AC%A7%E7%9B%9F%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95/" title="氧化亚氮（N₂O）欧盟合规指引" >
-            <div class="recent-link-text">
-              氧化亚氮（N₂O）欧盟合规指引
-            </div>
-          </a>
-        
-          <a class="recent-link" href="/NOTES-8-%E6%B7%B1%E7%A9%BA%E5%BD%93%E9%93%BA%E7%AC%94%E8%AE%B0/" title="《深空当铺：可能是偷的》笔记" >
-            <div class="recent-link-text">
-              《深空当铺：可能是偷的》笔记
-            </div>
-          </a>
-        
-          <a class="recent-link" href="/LAW-89-%E5%85%A8%E7%90%83%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E4%BF%9D%E6%8A%A4%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95/" title="全球未成年人保护合规指引：监管范式、六大模块与落地框架" >
-            <div class="recent-link-text">
-              全球未成年人保护合规指引：监管范式、六大模块与落地框架
-            </div>
-          </a>
-        
-          <a class="recent-link" href="/LAW-88-%E7%94%B5%E5%95%86%E5%B8%B8%E8%A7%81%E8%BF%90%E8%90%A5%E4%BA%8B%E6%95%85%E5%A4%84%E7%90%86%E6%89%8B%E5%86%8C/" title="电商常见运营事故处理手册" >
-            <div class="recent-link-text">
-              电商常见运营事故处理手册
-            </div>
-          </a>
-        
-          <a class="recent-link" href="/BUSINESS-10-%E7%94%B5%E5%95%86%E9%BB%91%E8%AF%9D%E6%8C%87%E5%8D%97/" title="电商黑话指南" >
-            <div class="recent-link-text">
-              电商黑话指南
-            </div>
-          </a>
-        
-      </ul>
-    </div>
+
+<main data-pagefind-body>
+<span hidden data-pagefind-meta="no:120"></span>
+<span hidden data-pagefind-meta="cat:法律"></span>
+<span hidden data-pagefind-meta="date:2026.06.20"></span>
+
+<header class="post-head wrap grid12">
+  <div class="ph-main">
+    <p class="lbl-top"><span class="lbl-no">No. 120</span><a class="lbl-cat" href="/categories/LAW/">法律<i>LAW</i></a></p>
+    <h1 class="post-title">欧洲电商无障碍合规指引：EAA、EN 301 549 与 WCAG 适用框架</h1>
+    <p class="post-lede">面向跨境电商网站、移动端商城和数字服务，梳理 EAA、EN 301 549 与 WCAG 的适用关系、核心义务和落地要求。</p>
   </div>
+  <aside class="ph-label">
+    <div class="museum-label"><dl>
+      <dt>发布</dt><dd class="num">2026.06.20</dd>
+      <dt>字数</dt><dd>约 1.3 万字</dd>
+      <dt>阅读</dt><dd>约 33 分钟</dd>
+      <dt>标签</dt><dd>电商 / 涉外 / 欧盟</dd>
+    </dl></div>
+  </aside>
+</header>
 
-  
-  <div class="sticky">
-    
-      
-
-
-  <div class="widget-wrap">
-    <div class="widget">
-      <h3 class="widget-title">分类</h3>
-      <div class="category-box">
-            <a class="category-link" href="/categories/BUSINESS/">
-                BUSINESS
-                <div class="category-count">10</div>
-            </a>
-        
-            <a class="category-link" href="/categories/ESSAY/">
-                ESSAY
-                <div class="category-count">7</div>
-            </a>
-        
-            <a class="category-link" href="/categories/LAW/">
-                LAW
-                <div class="category-count">90</div>
-            </a>
-        
-            <a class="category-link" href="/categories/NOTES/">
-                NOTES
-                <div class="category-count">8</div>
-            </a>
-        
-            <a class="category-link" href="/categories/READING/">
-                READING
-                <div class="category-count">13</div>
-            </a>
-        </div>
-    </div>
-  </div>
-
-
-    
-      
-  <div class="widget-wrap">
-    <div class="widget">
-      <h3 class="widget-title">标签</h3>
-      <ul class="widget-tag-list" itemprop="keywords"><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/AI/" rel="tag">AI</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/DATA/" rel="tag">DATA</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/GDPR/" rel="tag">GDPR</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/IP/" rel="tag">IP</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/LITERATURE/" rel="tag">LITERATURE</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/Self-Help/" rel="tag">Self-Help</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/UA/" rel="tag">UA</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E4%BA%A7%E5%93%81%E5%90%88%E8%A7%84/" rel="tag">产品合规</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E4%BA%BA%E6%9D%83/" rel="tag">人权</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E4%BB%A5%E8%89%B2%E5%88%97/" rel="tag">以色列</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E4%BB%B2%E8%A3%81/" rel="tag">仲裁</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E4%BC%A0%E8%AE%B0/" rel="tag">传记</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%81%A5%E5%BA%B7/" rel="tag">健康</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%85%A8%E7%90%83%E5%90%88%E8%A7%84/" rel="tag">全球合规</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%85%AC%E5%8F%B8%E6%B3%95/" rel="tag">公司法</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%85%BB%E7%94%9F/" rel="tag">养生</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%86%85%E5%AE%B9%E8%BF%90%E8%90%A5/" rel="tag">内容运营</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%88%86%E9%94%80/" rel="tag">分销</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%88%91%E4%BA%8B/" rel="tag">刑事</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%8A%A0%E5%AF%86/" rel="tag">加密</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%8A%B3%E5%8A%A8%E6%B3%95/" rel="tag">劳动法</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%8F%8D%E4%B8%8D%E6%AD%A3%E5%BD%93%E7%AB%9E%E4%BA%89/" rel="tag">反不正当竞争</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%8F%8D%E5%9E%84%E6%96%AD/" rel="tag">反垄断</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%8F%91%E8%A1%8C/" rel="tag">发行</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%8F%B0%E6%B9%BE/" rel="tag">台湾</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%90%88%E5%90%8C%E6%B3%95/" rel="tag">合同法</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%90%88%E8%A7%84/" rel="tag">合规</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%93%B2%E5%AD%A6/" rel="tag">哲学</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%9B%BD%E9%99%85%E5%85%B3%E7%B3%BB/" rel="tag">国际关系</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/" rel="tag">大模型</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%A4%A7%E9%99%86/" rel="tag">大陆</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%A5%B3%E6%80%A7%E4%B8%BB%E4%B9%89/" rel="tag">女性主义</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%A9%9A%E5%A7%BB/" rel="tag">婚姻</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%B7%B4%E8%A5%BF/" rel="tag">巴西</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%B9%BF%E5%91%8A/" rel="tag">广告</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E5%BC%80%E5%8F%91/" rel="tag">开发</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%84%8F%E5%A4%A7%E5%88%A9/" rel="tag">意大利</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%89%8B%E6%9C%BA/" rel="tag">手机</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%89%A7%E8%A1%8C/" rel="tag">执行</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%8A%80%E6%9C%AF/" rel="tag">技术</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%8A%96%E9%9F%B3/" rel="tag">抖音</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%95%99%E8%82%B2%E5%AD%A6/" rel="tag">教育学</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%96%87%E5%8C%96/" rel="tag">文化</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%96%87%E5%A8%B1/" rel="tag">文娱</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%97%A5%E6%9C%AC/" rel="tag">日本</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%97%B6%E5%B0%9A/" rel="tag">时尚</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E4%BF%9D%E6%8A%A4/" rel="tag">未成年人保护</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%AC%A7%E7%9B%9F/" rel="tag">欧盟</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B3%95%E5%BE%8B%E6%B3%95%E8%A7%84/" rel="tag">法律法规</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B3%95%E5%BE%8B%E9%A3%8E%E9%99%A9/" rel="tag">法律风险</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B6%88%E8%B4%B9%E8%80%85%E4%BF%9D%E6%8A%A4/" rel="tag">消费者保护</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B6%89%E5%A4%96/" rel="tag">涉外</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B8%A0%E9%81%93/" rel="tag">渠道</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B8%B8%E6%88%8F/" rel="tag">游戏</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1/" rel="tag">游戏设计</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%89%88%E6%9D%83/" rel="tag">版权</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%94%9F%E6%B4%BB%E6%84%9F%E6%82%9F/" rel="tag">生活感悟</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%94%B5%E5%95%86/" rel="tag">电商</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%94%B5%E5%BD%B1/" rel="tag">电影</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%9B%91%E7%AE%A1/" rel="tag">监管</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%A4%BE%E4%BC%9A/" rel="tag">社会</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%A4%BE%E4%BC%9A%E5%AD%A6/" rel="tag">社会学</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%A8%8B%E5%BA%8F%E6%B3%95/" rel="tag">程序法</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%A8%8E%E6%B3%95/" rel="tag">税法</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%B3%95sama/" rel="tag">糕sama</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%BB%8F%E6%B5%8E%E5%8F%B2/" rel="tag">经济史</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%BB%8F%E6%B5%8E%E5%AD%A6/" rel="tag">经济学</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E7%BE%8E%E5%9B%BD/" rel="tag">美国</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%81%8C%E5%9C%BA/" rel="tag">职场</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%90%A5%E5%85%BB%E5%AD%A6/" rel="tag">营养学</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%90%A5%E9%94%80/" rel="tag">营销</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%A1%8C%E6%94%BF%E4%BA%8B%E5%8A%A1/" rel="tag">行政事务</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%AE%BE%E8%AE%A1/" rel="tag">设计</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%AF%89%E8%AE%BC/" rel="tag">诉讼</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%AF%BB%E4%B9%A6/" rel="tag">读书</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%AF%BB%E4%B9%A6%E4%BC%9A/" rel="tag">读书会</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A/" rel="tag">调查报告</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E8%B0%83%E8%A7%A3/" rel="tag">调解</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%94%80%E5%94%AE/" rel="tag">销售</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%9A%90%E7%A7%81/" rel="tag">隐私</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%9A%90%E7%A7%81%E4%B8%8E%E6%95%B0%E6%8D%AE%E4%BF%9D%E6%8A%A4/" rel="tag">隐私与数据保护</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%9D%9E%E8%99%9A%E6%9E%84/" rel="tag">非虚构</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%9F%A9%E5%9B%BD/" rel="tag">韩国</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%9F%B3%E4%B9%90/" rel="tag">音乐</a></li><li class="widget-tag-list-item"><a class="widget-tag-list-link" href="/tags/%E9%A6%99%E6%B8%AF/" rel="tag">香港</a></li></ul>
-    </div>
-  </div>
-
-
-    
-      
-  <div class="widget-wrap">
-    <div class="widget">
-      <h3 class="widget-title">归档</h3>
-      
-      
-        <a class="archive-link" href="/archives/2026/11 ">
-          十一月 2026 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/10 ">
-          十月 2026 
-          <div class="archive-count">4 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/08 ">
-          八月 2026 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/07 ">
-          七月 2026 
-          <div class="archive-count">1 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/06 ">
-          六月 2026 
-          <div class="archive-count">1 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/04 ">
-          四月 2026 
-          <div class="archive-count">1 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/03 ">
-          三月 2026 
-          <div class="archive-count">4 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2026/02 ">
-          二月 2026 
-          <div class="archive-count">1 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/12 ">
-          十二月 2025 
-          <div class="archive-count">1 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/11 ">
-          十一月 2025 
-          <div class="archive-count">1 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/08 ">
-          八月 2025 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/07 ">
-          七月 2025 
-          <div class="archive-count">5 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/06 ">
-          六月 2025 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/05 ">
-          五月 2025 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/04 ">
-          四月 2025 
-          <div class="archive-count">4 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/03 ">
-          三月 2025 
-          <div class="archive-count">10 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/02 ">
-          二月 2025 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2025/01 ">
-          一月 2025 
-          <div class="archive-count">5 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/12 ">
-          十二月 2024 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/11 ">
-          十一月 2024 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/09 ">
-          九月 2024 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/08 ">
-          八月 2024 
-          <div class="archive-count">9 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/07 ">
-          七月 2024 
-          <div class="archive-count">7 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/06 ">
-          六月 2024 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/05 ">
-          五月 2024 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/04 ">
-          四月 2024 
-          <div class="archive-count">5 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/03 ">
-          三月 2024 
-          <div class="archive-count">10 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/02 ">
-          二月 2024 
-          <div class="archive-count">8 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2024/01 ">
-          一月 2024 
-          <div class="archive-count">11 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2023/12 ">
-          十二月 2023 
-          <div class="archive-count">10 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2023/11 ">
-          十一月 2023 
-          <div class="archive-count">6 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2023/10 ">
-          十月 2023 
-          <div class="archive-count">2 </div>
-        </a>
-      
-        <a class="archive-link" href="/archives/2022/09 ">
-          九月 2022 
-          <div class="archive-count">1 </div>
-        </a>
-      
-    </div>
-  </div>
-
-
-    
-  </div>
-</sidebar>
-    </div>
-    <div id="content-body">
-       
-
-
-<article id="post-LAW-84-欧洲电商无障碍合规指引" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting" data-pagefind-body>
-  
-    
-   
-  <div class="article-inner">
-    <div class="article-main">
-      <header class="article-header">
-        
-<div class="main-title-bar">
-  <div class="main-title-dot"></div>
-  
-    
-      <h1 class="p-name article-title" itemprop="headline name">
-        欧洲电商无障碍合规指引：EAA、EN 301 549 与 WCAG 适用框架
-      </h1>
-    
-  
-</div>
-
-        <div class='meta-info-bar'>
-          <div class="meta-info">
-  <time class="dt-published" datetime="2026-06-20T00:00:00.000Z" itemprop="datePublished">2026-06-20</time>
-</div>
-          <div class="need-seperator meta-info">
-            <div class="meta-cate-flex">
-  
-  <a class="meta-cate-link" href="/categories/LAW/">LAW</a>
-   
-</div>
-  
-          </div>
-          <div class="wordcount need-seperator meta-info">
-            28k 词 
-          </div>
-        </div>
-        
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%AC%A7%E7%9B%9F/" rel="tag">欧盟</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%B6%89%E5%A4%96/" rel="tag">涉外</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E7%94%B5%E5%95%86/" rel="tag">电商</a></li></ul>
-
-      </header>
-      <div class="e-content article-entry" itemprop="articleBody">
-        
-          <h2><span id="一-背景">一、背景</span></h2><h3><span id="一欧盟无障碍法案">（一）欧盟《无障碍法案》</span></h3><p>欧盟《无障碍法案》<a target="_blank" rel="noopener" href="https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng">(European Accessibility Act, EAA &#x2F; Directive (EU) 2019&#x2F;882)</a>，对电商等服务设无障碍强制要求，只要向欧盟消费者提供电商服务&#x2F;以订立消费者合同为目的，都需要遵守。所谓的“无障碍”指的是，让有视觉、听觉、肢体、认知等障碍的用户，借助读屏软件、纯键盘、放大等辅助技术，也能独立、平等、顺畅地使用整个电商网站。北欧、捷克等欧盟国家已把它转化成本国法律，新开站点必须在开站当天便已配置完成，不能先开站再做功能实现。未完成的后果各国不同，瑞典最高罚款 1000 万瑞典克朗，捷克最高罚款 1000 万捷克克朗，丹麦为不设上限的刑事罚金；另有整改令、下架、公开通报等。</p>
-<table>
+<div class="post-layout wrap grid12">
+  <p class="running-head" aria-hidden="true" data-pagefind-ignore><b>欧洲电商无障碍合规指引：EAA、EN 301 549 与 WCAG 适用框架</b><span id="running-sec">第一节</span></p>
+  <article class="prose" data-toc>
+<h2><span id="一-背景">一、背景</span></h2><h3><span id="一欧盟无障碍法案">（一）欧盟《无障碍法案》</span></h3><p>欧盟《无障碍法案》<a target="_blank" rel="noopener" href="https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng">(European Accessibility Act, EAA &#x2F; Directive (EU) 2019&#x2F;882)</a>，对电商等服务设无障碍强制要求，只要向欧盟消费者提供电商服务&#x2F;以订立消费者合同为目的，都需要遵守。所谓的“无障碍”指的是，让有视觉、听觉、肢体、认知等障碍的用户，借助读屏软件、纯键盘、放大等辅助技术，也能独立、平等、顺畅地使用整个电商网站。北欧、捷克等欧盟国家已把它转化成本国法律，新开站点必须在开站当天便已配置完成，不能先开站再做功能实现。未完成的后果各国不同，瑞典最高罚款 1000 万瑞典克朗，捷克最高罚款 1000 万捷克克朗，丹麦为不设上限的刑事罚金；另有整改令、下架、公开通报等。</p>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
 <col width="200">
 </colgroup>
-<tbody>
-<tr><td><p> <strong>日期</strong></p></td><td><p> <strong>事件</strong></p></td><td><p> <strong>对我们的含义</strong></p></td></tr>
+<thead><tr><th><p> <strong>日期</strong></p></th><th><p> <strong>事件</strong></p></th><th><p> <strong>对我们的含义</strong></p></th></tr></thead><tbody>
 <tr><td><p>2019 年 4 月 17 日</p></td><td><p>EAA（Directive (EU) 2019/882）通过</p></td><td><p>立法完成</p></td></tr>
 <tr><td><p>2019 年 6 月 27 日</p></td><td><p>指令生效</p></td><td><p>各国开始转化</p></td></tr>
 <tr><td><p>2022 年 6 月 28 日 周二</p></td><td><p>成员国完成本国转化立法的最后期限</p></td><td><p>北欧、捷克等均已立法</p></td></tr>
@@ -474,11 +90,11 @@
 <tr><td><p>2030 年 6 月 28 日</p></td><td><p>过渡期结束，服务商可继续使用此前产品的宽限到此为止；2025 年 6 月 28 日 周六前签订的服务合同最长延续至此（≤5 年）</p></td><td><p>仅适用于旧资产/旧合同，<em>新站不享受</em></p></td></tr>
 <tr><td><p>自投用起 ≤20 年</p></td><td><p>2025 年 6 月 28 日前已合法使用的自助终端可继续用至经济寿命终了（最长 20 年）</p></td><td><p>与纯线上电商关系不大</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <h3><span id="二与跨境电商业务的关系">（二）与跨境电商业务的关系</span></h3><p>EAA 的管辖逻辑以市场为导向。只要相关产品或服务投放到欧盟市场，或向欧盟消费者提供服务，均应考虑 EAA 的适用，而不能只看经营主体是否设立在欧盟境内。</p>
 <p>对于跨境电商而言，典型风险场景包括：</p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -489,7 +105,7 @@
 <tr><td><p>提供的是否为电商服务？例如浏览、下单、签约、支付。</p></td><td><p>适用 Annex I 服务通用要求与电商专门要求。</p></td></tr>
 <tr><td><p>运营主体是否为微型企业？即雇员少于 10 人，且年营业额或资产负债表总额不超过 200 万欧元。</p></td><td><p>若是，服务类要求可能存在豁免；但成熟电商平台、品牌独立站或集团化经营主体通常不能直接假定适用。</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <h2><span id="二-eaa-法律解读">二、EAA 法律解读</span></h2><h3><span id="一适用范围与电商服务定义">（一）适用范围与“电商服务”定义</span></h3><p>EAA 适用于向欧盟市场投放相关产品，或向欧盟消费者提供相关服务的经济经营者，包括制造商、进口商、分销商和服务提供者，不论其设立地是否在欧盟。</p>
 <blockquote>
@@ -519,7 +135,7 @@
 <li>当服务提供特征、适用无障碍要求、协调标准或技术规范发生变化时，服务提供者应充分考虑这些变化。</li>
 </ol>
 <p>上述规定意味着三层义务：</p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -531,27 +147,26 @@
 <tr><td><p>信息披露</p></td><td><p>需说明服务如何满足无障碍要求</p></td><td><p>建议准备无障碍声明或同等说明，并确保其本身可访问</p></td></tr>
 <tr><td><p>持续维护</p></td><td><p>无障碍不是一次性义务</p></td><td><p>改版、换组件、换供应商、标准更新时应重新评估</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <p>各成员国在本国转化法中对声明形式、信息披露方式和口头版本要求可能不同。例如，有的国家明确要求无障碍声明，有的国家更强调信息义务或在通用交易条款中披露服务如何满足无障碍要求。无论形式如何，公开说明服务如何满足要求，并建立用户反馈渠道，是电商合规中较稳妥的做法。</p>
 <h3><span id="五处罚框架">（五）处罚框架</span></h3><p>EAA 本身（第 30 条）不设统一罚额，而是要求各成员国自定罚则，且须“有效、相称、有威慑（effective, proportionate and dissuasive）”，并对违规留有整改空间。</p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
 </colgroup>
-<tbody>
-<tr><td><p> <strong>国家</strong></p></td><td><p> <strong>处罚机制与额度</strong></p></td></tr>
+<thead><tr><th><p> <strong>国家</strong></p></th><th><p> <strong>处罚机制与额度</strong></p></th></tr></thead><tbody>
 <tr><td><p>瑞典</p></td><td><p>行政罚款 1 万–1000 万瑞典克朗+ 整改令 / 强制金。</p></td></tr>
 <tr><td><p>捷克</p></td><td><p>分级行政罚款，最高 1000 万捷克克朗（约 €40 万）+ 整改 / 下架 / 公开通报。</p></td></tr>
 <tr><td><p>丹麦</p></td><td><p>刑事罚金，不设法定上限，由法院按情节裁量，可追究刑责。</p></td></tr>
 <tr><td><p>芬兰</p></td><td><p>行政监管为主，可处条件罚金督促整改，额度依个案设定。</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <p>罚款金额并不是唯一风险点，整改令 + 限期 + 公开“不合规名单”带来的运营中断与品牌声誉损害，以及残障用户 &#x2F; 消费者组织发起的投诉乃至诉讼也值得注意。多数国家设置的是先整改、不改再罚款的递进机制。</p>
 <h2><span id="三-技术标准en-301-549-与-wcag">三、技术标准：EN 301 549 与 WCAG</span></h2><h3><span id="一从-eaa-到-en-301-549-到-wcag">（一）从 EAA 到 EN 301 549 到 WCAG</span></h3><p>简单来说，EAA 是法律框架，规定服务必须实现无障碍；EN 301 549 是欧盟 ICT 无障碍标准，提供更系统的技术要求；WCAG 则是网页和移动端内容最常用、最可测试的无障碍指南。</p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -563,11 +178,11 @@
 <tr><td><p>EN 301 549</p></td><td><p>欧盟 ICT 无障碍协调标准，覆盖网页、App、软件、文档、硬件等</p></td><td><p>提供可用于证明合规的技术路径</p></td></tr>
 <tr><td><p>WCAG</p></td><td><p>W3C Web 内容无障碍指南</p></td><td><p>网页/App 内容的具体、可测试准则</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <p>EN 301 549 V3.2.1 的网页部分对应 WCAG 2.1 A&#x2F;AA，是欧盟 ICT 无障碍审查中常见的重要技术基准。考虑到 WCAG 2.2 已发布，且 EN 301 549 后续版本将继续演进，工程建设中可考虑直接参考 WCAG 2.2 AA，以兼容现有基线并降低未来升级成本。</p>
 <h3><span id="二pour-四原则">（二）POUR 四原则</span></h3><p>WCAG 将无障碍要求归为四大原则：</p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -580,10 +195,10 @@
 <tr><td><p>U 可理解 Understandable</p></td><td><p>文字与操作可读可懂，表单有清晰标签与错误提示</p></td><td><p>地址表单字段有标签，报错说清错在哪、怎么改</p></td></tr>
 <tr><td><p>R 健壮 Robust</p></td><td><p>与读屏等辅助技术兼容，语义和 ARIA 正确</p></td><td><p>自定义下拉、步骤条、Toast 能被读屏正确识别与朗读</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <h3><span id="三什么是-a-aa-和-aaa">（三）什么是 A、AA 和 AAA</span></h3><p>WCAG 将成功准则分为 A、AA、AAA 三个等级：</p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -595,18 +210,17 @@
 <tr><td><p>AA</p></td><td><p>中级要求</p></td><td><p>多数法规、监管和审计的核心目标</p></td></tr>
 <tr><td><p>AAA</p></td><td><p>最高要求</p></td><td><p>通常不作为全站强制目标，可按场景采用</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <p>一般实务基线为 A + AA。以 WCAG 2.1 为例，A + AA 合计 50 项成功准则；若按 WCAG 2.2 AA 建设，则还应关注其新增准则，例如焦点不被遮挡、拖拽动作替代、目标尺寸、冗余输入、可访问认证等。</p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
 <col width="200">
 <col width="200">
 </colgroup>
-<tbody>
-<tr><td><p> <strong>编号</strong></p></td><td><p> <strong>名称</strong></p></td><td><p> <strong>级别</strong></p></td><td><p> <strong>主要责任层</strong></p></td></tr>
+<thead><tr><th><p> <strong>编号</strong></p></th><th><p> <strong>名称</strong></p></th><th><p> <strong>级别</strong></p></th><th><p> <strong>主要责任层</strong></p></th></tr></thead><tbody>
 <tr><td><p>1.1.1</p></td><td><p>非文本内容</p></td><td><p>A</p></td><td><p>组件层 + 内容</p></td></tr>
 <tr><td><p>1.2.1</p></td><td><p>纯音频 / 纯视频（预录）</p></td><td><p>A</p></td><td><p>内容</p></td></tr>
 <tr><td><p>1.2.2</p></td><td><p>字幕（预录）</p></td><td><p>A</p></td><td><p>内容</p></td></tr>
@@ -658,9 +272,9 @@
 <tr><td><p>4.1.2</p></td><td><p>名称、角色、值</p></td><td><p>A</p></td><td><p>组件层</p></td></tr>
 <tr><td><p>4.1.3</p></td><td><p>状态消息</p></td><td><p>AA</p></td><td><p>组件层</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
-<h3><span id="四四种常见辅助技术">（四）四种常见辅助技术</span></h3><table>
+<h3><span id="四四种常见辅助技术">（四）四种常见辅助技术</span></h3><div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -674,11 +288,11 @@
 <tr><td><p>屏幕放大</p></td><td><p>放大局部屏幕查看</p></td><td><p>低视力用户</p></td><td><p>放大、重排后内容不能丢失，不应要求双向滚动</p></td></tr>
 <tr><td><p>语音控制</p></td><td><p>念出控件名称来操作界面</p></td><td><p>运动障碍用户</p></td><td><p>控件可见文字应与无障碍名称一致，避免“看得到但叫不出”</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
-<h3><span id="五wcag-21-ax2faa-要求清单">（五）WCAG 2.1 A&#x2F;AA 要求清单</span></h3><p><img src="/images/KyYBbBvC5o6xzJxCLxAc9dGznge.png" alt="图片"></p>
+<h3><span id="五wcag-21-ax2faa-要求清单">（五）WCAG 2.1 A&#x2F;AA 要求清单</span></h3><p><img loading="lazy" decoding="async" src="/images/KyYBbBvC5o6xzJxCLxAc9dGznge.png" alt="图片"></p>
 <h4><span id="1wcag-21-aaa-可感知-perceivable">1.WCAG 2.1 A+AA - 可感知 Perceivable</span></h4><p>让用户能够感知页面信息：图片、视频、结构、颜色、对比、缩放和动态内容</p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -714,10 +328,10 @@
 <tr><td><p>可感知</p></td><td><p>1.4.12</p></td><td><p>AA</p></td><td><p>1.4 可辨别</p></td><td><p>文本间距</p></td><td><p>In markup content  supporting these style properties, no loss of content/functionality occurs by  setting: line height ≥1.5× font size; spacing after paragraphs ≥2×; letter  spacing ≥0.12×; word spacing ≥0.16×.</p></td><td><p>在支持相关样式属性的标记语言内容中，将行高≥1.5 倍字号、段后距≥2 倍、字距≥0.12 倍、词距≥0.16 倍时，不损失内容或功能。</p></td><td><p>商品卡、CTA、参数表、长文说明</p></td><td><p>套用文本间距测试样式后，页面无重叠、无内容丢失。</p></td><td><p><a target="_blank" rel="noopener" href="https://www.w3.org/TR/WCAG21/#text-spacing">https://www.w3.org/TR/WCAG21/#text-spacing</a></p></td></tr>
 <tr><td><p>可感知</p></td><td><p>1.4.13</p></td><td><p>AA</p></td><td><p>1.4 可辨别</p></td><td><p>悬停或聚焦内容</p></td><td><p>Where hover/focus triggers additional content to become visible  then hidden: Dismissible (can dismiss without moving hover/focus); Hoverable  (pointer can move over it without it disappearing); Persistent (remains  visible until trigger removed, dismissed, or invalid).</p></td><td><p>当悬停或聚焦触发额外内容显示再隐藏时：可消除（不移开指针/焦点即可关闭）；可悬停（鼠标可移至其上而不消失）；可持续（直到移开触发、用户消除或信息失效前保持可见）。</p></td><td><p>导航菜单、tooltip、浮层、下拉菜单</p></td><td><p>键盘和鼠标分别测试：能打开、移入、关闭，不遮挡必要内容。</p></td><td><p><a target="_blank" rel="noopener" href="https://www.w3.org/TR/WCAG21/#content-on-hover-or-focus">https://www.w3.org/TR/WCAG21/#content-on-hover-or-focus</a></p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <h4><span id="2wcag-21-aaa-可操作-operable">2.WCAG 2.1 A+AA - 可操作 Operable</span></h4><p>让用户能够操作界面：键盘、焦点、导航、时间限制、动效和输入方式</p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -750,10 +364,10 @@
 <tr><td><p>可操作</p></td><td><p>2.5.3</p></td><td><p>A</p></td><td><p>2.5 输入方式</p></td><td><p>标签包含名称</p></td><td><p>For user interface components with labels that include text or  images of text, the name contains the text that is presented visually.</p></td><td><p>对带有含文本（或文本图像）标签的 UI 组件，其无障碍名称包含可见呈现的文字。</p></td><td><p>CTA、表单按钮、菜单项、商品卡链接</p></td><td><p>语音控制说出可见标签可触发；无障碍名称包含可见文字。</p></td><td><p><a target="_blank" rel="noopener" href="https://www.w3.org/TR/WCAG21/#label-in-name">https://www.w3.org/TR/WCAG21/#label-in-name</a></p></td></tr>
 <tr><td><p>可操作</p></td><td><p>2.5.4</p></td><td><p>A</p></td><td><p>2.5 输入方式</p></td><td><p>运动触发</p></td><td><p>Functionality operated by  device or user motion can also be operated by UI components, and responding  to motion can be disabled to prevent accidental actuation, except: Supported  Interface; Essential.</p></td><td><p>可由设备动作或用户动作操作的功能，也能由界面组件操作，且响应动作可关闭以防误触；例外：通过无障碍支持接口实现的动作；动作为本质必需。</p></td><td><p>移动互动、AR/3D/产品演示</p></td><td><p>关闭运动传感后，功能仍可通过按钮或键盘完成。</p></td><td><p><a target="_blank" rel="noopener" href="https://www.w3.org/TR/WCAG21/#motion-actuation">https://www.w3.org/TR/WCAG21/#motion-actuation</a></p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <h4><span id="3wcag-21-aaa-可理解-understandable">3.WCAG 2.1 A+AA - 可理解 Understandable</span></h4><p>让用户能够理解内容和交互结果：语言、预测性、表单标签与错误提示是支持&#x2F;购买流程的重点</p>
-<table>
+<div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -779,9 +393,9 @@
 <tr><td><p>可理解</p></td><td><p>3.3.3</p></td><td><p>AA</p></td><td><p>3.3 输入辅助</p></td><td><p>错误建议</p></td><td><p>If an input error is  automatically detected and suggestions for correction are known, then the  suggestions are provided to the user, unless it would jeopardize the security  or purpose of the content.</p></td><td><p>若自动检测到输入错误且已知修正建议，则向用户提供建议；除非这样做会危及内容的安全或目的。</p></td><td><p>表单校验、优惠码、保修查询</p></td><td><p>错误信息说明如何修正，例如格式示例、缺失项、可选下一步。</p></td><td><p><a target="_blank" rel="noopener" href="https://www.w3.org/TR/WCAG21/#error-suggestion">https://www.w3.org/TR/WCAG21/#error-suggestion</a></p></td></tr>
 <tr><td><p>可理解</p></td><td><p>3.3.4</p></td><td><p>AA</p></td><td><p>3.3 输入辅助</p></td><td><p>错误预防（法律/金融/数据）</p></td><td><p>For web pages causing legal commitments or financial  transactions, modifying/deleting user-controllable data, or submitting test  responses, at least one is true: Reversible; Checked (data checked for errors  with chance to correct); Confirmed (a mechanism to review, confirm, and  correct before finalizing).</p></td><td><p>对会产生法律承诺或金融交易、修改/删除用户可控数据、或提交测试答案的页面，至少满足其一：提交可撤销；数据经校验且可纠错；提供在最终提交前复核、确认、纠正的机制。</p></td><td><p>结账、支付、维修预约、账户/地址管理</p></td><td><p>最终提交前能查看并修改关键信息；提交后有明确确认和必要撤销路径。</p></td><td><p><a target="_blank" rel="noopener" href="https://www.w3.org/TR/WCAG21/#error-prevention-legal-financial-data">https://www.w3.org/TR/WCAG21/#error-prevention-legal-financial-data</a></p></td></tr>
 </tbody>
-</table>
+</table></div>
 
-<h4><span id="4wcag-21-aaa-健壮-robust">4.WCAG 2.1 A+AA - 健壮 Robust</span></h4><table>
+<h4><span id="4wcag-21-aaa-健壮-robust">4.WCAG 2.1 A+AA - 健壮 Robust</span></h4><div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -800,9 +414,9 @@
 <tr><td><p>健壮</p></td><td><p>4.1.2</p></td><td><p>A</p></td><td><p>4.1 兼容</p></td><td><p>名称、角色、值</p></td><td><p>For all UI components (including form elements, links, and  script-generated components), the name and role can be programmatically  determined; states, properties, and values settable by the user can be  programmatically set; and notification of changes is available to user  agents, including assistive technologies.</p></td><td><p>对所有 UI  组件（含表单元素、链接、脚本生成组件等），其名称和角色能被程序化识别；用户可设置的状态、属性和值能被程序化设置；这些项的变化能通知到包括辅助技术在内的用户代理。</p></td><td><p>组件库、导航、商详交互、弹窗</p></td><td><p>无障碍树中控件名称、角色、状态正确；状态变化读屏可感知。</p></td><td><p><a target="_blank" rel="noopener" href="https://www.w3.org/TR/WCAG21/#name-role-value">https://www.w3.org/TR/WCAG21/#name-role-value</a></p></td></tr>
 <tr><td><p>健壮</p></td><td><p>4.1.3</p></td><td><p>AA</p></td><td><p>4.1 兼容</p></td><td><p>状态消息</p></td><td><p>In content implemented  using markup languages, status messages can be programmatically determined  through role or properties such that they can be presented to the user by  assistive technologies without receiving focus.</p></td><td><p>在标记语言内容中，状态消息能通过角色或属性被程序化识别，从而无需获得焦点即可由辅助技术呈现给用户。</p></td><td><p>购物车、搜索、表单、加载、库存/价格更新</p></td><td><p>触发状态变化时，读屏能听到反馈；焦点不会被无故抢走。</p></td><td><p><a target="_blank" rel="noopener" href="https://www.w3.org/TR/WCAG21/#status-messages">https://www.w3.org/TR/WCAG21/#status-messages</a></p></td></tr>
 </tbody>
-</table>
+</table></div>
 
-<h4><span id="5wcag-22-aaa-增量">5.WCAG 2.2 A+AA 增量</span></h4><table>
+<h4><span id="5wcag-22-aaa-增量">5.WCAG 2.2 A+AA 增量</span></h4><div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -824,10 +438,10 @@
 <tr><td><p>可理解</p></td><td><p>3.3.7</p></td><td><p>A</p></td><td><p>3.3 输入辅助</p></td><td><p>重复输入</p></td><td><p>Information previously  entered by or provided to the user that is required again in the same process  is either auto-populated or available to select, except when re-entering is  essential, required for security, or the previous information is no longer valid.</p></td><td><p>同一流程中需再次录入的、先前已由用户输入或提供的信息，应自动带入或可供用户选择。例外：再次录入是本质必需；出于安全要求；先前信息已失效。</p></td><td><p>结账、维修/保修、注册、联系表单</p></td><td><p>同一流程往返后，已填信息保留；再次需要时可选择或自动带入。</p></td><td><p><a target="_blank" rel="noopener" href="https://www.w3.org/TR/WCAG22/#redundant-entry">https://www.w3.org/TR/WCAG22/#redundant-entry</a></p></td></tr>
 <tr><td><p>可理解</p></td><td><p>3.3.8</p></td><td><p>AA</p></td><td><p>3.3 输入辅助</p></td><td><p>可访问认证（最低）</p></td><td><p>A cognitive function test (such as remembering a password or  solving a puzzle) is not required for any step in authentication unless that  step provides at least one of: Alternative (a method not relying on a  cognitive test); Mechanism (to assist, e.g. password-manager paste); Object  Recognition; Personal Content.</p></td><td><p>鉴权流程的任何步骤都不要求认知功能测试（如记忆密码或解谜），除非该步骤至少提供其一：不依赖认知测试的替代方法；协助完成测试的机制（如允许密码管理器粘贴）；识别对象；识别用户自己提供的个人内容。</p></td><td><p>登录、账号、订单/保修查询、验证码</p></td><td><p>密码可粘贴和自动填充；验证码有可访问替代；不要求用户只靠记忆完成。</p></td><td><p><a target="_blank" rel="noopener" href="https://www.w3.org/TR/WCAG22/#accessible-authentication-minimum">https://www.w3.org/TR/WCAG22/#accessible-authentication-minimum</a></p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <h1><span id="附录">附录</span></h1><h2><span id="附录一-部分欧洲国家落地情况">附录一 部分欧洲国家落地情况</span></h2><p>北欧三国（瑞典 &#x2F; 丹麦 &#x2F; 芬兰）与捷克均已完成转化；挪威 &#x2F; 冰岛（EEA）尚未纳入；澳大利亚、英国有各自的反歧视法路径，但若产品售卖至欧盟则受 EAA 约束。</p>
-<h3><span id="一转化状态总表">（一）转化状态总表</span></h3><table>
+<h3><span id="一转化状态总表">（一）转化状态总表</span></h3><div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -836,8 +450,7 @@
 <col width="200">
 <col width="200">
 </colgroup>
-<tbody>
-<tr><td><p> <strong>市场</strong></p></td><td><p> <strong>进度</strong></p></td><td><p> <strong>本地法律 / 适用日</strong></p></td><td><p> <strong>电商主管机关</strong></p></td><td><p> <strong>处罚上限</strong></p></td><td><p> <strong>无障碍声明</strong></p></td></tr>
+<thead><tr><th><p> <strong>市场</strong></p></th><th><p> <strong>进度</strong></p></th><th><p> <strong>本地法律 / 适用日</strong></p></th><th><p> <strong>电商主管机关</strong></p></th><th><p> <strong>处罚上限</strong></p></th><th><p> <strong>无障碍声明</strong></p></th></tr></thead><tbody>
 <tr><td><p>瑞典</p></td><td><p>已转化</p></td><td><p>Lag（2023:254），2025-06-28 适用</p></td><td><p>PTS（邮电管理局）</p></td><td><p>1000 万 SEK</p></td><td><p>信息义务（强制公开信息，不一定要求独立网页形式）</p></td></tr>
 <tr><td><p>丹麦</p></td><td><p>已转化</p></td><td><p>LOV nr 801/2022，2025-06-28 适用</p></td><td><p>Sikkerhedsstyrelsen（安全技术局）</p></td><td><p>刑事罚金（无上限）</p></td><td><p>信息义务（Annex 4）</p></td></tr>
 <tr><td><p>芬兰</p></td><td><p>已转化</p></td><td><p>306/2019 经 104/2023 修订，2025-06-28 适用</p></td><td><p>Traficom</p></td><td><p>条件罚金</p></td><td><p>强制无障碍声明</p></td></tr>
@@ -846,10 +459,10 @@
 <tr><td><p>澳大利亚</p></td><td><p>不适用 EAA</p></td><td><p>DDA 1992（反歧视，投诉制）</p></td><td><p>AHRC（人权委员会）→ 联邦法院</p></td><td><p>损害赔偿（个案）</p></td><td><p>无法定要求（建议自愿）</p></td></tr>
 <tr><td><p>英国</p></td><td><p>不适用 EAA</p></td><td><p>Equality Act 2010（反歧视，投诉制）</p></td><td><p>EHRC + 法院</p></td><td><p>损害赔偿（个案）</p></td><td><p>仅公共部门强制（PSBAR）</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 <p>我们意图建设的站点所在的各欧盟国已将 EAA 转化成本国法，但底层要求一致（EN 301 549 &#x2F; WCAG 2.1 AA）。所以系统的单次升级，可覆盖瑞典 &#x2F; 丹麦 &#x2F; 芬兰 &#x2F; 捷克乃至全欧盟，再外溢到澳 &#x2F; 英的反歧视合规。各国差异主要在监管机关、罚则形式、声明强制程度，而非技术标准。</p>
-<h3><span id="二各国情况">（二）各国情况</span></h3><h4><span id="瑞典">瑞典</span></h4><table>
+<h3><span id="二各国情况">（二）各国情况</span></h3><h4><span id="瑞典">瑞典</span></h4><div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -860,9 +473,9 @@
 <tr><td><p> <strong>电商主管机关</strong></p></td><td><p><a target="_blank" rel="noopener" href="https://pts.se/">Post- och telestyrelsen（PTS）</a>（瑞典邮电管理局）</p></td></tr>
 <tr><td><p> <strong>处罚</strong></p></td><td><p>行政罚款 sanktionsavgift（39 §），最低 1 万瑞典克朗、最高 1000 万瑞典克朗</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
-<h4><span id="2丹麦">2.丹麦</span></h4><table>
+<h4><span id="2丹麦">2.丹麦</span></h4><div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -873,11 +486,11 @@
 <tr><td><p> <strong>电商主管机关</strong></p></td><td><p><a target="_blank" rel="noopener" href="https://www.sik.dk/">Sikkerhedsstyrelsen</a>（丹麦安全技术局，§ 45 stk. 2 指定为含电商、银行在内服务的监管机关）。</p></td></tr>
 <tr><td><p> <strong>处罚</strong></p></td><td><p>与瑞典 / 捷克不同，丹麦用刑事罚金（bøde），不设法定上限，由法院按情节裁定（§ 57）。丹麦把无障碍违规放进刑事框架、且不设固定上限，威慑形式不同于行政罚款。实务上仍是先令整改（§§ 46–49），不改再追究。</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
  
 
-<h4><span id="3芬兰">3.芬兰</span></h4><table>
+<h4><span id="3芬兰">3.芬兰</span></h4><div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -889,12 +502,12 @@
 <tr><td><p> <strong>无障碍声明</strong></p></td><td><p>明确强制，落入《数字服务提供法》范围的服务必须有无障碍声明（saavutettavuusseloste）。对于电商等服务，声明还须额外说明，使用该服务所需产品的信息及其与辅助技术的配合、以及服务专门附加要求的满足情况。</p></td></tr>
 <tr><td><p> <strong>处罚</strong></p></td><td><p>以行政监管为主，可处条件罚金（uhkasakko）督促整改。</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
  
 
 <h4><span id="4挪威-x2f-冰岛">4.挪威 &#x2F; 冰岛</span></h4><p>据 EFTA 官方 EEA-Lex，<a target="_blank" rel="noopener" href="https://www.efta.int/eea-lex/32019l0882">Directive (EU) 2019&#x2F;882</a> 仍由冰岛、列支敦士登、挪威审议纳入中，因此挪威 &#x2F; 冰岛目前没有生效的国内 EAA 转化法。</p>
-<h4><span id="5捷克">5.捷克</span></h4><table>
+<h4><span id="5捷克">5.捷克</span></h4><div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -906,11 +519,11 @@
 <tr><td><p> <strong>无障碍声明</strong></p></td><td><p>服务商须在通用交易条款（VOP）或同等文件中公布服务如何满足无障碍要求，逐项描述适用要求，并应请求提供音频版，在服务提供全程以可访问格式公开。</p></td></tr>
 <tr><td><p> <strong>处罚</strong></p></td><td><p>分级行政罚款（§ 25 odst. 8），最高分别为 1000 万、500 万、200 万、100 万捷克克朗。监管机关还可责令整改、责令下架、并公开不合规产品 / 服务名单（§ 22、§ 24）。</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
  
 
-<h4><span id="6澳大利亚非-eaa-体系">6.澳大利亚（非 EAA 体系）</span></h4><table>
+<h4><span id="6澳大利亚非-eaa-体系">6.澳大利亚（非 EAA 体系）</span></h4><div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -920,11 +533,11 @@
 <tr><td><p> <strong>判例</strong></p></td><td><p>Maguire v SOCOG（2000）：盲人 Maguire 投诉悉尼奥运会官网无法访问，裁定网站属服务、构成歧视，组委会拒不整改，被判赔 2 万澳元。</p></td></tr>
 <tr><td><p> <strong>法律责任</strong></p></td><td><p>个人向 AHRC 投诉 → 调解 → 调解不成功的可以诉至联邦法院 / 联邦巡回与家事法院，可判赔偿及移除障碍。澳大利亚没有监管预审或合规罚款，责任经投诉 / 诉讼产生。</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
  
 
-<h4><span id="7英国脱欧后非-eaa-体系">7.英国（脱欧后非 EAA 体系）</span></h4><table>
+<h4><span id="7英国脱欧后非-eaa-体系">7.英国（脱欧后非 EAA 体系）</span></h4><div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
@@ -933,16 +546,15 @@
 <tr><td><p> <strong>主要法律/指引</strong></p></td><td><p><a target="_blank" rel="noopener" href="https://www.legislation.gov.uk/ukpga/2010/15/contents">Equality Act 2010</a>（第 20 条合理调整、第 29 条服务与公共职能、附表 2）。EHRC 将网站视为服务，须事先消除障碍，不应等残障用户提出。</p></td></tr>
 <tr><td><p> <strong>法律责任</strong></p></td><td><p>个人可向郡法院（英格兰/威尔士）/ Sheriff Court（苏格兰）起诉，可获赔偿（含精神损害）、声明令与移除障碍令，EHRC 亦可战略性执法，属投诉 / 救济制。</p></td></tr>
 </tbody>
-</table>
+</table></div>
 
-<h3><span id="附录二-主要法规与标准清单">附录二 主要法规与标准清单</span></h3><table>
+<h3><span id="附录二-主要法规与标准清单">附录二 主要法规与标准清单</span></h3><div class="table-wrap"><table>
 <colgroup>
 <col width="200">
 <col width="200">
 <col width="200">
 </colgroup>
-<tbody>
-<tr><td><p> <strong>名称</strong></p></td><td><p> <strong>性质</strong></p></td><td><p> <strong>链接</strong></p></td></tr>
+<thead><tr><th><p> <strong>名称</strong></p></th><th><p> <strong>性质</strong></p></th><th><p> <strong>链接</strong></p></th></tr></thead><tbody>
 <tr><td><p>Directive (EU) 2019/882（EAA）</p></td><td><p>欧盟指令</p></td><td><p><a target="_blank" rel="noopener" href="https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng">EUR-Lex 官方</a></p></td></tr>
 <tr><td><p>EN 301 549 V3.2.1</p></td><td><p>欧盟协调标准</p></td><td><p><a target="_blank" rel="noopener" href="https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf">ETSI PDF</a></p></td></tr>
 <tr><td><p>WCAG 2.1</p></td><td><p>W3C 指南</p></td><td><p><a target="_blank" rel="noopener" href="https://www.w3.org/TR/WCAG21/">W3C</a></p></td></tr>
@@ -956,106 +568,60 @@
 <tr><td><p>英国 Equality Act 2010</p></td><td><p>反歧视法</p></td><td><p><a target="_blank" rel="noopener" href="https://www.legislation.gov.uk/ukpga/2010/15/contents">legislation.gov.uk</a></p></td></tr>
 <tr><td><p>英国 PSBAR 2018（公共部门）</p></td><td><p>法规</p></td><td><p><a target="_blank" rel="noopener" href="https://www.legislation.gov.uk/uksi/2018/952/contents/made">SI 2018/952</a></p></td></tr>
 </tbody>
-</table>
+</table></div>
 
 
-        
-      </div>
-
-         
+  </article>
+  
+  <aside class="toc" aria-label="文章目录" data-pagefind-ignore>
+    <div class="toc-panel">
+      <div class="toc-head"><p class="toc-title">目录<i>Contents</i></p><div class="toc-ring" title="阅读进度"><svg viewBox="0 0 36 36" aria-hidden="true"><circle class="track" cx="18" cy="18" r="15.9155"/><circle class="bar" cx="18" cy="18" r="15.9155" stroke-dasharray="100" stroke-dashoffset="100"/></svg><span>0</span></div></div>
+      <ol class="toc-list"><li><a href="#一-背景">一、背景</a><ol><li><a href="#一欧盟无障碍法案">（一）欧盟《无障碍法案》</a></li><li><a href="#二与跨境电商业务的关系">（二）与跨境电商业务的关系</a></li></ol></li><li><a href="#二-eaa-法律解读">二、EAA 法律解读</a><ol><li><a href="#一适用范围与电商服务定义">（一）适用范围与“电商服务”定义</a></li><li><a href="#二核心义务产品和服务须无障碍">（二）核心义务：产品和服务须无障碍</a></li><li><a href="#三电商专门要求识别-安全与支付">（三）电商专门要求：识别、安全与支付</a></li><li><a href="#四服务提供者义务与无障碍信息x2f声明">（四）服务提供者义务与无障碍信息&#x2F;声明</a></li><li><a href="#五处罚框架">（五）处罚框架</a></li></ol></li><li><a href="#三-技术标准en-301-549-与-wcag">三、技术标准：EN 301 549 与 WCAG</a><ol><li><a href="#一从-eaa-到-en-301-549-到-wcag">（一）从 EAA 到 EN 301 549 到 WCAG</a></li><li><a href="#二pour-四原则">（二）POUR 四原则</a></li><li><a href="#三什么是-a-aa-和-aaa">（三）什么是 A、AA 和 AAA</a></li><li><a href="#四四种常见辅助技术">（四）四种常见辅助技术</a></li><li><a href="#五wcag-21-ax2faa-要求清单">（五）WCAG 2.1 A&#x2F;AA 要求清单</a></li></ol></li><li><a href="#附录一-部分欧洲国家落地情况">附录一 部分欧洲国家落地情况</a><ol><li><a href="#一转化状态总表">（一）转化状态总表</a></li><li><a href="#二各国情况">（二）各国情况</a></li><li><a href="#附录二-主要法规与标准清单">附录二 主要法规与标准清单</a></li></ol></li></ol>
     </div>
-    
-     
-  </div>
+  </aside>
+  <button class="round-btn toc-fab" type="button" aria-label="打开目录">目</button>
   
-    
-<nav id="article-nav">
-  <a class="article-nav-btn left "
-    
-      href="/READING-15-Siddhartha-and-the-River/"
-      title="Siddhartha and the River"
-     >
-    <i class="fa-solid fa-angle-left"></i>
-    <p class="title-text">
-      
-        Siddhartha and the River
-        
-    </p>
-  </a>
-  <a class="article-nav-btn right "
-    
-      href="/LAW-83-%E5%B7%B4%E8%A5%BF%E7%BB%8F%E9%94%80%E5%95%86%E5%8A%B3%E5%8A%A8%E5%85%B3%E7%B3%BB%E8%AE%A4%E5%AE%9A%E6%A1%88/"
-      title="某厂巴西经销商劳动关系认定案"
-     >
-
-    <p class="title-text">
-      
-        某厂巴西经销商劳动关系认定案
-        
-    </p>
-    <i class="fa-solid fa-angle-right"></i>
-  </a>
-</nav>
-
-
-  
-</article>
-
-
-<div id="toc-container">
-  <div id="toc-toggle" title="目录">
-    <i class="fa-solid fa-list"></i>
-  </div>
-  <nav id="toc-nav">
-    <div class="toc-title">目录</div>
-    <div id="toc-content"></div>
-  </nav>
 </div>
-<script src="/js/toc.js"></script>
-<script src="/js/article-tables.js"></script>
-
-
-
-
-
-
-
+<section class="post-end wrap" aria-label="文章信息与相邻文章" data-pagefind-ignore>
+  <div class="end-grid">
+    <div class="museum-label end-label">
+      <h2>文章信息<i>Details</i></h2>
+      <dl>
+        <dt>编号</dt><dd class="num">No. 120</dd>
+        <dt>分类</dt><dd>法律 LAW</dd>
+        <dt>发布</dt><dd class="num">2026.06.20</dd>
+        <dt>标签</dt><dd><ul class="chips"><li><a href="/tags/%E7%94%B5%E5%95%86/">电商</a></li><li><a href="/tags/%E6%B6%89%E5%A4%96/">涉外</a></li><li><a href="/tags/%E6%AC%A7%E7%9B%9F/">欧盟</a></li></ul></dd>
+        <dt>链接</dt><dd class="permalink">draumurvakna.github.io/LAW-84-欧洲电商无障碍合规指引/</dd>
+      </dl>
     </div>
-    <div id="footer-wrapper">
-      <footer id="footer">
-  
-  <div id="footer-info" class="inner">
-    
-    &copy; 2026 林雪糕<br>
-    Powered by <a href="https://hexo.io/" target="_blank">Hexo</a> & Theme <a target="_blank" rel="noopener" href="https://github.com/saicaca/hexo-theme-vivia">Vivia</a>
+    <nav class="adjacent" aria-label="相邻文章">
+      
+      <a class="adj work" href="/LAW-83-%E5%B7%B4%E8%A5%BF%E7%BB%8F%E9%94%80%E5%95%86%E5%8A%B3%E5%8A%A8%E5%85%B3%E7%B3%BB%E8%AE%A4%E5%AE%9A%E6%A1%88/">
+        <span class="plate is-empty"><span class="plate-no">No. 119</span></span>
+
+        <span class="lbl-top"><span class="lbl-no">No. 119</span><span>上一篇 · 法律</span></span>
+        <span class="lbl-title">某厂巴西经销商劳动关系认定案</span>
+      </a>
+      
+      <a class="adj work" href="/READING-15-Siddhartha-and-the-River/">
+        <span class="plate"><img loading="lazy" decoding="async" src="/assets/covers/images/fengmian/siddhartha-and-the-river-cover-wide.png.1600.webp" srcset="/thumbs/images/fengmian/siddhartha-and-the-river-cover-wide.png.webp 1104w, /assets/covers/images/fengmian/siddhartha-and-the-river-cover-wide.png.1600.webp 1600w" sizes="(max-width: 760px) 100vw, 30vw" alt=""><span class="plate-no">No. 121</span></span>
+
+        <span class="lbl-top"><span class="lbl-no">No. 121</span><span>下一篇 · 阅读</span></span>
+        <span class="lbl-title">Siddhartha and the River</span>
+      </a>
+      
+    </nav>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <nav class="foot-links" aria-label="外部链接"><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk0MTEyODUyMA==&amp;action=getalbum&amp;album_id=2537255885711048705#wechat_redirect" target="_blank" rel="noopener">公众号</a><a href="https://www.instagram.com/migaosama0211/" target="_blank" rel="noopener">Instagram</a><a href="https://weibo.com/u/6409598688" target="_blank" rel="noopener">微博</a><a href="/atom.xml">RSS</a></nav>
+    <a class="foot-top" href="#top">回到顶部 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </div>
 </footer>
 
-    </div>
-    <div class="back-to-top-wrapper">
-    <button id="back-to-top-btn" class="back-to-top-btn hide" onclick="topFunction()">
-        <i class="fa-solid fa-angle-up"></i>
-    </button>
-</div>
-
-<script>
-    function topFunction() {
-        window.scroll({ top: 0, behavior: 'smooth' });
-    }
-    let btn = document.getElementById('back-to-top-btn');
-    function scrollFunction() {
-        if (document.body.scrollTop > 600 || document.documentElement.scrollTop > 600) {
-            btn.classList.remove('hide')
-        } else {
-            btn.classList.add('hide')
-        }
-    }
-    window.onscroll = function() {
-        scrollFunction();
-    }
-</script>
-
-  </div>
-  <script src="/js/light-dark-switch.js"></script>
+<script src="/assets/app.js" defer></script>
 </body>
 </html>
