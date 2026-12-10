@@ -1,0 +1,42 @@
+The New York Convention, similar to other international arbitration conventions, is specifically designed for arbitration agreements that involve a foreign or international element, thereby excluding purely domestic agreements. This differentiation extends to national legal regimes where international or foreign arbitration agreements are subject to unique legislative and/or judicial oversight distinct from domestic agreements. The UNCITRAL Model Law similarly limits its scope to international matters as established in Article 1(3).
+与其他国际仲裁公约类似，《纽约公约》是专门为涉及外国或国际因素的仲裁协议而设计的，因此排除了纯粹的国内协议。这种区别延伸到国家法律制度，其中国际或外国仲裁协议受到与国内协议不同的独特立法和/或司法监督。《贸易法委员会示范法》同样将其范围限制为第 1 条第（3）款规定的国际事务。
+Purpose
+The aim of these regulations is to streamline and support the international arbitration process without affecting the governance of domestic arbitration matters. This approach ensures that international arbitrations are conducted under a harmonized framework, fostering cross-border trade and investment by providing reliable dispute resolution mechanisms.
+这些规定的目的是在不影响国内仲裁事项治理的情况下简化和支持国际仲裁程序。这种方法确保国际仲裁在统一的框架下进行，通过提供可靠的争议解决机制促进跨境贸易和投资。
+Singapore’s Dual Arbitration Regime
+Singapore exemplifies a jurisdiction with a dual arbitration regime, wherein international and domestic arbitrations are governed under separate legal frameworks:
+新加坡是具有双重仲裁制度的司法管辖区的典范，其中国际和国内仲裁受不同的法律框架管辖：
+International Arbitrations
+Governed by the International Arbitration Act (Cap 143A) (IAA), which incorporates the UNCITRAL Model Law and includes amendments to further facilitate arbitration proceedings. 受《国际仲裁法》（第 143A 章）（IAA）管辖，该法纳入了《贸易法委员会示范法》并包括进一步便利仲裁程序的修正案。
+Applies when an international element is present, typically when one of the parties is not a Singapore entity. 适用于存在国际因素的情况，通常当其中一方不是新加坡实体时。
+Parties have the option to choose between the IAA and the Arbitration Act (AA). 当事人可以选择《IAA》和《仲裁法》（AA）。
+The IAA features minimal court intervention and no general right of appeal. IAA 的特点是法院干预最少，并且没有一般上诉权。
+Domestic Arbitrations
+Governed by the Arbitration Act (Cap 10) (AA). 受《仲裁法》（第 10 章）（AA）管辖。
+Court intervention is more accessible under the AA, including a limited right to appeal on questions of law. 根据《AA》，法院干预更容易，包括就法律问题提出上诉的有限权利。
+Both Acts provide a procedural framework to conduct arbitrations, respecting the principle of party autonomy. In instances where parties have not agreed on specific arbitral rules, the tribunals hold the power to determine the procedures, enabling flexibility and efficiency in the arbitration process.
+这两项法案都提供了进行仲裁的程序框架，尊重当事人意思自治的原则。在当事人未就具体仲裁规则达成一致的情况下，仲裁庭有权确定仲裁程序，从而使仲裁过程具有灵活性和效率。
+Understanding these nuanced differences helps in navigating the international arbitration landscape, ensuring an appropriate legal framework is applied based on the nature (international or domestic) of the arbitration agreement. This framework supports a fair and efficient resolution of disputes, fostering international trade and investment confidence.
+了解这些细微差别有助于驾驭国际仲裁格局，确保根据仲裁协议的性质（国际或国内）应用适当的法律框架。该框架支持公平有效地解决争端，增强国际贸易和投资信心。
+商业仲裁和投资仲裁
+Commercial Arbitration
+Commercial arbitration is often governed by institutional rules that mandate consideration of relevant trade usages, which can significantly differ across various legal cultures globally. For instance, Article 21.2 of the new ICC Rules requires tribunals to account for trade practices which may vary widely between countries and regions. Confidentiality is a cornerstone of commercial arbitration, keeping proceedings private. However, commercial arbitrations occasionally reference public investment arbitration awards to bolster legal arguments, highlighting the increasing interplay between the two forms of arbitration.
+商业仲裁通常受强制考虑相关贸易惯例的机构规则管辖，而这些惯例在全球不同的法律文化中可能存在显着差异。例如，新的国际商会规则第 21.2 条要求仲裁庭考虑不同国家和地区之间可能存在巨大差异的贸易惯例。保密性是商业仲裁的基石，保证诉讼程序的私密性。然而，商业仲裁偶尔会引用公共投资仲裁裁决来支持法律论据，这凸显了两种仲裁形式之间日益增强的相互作用。
+Investment Arbitration
+Investment arbitration involves more complex legal cultural differences, largely due to the distinct roles that governments and state institutions play. These roles could range widely depending on whether the state operates under a western-style democracy or a more authoritarian regime. Investment arbitration proceedings are typically public, offering greater transparency but potentially more exposure for the parties involved. Claimants, usually foreign investors, have the option to pursue disputes either through commercial arbitration under their agreement with a government agency or via investment treaty claims directly against the government, as evidenced by cases like Vivendi v. Argentina . Many investment treaties include umbrella clauses that escalate breaches of contract to breaches of the treaty itself, providing broader protection for investors. 投资仲裁涉及更复杂的法律文化差异，这在很大程度上是由于政府和国家机构所扮演的不同角色造成的。这些角色的范围可能很大，具体取决于国家是在西式民主还是更专制的政权下运作。投资仲裁程序通常是公开的，提供更大的透明度，但也可能为相关各方带来更多的曝光。索赔人（通常是外国投资者）可以选择根据与政府机构达成的协议通过商业仲裁或通过直接针对政府的投资条约索赔来解决争议，维旺迪诉阿根廷等案件就是证明。许多投资条约都包含保护伞条款，将违约行为升级为违反条约本身，从而为投资者提供更广泛的保护。
+Interaction Between Commercial and Investment Arbitration
+Despite their differences, commercial and investment arbitration proceedings can coexist, especially in complex scenarios such as the expropriation of construction projects. Claimants often have the flexibility to choose between resolving a commercial dispute per the dispute resolution clause of their investment agreement or pursuing an investment treaty claim against the government directly. The convergence of practices in both domains has given rise to what is termed “investcommercial arbitration,” reflecting the increasingly blurred lines between commercial and investment arbitration practices.
+尽管存在差异，但商业仲裁程序和投资仲裁程序可以共存，特别是在征用建设项目等复杂情况下。索赔人通常可以灵活地选择是根据投资协议的争议解决条款解决商业争议，还是直接向政府提出投资条约索赔。这两个领域实践的融合催生了所谓的“投资商业仲裁”，反映出商业仲裁实践和投资仲裁实践之间的界限日益模糊。
+In summary, while commercial arbitration focuses on the relevance of trade practices and maintains a high level of confidentiality, investment arbitration deals with broader governmental and institutional roles, often in a public forum. Both types of arbitration, however, intersect and influence each other, contributing to the evolving landscape of international dispute resolution.
+总之，商业仲裁侧重于贸易惯例的相关性并保持高度机密性，而投资仲裁则涉及更广泛的政府和机构角色，通常是在公共论坛上。然而，这两种类型的仲裁相互交叉和影响，促进了国际争议解决格局的不断演变。
+第四节 国际投资仲裁
+双边投资条约（BIT）项下涉及中国投资者的著名仲裁案件概览
+The realm of international arbitration has seen a significant number of disputes involving Chinese investors and host states, governed by Bilateral Investment Treaties (BITs). These cases highlight the various challenges and outcomes faced by investors in different jurisdictions, providing insights into the evolving landscape of international investment law.
+国际仲裁领域存在大量涉及中国投资者和东道国的争议，并受双边投资条约（BIT）管辖。这些案例凸显了不同司法管辖区的投资者面临的各种挑战和结果，为国际投资法不断演变的格局提供了见解。
+中国-秘鲁双边投资协定 China-Peru BIT (2007) :
+In 2007, a Chinese investor filed a claim against Peru, challenging the actions of Peruvian tax authorities. The tribunal rendered an award in 2011 in favor of the Chinese investor, underscoring the importance of fair administrative practices in host countries. 2007 年，一名中国投资者向秘鲁提出索赔，质疑秘鲁税务机关的行为。仲裁庭于 2011 年做出了有利于中国投资者的裁决，强调了东道国公平行政做法的重要性。
+中蒙双边投资协定 China-Mongolia BIT (2010) :
+China Heilongjiang initiated a claim against Mongolia in 2010 regarding breaches related to an iron ore license. The tribunal, however, declined jurisdiction. The claimants are currently pursuing a set-aside application in New York, demonstrating the complexities of jurisdictional challenges in arbitral proceedings. 2010 年，中国黑龙江省就铁矿石许可证违规行为向蒙古提出索赔。然而，仲裁庭拒绝了管辖权。索赔人目前正在纽约提出撤销申请，这表明仲裁程序中管辖权质疑的复杂性。
+香港-澳大利亚双边投资协定 HK-Australia BIT (2011)
+Philip Morris Asia Limited brought a claim against Australia under the Hong Kong-Australia BIT in 2011. The tribunal dismissed the claim, highlighting jurisdictional hurdles that investors must overcome in international arbitration. 菲利普莫里斯亚洲有限公司于 2011 年根据香港-澳大利亚双边投资协定向澳大利亚提出索赔。仲裁庭驳回了该索赔，凸显了投资者在国际仲裁中必须克服的司法障碍。
+中国-比利时双边投资协定 China-Belgium BIT (2012)

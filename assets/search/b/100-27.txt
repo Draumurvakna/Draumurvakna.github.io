@@ -1,0 +1,69 @@
+✅ Virtual Hearings: Held over video conference (e.g., Zoom, MS Teams). Became very popular during and after COVID-19, especially for international cases.
+Advantages:
+Saves a lot of time and money.
+More flexible scheduling.
+Disadvantages:
+Harder to control technical problems (bad internet, time zones).
+Slightly harder to assess witnesses’ demeanor and credibility online.
+The decision between physical or virtual hearings will depend on factors like:
+The complexity of the case.
+If the case involves many witnesses, experts, and complicated documents, physical hearings may be better.
+The convenience for the parties and tribunal.
+If parties and arbitrators are spread across many countries, virtual hearings can be much more practical.
+The need for direct witness examination.
+If cross-examination is crucial to the outcome, and credibility is highly contested, parties may prefer in-person hearings.
+3. Timetable for Hearing
+The timing and logistics of the hearing are crucial for an efficient process. Some key points include:
+Fixing hearing dates as early as possible, along with the venue.
+Addressing practical issues like:
+Transcription: Who will transcribe the hearing (e.g., stenographer)?
+Translation: If required, which documents or witness statements need translation?
+Hearing bundles: Preparing and organizing all documents and evidence for the hearing.
+Room bookings: Ensuring the hearing venue is available.
+A chess clock method might be used to allocate time during the hearing. This is a technique where each party is given a set amount of time to present their case, and the time is tracked. The goal is to ensure that both parties have equal time and that the hearing runs efficiently.
+The use of a chess clock helps keep the hearing focused and avoids unnecessary delays.
+4. Pre-Hearing and Post-Hearing Submissions
+Pre-hearing and post-hearing submissions are common:
+Pre-hearing: Parties may submit additional materials, like evidence or a summary of their arguments, in preparation for the hearing.
+Post-hearing: After the hearing, parties may submit a final post-hearing brief or additional documents to address issues raised during the hearing.
+5. Bifurcation: Separating Liability and Quantum
+Bifurcation in arbitration refers to dividing the proceedings into two or more phases. This approach is used when the tribunal decides that certain issues should be addressed separately, rather than all at once. The tribunal may handle specific matters first, with the results of these phases potentially impacting the rest of the case.
+Bifurcation divides arbitration into phases, typically addressing jurisdiction, liability, and quantum separately.
+Advantages include potential savings in time and costs, especially if the early findings resolve the dispute.
+Drawbacks include delays in the substantive hearing and potential disadvantages for claimants.
+Respondents often favor bifurcation, while claimants may find it disadvantageous due to delays in addressing the main issues.
+(1) Should Liability and Quantum Be Dealt with Separately?
+In technical disputes, especially in areas like energy or infrastructure, issues of liability (responsibility for the defect) and quantum (the value of the loss or damage caused by the defect) are often complex and separate. Here’s how this can be handled:
+In theory, if the Respondent (defendant) wins on liability, the costs associated with quantum evidence are wasted because there’s no need to address the amount of damages.
+As a result, splitting the case into two phases—liability first, then quantum—can save time and costs. This is called bifurcation.
+However, in practice, the availability of the parties and the tribunal, as well as the time required to reach a decision on liability, may outweigh the potential cost savings from bifurcating the case.
+For example, splitting the case might take longer than dealing with both issues at once, especially if the parties or tribunal have limited time for hearings.
+(2) Typical Uses of Bifurcation
+Jurisdiction and Merits
+First phase: Determine whether the tribunal has jurisdiction to hear the case.
+If the tribunal rules that it lacks jurisdiction, the case ends there, and no further proceedings are needed. This can save both time and costs if the jurisdictional challenge is successful.
+Liability and Quantum
+Second phase: Address the liability issue before proceeding to quantum (the value of damages).
+In a case involving complex issues of liability (e.g., fault or responsibility for an incident), separating this issue from the quantum phase may streamline proceedings. If the tribunal finds that there is no liability, there’s no need to address the amount of damages.
+(3) Advantages of Bifurcation
+Saves Time and Costs
+Efficiency: If the findings in one phase (e.g., jurisdiction or liability) resolve the entire dispute, bifurcation can save considerable time and costs by avoiding unnecessary proceedings.
+Encouraged by Legal Frameworks
+Efficiency in arbitration is encouraged by laws and rules, like:
+Section 46 of the Arbitration Ordinance (Hong Kong)
+Article 13 of the HKIAC Rules
+These provisions push tribunals to manage the arbitration process efficiently, which can include bifurcation if it leads to a faster resolution.
+(4) Drawbacks of Bifurcation
+Delay in Substantive Hearing
+Bifurcation can delay the substantive hearing because the tribunal first resolves issues like jurisdiction or liability before addressing the full merits of the case.
+Mini-trial phase: The bifurcation process can lead to an additional “mini-trial” phase, during which time and resources are spent on issues that might not be relevant if the tribunal decides against jurisdiction or liability.
+Claimant Disadvantage
+If the tribunal decides to bifurcate the case, claimants may suffer delays. This can be particularly disadvantageous if the substantive claims (e.g., damages) cannot progress while the tribunal deals with preliminary issues.
+(5) Who Benefits from Bifurcation?
+Respondents (defendants) often favor bifurcation, especially if they are challenging the tribunal’s jurisdiction or want to delay discussions on liability and damages. If jurisdiction is not established, they avoid addressing the merits of the claim entirely.
+Claimants, on the other hand, may not benefit as much from bifurcation. While bifurcation could result in a quicker decision on jurisdiction or liability, it could also delay the progress of their substantive claims and prolong the dispute resolution process.
+A survey of parties and counsel reveals varying levels of willingness to forego certain procedural steps in order to reduce costs and streamline the process. For example, many parties and legal teams are opting for more concise submissions, aiming to limit page counts and avoid excessive documentation. This approach is not just about reducing length but also about being creative with formatting, such as expanding margins or adjusting font sizes, to condense information.
+III. Practical Issues
+A. The Role of Memorials and the Issue of Length
+Memorials are a key part of the arbitration process, where both sides submit their detailed arguments. However, the length of memorials can become problematic. One example shared was a case where the first round memorial was around 150 pages, and the third round stretched to 400 pages per side. This increase in volume, while not always necessary, is often the result of legal teams’ efforts to cover all potential points, even those that may seem less relevant to the tribunal.
+Long memorials are challenging for associates and younger lawyers, who are tasked with reading, analyzing, and summarizing voluminous documents. Often, important information gets lost in the sheer volume of material.

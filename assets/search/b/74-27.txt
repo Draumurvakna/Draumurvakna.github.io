@@ -1,0 +1,50 @@
+条约的序言是理解其目的和宗旨的组成部分。但是，如果序言与执行部分的规定有冲突，则以后者为准。值得注意的是，序言可以影响解释是限制性的还是自由的。
+VCLT 第 31 条第 3 款：联系上下文
+Beyond the immediate context, subsequent agreements and practices (31(3)(a) and 31(3)(b)) play a vital role. Subsequent agreements on interpretation or application, as seen in the Kasikili/Sedudu case (ICJ, 1999), enhance understanding of the treaty. Subsequent practices, accepted by all parties, further solidify this interpretation, even if not directly under the disputed provision, as illustrated in the Maritime Safety Committee case (ICJ Rep. 1960). Additionally, inaction where action was expected can also be examined, as in the Border and Transborder Armed Actions case (ICJ Rep 1988).
+在直接背景之外，嗣后协定和惯例（第三十一条第三款（a）项和第三十一条第三款（B）项）发挥着至关重要的作用。如 Kasikili/Sedudu 案（国际法院，1999 年）所示，嗣后关于解释或适用的协定加强了对条约的理解。如海事安全委员会案（国际法院报告，1960 年）所示，为所有当事方接受的嗣后惯例进一步巩固了这一解释，即使不是直接根据有争议的条款。此外，也可以审查在预期采取行动的情况下不采取行动的情况，如边境和跨界武装行动案（国际法院报告，1988 年）。
+Article 31(3)(c) introduces relevant international law rules into the interpretation process, adding a layer of flexibility. There remains a consideration of whether these rules pertain to those existing at the treaty’s conclusion or at the time of interpretation.
+第三十一条第三款（丙）项在解释过程中引入了相关的国际法规则，增加了灵活性。这些规则是否与缔结条约时或解释条约时存在的规则有关，仍有待考虑。
+VCLT 第 31 条第 4 款：特殊含义
+A special meaning must be explicitly intended by the parties, and the burden of proof lies with the claimant. This is exemplified in the Legal Status of Eastern Greenland case (PCIJ, Ser. A/B, No. 53).
+当事人必须明确表示特殊含义，举证责任由原告承担。东格陵兰法律的地位案（常设国际法院，系列 A/B，第 53 号）就是一个例子。
+These provisions collectively ensure that treaty interpretations remain true to the parties’ original intentions while allowing for adaptive application in evolving international contexts.
+这些条款共同确保条约解释符合缔约方的初衷，同时允许在不断变化的国际环境中适应性地适用。
+VCLT 第 32 条
+Article 32 of the Vienna Convention on the Law of Treaties provides guidelines on using supplementary means of interpretation to clarify treaty terms. This mechanism supports the main interpretive provisions outlined in Article 31 and caters to various interpretative needs that arise in international law.
+《维也纳条约法公约》第 32 条规定了使用补充解释资料澄清条约用语的准则。这一机制支持第三十一条概述的主要解释性规定，并满足国际法中出现的各种解释需要。
+求助于补充手段 Recourse to Supplementary Means
+Recourse to supplementary means of interpretation “may” be optional but is often essential. These supplementary means include the preparatory work of the treaty and the circumstances of its conclusion. Importantly, such materials can be referenced even if a state was not present during the treaty negotiations, as demonstrated in the Aerial Incident (Israel v Bulgaria) case (ICJ, 1959). Despite Bulgaria’s absence from the San Francisco Conference, the International Court of Justice (ICJ) relied on related records, emphasizing the broad scope of Article 32. 诉诸补充解释资料“可能”是可选的，但往往是必不可少的。这些补充手段包括条约的准备工作和缔结的情况。重要的是，如空中事件（以色列诉保加利亚）案（国际法院，1959 年）所示，即使一国在条约谈判期间不在场，也可以参考这些材料。尽管保加利亚没有出席弗朗西斯科会议，但国际法院依靠相关记录，强调第三十二条的广泛范围。
+Confirming Meaning
+Supplementary means are frequently employed to confirm meanings derived under Article 31. Judicial bodies like the ICJ often turn to these additional interpretative tools to affirm the intended meanings, even if the text appears clear. For example, in the Fisheries Jurisdiction cases (ICJ, 1973), the court utilized supplementary means to reinforce the text’s interpretation. 经常采用补充手段来确认第三十一条所规定的含义。国际法院等司法机构经常求助于这些额外的解释工具，以确认所要表达的含义，即使案文似乎很清楚。例如，在渔业管辖权案（国际法院，1973 年）中，法院利用补充手段来加强对案文的解释。
+Determining Ambiguity
+Article 32’s supplementary measures are crucial when a text’s meaning is ambiguous or obscure. They are also used when Article 31’s application results in outcomes that are manifestly absurd or unreasonable. In such scenarios, supplementary means provide clarity and rationality, ensuring coherent treaty interpretation.
+当一项案文的含义模糊不清或含糊不清时，第 32 条的补充措施至关重要。当第三十一条的适用导致明显荒谬或不合理的结果时，也会使用这些条款。在这种情况下，补充手段提供了明确性和合理性，确保了对条约的连贯解释。
+非详尽范围 Non-Exhaustive Scope
+The application of Article 32 is not exhaustive. It allows referencing other relevant documents or treaties, especially those adopted concurrently with the document in question. This broader approach ensures that exceptions or contextual elements contained in related documents are considered, as illustrated by the Night Work case (PCIJ, 1932). 第 32 条的适用并非详尽无遗。它允许参考其他有关文件或条约，特别是与有关文件同时通过的文件或条约。这种更广泛的方法确保了相关文件中包含的例外或上下文元素得到考虑，如夜间工作案例（PCIJ，1932）所示。
+解释规则
+Two fundamental interpretative rules often guide the application of Article 32:
+两项基本解释规则通常指导第 32 条的适用：
+Lex Specialis Derogat Generali : A more specific rule will take precedence over a general one. 特别法一般减损法：更具体的规则优先于一般规则。
+Ejusdem Generis Rule : General terms that follow specific terms are limited to the particular class of the specific terms. For instance, in a list that includes cricket, soccer, and tennis, the term “other activities” would be interpreted to mean similar sports. Ejusdem Generis 规则：特定术语后面的一般术语仅限于特定术语的特定类别。例如，在包括板球、足球和网球的列表中，术语“其他活动”将被解释为指类似的运动。
+In summary, Article 32 of the Vienna Convention plays a vital role in treaty interpretation. Its supplementary means provide additional clarity, prevent absurd outcomes, and ensure a comprehensive understanding of treaty provisions, thereby supporting the primary interpretative framework established in Article 31.
+总之，《维也纳公约》第 32 条在条约解释方面发挥着至关重要的作用。它的补充手段提供了更多的明确性，防止荒谬的结果，并确保对条约规定的全面理解，从而支持第三十一条建立的主要解释框架。
+VCLT 第 33 条
+Equally Authoritative Texts :
+Texts authenticated in multiple languages are considered equally authoritative. This principle stands unless the treaty explicitly states or the parties agree that certain texts have a different status. 以多种语文认证的文本被视为具有同等权威性。除非条约明确规定或缔约方同意某些案文具有不同的地位，否则这一原则仍然有效。
+Non-Authenticated Language Versions 非认证语言版本：
+A version in a language other than those authenticated can only be considered authentic if it is expressly provided or agreed to by the parties. 经认证的文本以外的其他语文的文本，只有在当事人明确提供或同意的情况下，才能被视为作准文本。
+Presumed Same Meaning 推定相同含义：
+Each authenticated text is presumed to convey the same meaning, promoting consistency across linguistic versions. 每个经过认证的文本都被假定为传达相同的含义，从而促进语言版本之间的一致性。
+Resolving Differences in Meaning 解决意义上的差异：
+If differences in meaning arise between texts, and Articles 31 and 32 do not resolve them, the interpretation that best reconciles the texts, in light of the treaty’s object and purpose, should be adopted. 如果案文之间出现含义上的差异，而第三十一条和第三十二条又不能解决这些差异，则应根据条约的目的和宗旨，采用最能调和案文的解释。
+General Conclusion on Articles 31-33
+Professor O’Connell’s Perspective :
+According to Professor O’Connell, the application priorities within these rules are not explicitly stated and are somewhat generalized. This lack of clarity necessitates reviewing traditional interpretative methods when interpreting a treaty. 根据奥康奈尔教授的说法，这些规则中的应用程序优先级没有明确说明，并且有些笼统。由于这种不明确性，有必要在解释条约时审查传统的解释方法。
+There is a potential risk that states might argue these rules cover all interpretive methods, although they are selective and inherently ambiguous. 存在一种潜在的风险，即各国可能会争辩说，这些规则涵盖了所有解释方法，尽管它们是有选择性的，本质上是模糊的。
+条款的效力
+Despite their potential shortcomings, these articles provide a more unified interpretative framework than having three separate schools of thought. 尽管存在潜在的缺陷，但这些条款提供了一个比三个独立的思想流派更统一的解释框架。
+They allow recourse to other relevant international legal rules and supplementary interpretive methodologies, providing valuable flexibility. 它们允许诉诸其他相关的国际法律的规则和补充解释方法，提供了宝贵的灵活性。
+While the absence of a clear hierarchy might create some uncertainty, it also offers the flexibility necessary to adapt to diverse interpretive challenges. 虽然缺乏明确的层次可能会造成一些不确定性，但它也提供了适应各种解释挑战所必需的灵活性。
+In summary, Articles 31-33 of the Vienna Convention serve as a foundational guide for treaty interpretation, balancing uniformity and flexibility. This approach not only aids in resolving language discrepancies but also aligns treaty interpretation with broader legal principles and intentions.
+总之，《维也纳公约》第三十一至三十三条是条约解释的基本指南，平衡了统一性和灵活性。这种做法不仅有助于解决语言上的差异，而且使条约的解释符合更广泛的法律的原则和意图。
+国际法上的国家责任及其归属

@@ -1,0 +1,48 @@
+Indemnity costs are more generous than the standard “party and party” costs, as they cover all the successful party’s expenses, including legal costs and expert fees. Unlike standard costs, indemnity costs are not limited by factors such as the complexity of the case and do not require proportionality.
+This shift in burden means that the losing party must show that the costs claimed are unreasonable, and as a result, the successful party is more likely to recover a higher percentage of their costs compared to a standard cost assessment.
+2. Circumstances Leading to Indemnity Costs
+Indemnity costs may arise in certain situations, typically when a party takes an unreasonable step that results in additional costs. One common example is the application for setting aside an arbitral award. If an application to set aside an award is unsuccessful, it is often assumed that the application was unreasonable. In such cases, the court may award indemnity costs against the party who brought the unsuccessful application.
+Another example of indemnity costs occurs when a party submits evidence that is later found to be falsified or misleading. If the court determines that the evidence was presented with the intent to deceive or mislead the tribunal, the party presenting the false evidence may be ordered to pay indemnity costs as a penalty for their conduct.
+3. Case Study
+⚖️ Dana Shipping and Trading SA v Sino Channel Asia Ltd [2016] HKEC 599
+(1) Background
+Dana commenced arbitration in London for Sino’s failure to perform contractual obligations.
+The tribunal issued an award in Dana’s favour and granted Dana leave to enforce the award in Hong Kong.
+Sino applied to set aside that enforcement order on grounds that Sino had not had proper notice of the appointment of the arbitrator nor of the arbitration proceedings.
+In its application for enforcement of the award in HK, Dana applied for payment of the award amount as security.
+At the same time, Sino applied to the English Courts to set aside the award.
+Sino then argued before the court in HK that both Dana’s application for security and its own application to set aside the HK court enforcement order should be adjourned, pending the outcome of the set aside proceedings in London.
+HK court applied the test adopted by the English Courts in Soleh Boneh International Ltd v Government of the Republic of Uganda [1993] 2 Lloyd’s Rep 208 :
+HK court found that Sino’s case for setting aside was not strong as its argument that it did not have notice of the arbitration was not strong and it had delayed the setting aside application for six months.
+HK court found Sino’s tactics to use agents to enter into contracts and delayed engagement in legal actions as potentially concerning as to ability to pay award.
+HK Court ordered security for award to be paid and also ordered indemnity costs – normal cost order in unsuccessful setting aside applications.
+(2) Aftermath
+Sino failed to make payment into court of the security ordered within the period of 21 days.. As a result, Sino’s application to set aside the Enforcement Order was dismissed.
+On 13 May 2016, the English court set aside the award on the ground that it was made without jurisdiction and is of no effect (as Sino had not properly been served).
+In purported reliance on the English Judgment, Sino applied again to set aside the Enforcement Order and to take steps to stop enforcement taken by Dana, including garnishee proceedings and a statutory demand.
+English Court of Appeal later upheld award on the basis that in unusual circumstances of case service of Notice of Arbitration had been sucessful.
+4. Key Takeaways
+Cost Deduction: In both court and arbitration, parties should expect some degree of cost deduction. The court’s lower hourly rate and scrutiny of reasonableness contribute to this.
+Security for Costs: In arbitration, security for costs is an exceptional measure, often linked to concerns over a claimant’s ability to pay costs. Third-party funding or insurance may affect the decision on security.
+Indemnity Costs: Indemnity costs can be awarded in exceptional circumstances, such as the failure of a setting-aside application or the submission of falsified evidence. This type of award allows the prevailing party to recover nearly all their costs, with the opposing party bearing a higher burden to prove unreasonableness.
+Strategic Considerations: Parties involved in arbitration must carefully consider their actions, such as the timing of applications and the reasonableness of their cost claims, as these factors can significantly influence the final cost award.
+VII. Outcome related fee structures
+In certain cases, fee structures are tied to the outcome of the arbitration, such as contingency fee arrangements. Under such agreements, legal costs may not be incurred upfront but are contingent on the outcome. Despite this, the party may still seek to recover legal fees if they succeed in the arbitration. This situation introduces complexities regarding cost recovery, particularly in cases where no legal costs have been incurred until the contingency is met.
+Contingency Fee Structures:
+Legal fees may be contingent on the outcome, with no upfront costs
+Even if no costs are incurred initially, a party may seek recovery of fees after a successful outcome
+The tribunal may allow recovery of fees based on the agreement and the result of the arbitration
+The Arbitration (Outcome Related Fee Structures for Arbitration) Rules (Cap. 609D) came into effect on 16 December 2022
+The new rules were introduced following the Law Reform Commission of Hong Kong’s report published in December 2021. Recommended that the law in Hong Kong be amended to lift the prohibitions on the use of ORFS by lawyers in arbitration taking place in and outside Hong Kong
+ORFS for arbitration are an exception to the common law rules of champerty and maintenance, which prohibit third parties from providing financial assistance to a litigant in return for a share of the proceeds
+Refers to the three types of agreements which a lawyer may enter into with a client:
+Conditional fee agreements
+Damages-based agreements
+Hybrid damages-based agreements
+VIII. Strategic and Procedural Considerations in Arbitration
+In arbitration, the timing and conduct of the parties play a critical role in shaping the outcome of the proceedings. A delay in raising certain issues can have significant consequences, as seen in the example discussed.
+A. Initial Procedural Flaws
+The core issue in this case stems from the failure to raise an important objection immediately after the notice of arbitration was filed. Had the objection been brought at that time, it is likely that the tribunal would have made an early determination, potentially rejecting the claim outright. This failure to act promptly meant that the party involved wasted approximately two and a half years of the arbitration process, incurring both costs and time without achieving any substantial progress.
+It is important to note that certain procedural requirements, such as the need for clear and unequivocal wording in the accompanying documentation, were not met. The party’s submission was conditional, which created ambiguity in the tribunal’s assessment. This lack of clarity could have been addressed much earlier in the proceedings, potentially preventing the need for further steps.
+B. Cost Implications and Tribunal’s Approach
+Despite the delays, the tribunal ultimately decided that neither party should bear the full cost of the other party. The losing party, who would typically be required to pay the costs, was relieved of this responsibility. The tribunal did not find evidence of bad faith or any ulterior motive to intentionally delay or inflate costs. As a result, both parties were directed to bear their own costs.

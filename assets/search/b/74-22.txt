@@ -1,0 +1,47 @@
+National Treatment is a fundamental principle enshrined in the General Agreement on Tariffs and Trade (GATT). It mandates that imported products must be treated no less favorably than domestic products concerning internal regulations and measures. This principle is essential to the integrity of the multilateral trading system, preventing countries from undermining tariff commitments through discriminatory internal policies.
+国民待遇是《关税及贸易总协定》（关贸总协定）的一项基本原则。它要求进口产品在国内法规和措施方面必须得到不低于国内产品的待遇。这一原则对多边贸易体系的完整性至关重要，可防止各国通过歧视性国内政策破坏关税承诺。
+投资法
+National Treatment extends to the treatment of foreign investors, ensuring they receive the same competitive conditions as domestic investors. This standard helps protect foreign investors from discriminatory government measures that could unfairly advantage local businesses. By guaranteeing equal treatment, host countries create a more attractive and stable investment environment, promoting international economic cooperation and development.
+国民待遇延伸到外国投资者的待遇，确保他们获得与国内投资者相同的竞争条件。这一标准有助于保护外国投资者免受可能使当地企业处于不公平优势的歧视性政府措施的影响。通过保证平等待遇，东道国创造了更有吸引力和稳定的投资环境，促进了国际经济合作与发展。
+Example Provision from a Bilateral Investment Treaty (BIT)
+The Hong Kong-Germany BIT exemplifies the application of National Treatment in investment law. It stipulates that:”Neither Contracting Party shall in its area subject investors of the other Contracting Party, as regards their management, maintenance, use, enjoyment or disposal of their investments, to treatment less favorable than that which it accords to its own investors or to investors of any other State.”
+香港与德国的双边投资条约，确立了国民待遇在投资法中的应用。它规定：“任何缔约方不得在其地区内使另一缔约方的投资者在管理、维持、使用、享有或处置其投资方面受到不如其给予本国投资者或任何其他国家投资者的待遇。”
+This clause ensures that foreign investors from each contracting party are not disadvantaged compared to domestic investors or investors from third states, thus upholding the National Treatment standard.
+这一条款确保来自各缔约方的外国投资者与国内投资者或来自第三国的投资者相比不会处于不利地位，从而维护了国民待遇标准。
+In summary, National Treatment is a critical mechanism in both trade and investment law that supports the fair treatment of foreign entities, mitigates protectionism, and encourages a transparent and equitable economic landscape.
+总之，国民待遇是贸易和投资法中的一个重要机制，支持公平对待外国实体，减轻保护主义，并鼓励透明和公平的经济环境。
+保护伞条款
+Umbrella clauses are pivotal provisions in investment treaties that potentially elevate contract breaches to the level of treaty violations. These clauses aim to ensure that host states uphold their commitments regarding foreign investments, thereby providing an additional layer of protection for investors.
+保护伞条款是投资条约中的关键条款，有可能将违反合同的行为上升到违反条约的程度。这些条款旨在确保东道国履行其对外国投资的承诺，从而为投资者提供额外的保护。
+典型例子
+A common manifestation of an umbrella clause can be found in Article 3(2) of the UK-Indonesia Bilateral Investment Treaty (BIT) , which states: “Each Contracting Party shall observe any obligation it may have entered into with regard to investments of nationals or companies of the other Contracting Party.” This typical example underscores the responsibility of each state to honor its investment-related obligations.
+保护伞条款的一个常见表现形式是《英国-印度尼西亚双边投资条约》第 3 条第（2）款，其中规定：“每一缔约方应遵守其可能对另一缔约方国民或公司的投资承担的任何义务。“这个典型的例子强调了每个国家荣誉其投资相关义务的责任。
+在条约中的位置
+Umbrella clauses are frequently embedded within Fair and Equitable Treatment (FET) provisions, making them less conspicuous but crucial.
+保护伞条款经常嵌入公平和公正待遇条款中，使其不那么引人注目，但至关重要。
+激活标准和覆盖范围
+An umbrella clause comes into effect when the host state, or an entity/agency it is responsible for, assumes an obligation. This can include a variety of commitments, such as concessions, permits, and contracts. For instance, if a state issues a concession or permit, these direct commitments may be susceptible to umbrella claims. Contracts made by State-Owned Enterprises (SOEs) might also be protected under umbrella clauses, depending on the circumstances.
+当东道国或其负责的实体/机构承担义务时，总括条款即可生效。这可以包括各种承诺，如特许权、许可证和合同。例如，如果一个国家颁发特许权或许可证，这些直接承诺可能会受到总括索赔的影响。根据具体情况，国有企业签订的合同也可能受到保护伞条款的保护。
+实例
+Consider a National Oil Company (NOC) in a host state that enters into a Production Sharing Contract (PSC) with a foreign participant. If the NOC breaches this contract, the foreign participant can assert an umbrella claim under the applicable treaty, provided they can establish that the host state bears responsibility for the NOC’s actions in accordance with international law.
+考虑东道国的国家石油公司（NOC）与外国参与者签订了产量共享合同（PSC）。如果国家奥委会违反了这一合同，外国参与者可以根据适用的条约提出保护伞索赔，前提是他们可以证明东道国根据国际法对国家奥委会的行为负有责任。
+法律高度
+Umbrella clauses have the significant effect of elevating a contract breach to the level of a treaty breach. This transformation amplifies the gravity of the breach, potentially leading to more severe consequences for the host state.
+保护伞条款具有将违约行为上升为违约行为的重大影响。这种转变放大了违约的严重性，可能给东道国带来更严重的后果。
+最惠国待遇（MFN）条款的可用性和效用
+It is important to note that not all investment treaties incorporate umbrella clauses. In such cases, investors may turn to Most-Favored-Nation (MFN) clauses to invoke umbrella protections available in other treaties to which the host state is a party.
+必须指出，并非所有投资条约都包含总括条款。在这种情况下，投资者可能会求助于最惠国条款，援引东道国作为缔约方的其他条约中提供的保护伞。
+In essence, umbrella clauses fortify the obligations of host states towards foreign investors, promoting a stable and reliable investment environment.
+从本质上讲，保护伞条款加强了东道国对外国投资者的义务，促进了稳定和可靠的投资环境。
+国际投资法的产生与演进
+International investment law has developed over centuries, shaped by treaties, diplomatic practices, and crucial legal doctrines. Initially, in the 19th century, treaties protected foreign investments based on the host state’s domestic laws. For instance, the 1850 Treaty between Switzerland and the U.S. mandated equal treatment for foreigners in cases of expropriation.
+国际投资法经过几个世纪的发展，由条约、外交惯例和重要的法律的学说形成。最初，在世纪，条约根据东道国的国内法保护外国投资。例如，1850 年瑞士和美国之间的条约规定，在征用情况下，外国人享有平等待遇。
+Diplomatic practices like gunboat diplomacy allowed capital-exporting countries to impose their international legal standards on host nations. However, the publication of Carlos Calvo’s doctrine in 1868 challenged this by suggesting international rules should let host states limit protections for foreign investments and foreigners should resolve disputes in local courts.
+像炮舰外交这样的外交手段使得资本输出国能够将其国际法律的标准强加于东道国。然而，1868 年卡洛斯卡尔沃学说的出版对这一点提出了挑战，他建议国际规则应该让东道国限制对外国投资的保护，外国人应该在当地法院解决争端。
+In 1907, the Drago-Porter Convention prohibited the use of force in debt collection, emphasizing peaceful dispute resolution. By 1910, the dominant view, supported by figures like Elihu Root, was that states must adhere to international laws, providing justice beyond their national standards.
+1907 年，《德拉戈-波特公约》禁止在讨债中使用武力，强调和平解决争端。到了 1910 年，主流观点认为，各国必须遵守国际法，提供超出本国标准的正义，这一观点得到了伊莱休·鲁特等人物的支持。
+The 1917 Russian Revolution saw the USSR expropriating foreign enterprises without compensation, leading to significant legal conflicts, such as the Lena Goldfields Arbitration in 1930. This and other disputes, such as Mexico’s nationalization of U.S. interests in 1938, highlighted the need for a consistent international standard, leading to the Hull Doctrine promoting prompt, adequate, and effective compensation for expropriation.
+1917 年的俄国革命见证了苏联无偿征用外国企业，导致了重大的法律的冲突，例如 1930 年的莉娜·戈德菲尔德仲裁案。这一争端和其他争端，如 1938 年墨西哥对美国利益的国有化，突出了一致的国际标准的必要性，导致了船体原则，促进了对征用的及时，充分和有效的赔偿。
+After World War II, newly independent states and traditional capital-exporting nations debated the rules of customary international law on foreign investments. The UN’s intervention with Resolution 1803 (1962) and the New International Economic Order (1974) emphasized a balanced approach, recognizing state sovereignty while advocating fair compensation for nationalization.
+第二次世界大战后，新独立的国家和传统的资本输出国就外国投资的习惯国际法规则进行了辩论。联合国通过第 1803（1962）号决议和《国际经济新秩序》（1974）进行干预，强调了一种平衡的方法，承认国家主权，同时主张对国有化进行公平补偿。
+To foster a stable environment for international investments, two critical treaties were established: the 1958 New York Convention, ensuring the recognition and enforcement of arbitral awards, and the 1965 ICSID Convention, providing a framework for settling disputes between investors and states.

@@ -1,0 +1,51 @@
+In most jurisdictions, the general principle is that the losing party bears the costs of the winning party. This principle aims to compensate the successful party for the expenses they incurred in pursuing or defending the arbitration.
+(2) Fee Shifting in Arbitration
+A notable point is the rule against fee shifting, which is often present in jurisdictions such as the United States. This rule essentially means that each party is responsible for its own legal costs, even if they lose the arbitration. In international arbitration, this concept is not widely accepted. In many international commercial arbitrations, the tribunal typically has the power to assess legal costs between the parties and make an appropriate order regarding who bears those costs.
+Generally, the prevailing party is entitled to recover its costs from the losing party, but this is not a hard and fast rule. There are exceptions where the tribunal may determine a different cost allocation based on the circumstances of the case.
+2. Overall Considerations for Cost Allocation
+When allocating costs, the tribunal considers the overall fairness of the proceedings. If one party has access to significant resources, such as a large international law firm, while the opposing party may be represented by a local solicitor, the tribunal must ensure that the less-resourced party is not unfairly penalized for taking a more economical approach. Additionally, the complexity and necessity of expert involvement will also influence the tribunal’s decision.
+Considerations for Fair Cost Allocation:
+The relative financial resources of the parties
+The necessity of expert involvement and the complexity of the case
+Ensuring that the less-resourced party is not unfairly penalized
+B. Judicial Discretion to Depart from the General Rule
+Arbitration statutes generally do not provide specific guidance on the method of cost allocation, leaving the decision primarily to the tribunal, though they emphasize the importance of the parties’ agreement. Section 74 of the Arbitration Ordinance grants tribunals significant discretion in awarding and allocating costs.
+International arbitration rules typically grant tribunals broad discretion regarding the award of costs, including who should bear them and in what amount. For example, the ICC Rules (37.4 & 37.5), the HKIAC Rules (34.2 & 34.3), and the ICSID Convention (Article 61(2)) all provide tribunals with the authority to decide cost allocation based on the case’s specific circumstances.
+The allocation of costs is ultimately a matter of discretion, with tribunals having flexibility to depart from default rules when necessary. Several factors can influence the tribunal’s decision, including:
+The conduct of the parties during the proceedings
+The complexity of the case
+Whether either party acted unreasonably or unnecessarily increased the costs
+While the “costs follow the event” principle is commonly applied, it is not absolute, and each case must be evaluated individually.
+Some arbitration rules, however, such as those of UNCITRAL, CIETAC, LCIA, and the PCA, include a rebuttable presumption that the successful party may recover costs from the unsuccessful party. For instance:
+Article 42 of the 2013 UNCITRAL Rules: The unsuccessful party generally bears the costs of the arbitration, but the arbitral tribunal has the discretion to apportion costs based on the circumstances of the case.
+Article 42 of 2013 UNCITRAL Rules
+The costs of the arbitration shall in principle be borne by the unsuccessful party or parties. However, the arbitral tribunal may apportion each of such costs between the parties if it determines that apportionment is reasonable, taking into account the circumstances of the case.
+Section 74 of the Arbitration Ordinance also provides tribunals with similar powers:
+Awarding costs: The tribunal may include provisions regarding the costs of the proceedings in its award, including the fees and expenses of the tribunal itself.
+Discretion: The tribunal can allocate costs in a manner it deems appropriate, considering all relevant circumstances, including whether a party made a settlement offer.
+Additional costs: The tribunal may also order one party to bear additional costs incurred from requests for interim measures or other directions.
+Assessment of costs: Tribunals are required to assess the costs to be awarded, except for the tribunal’s own fees, and ensure that they are reasonable, considering the circumstances.
+Limits on cost recovery: Provisions requiring parties to bear their own costs are generally void, unless the arbitration agreement pertains to disputes arising before the agreement.
+section 74 AO
+Arbitral tribunal may award costs of arbitral proceedings
+(1) An arbitral tribunal may include in an award directions with respect to the costs of arbitral proceedings (including the fees and expenses of the tribunal).
+(2) The arbitral tribunal may, having regard to all relevant circumstances (including the fact, if appropriate, that a written offer of settlement of the dispute concerned has been made), direct in the award under subsection (1) to whom and by whom and in what manner the costs are to be paid.
+(3) The arbitral tribunal may also, in its discretion, order costs (including the fees and expenses of the tribunal) to be paid by a party in respect of a request made by any of the parties for an order or direction (including an interim measure).
+(4) The arbitral tribunal may direct that the costs ordered under subsection (3) are to be paid forthwith or at the time that the tribunal may otherwise specify.
+(5) Subject to section 75, the arbitral tribunal must—
+(a) assess the amount of costs to be awarded or ordered to be paid under this section (other than the fees and expenses of the tribunal); and
+(b) award or order those costs (including the fees and expenses of the tribunal).
+(6) Subject to subsection (7), the arbitral tribunal is not obliged to follow the scales and practices adopted by the court on taxation when assessing the amount of costs (other than the fees and expenses of the tribunal) under subsection (5).
+(7) The arbitral tribunal—
+(a) must only allow costs that are reasonable having regard to all the circumstances; and
+(b) unless otherwise agreed by the parties, may allow costs incurred in the preparation of the arbitral proceedings prior to the commencement of the arbitration.
+(8) A provision of an arbitration agreement to the effect that the parties, or any of the parties, must pay their own costs in respect of arbitral proceedings arising under the agreement is void.
+(9) A provision referred to in subsection (8) is not void if it is part of an agreement to submit to arbitration a dispute that had arisen before the agreement was made.
+The HKIAC 2024 Administered Arbitration Rules (Article 34.4) similarly grants tribunals discretion in determining the reasonableness of costs and the manner in which costs are apportioned. Factors such as the relative success of the parties, the complexity of the dispute, the conduct of the parties, third-party funding arrangements, and environmental impacts may be considered.
+34.4 In determining (i) whether the costs of the arbitration referred to in Article 34.1 are reasonable and (ii) whether and how to apportion the costs of the arbitration in accordance with Article 34.3, the arbitral tribunal shall take into account the circumstances of the case. The arbitral tribunal may take into account any factors it considers relevant, including but not limited to:
+(a) the relative success of the parties;
+(b) the scale and complexity of the dispute;
+(c) the conduct of the parties in relation to the proceedings;
+(d) any third party funding arrangement;
+(e) any outcome related fee structure agreement; and/or
+(f) any adverse environmental impact arising out of the parties’ conduct in the arbitration.

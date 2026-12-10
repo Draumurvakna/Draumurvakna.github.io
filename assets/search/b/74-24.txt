@@ -1,0 +1,70 @@
+Enforceability mandate: All Member States are bound to recognize and enforce the monetary component of ICSID awards, regardless of their involvement in the original dispute, thus fostering a reliable and predictable enforcement mechanism. 强制执行任务：所有成员国都有义务承认和执行解决投资争端中心裁决中的金钱部分，而不论它们是否参与原始争端，从而促进建立一个可靠和可预测的执行机制。
+第六十二条和第六十三条：
+Geographic neutrality: The location of the arbitration hearings carries no legal significance, emphasizing the delocalized nature of the ICSID process. This provision allows the arbitration process to remain unfettered by the jurisdictional peculiarities of any Member State. 地理中立：仲裁听证会的地点没有法律的意义，强调了解决投资争端国际中心程序的非本地化性质。这一规定使仲裁程序不受任何会员国管辖权特殊性的约束。
+The “self-contained” nature of ICSID arbitration, facilitated by these provisions, ensures a consistent and impartial resolution of international investment disputes, promoting legal certainty and investor confidence globally.
+ICSID 仲裁的“自足”性质，在这些规定的推动下，确保了国际投资争端的一致和公正解决，促进了全球法律的确定性和投资者信心。
+投资条约
+Investment treaties are pivotal frameworks in international investment law, providing robust protections and dispute resolution mechanisms for investors and states. These treaties are primarily of two types: bilateral and multilateral.
+投资条约是国际投资法的核心框架，为投资者和国家提供了强有力的保护和争端解决机制。这些条约主要分为两类：双边和多边。
+类型和历史背景
+双边投资条约（BITs）：
+Agreements between two countries to promote and protect investments made by investors from respective countries. 两国之间的协议，以促进和保护来自各自国家的投资者的投资。
+多边投资条约：
+Involves multiple countries agreeing on investment terms and conditions either regionally or globally. 涉及多个国家在区域或全球范围内就投资条款和条件达成一致。
+Historically, investment treaties began with early bilateral agreements, gradually evolving into broader multilateral agreements often referred to as “green” multilateralism due to their recent emergence.
+从历史上看，投资条约始于早期的双边协定，后来逐渐演变为更广泛的多边协定，由于最近才出现，通常被称为“绿色”多边主义。
+重要性
+Investment treaties are considered the cornerstone of contemporary international investment law. 投资条约被认为是当代国际投资法的基石。
+Countries such as Germany, Switzerland, and China are leaders, having concluded hundreds of BITs each. 德国、瑞士和中国等国家是领头羊，各自缔结了数百项双边投资条约。
+The global landscape currently has over 3,500 BITs, underscoring their importance and prevalence. 全球目前有 3，500 多项双边投资条约，突出表明了它们的重要性和普遍性。
+实质性保护标准
+Investment treaties encapsulate several key protections:
+投资条约包含了几项关键的保护措施：
+Admission of Investments : Guidelines for how investments are admitted into the host country. 投资准入：关于如何允许投资进入东道国的指导方针。
+Fair and Equitable Treatment (FET) : Ensures a stable and predictable investment environment. 公平和公正待遇（FET）：确保稳定和可预测的投资环境。
+Full Protection and Security (FPS) : Obligation of host states to protect investments physically and legally. 充分保护和安全（FPS）：东道国有义务保护投资的实物和法律。
+Guarantees Against Arbitrary and Discriminatory Treatment : Protection from unfair treatment. 保障不受任意和歧视性待遇：保护不受不公平待遇。
+National Treatment : Ensures foreign investors are not treated less favorably than domestic investors. 国民待遇：确保外国投资者的待遇不低于国内投资者。
+Most-Favored-Nation (MFN) Treatment : Foreign investors receive the same treatment as investors from the most favored nation. 最惠国待遇：外国投资者获得与最惠国投资者相同的待遇。
+Protection Against Expropriation : Includes guarantees and fair compensation in case of expropriation. 防止征用：包括在征用情况下的保障和公平补偿。
+双边投资条约的关键组成部分
+BITs contain substantive investment protections and elaborate dispute resolution mechanisms to address conflicts between investors and states.
+双边投资条约载有实质性的投资保护和解决投资者与国家之间冲突的详细争端解决机制。
+Importance of Clear Definitions :
+明确定义的重要性：
+Investor and Investment : Precisely defined to avoid ambiguities. 投资者和投资：精确定义，以避免歧义。
+Substantive Standards of Protection : Clear benchmarks for FET, FPS, and other standards. 实质性保护标准：FET、FPS 和其他标准的明确基准。
+Guarantees Concerning the Free Transfer of Payments : Provisions ensuring the free transfer of investment-related funds. 关于自由转移支付的保证：确保与投资有关的资金自由转移的规定。
+Dispute Settlement : Pre-defined processes for resolving investment disputes. 争端解决：预先确定的解决投资争端的程序。
+Termination and Sunset Clauses : Terms outlining the duration of the treaty and conditions under which it can be terminated. 终止和日落条款：概述条约期限和终止条件的条款。
+Investment treaties play a crucial role in creating a secure and predictable environment for international investments, promoting economic cooperation and development among nations.
+投资条约在为国际投资创造一个安全和可预测的环境、促进国家间的经济合作和发展方面发挥着至关重要的作用。
+习惯国际法：定义和在国际法和投资法中的作用
+习惯国际法的定义
+Customary international law refers to obligations derived from the established practices of states, distinct from formal written treaties. As defined by Article 38(1)(b) of the International Court of Justice (ICJ) Statute, it is a primary source of international law, forming from general and consistent state practices performed out of a sense of legal obligation (opinio juris). Customary international law is identified by demonstrating two key elements: state practice and opinio juris .
+习惯国际法是指源自国家惯例的义务，不同于正式的书面条约。正如《国际法院规约》第三十八条第一款（B）项所界定的，它是国际法的主要渊源，由出于法律的义务感（法律确念）而实施的一般和一贯的国家惯例形成。习惯国际法的确定体现了两个关键要素：国家惯例和法律确信。
+在投资法中的作用
+While investment law is predominantly governed by treaties, customary international law continues to play an integral role. Treaties must be interpreted in accordance with the Vienna Convention on the Law of Treaties (VCLT), which incorporates general rules of international law. Customary international law is particularly significant in the practice of investment arbitration, contributing essential rules on attribution, state responsibility, damages, expropriation, denial of justice, and the nationality of investors.
+虽然投资法主要受条约管辖，但习惯国际法继续发挥不可或缺的作用。条约必须按照《维也纳条约法公约》解释，该公约纳入了国际法的一般规则。习惯国际法在投资仲裁实践中尤其重要，为归属、国家责任、损害赔偿、征用、拒绝司法和投资者国籍等方面提供了基本规则。
+习惯法与条约法之间的联系
+The interplay between customary law and treaty law is evident in the context of recent multilateral treaties. General principles of law, as outlined in Article 38(1) of the ICJ Statute, have gained increasing prominence in international legal discourse. These principles are vital for addressing gaps (lacunae) within treaty texts and for providing clarity in interpreting individual terms and phrases.
+习惯法和条约法之间的相互作用在最近的多边条约中显而易见。《国际法院规约》第三十八条第一款概述的一般法律原则在国际法律的讨论中日益突出。这些原则对于解决条约案文中的空白（缺陷）和澄清解释个别术语和短语至关重要。
+一般法律原则的例子
+Several cases illustrate the application of general principles of law in international arbitration:
+有几个案例说明了一般法律原则在国际仲裁中的适用：
+Good Faith : 诚信：
+Sempra v Argentina : Highlighted the importance of acting in good faith in international obligations. Sempra 诉阿根廷案：强调了在国际义务方面诚信行事的重要性。
+Nemo Auditur Propriam Turpitudinem Allegans : Nemo Auditur Propriam Turpitudinem Allegans：
+Rumeli v Kazakhstan : The principle that no one should benefit from their own wrongdoing. Rumeli 诉哈萨克斯坦：任何人都不应该从自己的错误行为中受益的原则。
+Estoppel : 禁止反悔：
+Chevron v Ecuador : Prevents a party from arguing something contrary to a position it previously maintained. Chevron 诉厄瓜多尔：防止一方提出与其先前所持立场相反的论点。
+Onus Probandi (Burden of Proof): 举证责任（Burden of Proof）：
+Alpha v Ukraine : Emphasizes that the party making a claim must substantiate it. Alpha 诉乌克兰：强调提出主张的一方必须提出证据。
+Rights to be Heard : 发表意见的权利：
+Fraport v Philippines : Ensures that parties have an opportunity to present their case. 法兰克福机场公司诉菲律宾案：确保当事方有机会陈述案情。
+These principles reflect the ongoing relevance and application of customary international law within the framework of international and investment law, providing a robust foundation for the consistent and fair resolution of disputes.
+这些原则反映了习惯国际法在国际法和投资法框架内的持续相关性和适用性，为一致和公平地解决争端提供了坚实的基础。
+仲裁裁决和司法裁决
+In the realm of arbitration, particularly investment arbitration, the treatment of awards and judicial decisions highlights both the flexibility and challenges inherent in the system. Arbitral tribunals, while not strictly bound by precedent, often consider prior cases to guide their decisions. This approach balances respect for past rulings with the need for case-specific judgment.
+在仲裁领域，特别是在投资仲裁领域，对裁决和司法判决的处理既突出了这一制度固有的灵活性，也突出了这一制度固有的挑战。仲裁庭虽然不受先例的严格约束，但往往考虑以前的案例来指导其裁决。这一做法在尊重过去的裁决与需要对具体案件作出判断之间取得了平衡。
+Referencing but Not Binding by Previous Cases 参考但不受先前案例约束

@@ -1,0 +1,41 @@
+The parties made further written and oral submissions to the arbitrator on the issue of interest, if any, owed to YPSA on the profit awarded.
+By a supplementary award, the arbitrator awarded J$214,512,232.76 to YPSA as compound interest for the period 30 October 1997 to January 2007 on the profits awarded (the “Supplementary Award”).
+In response, the Trust applied to the Supreme Court of Jamaica to have the Supplementary Award set aside and the matter remitted to the arbitrator “to reconsider and arbitrate on the issue of interest in accordance with the laws of Jamaica”.
+The Court granted Trust’s applications. It found that the arbitrator had no power to award compound interest in this case.
+Award was therefore set aside.
+3. YPSA’s appeal to the Court of Appeal of Jamaica
+YPSA then appealed to the Court of Appeal of Jamaica (the “Court of Appeal”), which allowed the appeal.
+The Court of Appeal accepted YPSA’s alternative argument that the arbitrator awarded compound interest not on the basis of any right by contract but rather by relying on a general common law power to award damages.
+The Court of Appeal concluded that the arbitrator’s jurisdiction to make an award of compound interest was
+“in accordance with the general law applicable to the dispute submitted to him. He was required to utilise his experience and expertise and to exercise his discretion to do what was just and equitable in resolving the dispute between the parties.”
+4. Trust’s appeal to the Privy Council
+Trust appealed to the Privy Council, which allowed the appeal and set aside the Supplementary Award, remitting it to the arbitrator as originally ordered by the lower court.
+The Privy Council found that the Court of Appeal was mistaken in treating the arbitrator’s award of compound interest as based on a substantive legal right, such as a contractual right under the loan agreement or a claim in damages for breach of contract or equity. The Privy Council also disagreed with the Court of Appeal’s view that the arbitrator had the discretion to make such an award under those circumstances.
+The Privy Council ruled that arbitrators do not have a general discretion to award compound interest. Instead, they should follow the law of the seat concerning the power to award interest. In this case, Section 3 of The Law Reform (Miscellaneous Provisions) Act 1955 of Jamaica limits interest awards to simple interest. By awarding compound interest, the arbitrator exceeded his jurisdiction and the powers impliedly granted by the parties through the Compromise Agreement and the terms of reference.
+Lord Toulson gave a dissenting opinion, agreeing with the Court of Appeal on the compound interest issue. He highlighted that the arbitrator had awarded compound interest because he believed it was necessary to restore YPSA to the same position it would have been in had the breach not occurred. Lord Toulson therefore found no sufficient reason for the court to disturb the award.
+D. Takeaway from this case
+This case confirms the position that whether a tribunal can award compound interest is first and foremost a matter of the parties’ agreement, and in the absence of such agreement, is then a function of the law of the seat of the arbitration.
+For UK, see Section 49 of the English Arbitration Act 1996: in the absence of any agreement by the parties to the contrary, an arbitral tribunal has jurisdiction to award simple or compound interest as it considers is appropriate.
+III. Interest vs. Penalty Clause
+A. Law Ting Pong Secondary School v Cheng Wai Wah [2021] HKCA 873
+This case discusses how to distinguish between an interest clause and a penalty clause.
+Key Point:
+The court’s test for whether a clause is a penalty or not involves looking at the legitimate interest of the party that benefits from the clause.
+Legitimate Interest: The court will first ask what the party was trying to protect with the clause. For example, were they trying to ensure they were compensated for losses caused by a breach, or was the clause mainly designed to deter the other party from breaching?
+The court will also consider the circumstances when the contract was made to understand if the clause is fair and proportional to the loss expected.
+Penalty Clause: A clause becomes a penalty if it imposes a sum that is out of proportion to the legitimate interest of the innocent party. In other words, it’s a penalty if it’s designed to punish or deter, rather than compensate for loss.
+Not a Penalty Clause: If the clause is about a primary obligation (like agreeing to pay a fixed amount of money), it’s not a penalty.
+In applying the test, the court should first identify the legitimate interest of the innocent party that is being protected by the clause, and then assess whether the clause is out of all proportion to the legitimate interest by considering the circumstances in which the contract was made. Notions of whether the clause has a deterrent purpose or whether it is a genuine pre-estimate of loss would be subsumed by the broader enquiry into the legitimacy of the interest that supports the provision.
+It is not applicable to contractual provisions which stipulate to pay a certain amount of money by way of a primary obligation. This means a clause can only be a penalty if, as a matter of substance, it operates upon a breach of contract.
+B. Interest / penalty clause
+Chengdu Zhongtai Transportation Construction Development Co Ltd v Neo China Land Group (Holdings) Ltd [2013] HKCFI 551
+This case involves a contract clause that provided a 15% interest rate for late payments and a 20% fixed sum if the payment wasn’t made within 120 days after the due date.
+Key Points:
+The court found that the provisions were penalties because they were not genuine pre-estimates of loss. They were not designed to compensate for actual loss, but rather to deter Neo-China Group from breaching the contract.
+The clauses were seen as fixed amounts designed to make the contract more intimidating (in terrorem) rather than compensating Zhongtai for any real loss caused by the late payment.
+As a result, penalty clauses like these are not enforceable. Instead, Zhongtai could only claim for the actual loss (like the shortfall in the share transfer price) and normal commercial interest.
+The STA provided for a 15% interest rate in the case of late payment and a fixed sum equivalent to 20% of the outstanding balance if the payment was not made within 120 days after the due date. In the absence of any evidence showing that the liquidated damages and interest provided for in the STA are genuine pre-estimates of Zhongtai’s loss, I am of the view that those are penalties as they are sums fixed in terrorem. The predominant contractual function of the provision was to deter Neo-China Group from breaking the STA and not to compensate Zhongtai for the breach. Hence, if Neo-China is liable, Zhongtai should only be able to claim the sum of RMBY40,000,000, being the shortfall in the shares transfer price, against Neo-China together with normal commercial interest.
+C. Takeaway
+Interest Clause: If it reflects a genuine attempt to compensate the innocent party for the delay (a pre-estimate of loss), it’s typically enforceable.
+Penalty Clause: If the clause is intended to punish or deter the other party (and doesn’t genuinely relate to the actual loss suffered), it may be deemed an unenforceable penalty. The focus is on the legitimate interest of the party enforcing the clause and ensuring it isn’t disproportionate.
+In short, interest clauses are often valid as long as they relate to real loss, while penalty clauses are unenforceable if they are simply meant to deter breaches or impose disproportionate sums.

@@ -1,0 +1,68 @@
+Without prejudice / settlement negotiation privilege Art. 9(4)(b).
+The exact scope of legal advice privilege is defined by national laws and deciding which law applies is a choice of law issue.
+Art. 9(4)(c) IBA Rules specifies that the ‘expectations of the Parties and their advisors at the time the legal impediment or privilege is said to have arisen’ should be taken into consideration. This could potentially disadvantage one party where its home jurisdiction does not have laws protecting privilege equivalent to the rules available under common law - Art. 9(4)(e) IBA Rules provide that arbitral tribunals should respect the fairness and equality of the parties when deciding on privilege.
+B. Third Party Production
+Generally, orders of the tribunal can only bind parties to the arbitration, therefore, third party discovery cannot be ordered by the tribunal.
+Under Art. 3(9) of the IBA Rules, the tribunal can take the necessary steps for third party production if it determines that the documents would be relevant and material.
+The Arbitration Ordinance provides for third party production:
+Section 55(1) [Article 27 of the UNCITRAL Model Law]
+The arbitral tribunal or a party with the approval of the arbitral tribunal may request from a competent court of this State assistance in taking evidence. The court may execute the request within its competence and according to its rules on taking evidence.
+Section 55(2)
+The Court may order a person to attend proceedings before an arbitral tribunal to give evidence or to produce documents or other evidence.
+VII. Sanctions
+In Hong Kong, under the Arbitration Ordinance (AO), tribunals have the power to make interim decisions to preserve evidence and protect relevant property during the arbitration process.
+1. Types of Interim Measures Available
+Preservation, custody, or sale of relevant property
+The tribunal can order that relevant property (e.g., documents, goods) involved in the arbitration be preserved, stored, or even sold if necessary.
+(Sections: 56(1)(d)(i), 56(6), 60(1)(a), 60(2))
+Inspection, photographing, preservation, or detention of relevant property
+The tribunal can order that property be inspected, photographed, or kept in custody to prevent tampering.
+(Sections: 56(1)(d)(i), 56(6), 60(1)(a), 60(2))
+Sampling, observation, or experiments on relevant property
+The tribunal can order that samples be taken from property, or that experiments or observations be conducted to preserve evidence.
+(Sections: 56(1)(d)(ii), 56(6), 60(1)(b), 60(2))
+Interim injunctions or other interim measures of protection
+The tribunal can issue temporary orders (like injunctions) to protect the parties’ interests until the arbitration is finished.
+(Sections: 35, 45)
+2. Power of the Tribunal and Courts
+The tribunal has the primary power to make these interim orders.
+However, some interim measures can also be ordered by the courts (e.g., Section 45, 60(1), 60(3), 60(4)).
+Enforcement: Any interim measure made by the tribunal can be enforced by the courts. (Section: 60 AO)
+3. Preservation of Evidence under PRC-HK Interim Measures Arrangement
+In addition to the AO, the PRC-HK Interim Measures Arrangement also allows for the preservation of evidence in Hong Kong and mainland China, ensuring cooperation between the two jurisdictions.
+4. Sanctions for Non-Compliance
+The tribunal cannot directly fine or impose coercive sanctions (like contempt) for failure to comply with evidence production orders.
+If a party refuses to comply with an order to produce evidence, the tribunal may ask the courts to enforce the order or may draw an adverse inference (negative assumption) about that party’s case.
+Example: In the case of Active Media Services Inc v Burmester (2021), the English court drew an adverse inference against the claimant because they deliberately deleted emails just before trial and failed to call important witnesses.
+Class 3 - Challenges to Jurisdiction and Tribunals
+I. Challenges to Arbitrators
+A. Introduction
+The focus of arbitration lies in the decision-making process, which is primarily shaped by the arbitrator’s role in guiding various procedural and substantive phases. This class’s discussion explores how decisions are made, the role of arbitrators, the types of awards issued, and other procedural considerations. The objective is to understand how these elements come together to contribute to the arbitration process and build a foundation for effective outcomes.
+1. Basic Definition of Arbitration
+International commercial arbitration is a means by which international business disputes can be definitively resolved, pursuant to the parties’ agreement, by independent, non-governmental decision-makers, selected by or for the parties, applying neutral adjudicative procedures that provide the parties an opportunity to be heard. —— G. Born, §1.02 International Commercial Arbitration (3rd Edition, 2021)
+Non-governmental decision-maker
+Chosen by or for the parties
+To render a final and binding decision
+Using adjudicatory procedures
+2. Independence v Impartiality
+In Hong Kong, both independence and impartiality are required. The independence ensures that an arbitrator’s decision is not influenced by any relationship with one of the parties, while impartiality ensures that the arbitrator has no bias towards one party’s case over the other.
+Independence: the existence of a relationship between the arbitrators and one of the parties. Usually capable of objective quantification.
+e.g. arbitrator is 30% shareholder in one of the parties
+Impartiality: the arbitrator’s state of mind which is more difficult to assess / subjective
+e.g. arbitrator actively prefers one party over the other
+Not every jurisdiction requires both:
+England: Only impartiality is emphasized under the Arbitration Act 1996 (s. 24(1)(a)), meaning the law focuses on ensuring that an arbitrator does not favor one party over the other.
+USA: Impartiality is the core standard under the Federal Arbitration Act (s. 10(a)(2)), which aims to prevent situations where arbitrators have a personal or financial interest in the outcome of the case.
+1
+💡 Is impartiality sufficient?
+In jurisdictions that only require impartiality (e.g., England, the USA), impartiality might be seen as sufficient because the assumption is that as long as an arbitrator does not consciously favor one party, fairness is ensured.
+In jurisdictions like Hong Kong, both independence and impartiality are required because an arbitrator could still act impartially, but any financial or personal relationships could undermine the perceived fairness and integrity of the process.
+B. Entitlement to Challenge Arbitrators
+1. Legal Basis
+① s. 25 Arbitration Ordinance giving effect to Art 12 Model Law
+Article 12. Grounds for challenge
+When a person is approached in connection with his possible appointment as an arbitrator, he shall disclose any circumstances likely to give rise to justifiable doubts as to his impartiality or independence. An arbitrator, from the time of his appointment and throughout the arbitral proceedings, shall without delay disclose any such circumstances to the parties unless they have already been informed of them by him.
+An arbitrator may be challenged only if circumstances exist that give rise to justifiable doubts as to his impartiality or independence, or if he does not possess qualifications agreed to by the parties. A party may challenge an arbitrator appointed by him, or in whose appointment he has participated, only for reasons of which he becomes aware after the appointment has been made.
+② s. 26 Arbitration Ordinance giving effect to Art 13 Model Law
+Article 13. Challenge procedure
+1)The parties are free to agree on a procedure for challenging an arbitrator, subject to the provisions of paragraph (3) of this article.

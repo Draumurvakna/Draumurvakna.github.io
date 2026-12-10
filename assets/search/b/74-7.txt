@@ -1,0 +1,44 @@
+Non-Mandatory Arbitration Agreements : Clauses allowing parties to submit disputes to arbitration without mandating it (e.g., Anzen Limited v Hermes One Limited [2016] UKPC 1). 非强制仲裁协议：允许当事人将争议提交仲裁而不强制仲裁的条款（例如，Anzen Limited v Hermes One Limited [2016] UKPC 1）。
+Despite these potential issues, courts often try to uphold such agreements if the parties’ intent to arbitrate can be discerned. For instance:
+In Lucky-Goldstar , the clause stipulated arbitration in a third country under its rules and the International Commercial Arbitration Association, which was upheld as valid. Lucky-Goldstar 案中，该条款规定根据其规则和国际商事仲裁协会在第三国进行仲裁，维持有效。
+In Insigma v Alstom , arbitration was to be conducted before the Singapore International Arbitration Centre, following International Chamber of Commerce rules; this too was held valid. 在 Insigma 诉 Alstom 案中，仲裁应根据国际商会规则在新加坡国际仲裁中心进行；这也被认为是有效的。
+Similarly, Chinalight International v Tata International directed disputes to the Singapore International Economic and Trade Arbitration Commission under US arbitration rules, and was deemed valid. 同样，中轻国际诉塔塔国际一案根据美国仲裁规则将争议提交新加坡国际经济贸易仲裁委员会，并被视为有效。
+Several factors can render arbitration agreements invalid:
+Lack of Consent : Agreements entered into under duress, mistake, or fraud. 未经同意：在胁迫、错误或欺诈下签订的协议。
+Invalidity Under Specific National Laws : Certain national legal frameworks, like PRC law, may invalidate agreements. 特定国家法律下的无效：某些国家法律框架（例如中华人民共和国法律）可能会使协议无效。
+Unconscionability : Clauses that limit a weaker party’s access to legal representation or provide disproportionate rights to one party regarding the selection of tribunal members. 不合理性：限制弱势一方获得法律代表的机会或在选择仲裁庭成员方面向一方提供不成比例的权利的条款。
+Asymmetric Arbitration Agreements : Certain jurisdictions do not recognize agreements that impose imbalanced obligations on the parties. 不对称仲裁协议：某些司法管辖区不承认对当事人施加不平衡义务的协议。
+Waiver : Parties may waive their right to arbitrate, thus invalidating the agreement. 放弃：当事人可以放弃仲裁权，从而使协议无效。
+Ultimately, the courts’ emphasis on upholding arbitration agreements signifies a strong commitment to respecting the autonomy of contractual parties and minimizing judicial intervention, except where fairness and public policy demand otherwise.
+最终，法院对维护仲裁协议的重视表明了对尊重合同当事人的自主权和尽量减少司法干预的坚定承诺，除非公平和公共政策另有要求。
+BNA v BNB
+In the case of BNA v BNB , the arbitration agreement contained specific clauses regarding governing law and dispute resolution. Clause 14.1 designated the laws of the People’s Republic of China (PRC) as the governing law, while clause 14.2 specified that disputes would be resolved by the Singapore International Arbitration Centre (SIAC) in Shanghai.
+在 BNA v BNB 案中，仲裁协议包含有关适用法律和争议解决的具体条款。第 14.1 条指定中华人民共和国（PRC）法律为管辖法律，而第 14.2 条则规定争议将由位于上海的新加坡国际仲裁中心（SIAC）解决。
+PRC law posed significant constraints, as it does not permit foreign arbitral institutions like SIAC to administer arbitration with a PRC seat or without foreign elements. This legal backdrop set the stage for judicial analysis when determining the seat of arbitration.
+中国法律构成了重大限制，因为它不允许像新加坡国际仲裁中心这样的外国仲裁机构在中国仲裁地或没有外国因素的情况下进行仲裁。这一法律背景为确定仲裁地时的司法分析奠定了基础。
+The High Court identified Singapore as the seat of arbitration, with Shanghai serving simply as the venue. According to the SIAC Rules, Singapore was explicitly designated as the seat. The phrase “in Shanghai” was interpreted not to indicate PRC as the seat. The Court emphasized the distinction between a “law district” like Singapore and Shanghai, reinforcing their decision.
+高等法院将新加坡指定为仲裁地，上海仅作为仲裁的实际地点。根据 SIAC 规则，新加坡被明确指定为仲裁地。“在上海”一词被解释为不表明所在地为中华人民共和国。法院强调了新加坡和上海等“法律区域”之间的区别，强化了他们的裁决。
+Conversely, the Court of Appeal ruled that Shanghai was indeed the seat of arbitration. The Respondent’s counsel conceded that “arbitration in Shanghai” typically meant Shanghai as the seat but argued that contextual indicators suggested otherwise. Two main arguments were presented:
+相反，上诉法院裁定上海确实是仲裁地。被申请人的律师承认，“在上海仲裁”通常意味着上海作为仲裁地，但辩称上下文指标表明并非如此。提出了两个主要论点：
+Neutral Seat Argument
+Counsel pointed out that the parties intended a neutral seat; PRC was not neutral whereas Singapore was. 律师指出，双方意图获得中立席位；中国不是中立的，而新加坡是中立的。
+The Court ruled that the parole evidence rule barred the admission of pre-contractual negotiations for determining context. 法院裁定，假释证据规则禁止接受合同前谈判以确定背景。
+Validity Argument
+It made little sense for parties to choose an arbitration seat in PRC, knowing it would invalidate their agreement. 当事人选择在中国仲裁是没有意义的，因为他们知道这会使他们的协议无效。
+However, the Court declared there was no proof that the parties were aware of PRC’s legal impact on the arbitration agreement’s validity. 然而，法院宣称，没有证据表明双方当事人了解中国对仲裁协议有效性的法律影响。
+The case illustrated the complexities involved in international arbitration agreements, particularly regarding the interpretation of terms and the importance of jurisdictional legal frameworks. The differing decisions underscored the nuanced judicial approaches to resolving ambiguities in arbitration agreements, where procedural rules, contextual understanding, and legal consequences significantly influence outcomes.
+该案说明了国际仲裁协议的复杂性，特别是在条款解释和管辖法律框架的重要性方面。不同的判决强调了解决仲裁协议中的模糊性的微妙司法方法，其中程序规则、上下文理解和法律后果对结果产生重大影响。
+国际仲裁框架下的不可仲裁性 Non-Arbitrability under International Arbitration Frameworks
+Non-Arbitrability under the New York Convention
+The New York Convention stipulates conditions under which arbitration agreements and awards may be recognized and enforced. A fundamental aspect of this is the concept of non-arbitrability, where certain disputes are deemed incapable of settlement through arbitration. The Convention specifies that an arbitration agreement will be recognized if it pertains to a subject matter “capable of settlement by arbitration.” Conversely, an award need not be recognized or enforced if the dispute’s subject matter is deemed non-arbitrable under the law of the enforcing jurisdiction. Non-arbitrability typically includes matters involving public rights, state interests, or third-party concerns that necessitate state control. Examples include criminal matters, matrimonial and succession disputes, antitrust issues, and bankruptcy.
+《纽约公约》规定了仲裁协议和裁决得到承认和执行的条件。其中一个基本方面是不可仲裁性的概念，即某些争议被认为无法通过仲裁解决。该公约规定，如果仲裁协议涉及“能够通过仲裁解决”的标的物，则该仲裁协议将得到承认。相反，如果根据执行管辖区的法律，争议主题被视为不可仲裁，则无需承认或执行裁决。不可仲裁性通常包括涉及公共权利、国家利益或需要国家控制的第三方关注的事项。例子包括刑事事务、婚姻和继承纠纷、反垄断问题和破产。
+Jurisdictional Variations in Non-Arbitrability
+Different jurisdictions have their specific laws defining non-arbitrable subject matters:
+Swiss Law : Article 177(1) of the Swiss Law on Private International Law allows arbitration for any dispute involving an economic interest, indicating a broad scope of arbitrability. 瑞士法律：《瑞士国际私法》第 177(1) 条允许对涉及经济利益的任何争议进行仲裁，表明可仲裁范围广泛。
+Germany : The 1998 German version of the UNCITRAL Model Law states that any claim involving an economic interest is arbitrable in arbitrations seated in Germany. 德国：1998 年德国版《联合国国际贸易法委员会示范法》规定，任何涉及经济利益的索赔均可在德国进行仲裁。
+Intellectual Property (IP) Rights : The arbitrability of intellectual property disputes varies globally.
+United States : Historically, patent disputes were considered non-arbitrable. 美国：从历史上看，专利纠纷被认为是不可仲裁的。
+European Union : EU law does not allow arbitration for disputes concerning the validity or existence of registered IP rights. 欧盟：欧盟法律不允许对有关注册知识产权的有效性或存在性的争议进行仲裁。
+Hong Kong : Since 2017, Hong Kong law has allowed arbitration for all disputes involving IP rights, including registered rights (Part 11A, Arbitration Ordinance). 香港：自 2017 年起，香港法律允许对所有涉及知识产权的争议进行仲裁，包括注册权利（《仲裁条例》第 11A 部分）。
+Singapore : Followed a similar approach to Hong Kong in 2019, allowing broader arbitrability for IP disputes. 新加坡：2019 年采取了与香港类似的做法，允许更广泛的知识产权纠纷仲裁。
+These nuances highlight the variations in arbitration laws globally and underscore the importance of understanding specific jurisdictional constraints when drafting arbitration agreements or seeking enforcement of awards. By recognizing these differences, parties can better navigate the complexities of international arbitration and avoid potential pitfalls related to non-arbitrability.

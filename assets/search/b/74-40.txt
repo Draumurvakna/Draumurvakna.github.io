@@ -1,0 +1,46 @@
+2010 UNCITRAL Rules (Art. 12(3)) : This rule applies when an arbitrator fails to act or is unable to perform their duties, triggering the challenge procedure. 2010 年《联合国国际贸易法委员会规则》（第 12(3) 条）：当仲裁员不作为或无法履行职责而引发质疑程序时，适用本规则。
+2017 ICC Rules (Art. 15(2)) : Permits the court to replace an arbitrator on its initiative if the arbitrator is legally or practically hindered from performing duties or fails to meet rules and deadlines. 2017 年国际商会规则（第 15(2) 条）：如果仲裁员在法律上或实际上无法履行职责或未能遵守规则和截止日期，则允许法院主动更换仲裁员。
+The LCIA provides explicit criteria under Article 10(2) for removing an arbitrator LCIA 根据第 10 条第（2）款规定了罢免仲裁员的明确标准：
+Deliberate breach of the Arbitration Agreement. 故意违反仲裁协议。
+Lack of fairness and impartiality. 缺乏公平、公正。
+Inefficiency and lack of diligence in conducting arbitration. 仲裁效率低下且缺乏勤勉。
+Prohibition on Further Appointment
+Although there is minimal legal basis for prohibiting the reappointment of arbitrators, arbitration institutions generally avoid appointing those considered incompetent. The reputation of an arbitrator plays a significant role in securing repeat appointments. Competence, efficiency, and integrity are vital for maintaining an arbitrator’s standing in the arbitration community.
+尽管禁止重新指定仲裁员的法律依据起码有限，但仲裁机构通常会避免指定那些被认为不称职的仲裁员。仲裁员的声誉在确保重复任命方面发挥着重要作用。能力、效率和诚信对于维持仲裁员在仲裁界的地位至关重要。
+Understanding the mechanisms for terminating or removing international arbitrators is crucial for ensuring the credibility and efficacy of the arbitration process. Clear rules and procedures help parties address issues effectively and maintain the overall fairness and integrity of arbitration outcomes.
+了解终止或罢免国际仲裁员的机制对于确保仲裁程序的可信性和有效性至关重要。明确的规则和程序有助于当事人有效解决问题，维护仲裁结果的整体公平性和完整性。
+仲裁员的质疑和罢免
+In the context of arbitration, the rules governing the challenge and removal of arbitrators are crucial to ensure fair proceedings. The 2018 HKIAC Administered Arbitration Rules outline the procedures for addressing situations where an arbitrator needs to be replaced, as well as the grounds and processes for challenging arbitrators. Understanding these rules and the associated case law is essential for legal practitioners and parties involved in arbitration.
+在仲裁方面，仲裁员回避和罢免的规则对于确保公平程序至关重要。2018 年 HKIAC 机构仲裁规则概述了处理需要更换仲裁员的情况的程序，以及质疑仲裁员的理由和程序。了解这些规则和相关判例法对于法律从业者和参与仲裁的当事人至关重要。
+HKIAC Administered Arbitration Rules (2018)
+Articles 12.1, 12.2, and 12.3 detail the conditions and procedures for replacing an arbitrator who has died, been successfully challenged, removed, or resigned. If HKIAC determines that exceptional circumstances justify depriving a party of its right to designate a substitute arbitrator, it may either appoint a substitute arbitrator or authorize the remaining arbitrators to continue. Furthermore, arbitration generally resumes at the stage where the arbitrator was replaced.
+香港国际仲裁中心机构仲裁规则（2018）：第 12.1、12.2 和 12.3 条详细规定了更换已死亡、被成功质疑、免职或辞职的仲裁员的条件和程序。如果 HKIAC 认为特殊情况有理由剥夺一方当事人指定替代仲裁员的权利，则它可以指定替代仲裁员或授权其余仲裁员继续担任仲裁员。此外，仲裁通常在仲裁员被更换的阶段恢复。
+Articles 11.6 and 11.7 specify the grounds for challenging an arbitrator and the timeline for submitting such challenges. Justifiable doubts about an arbitrator’s impartiality, independence, or ability to perform are valid grounds for challenge, which must be filed within 15 days of becoming aware of the relevant circumstances.
+第 11.6 和 11.7 条规定了质疑仲裁员的理由以及提交此类质疑的时间表。对仲裁员的公正性、独立性或履行能力的合理怀疑是提出质疑的有效理由，必须在了解相关情况后 15 天内提出质疑。
+Justifiable Doubt in Hong Kong Case Law
+The Jung Science Test serves as the standard for assessing bias in Hong Kong, considering whether an objective fair-minded and informed observer would conclude that there is a real possibility of bias. This principle is reiterated in various legal precedents, emphasizing the importance of an informed and fair-minded perspective in such evaluations.
+香港判例法中的合理怀疑：荣格科学测试是香港评估偏见的标准，考虑客观公正和知情的观察者是否会得出结论认为确实存在偏见的可能性。这一原则在各种法律先例中得到重申，强调了此类评估中知情和公正观点的重要性。
+Examples and Practical Applications :
+Two illustrative examples highlight the practical application of these rules. In the first, an arbitrator’s connections to the respondent’s companies led to a challenge based on perceived bias. In the second, nondisclosures about a presiding arbitrator’s connections prompted allegations of bias. Both cases underscore the importance of transparency and the rigorous assessment of impartiality.
+两个说明性例子强调了这些规则的实际应用。首先，仲裁员与被申请人公司的关系导致了基于感知偏见的质疑。第二次，未披露首席仲裁员的关系引发了偏见指控。这两个案例都强调了透明度和严格公正性评估的重要性。
+Arbitrator Challenge Process (HKIAC) :
+The HKIAC arbitrator challenge process involves multiple steps to ensure fairness and reasoned decision-making. Parties file a notice of challenge, and the HKIAC invites comments from involved parties. The challenge is usually decided on written submissions, and a challenge panel is appointed. After applying the challenge test, a non-binding recommendation is made, and HKIAC issues a reasoned decision that can adopt, reject, or revise the recommendation.
+仲裁员质疑程序（HKIAC）：HKIAC 仲裁员质疑程序涉及多个步骤，以确保决策的公平性和合理性。当事人提交质疑通知，HKIAC 邀请相关当事人发表评论。挑战通常以书面意见决定，并任命一个挑战小组。应用质疑测试后，将提出不具约束力的建议，HKIAC 会发布合理的决定，可以采纳、拒绝或修改该建议。
+By adhering to these structured processes, the HKIAC ensures that arbitration remains fair, impartial, and efficient, safeguarding the integrity of the arbitration process.
+通过遵守这些结构化流程，HKIAC 确保仲裁保持公平、公正和高效，维护仲裁程序的完整性。
+仲裁员的权利
+International arbitration provides a vital framework for resolving cross-border disputes, and arbitrators play a critical role in this process. To protect the integrity and fairness of arbitration, arbitrators are granted specific rights, including remuneration, cooperation from the parties, and immunity from legal actions.
+国际仲裁为解决跨境争议提供了重要框架，仲裁员在此过程中发挥着关键作用。为了保护仲裁的诚信和公平，仲裁员被授予特定的权利，包括报酬、当事人的合作以及法律诉讼的豁免权。
+报酬权 Right to Remuneration
+Arbitrators are entitled to fees for their services. Various jurisdictions recognize this: 仲裁员有权就其服务收取费用。各个司法管辖区都承认这一点：
+National Laws : For instance, the Singapore Arbitration Act, 2012, §40(1) stipulates that parties are liable to pay reasonable fees and expenses to arbitrators in appropriate circumstances. 国家法律：例如，2012 年《新加坡仲裁法》第 40(1) 条规定，当事人有责任在适当情况下向仲裁员支付合理的费用和开支。
+Contractual Agreements : In ad hoc arbitrations, the fee arrangement is a matter of contract between the parties and the arbitrator. 合同协议：在临时仲裁中，费用安排是当事人和仲裁员之间的合同问题。
+Institutional Fee Structures : When appointed by arbitration institutions (e.g., ICC, LCIA, HKIAC), the arbitrators’ fees follow the institution’s established fee schedules. 机构费用结构：当由仲裁机构（例如国际商会、伦敦国际仲裁院、香港国际仲裁中心）任命时，仲裁员的费用遵循该机构既定的收费表。
+UNCITRAL Arbitration Rules (2010) Article 41(1) : Stipulates that arbitrators’ fees and expenses must be reasonable, considering factors like the dispute’s complexity and the time spent. 《联合国国际贸易法委员会仲裁规则》（2010）第 41(1) 条：规定考虑到争议的复杂性和所花费的时间等因素，仲裁员的费用和支出必须合理。
+LCIA Rules : Allow the tribunal to set its remuneration, capped at £400 per hour, with accountability for reporting hours. LCIA 规则：允许仲裁庭设定其薪酬，上限为每小时 400 英镑，并对报告时间负责。
+ICC Rules : The ICC Court determines fees based on a fee scale taking into account the dispute’s amount, arbitrator’s diligence, time spent, and procedural efficiency. 国际商会规则：国际商会法院根据收费标准确定费用，并考虑争议金额、仲裁员的勤勉程度、花费的时间和程序效率。
+HKIAC Rules : Offer flexibility for parties to decide whether fees should be based on the amount in dispute or an hourly rate. HKIAC 规则：为当事人提供灵活性，以决定费用应基于争议金额还是按小时费率。
+合作权
+Arbitrators have the right to expect cooperation from the parties involved. 仲裁员有权期待当事人的合作。
+Party Cooperation : Parties are expected to engage in good faith efforts to resolve disputes and support the arbitration process. This includes not engaging in conduct that causes undue delays. 各方合作：各方应真诚地努力解决争议并支持仲裁程序。这包括不从事导致不当延误的行为。
+Legislative Support : For example, the English Arbitration Act, 1996 (§40) and Victoria Commercial Arbitration Act, 2011 (§24B) enjoin parties to facilitate expeditious arbitral proceedings. 立法支持：例如，《1996 年英国仲裁法》（§40）和《2011 年维多利亚商业仲裁法》（§24B）责令当事人促进快速仲裁程序。

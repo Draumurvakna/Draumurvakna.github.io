@@ -1,0 +1,76 @@
+It is a material issue between the Parties whether Rs complied with its obligations with respect to Project management under the Operating Agreement, which required Dept. B to report to Dept. A.
+At SOD/125 the Rs positively contend that Dept. B as a matter of course “received instructions from the Rs’ Dept. A” as required under the Operating Agreement.
+The requested Documents are relevantto this issue in that they will evidence how Dept. A set up the project management arrangement with Dept. B, and how instructions were given by Dept. A to Dept. B.
+They are material because they are necessary for the Tribunal to determine the issuewhether Dept. A in fact gave instructions and/or directions to Dept. B in compliance with the Operating Agreement, which is in turn required to determine the ultimate issue of whether the Respondents mismanaged the Project.
+Respondents object to this request.
+The Request is unreasonably vagueand burdensomebecause it seeks the “instructions”“between Dept. A and Dept. B.” The term “instructions” is neither defined nor clear in its meaning in this context.
+The Respondents do not contest that the relevant mandate and service agreements exist and can be produced without undue burden. They only take issue with the meaning of the word “instructions”.
+However, the Respondents fail to show ambiguity in this Request in view of the natural meaning of this word. In this case “instructions” would be directions, orders and/or commands given by Dept. A to Dept. B.
+The Request is granted
+insofar as the request
+pertains to the original
+mandate and/or
+service agreement between Dept. A and Dept. B.
+2.
+The studies and reports (and all underlying data relied on) relating to the Respondents’ attempted exploration and development of the gas field.
+SOD/ 450
+It is a material issue between the Parties whether the Respondents failed to appraise the gas field and drill for additional gas.
+The Respondents contend that they did not appraise the gas field because they relied on a research report of XYZ Research Agency. Thus, they have attempted to justify their failure to perform their duty under the development agreement to drill for additional gas. However, the Claimants will contend in the Reply that the data provided in these documents is insufficient to support the Respondents’ contention.
+The requested Documents are relevantto the issue referred to above and are material because they are necessary for the Tribunal to determine whether the Respondents were justified in their decisionnot to drill additional wells for additional gas, which is necessary to determine whether they breached the development agreement.
+Respondents object to this request.
+The Request seeks production of confidential information and state secrets. In accordance with the Law of PRC on Guarding State Secrets and Rules on Confidential Geological Data Management(“the State Secret Law”), any evaluation of exploration activities in or related to these areas shall be regarded as a state secret.
+Respondents only agree to produce any underlying data and studies not considered confidential information protected by confidentiality obligations towards third parties or the “State Secret Law”.
+Response required additional submissions to the tribunal on state secretbut the core points made were:
+Scope of this request is clearly limited to the gas field.
+The Respondents’ technical experts had produced reports that relied on the document requestedand the experts noted that “they have reviewed the [Documents requested”]. Yet, no Documents have been exhibited to show what the experts have reviewed, and the Tribunal and the Claimants only have the experts unsubstantiated opinion.
+No specificity of the Respondents’ objections on state secret.
+Whether, how and when the requested Documents have been classified as state secrets under the applicable PRC law.
+What confidentiality arrangements (if any) the Respondents’ experts have put in place, so as to allow for equality of arms between the Parties.
+The Request is granted.
+The Tribunal notes that the Respondents object to the request on the basis of that some of the documents are state secrets. The Tribunal requests that the Respondents indicate what the nature of the privilege or the confidential information is.
+The Tribunal shall determine, with the Parties, measures to respect the proprietary or confidential
+nature of the information while, to the extent possible, allowing the production
+of such evidence.
+No.
+Documents or Category of Documents Requested
+Relevance and Materiality According to Requesting Party
+Objections to Document Request
+Reply to Objections to Document Request
+Arbitral Tribunal’s Decision
+Ref. to
+Submissions
+Comments
+1.
+Documents generated internally by the Claimants discussing or referring to its decision to purchase Microsoft software licenses in the amount of USD 150,000 including communications, internal studies or surveys, reports and other documents regarding the Claimant’s alleged finding and purchase.
+SOC / 359
+These documents should be in the Claimant’s possession or control as are Claimant’s internal documents.
+The Claimant asserts that the Respondents used unlicensed software, which was not disclosed to the Claimant. Consequently, the Claimant alleges that it had to purchase additional licenses and other professional software and has suffered damages due to the expense of the purchase (SOC ¶¶ 60-61).
+The Respondents denied that it acquired unauthorized Microsoft license (SOD ¶ 112) and stated that they were not aware of the use of the unlicensed software and therefore rejected the Claimant’s claim.
+The requested documents are thus relevant to the question of whether the Respondents properly discharged their project management duties and the question of damages / quantum.
+Claimant will search for and produce non-privileged Documents in its possession, custody or control that are responsive to this request.
+The Claimant’s position is noted, without prejudice to the generality of the Respondents’ Request as originally formulated.
+It is noted that Claimant agrees to search for and produce non-privileged Documents. No further order is made.
+F. HKIAC 2024 Administered Arbitration Rules
+Apart from other changes, the 2024 Rules include two additions which are relevant in terms of the Tribunal’s decision on document production:
+The Rules require the Tribunal to take into account the environmental impact of arbitration at the stage of determining procedures for the arbitration but also when ruling on costs (Articles 13.1 and 34.4(f)).
+The Rules encourage party agreement on, and empower the Tribunal to order, measures for the protection of information security in the arbitration (Articles 13.2 and 45A).
+G. Other considerations for document production
+E-Discovery
+Electronic aspect of identifying, collecting and producing electronically stored information in response to a request for production
+Requests are scoped by:
+Custodians, time period and key words
+Special document review and search platform used for the process
+Potential use of AI in addition to or replacing search algorithms
+Green Pledge
+The Campaign for Greener Arbitrations.
+Electronic exchange of documents, no hard copy required.
+Environmental impact as consideration for procedures to be adopted in arbitration under 2024 HKIAC Rules.
+Data privacy
+Consent for cross-border transfer of private data.
+Pre-approval required by relevant authorities.
+Ability for tribunal to adopt measures for information security under 2024 HKIAC Rules.
+VI. Specific issues
+A. Privilege
+While authority on privilege is limited in international arbitration, it is universally recognized that privilege protection exists in arbitration.
+The IBA Rules protect privilege in the Arts. 9(2)(b) and 9(4). While there are additional types of privilege, the two most relevant types (which are also expressly protected under the IBA Rules) are:
+Legal advice privilege Art. 9(4)(a).

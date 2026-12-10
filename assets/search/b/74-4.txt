@@ -1,0 +1,45 @@
+The Jurisdictional Theory : According to this theory, the power of an arbitrator is derived from and regulated by domestic law. It supports the notion that states possess and exercise complete supervision over commercial arbitration conducted within their jurisdictions. This theory helps to explain the power, duties, and immunity of arbitrators, as well as the circumstances under which state intervention in arbitration might occur. However, it tends to overlook the important aspect of party autonomy in selecting arbitrators.
+管辖权理论：根据这一理论，仲裁员的权力源自国内法并受国内法管辖。它支持国家对其管辖范围内进行的商业仲裁拥有并行使全面监督的观点。该理论有助于解释仲裁员的权力、义务和豁免，以及国家干预仲裁的情况。然而，它往往忽视了仲裁员选择中当事人意思自治的重要方面。
+The Contractual Theory : The Contractual Theory posits that an arbitrator’s power is fundamentally contractual, originating from a valid arbitration agreement between the parties involved. Based on this perspective, arbitration should be conducted in accordance with the parties’ will and intentions, reflecting their mutual agreement. Nevertheless, this theory tends to neglect the constraints imposed by domestic laws on the freedom of arbitration.
+契约理论：契约理论认为，仲裁员的权力从根本上来说是契约性的，源自有关各方之间有效的仲裁协议。从这个角度来看，仲裁应当按照当事人的意愿和意图进行，体现双方的一致。然而，这一理论往往忽视了国内法对仲裁自由的限制。
+The Mixed or Hybrid Theory : This theory represents a synthesis, acknowledging both the judicial powers of the state and the principle of party autonomy in contract. It is based on the belief that contract and judicature can coexist in a workable blend, allowing for an effective arbitration process that respects both state authority and the autonomy of the parties involved.
+混合或混合理论：这一理论代表了一种综合，既承认国家的司法权，又承认合同当事人意思自治的原则。它基于这样的信念：合同和司法可以以可行的方式共存，从而允许有效的仲裁程序尊重国家权威和有关各方的自主权。
+The Autonomous Theory : The Autonomous Theory advocates for maximum party autonomy in arbitration. It asserts that parties should have the ultimate freedom to decide whether they wish to submit their disputes to arbitration and how arbitration should be conducted. This theory emphasizes the primary aim and function of arbitration—to provide a flexible and autonomous method of dispute resolution that aligns with the parties’ preferences and objectives.
+自治理论：自治理论主张仲裁中当事人的最大自治权。它主张，当事人应拥有最终自由决定是否愿意将争议提交仲裁以及如何进行仲裁。该理论强调仲裁的主要目的和功能——提供一种符合当事人偏好和目标的灵活、自主的争议解决方法。
+Each of these theories offers valuable insights into the nature of international arbitration and the balance between state influence and party autonomy. Understanding these theoretical frameworks can help navigate the complex landscape of arbitration, ensuring that the process aligns with both legal requirements and the parties’ expectations.
+这些理论都为国际仲裁的性质以及国家影响力与当事人意思自治之间的平衡提供了宝贵的见解。了解这些理论框架有助于驾驭复杂的仲裁格局，确保仲裁过程符合法律要求和当事人的期望。
+第二节 仲裁协议
+可分离性推定
+The principle of separability presumption, or the autonomy of the arbitration clause, is a cornerstone in international arbitration law. This concept maintains that an arbitration clause within a contract is independent of the main contract itself. This autonomy ensures that any invalidity affecting the main contract does not automatically invalidate the arbitration agreement.
+可分离性推定原则，或者说仲裁条款的自主性，是国际仲裁法的基石。这一概念认为合同中的仲裁条款独立于主合同本身。这种自主权确保了影响主合同的任何无效性不会自动使仲裁协议无效。
+The separability presumption is a fundamental principle in international arbitration which asserts that an arbitration agreement is independent and separable from its underlying contract. This principle is crucial for maintaining the integrity and enforceability of arbitration agreements, even when the main contract is disputed.
+可分离性推定是国际仲裁的一项基本原则，它主张仲裁协议与其基础合同是独立且可分离的。即使主合同存在争议，这一原则对于维护仲裁协议的完整性和可执行性至关重要。
+It is widely accepted that an arbitration agreement stands on its own, separate from the underlying contract. Commercial parties generally expect and intend for their arbitration agreements to remain valid and binding despite any issues with the main contract. This expectation ensures that arbitration can proceed uninterrupted.
+核心原则：
+人们普遍认为仲裁协议独立于基础合同之外。尽管主合同存在任何问题，商业当事人通常期望并打算其仲裁协议仍然有效并具有约束力。这种期望确保仲裁能够不间断地进行。
+Autonomy of Arbitration Clause : The separability presumption is a widely acknowledged principle in international law and is consistently applied in international arbitration decisions. The writings of leading scholars on international arbitration, regulations by international bodies, and various treaties reinforce this principle. Furthermore, it is embedded in the national arbitration laws of many countries.
+仲裁自主条款：可分离性推定是国际法中广泛认可的原则，并一贯适用于国际仲裁裁决。国际仲裁领域顶尖学者的著作、国际机构的规定以及各种条约都强化了这一原则。此外，它已被纳入许多国家的国家仲裁法中。
+Case Examples :
+Elf Aquitaine v National Iranian Oil Company (1982)
+This case highlighted the rigorous standards required to impeach an arbitration agreement under the doctrine of separability. 本案凸显了根据可分性原则弹劾仲裁协议所需的严格标准。
+The arbitration clause can only be nullified through direct impeachment, necessitating evidence specific to the arbitration agreement itself. 仲裁条款只能通过直接弹劾才能无效，需要提供仲裁协议本身的具体证据。
+Challenges must present distinct facts specific to the arbitration clause and cannot merely stem from the primary contract’s invalidity. 质疑必须提出针对仲裁条款的明确事实，而不能仅仅源于主合同的无效性。
+Fiona Trust & Holding Corp. v Privalov [2007] UKHL 40 at [35]
+This landmark decision reinforced that arbitration clauses are autonomously valid, irrespective of issues affecting the main contract’s validity. 这一具有里程碑意义的裁决强调了仲裁条款独立有效，无论影响主合同有效性的问题如何。
+It confirmed that allegations undermining the main contract do not suffice to invalidate the arbitration agreement. 它确认，破坏主合同的指控不足以使仲裁协议无效。
+The separability presumption strengthens the arbitration process by ensuring its independence and effectiveness. It prevents parties from undermining arbitration agreements through claims against the main contract, thus preserving the integrity and reliability of arbitration as a dispute resolution mechanism.
+可分离性推定通过确保仲裁程序的独立性和有效性来加强仲裁程序。它防止当事人通过对主合同提出索赔来破坏仲裁协议，从而维护了仲裁作为争议解决机制的完整性和可靠性。
+Consequences : One of the key consequences of this principle is that the invalidity of the underlying contract does not necessarily affect the arbitration agreement. Additionally, the arbitration agreement and the underlying contract may be governed by different laws, further protecting the arbitration process from disputes about the main contract.
+结果：该原则的关键后果之一是基础合同的无效并不一定影响仲裁协议。此外，仲裁协议和基础合同可能受不同的法律管辖，进一步保护仲裁程序免受主合同纠纷的影响。
+仲裁中可分离性的法律框架 Legal Framework of Separability in Arbitration
+The principle of separability is essential in international arbitration, ensuring that arbitration agreements remain enforceable even if the underlying contract faces challenges. This principle is supported by a comprehensive legal framework encompassing international treaties and national legislation.
+可分离性原则在国际仲裁中至关重要，确保即使基础合同面临挑战，仲裁协议仍然可执行。这一原则得到了涵盖国际条约和国家立法的综合法律框架的支持。
+International Treaties 国际条约
+New York Convention
+The New York Convention of 1958 is a cornerstone document in international arbitration, establishing critical guidelines for the recognition and enforcement of arbitration agreements and awards.
+纽约公约：
+1958 年《纽约公约》是国际仲裁的基石文件，为承认和执行仲裁协议和裁决制定了关键准则。
+Article II(3) mandates that courts must refer the involved parties to arbitration unless the arbitration agreement is found to be null and void, inoperative, or incapable of being performed. 第二条第（3）款规定，除非仲裁协议被认定无效、无效或无法履行，否则法院必须将当事人提交仲裁。
+Article II also broadens the concept of “arbitrability,” meaning subject matters capable of settlement by arbitration, and includes clauses in contracts as well as exchanges of letters or telegrams under the definition of “agreement in writing,” even if unsigned. 第二条还扩大了“可仲裁性”的概念，即能够通过仲裁解决的标的物，并包括合同中的条款以及“书面协议”定义下的信件或电报，即使未签署。
+Article V protects against the enforcement of invalid arbitration agreements, specifying that recognition and enforcement may be refused if the agreement is not valid under the applicable law or under the law of the country where the award was made. 第五条防止无效仲裁协议的执行，规定如果该协议根据适用的法律或裁决作出国的法律无效，则可以拒绝承认和执行。
+ICSID

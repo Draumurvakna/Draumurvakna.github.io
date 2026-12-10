@@ -1,0 +1,63 @@
+An interesting phenomenon is the speed of the review process in some cases. For example, the lecturer has personally seen an award get approved in one day. This wasn’t because the award was simple, but because the draft award was accidentally sent to the parties. This led to an unintentional leak of the draft award, but because of the pressure to get the award approved quickly, the award was reviewed and issued that same day.
+Sometimes, tribunals may inadvertently send out drafts of the award, especially if they are not careful with their email communications. For example, there have been incidents where arbitrators accidentally copy all parties when sending the draft award to the institution for review. In one case, an arbitrator replied all with the draft award twice, which resulted in the parties receiving the award prematurely.
+As a representing lawyer, when you receive such a draft, there is an inherent professional dilemma: do you delete the email as instructed, or do you take a moment to read the award and see if your client won? Of course, professional ethics dictate that you should delete it, but human curiosity often takes over.
+In a particularly extreme case, the ICC court was forced to review and approve a 150-page award on the same day to make sure it was issued promptly. This incident underscores how, in certain situations, even a complex award can be processed and issued in a very short time frame if the circumstances demand it.
+E. Is all relief granted in an arbitration proceeding recognisable and enforceable?
+Short answer:➔ Not always.
+Sometimes the relief awarded by the tribunal cannot be enforced exactly as given — for example, if it becomes impossible to perform.
+Key Case: Xiamen Xinjingdi Group Co Ltd v Eton Properties Ltd (2020)
+Background:
+The tribunal made an award that ordered Eton Group to transfer certain shares in a company to the Applicant.
+Problem:
+After the group restructured, the shares could no longer be transferred — it was impossible to do what the award ordered.
+What the Applicant did:
+Tried to enforce the award in Hong Kong.
+Instead of asking for share transfer (which was now impossible), the Applicant asked for damages (money) instead.
+3. What the Hong Kong Court of Final Appeal (CFA) said
+There are two ways to enforce an arbitral award:
+Method
+What it Means
+Court’s Power
+Statutory Enforcement (under Arbitration Ordinance)
+Court simply enforces the award as it is written.
+The court cannot change or adjust the award.
+Common Law Action on an Award
+A party brings a new court case based on the fact that there is an award.
+The court can grant different relief, such as ordering damages instead of specific performance.
+Section 2GG of the old Arbitration Ordinance (similar to Section 84 of Cap. 609) describes the statutory enforcement method, which is “mechanistic”: ➔ The court must stick exactly to the award’s terms — it cannot modify it.
+If you need different relief (because performance is impossible), you must sue at common law based on the award.
+👉 Not all arbitral relief is automatically enforceable — if the original relief becomes impossible, parties may need to rely on a common law action to get an alternative remedy like damages.
+VI. Finality
+One of the core benefits of arbitration that is often highlighted is the finality of the award. In arbitration, the expectation is that once a final or partial award is issued, it should resolve the dispute in a conclusive manner. As an arbitrator, one of the things I used to tell my clients is that the award is not subject to appeal just because they believe the law was applied incorrectly. This is part of the reason why it’s critical to choose a good arbitrator, ensure that your submissions are clear, and make sure that all arguments are adequately presented.
+In fact, finality is one of the reasons why arbitration is considered better than other forms of dispute resolution, as evidenced by surveys like the 2018 Whiten Case survey. The ability to issue a final and binding award is highly valued by parties seeking certainty. Additionally, the enforceability of arbitration awards is another major advantage, as they are enforceable in over 270 jurisdictions under the New York Convention.
+A. Appeals Mechanism?
+Key Point:
+👉 In arbitration, awards are meant to be final and binding.
+👉 No automatic right of appeal — unless the parties specifically agree otherwise.
+Under various arbitration rules, including Section 73 of the Hong Kong Arbitration Ordinance and rules 35.2 (HPIC) and 35.6 (ICC), it is clear that an arbitration award is final and binding unless otherwise agreed by the parties. This means that the award must be written, and it binds not only the parties but also any person claiming through or under them. The concept of finality is central to arbitration, creating an expectation that once an award is issued, there is no further recourse to change or challenge it.
+Section 73 of the Arbitration Ordinance (Cap 609)
+Effect of award
+(1)Unless otherwise agreed by the parties, an award made by an arbitral tribunal pursuant to an arbitration agreement is final and binding both on—
+(a)the parties; and
+(b)any person claiming through or under any of the parties.
+(2) Subsection (1) does not affect the right of a person to challenge the award-
+(a) as provided for in section 26 or 81, section 4 or 5 of Schedule 2, or any other provision of this Ordinance; or
+(b) otherwise by any available arbitral process of appeal or review.
+Article 35.2 of the HKIAC Rules and Article 35.6 of the ICC Rules
+HKIAC: Awards shall be made in writing and shall be final and binding on the parties and any person claiming through or under any of the parties.
+ICC: Every award shall be binding on the parties.
+Section 81 of the AO, Article 34 of UNCITRAL Model Law(Application for setting aside as exclusive recourse against arbitral award)
+(1) Recourse to a court against an arbitral award may be made only by an application for setting in accordance with paragraphs (2) and (3) of this article.
+(3) An arbitral award may be set aside by the court…only if:
+(a) the party making the application furnishes proof that:
+(b) the court finds that:
+The idea of allowing parties to appeal an arbitration award on points of law is one that has evolved in different jurisdictions. While finality is traditionally considered a cornerstone of arbitration, some jurisdictions and institutions have been experimenting with allowing greater flexibility for appeals or corrections, often based on party autonomy or specific agreements between parties. Let’s break down some of the developments in different regions, particularly focusing on Singapore, the UK, and other arbitral institutions.
+Hong Kong → express opt-in to Schedule 2 by Parties (2011 Hong Kong AO):
+Section 4 of Sch 2 (Challenging arbitral award on ground of serious irregularity)
+Section 4 of Sch 2 (Appeal against arbitral award on question of law)
+1. Singapore’s Approach to Appeal on a Question of Law
+Singapore: not allowed
+2019, Ministry of Law considered amendment to the International Arbitration Act to allow for appeals on errors of law on an ‘opt-in’ basis similar to Hong Kong.
+Not included in 2020 revised IAA.
+In Singapore, the domestic arbitration law does provide for an appeal on a question of law. However, this is not available in international arbitration unless specifically agreed upon by the parties, which is often a rare occurrence in practice.
+In 2019, the Ministry of Law in Singapore considered amending the law to allow appeals on a question of law in international arbitration. This was based on the fact that the domestic arbitration law had this provision, but the 2020 revision of the Arbitration Act did not extend this right to international arbitration.

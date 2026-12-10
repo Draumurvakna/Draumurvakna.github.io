@@ -1,0 +1,38 @@
+Legal Grounds : Tribunals might also award interest based on statutory or legal principles recognized in the relevant jurisdiction. This approach ensures that the awarded interest aligns with the legal framework governing the dispute.
+法律依据：法庭还可能根据相关司法管辖区认可的法定或法律原则判给利息。这种方法确保所授予的权益符合管辖争议的法律框架。
+In summary, when determining interest awards in arbitration, tribunals take into account contractual terms, commercially prevailing rates, compensatory damages considerations, and statutory legal principles to ensure that the awarded interest is fair and reasonable.
+综上所述，仲裁庭在确定仲裁利息时，会综合考虑合同条款、商业通行费率、损害赔偿考虑因素以及法定法律原则，以确保裁决的利息公平合理。
+Tribunal Secretary
+A Tribunal Secretary, also known as an arbitral secretary or administrative secretary, is an individual appointed to assist the arbitration tribunal in managing the procedural and administrative aspects of an arbitration case. The role and functions of a Tribunal Secretary can significantly enhance the efficiency and effectiveness of the arbitration process.
+仲裁庭秘书，也称为仲裁秘书或行政秘书，是被任命协助仲裁庭管理仲裁案件的程序和行政方面的人员。仲裁庭秘书的角色和职能可以显着提高仲裁程序的效率和效力。
+Administrative Support : The Tribunal Secretary handles the logistical and administrative tasks of the arbitration, such as organizing hearings, managing correspondence, and maintaining records.
+行政支持：仲裁庭秘书负责处理仲裁的后勤和行政任务，例如组织听证会、管理信件和保存记录。
+Document Management : The secretary ensures that all documents submitted by the parties are properly organized, distributed, and filed. This includes preparing bundles, indexing documents, and managing exhibits. 文件管理：秘书确保各方提交的所有文件得到妥善组织、分发和归档。这包括准备捆绑包、索引文档和管理展品。
+Drafting Assistance : While the Tribunal Secretary may assist in drafting procedural orders, summaries, and other non-substantive documents, they must not be involved in drafting the final award or any decisions on the merits of the case. 起草协助：虽然仲裁庭秘书可以协助起草程序令、摘要和其他非实质性文件，但他们不得参与起草最终裁决或任何有关案件实质的决定。
+Liaison Role : Acting as a point of contact, the Tribunal Secretary facilitates communication between the parties and the tribunal, coordinating scheduling and procedural steps. 联络角色：作为联络点，仲裁庭秘书促进双方和仲裁庭之间的沟通，协调时间安排和程序步骤。
+Scope and Limitations:
+Non-Decision Making : It is crucial that the Tribunal Secretary does not influence or participate in the tribunal’s substantive decision-making. The ultimate responsibility for all decisions lies with the arbitrators. 非决策：仲裁庭秘书不影响或参与仲裁庭的实质性决策至关重要。所有决定的最终责任由仲裁员承担。
+Transparency : The appointment and role of the Tribunal Secretary should be transparent, with their tasks clearly defined and agreed upon by the parties. 透明度：仲裁庭秘书的任命和角色应透明，其任务应明确界定并得到各方同意。
+Confidentiality : As with all participants in the arbitration, the Tribunal Secretary must maintain strict confidentiality regarding the arbitration proceedings and related information. 保密：与仲裁的所有参与者一样，仲裁庭秘书必须对仲裁程序和相关信息严格保密。
+Typically, the appointment of a Tribunal Secretary requires the consent of both parties to ensure fairness and acceptance of the support provided. 通常，仲裁庭秘书的任命需要双方同意，以确保所提供的支持的公平性和接受性。
+Various arbitration institutions have specific rules and guidelines governing the use and role of Tribunal Secretaries, such as the ICC, LCIA, and HKIAC. 各个仲裁机构都有具体的规则和指南来管理仲裁庭秘书的使用和角色，例如国际商会（ICC）、伦敦国际仲裁院（LCIA）和香港国际仲裁中心（HKIAC）。
+In summary, a Tribunal Secretary plays a vital role in supporting the tribunal, helping to streamline the arbitration process, while maintaining strict adherence to their defined scope of duties to ensure the integrity of the arbitration.
+总之，仲裁庭秘书在支持仲裁庭、帮助简化仲裁程序、同时严格遵守其规定的职责范围以确保仲裁的公正性方面发挥着至关重要的作用。
+Cousel Conduct
+In 2013, the IBA issued the Guidelines on Party Representation in International Arbitration (the “IBA Guidelines”). These Guidelines are designed to ensure that party representatives act with integrity and honesty, avoid unnecessary delays and expenses, and refrain from obstructive tactics.The use of the term “guidelines” instead of “rules” emphasizes their contractual nature. The IBA Guidelines are non-binding unless parties mutually agree to their application. Despite their potential limitations and criticisms due to their non-binding nature, they offer practical guidance for resolving ethical dilemmas in arbitration.
+During the revision of its 2018 Rules, the Hong Kong International Arbitration Center (HKIAC) Rules Revision Committee discussed the need to include ethical standards for counsel but ultimately chose not to incorporate them explicitly. In Hong Kong, barristers must adhere to the Code of Conduct issued by the Hong Kong Bar Association, and solicitors must follow The Hong Kong Solicitors’ Guide to Professional Conduct issued by the Law Society of Hong Kong. The Committee deemed these existing codes sufficient and did not feel the need for additional ethical obligations in the HKIAC Rules, unlike the London International Court of Arbitration (LCIA).
+香港国际仲裁中心（HKIAC）规则修订委员会在修订 2018 年规则期间讨论了纳入律师道德标准的必要性，但最终选择不明确纳入。在香港，大律师必须遵守香港大律师公会颁布的《行为守则》，事务律师则必须遵守香港律师会颁布的《香港律师专业操守指南》。与伦敦国际仲裁院（LCIA）不同，委员会认为这些现有准则已足够，并且认为无需在 HKIAC 规则中规定额外的道德义务。
+Validation Principle
+The validation principle is an established principle of contractual interpretation. Where there is ambiguity in a contract, the law presumes that the interpretation that upholds the validity of the contract will prevail.
+效力原则是合同解释的一个确立原则。当合同中存在歧义时，法律推定应选择那个保持合同有效的解释。
+A validation principle looks to the purposes of international arbitration agreements and provides for application of the law that will give effect to the parties’agreement. This principle rests on the premise that parties generally intend application of that law which will give effect to their agreement to arbitrate and provide safeguards against the peculiar jurisdictional and choice-of-law uncertainties of transnational litigation. Notably, and unlike some national law systems, the validation principle is mandated by the New York Convention and the Model Law and applies to all international arbitration agreements, regardless where the arbitral seat is located.
+效力原则关注国际仲裁协议的目的，并为适用法律提供依据，以确保当事人的协议得以生效。该原则基于这样一个前提，即当事人通常希望适用能使其仲裁协议生效的法律，并提供防范跨国诉讼中有关管辖权和法律选择的不确定性的保障。值得注意的是，效力原则不同于某些国家的法律体系，效力原则由《纽约公约》和《示范法》所规定，并适用于所有国际仲裁协议，不论仲裁地在哪里。
+Jivraj v Hashwani
+The dispute in Jivraj v Hashwani centered around an arbitration clause in a joint venture agreement requiring arbitrators to be respected members of the Ismaili community. Mr. Hashwani challenged this requirement under the Employment Equality (Religion and Belief) Regulations 2003.
+Jivraj 诉 Hashwani 案的争议围绕合资协议中的仲裁条款展开，该条款要求仲裁员必须是受人尊敬的伊斯玛仪派社区成员。Hashwani 先生根据 2003 年《就业平等（宗教和信仰）条例》对这一要求提出了质疑。
+First Instance : David Steel J dismissed the challenge, ruling that arbitrators are not “employees” under the Regulations and, even if they were, the religious requirement was justified under the GOR exception. 一审：David Steel J 驳回了这一质疑，裁定仲裁员不是《条例》中的“雇员”，即使是，宗教要求在 GOR 例外情况下也是合理的。
+Court of Appeal : Reversed the decision, holding that arbitrators were employees and the religious requirement was not necessary for an English tribunal. 上诉法院：推翻了裁决，认为仲裁员是雇员，并且英国法庭没有必要提出宗教要求。
+Supreme Court : Overturned the Court of Appeal, concluding that arbitrators are not employees but “quasi-judicial adjudicators” and independent providers of services, thus not subject to the anti-discrimination provisions. 最高法院：推翻了上诉法院，裁定仲裁员不是雇员，而是“准司法裁决者”和独立的服务提供者，因此不受反歧视条款的约束。
+The Supreme Court emphasized the importance of the parties’ autonomy in choosing arbitrators, recognizing that specific requirements can ensure trust in the arbitration process. This decision supports the principle that arbitration can tailor the selection of arbitrators based on cultural and personal characteristics relevant to the dispute.
+最高法院强调了当事人选择仲裁员自主权的重要性，并认识到具体要求可以确保对仲裁程序的信任。该决定支持仲裁可以根据与争议相关的文化和个人特征来定制仲裁员的选择这一原则。
+Arbitrator Agreement

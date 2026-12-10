@@ -1,0 +1,49 @@
+Arbitration benefits from a well-established international and domestic framework that supports its efficacy and fairness. One of the key advantages of arbitration is the finality of the arbitral award. Unlike court decisions, arbitral awards are final and binding on the parties. Furthermore, they are enforceable internationally under the New York Convention, which has been ratified by numerous countries, ensuring that arbitral awards can be more readily recognized and enforced across national boundaries.
+仲裁受益于支持其有效性和公平性的完善的国际和国内框架。仲裁的主要优势之一是仲裁裁决的终局性。与法院判决不同，仲裁裁决
+Both mediation and arbitration provide effective means of resolving disputes outside traditional court systems, each with distinct features tailored to the needs and preferences of the parties involved. Mediation emphasizes flexibility and party control, while arbitration ensures finality and international enforceability.
+调解和仲裁都提供了在传统法院系统之外解决争议的有效手段，每种手段都有根据相关各方的需求和偏好量身定制的独特特征。调解强调灵活性和当事人控制，而仲裁则确保最终结果和国际可执行性。
+调解与审判
+When resolving disputes, parties can choose between mediation and trial. Each method offers different advantages and drawbacks, impacting the control over outcomes, confidentiality, prejudice, flexibility, and cost.
+解决纠纷时，当事人可以选择调解和审判。每种方法都有不同的优点和缺点，影响对结果的控制、保密性、偏见、灵活性和成本。
+Control over Outcome
+In mediation, a neutral mediator helps the disputing parties find mutually acceptable solutions without making judgments. This process empowers the parties to retain control over the outcome and specific terms of settlement. Conversely, in a trial, the judge evaluates the evidence and makes a binding decision, resulting in the parties relinquishing control over the final decision.
+在调解中，中立的调解员帮助争议双方找到双方都能接受的解决方案，而无需做出判断。这一过程使双方能够保留对结果和具体和解条款的控制权。相反，在审判中，法官评估证据并做出具有约束力的决定，导致各方放弃对最终决定的控制权。
+Confidentiality
+Mediation offers privacy and confidentiality in discussions, with the option to keep settlement terms confidential. Additionally, should mediation fail, any ensuing trial will be held before a different judge to maintain impartiality. In contrast, court trials are public events, where hearings and proceedings are open to public scrutiny.
+调解在讨论中提供隐私和保密性，并且可以选择对和解条款保密。此外，如果调解失败，随后的审判将由不同的法官进行，以保持公正。相比之下，法庭审判是公共活动，听证会和诉讼程序都接受公众监督。
+Without Prejudice
+Mediation discussions are conducted “without prejudice,” meaning statements made during mediation are not admissible as evidence should the dispute progress to trial. This encourages open and honest dialogue aimed at resolution. However, in a trial, everything said can be used as evidence, potentially influencing the case’s outcome.
+调解讨论是在“不带偏见”的情况下进行的，这意味着如果争议进入审判阶段，调解期间做出的陈述将不被采纳为证据。这鼓励旨在解决问题的公开和诚实的对话。然而，在审判中，所说的一切都可以作为证据，潜在地影响案件的结果。
+Flexibility
+Mediation is a more flexible and informal process compared to the structured and formal nature of court trials. This flexibility allows for a process tailored to the needs of the parties involved and can adapt more easily to their specific circumstances.
+与法庭审判的结构化和正式性质相比，调解是一个更加灵活和非正式的过程。这种灵活性允许根据相关各方的需求定制流程，并且可以更轻松地适应其具体情况。
+Cost
+Engaging in mediation generally incurs lower costs, as it tends to be quicker and less expensive than preparing for and participating in a trial. Trials, on the other hand, involve court hearing fees, and additional legal costs accumulate from pre-trial preparations and the trial process itself.
+参与调解通常会产生较低的成本，因为它往往比准备和参与审判更快、更便宜。另一方面，审判涉及法庭听证费，以及审前准备和审判过程本身积累的额外法律费用。
+By understanding these key differences, parties can make informed decisions on choosing the most appropriate dispute resolution method that aligns with their priorities and the nature of their conflict. Mediation’s flexibility, confidentiality, and cost-effectiveness make it an attractive option, while the formal and public nature of trials offers decisive judgments in a structured legal framework.
+通过了解这些关键差异，各方可以做出明智的决定，选择符合其优先事项和冲突性质的最合适的争议解决方法。调解的灵活性、保密性和成本效益使其成为一种有吸引力的选择，而审判的正式和公开性质则在结构化的法律框架中提供了决定性的判断。
+Mediation vs. Conciliation
+Mediation and conciliation are two prominent methods of conflict resolution that involve the assistance of a third party to facilitate the settlement of disputes. Despite their similarities in seeking amicable solutions, the roles and approaches of the third-party facilitator differ significantly between the two methods.
+调停和和解是解决冲突的两种主要方法，涉及第三方的协助以促进争端的解决。尽管两者在寻求友好解决方案方面有相似之处，但第三方协调员的角色和方法在两种方法之间存在显着差异。
+Common Aspects
+Both mediation and conciliation aim to resolve conflicts in a manner that avoids the adversarial nature of litigation. They focus on voluntary participation, confidentiality, and preserving relationships between the disputing parties.
+调解和和解都旨在以避免诉讼对抗性的方式解决冲突。他们注重自愿参与、保密和维护争议双方之间的关系。
+Role of the Third-Party
+Conciliator : In conciliation, the third-party facilitator, known as the conciliator, plays an active role in driving the resolution process. The conciliator not only facilitates discussion but also actively proposes solutions and recommendations to end the dispute. The parties may choose to accept or reject these proposals, but the conciliator’s active involvement can streamline the process and help bridge gaps between conflicting positions.
+调解员：在调解中，第三方调解员（称为调解员）在推动解决过程中发挥着积极作用。调解员不仅促进讨论，还积极提出解决方案和建议以结束争议。各方可以选择接受或拒绝这些建议，但调解员的积极参与可以简化流程并有助于弥合冲突立场之间的差距。
+Mediator : In contrast, a mediator assists the parties in navigating their conflict but refrains from proposing solutions. The mediator’s primary function is to facilitate communication, help identify underlying interests, and empower the parties to explore potential solutions independently. The mediator’s goal is to guide the parties towards a mutually acceptable agreement that they craft themselves, enhancing the likelihood of lasting resolution.
+调解员：相反，调解员协助各方解决冲突，但不提出解决方案。调解员的主要职能是促进沟通，帮助确定潜在利益，并授权各方独立探索潜在的解决方案。调解员的目标是引导各方达成自己制定的双方都能接受的协议，从而提高持久解决问题的可能性。
+Process Focus
+Conciliation : The process is more facilitator-driven, with the conciliator exercising significant control over the proceedings. This approach can be advantageous in situations where parties are unable or unwilling to communicate effectively on their own.
+过程更多地由调解人驱动，调解人对诉讼程序行使重要控制权。在各方无法或不愿意自行有效沟通的情况下，这种方法可能会很有优势。
+Mediation : This method is party-driven, allowing disputing parties to retain control over the outcome. The mediator’s role is to create a conducive environment for open dialogue, fostering a sense of ownership and commitment to the solution among the parties.
+调解：这种方法是由当事人驱动的，允许争议各方保留对结果的控制权。调解人的作用是创造一个有利于公开对话的环境，培养各方的主人翁意识和对解决方案的承诺。
+Examples
+ICSID Conciliation Rules : The International Centre for Settlement of Investment Disputes (ICSID) provides specific guidelines for the conciliation process in investor-State disputes. These rules articulate the conciliator’s role and the procedural aspects to ensure a fair and efficient resolution. ICSID 调解规则：国际投资争端解决中心（ICSID）为投资者与国家争端的调解程序提供具体指南。这些规则阐明了调解员的角色和程序方面，以确保公平有效的解决方案。
+In summary, while both mediation and conciliation aim to resolve disputes amicably, the main difference lies in the degree of involvement and the role played by the third-party facilitator. Understanding these distinctions can help parties choose the most appropriate method for their specific conflict resolution needs.
+综上所述，调解与和解的目的都是友好解决纠纷，但主要区别在于第三方调解人的参与程度和所扮演的角色。了解这些区别可以帮助各方选择最适合其特定冲突解决需求的方法。
+其他 ADR 形式
+商业合同专家裁决
+Expert determination is a specialized method of dispute resolution included in commercial contracts to address specific categories of conflicts. It involves selecting an expert appointed by or for the parties, who renders a binding decision on particular issues, typically involving their field of specialty. This mechanism is particularly effective for resolving issues requiring technical or specialized knowledge.
+专家裁决是商业合同中包含的一种专门的争议解决方法，用于解决特定类别的冲突。它涉及选择由当事人指定或为当事人指定的专家，专家就特定问题（通常涉及其专业领域）做出具有约束力的决定。该机制对于解决需要技术或专业知识的问题特别有效。
+Applications of Expert Determination

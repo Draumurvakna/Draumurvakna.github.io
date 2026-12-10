@@ -1,0 +1,84 @@
+Efficiency and Resources : Strategies to promote efficiency and conserve resources.效率和资源：提高效率和节约资源的策略。
+Role of the Arbitral Tribunal
+The Tribunal’s responsibilities include:
+法庭的职责包括：
+Identifying Relevant Issues : Highlighting issues that are critical to the case’s outcome.识别相关问题：突出对案件结果至关重要的问题。
+Preliminary Determinations : Making early determinations on material issues when appropriate.初步决定：在适当的时候对重大问题做出早期决定。
+By adhering to these guidelines and rules, international arbitration can maintain a balance between legal rigor and procedural flexibility, ensuring that disputes are resolved in a manner that is both just and expedient.通过遵守这些准则和规则，国际仲裁可以在法律严谨性和程序灵活性之间保持平衡，确保争议得到公正、便利的解决。
+主要程序步骤
+The procedural conduct in arbitration is structured to ensure a systematic and fair resolution of disputes. Below is an outline of the main procedural steps typically followed in an arbitration process.
+仲裁的程序行为旨在确保系统且公平地解决争议。以下是仲裁过程中通常遵循的主要程序步骤的概述。
+Commencement of Arbitration 仲裁开始
+This marks the formal initiation of the arbitration process, triggered by the filing of a notice of arbitration. 这标志着由提交仲裁通知引发的仲裁程序正式启动。
+Constitution of the Arbitral Tribunal/Appointment of the Tribunal Secretary 仲裁庭的组成/仲裁庭秘书的任命
+The next step involves forming the arbitral tribunal, often comprising one or more arbitrators. A tribunal secretary may also be appointed to assist with administrative tasks. 下一步涉及组建仲裁庭，通常由一名或多名仲裁员组成。还可指定仲裁庭秘书协助行政工作。
+First Case Management Conference 第一届案件管理会议
+An initial meeting between the tribunal and the parties to discuss and establish a procedural timetable and other administrative matters. 仲裁庭与当事方举行初次会议，讨论并确定程序时间表和其他行政事项。
+Issuance of Procedural Order No. 1 发布第 1 号程序令
+The tribunal issues its first procedural order, setting out the procedures and timeline for the arbitration. 仲裁庭发布第一份程序令，规定了仲裁程序和时间表。
+Statement of Claim 索赔声明
+The claimant formally submits their statement of claim, detailing the facts, legal grounds, and relief sought. 索赔人正式提交索赔声明，详细说明事实、法律依据和寻求的救济。
+Statement of Defence 辩护声明
+The respondent provides their statement of defense, responding to the allegations and claims made by the claimant. 被申请人提供答辩书，回应申请人的指控和主张。
+Document Production Phase 文件制作阶段
+During this phase, parties are required to produce and exchange relevant documents they intend to use as evidence. 在此阶段，各方需要出示并交换他们打算用作证据的相关文件。
+Statement of Reply 答复声明
+The claimant submits a statement of reply, addressing points raised in the respondent’s statement of defense. 申诉人提交答辩声明，针对被诉人答辩书中提出的要点。
+Statement of Rejoinder 反驳声明
+The respondent may then submit a rejoinder, responding to the claimant’s reply. 然后，被申请人可以提交反驳，以回应原告的答复。
+Hearing（and Initial Deliberations）听证会（和初步审议）
+Oral hearings are conducted, where parties present their evidence and arguments. Initial deliberations by the tribunal may begin during this phase. 举行口头听证会，各方提出证据和论点。仲裁庭可能在此阶段开始初步审议。
+Post-Hearing Briefs
+Following the hearings, parties are invited to submit post-hearing briefs summarizing their positions and key points of evidence. 听证会结束后，请各方提交听证会后简报，总结其立场和证据要点。
+Deliberations 审议
+The tribunal diligently deliberates on all the presented evidence and arguments to form a decision. 仲裁庭认真审议所有提交的证据和论点以做出决定。
+Award Finalisation Phase 裁决最终确定阶段
+This phase involves drafting, reviewing, and finalizing the arbitration award. 此阶段包括起草、审查和最终确定仲裁裁决。
+Rendering of Final Award/Termination of the Arbitration 最终裁决的作出/仲裁的终止
+Finally, the tribunal issues the arbitration award, concluding the arbitration process, or terminates the arbitration if the dispute is otherwise resolved. 最后，仲裁庭作出仲裁裁决，结束仲裁程序，如果争议得到其他解决，则终止仲裁。
+Understanding these procedural steps provides a clear roadmap of the arbitration process, ensuring awareness of the necessary stages and their respective requirements for a fair and effective dispute resolution.
+了解这些程序步骤可以为仲裁程序提供清晰的路线图，确保了解公平有效的争议解决的必要阶段及其各自的要求。
+Disclosure & Discovery
+Internal Procedural Issues in International Arbitration 国际仲裁中的内部程序问题
+Evidentiary and Pleading Rules: The evidentiary and pleading rules in international arbitration allow parties to submit documents and other relevant evidence to support their case.
+证据和诉状规则：国际仲裁中的证据和诉辩规则允许当事人提交文件和其他相关证据来支持其案件。
+UNCITRAL Model Law, Art. 23 and the Singapore International Arbitration Act, First Schedule, Art. 24 贸易法委员会示范法，第 1 条 23 和《新加坡国际仲裁法》附表一第 1 条。
+These provisions permit parties to present documents they consider relevant with their statements or other pertinent evidence. 这些规定允许当事人提交他们认为与其陈述或其他相关证据相关的文件。
+Oaths for Witnesses 证人宣誓
+The administration of oaths or affirmations for witnesses and parties is another crucial procedural aspect:
+证人和当事人宣誓或宣誓的管理是另一个重要的程序方面：
+Singapore International Arbitration Act, § 12(2) and Arbitration Ordinance, Cap 609, Section 56 新加坡国际仲裁法第 12(2) 条和仲裁条例第 609 章第 56 条：
+These sections empower arbitral tribunals to administer oaths or take affirmations, unless the parties have agreed otherwise. This authority ensures that the testimony given is under a binding affirmation of truthfulness. 这些条款授权仲裁庭宣誓或作出确认，除非当事人另有约定。该权威确保所提供的证词具有具有约束力的真实性。
+Disclosure Powers 披露权力
+Disclosure powers in arbitration are essential to ensure that all relevant material is accessible to both parties:
+仲裁中的披露权对于确保双方均可获取所有相关材料至关重要：
+Hong Kong Arbitration Ordinance, s55(2) 香港仲裁条例，第 55(2) 条
+The court may order individuals to attend proceedings to give evidence or produce documents. 法院可以命令个人参加诉讼程序提供证据或出示文件。
+Hong Kong Arbitration Ordinance, s56(1)(b) 香港仲裁条例，第 56(1)(b) 条：
+Arbitration tribunals can issue orders for: 仲裁庭可以发布以下命令：
+Security for arbitration costs. 仲裁费用的担保。
+Discovery or delivery of documents. 发现或交付文件。
+Testimonies via affidavit. 通过宣誓书作证。
+Handling of relevant property (e.g., inspection, preservation, or sale). 相关财产的处理（例如检查、保存或出售）。
+Singapore International Arbitration Act, § 12(1) 新加坡国际仲裁法，第 12(1) 条：
+Grants similar powers to arbitration tribunals for ordering document discovery, interrogatories, and affidavits. 授予仲裁庭类似的权力，要求仲裁庭进行文件调取、质询和宣誓。
+General Principles of Disclosure & Discovery
+Disclosure and discovery in international arbitration have certain common aspects and significant differences
+国际仲裁中的披露和证据开示具有某些共同点和显著差异：
+A measure of discovery/disclosure is standard practice despite the contested scope.
+尽管范围存在争议，但发现/披露的措施是标准做法。
+U.S./English-style extensive discovery, including depositions, is generally not routine.
+美国/英国式的广泛证据披露（包括证词）通常并不常见。
+Differences are evident between civil and common law approaches to disclosure.
+大陆法系和普通法的披露方法之间存在明显差异。
+There is an emerging consensus on the necessity and value of disclosure in the arbitration process, supported by guidelines such as the IBA Rules on the Taking of Evidence in International Arbitration .
+在《IBA 国际仲裁取证规则》等指导方针的支持下，人们对仲裁过程中披露的必要性和价值正在形成共识。
+In summary, disclosure and discovery are crucial elements of the arbitration process, governed by specific rules that ensure a fair and transparent procedure. By understanding these procedural issues, parties can better navigate the complexities of international arbitration.
+总之，披露和证据开示是仲裁程序的关键要素，受到确保程序公平和透明的具体规则的约束。通过了解这些程序问题，当事人可以更好地应对国际仲裁的复杂性。
+仲裁中的文件制作
+Document production is a crucial process in arbitration, encompassing the exchange of written materials between parties, which play a significant role in determining the outcome of the dispute. According to Dr. Sam Luttrell, “document production is the process by which the parties to a dispute exchange, either voluntarily or on the basis of orders from the Tribunal, written materials relevant and material to the outcome of the dispute.”
+文件制作是仲裁中的一个关键过程，包括当事人之间交换书面材料，这对确定争议结果起着重要作用。Sam Luttrell 博士表示，“文件制作是争议双方自愿或根据仲裁庭的命令交换与争议结果相关和重要的书面材料的过程。”
+To effectively manage document production, several tactical considerations must be addressed:
+为了有效管理文档制作，必须考虑几个战术因素：
+Knowing Your Documents 了解您的文件
+It is imperative to locate and identify the relevant universe of documents and understand what formats these documents are in. This helps in planning the logistics of document management. 必须找到并识别相关的文档范围并了解这些文档的格式。这有助于规划文档管理的后勤工作。

@@ -1,0 +1,219 @@
+https://www.w3.org/TR/WCAG21/#captions-prerecorded
+可感知
+1.2.3
+A
+1.2 时基媒体
+音频描述或媒体替代（预录）
+An alternative for time-based media or audio description of the prerecorded video content is provided for synchronized media, except when the media is a media alternative for text and is clearly labeled as such.
+为同步媒体提供预录视频内容的时基媒体替代或音频描述（除非该媒体是已明确标注的“文本的媒体替代”）。
+商详页卖点视频、活动视频
+关闭画面只听音频或阅读文字说明，仍能理解关键卖点。
+https://www.w3.org/TR/WCAG21/#audio-description-or-media-alternative-prerecorded
+可感知
+1.2.4
+AA
+1.2 时基媒体
+字幕（直播）
+Captions are provided for all live audio content in synchronized media.
+为同步媒体中实时音频内容提供（实时）字幕。
+直播、发布会、在线活动
+直播过程中抽查实时字幕；回放版检查字幕完整性。
+https://www.w3.org/TR/WCAG21/#captions-live
+可感知
+1.2.5
+AA
+1.2 时基媒体
+音频描述（预录）
+Audio description is provided for all prerecorded video content in synchronized media.
+为同步媒体中预录视频内容提供音频描述。
+商详视频、功能教程、品牌影片
+对照脚本检查：不看画面时，用户仍能获得关键视觉信息。
+https://www.w3.org/TR/WCAG21/#audio-description-prerecorded
+可感知
+1.3.1
+A
+1.3 可适应
+信息和关系
+Information, structure, and relationships conveyed through presentation can be programmatically determined or are available in text.
+通过视觉呈现传达的信息、结构与关系，能被程序化识别，或以文本形式提供。
+导航、商品卡、规格表、表单、优惠说明
+用读屏或无障碍树检查标题、列表、表格表头、表单标签是否可识别。
+https://www.w3.org/TR/WCAG21/#info-and-relationships
+可感知
+1.3.2
+A
+1.3 可适应
+有意义的顺序
+When the sequence in which content is presented affects its meaning, a correct reading sequence can be programmatically determined.
+当内容的呈现顺序影响其含义时，能程序化识别出正确的阅读顺序。
+商详长页面、弹层、响应式栅格
+键盘 Tab 与读屏线性阅读，顺序符合页面视觉和购买决策流程。
+https://www.w3.org/TR/WCAG21/#meaningful-sequence
+可感知
+1.3.3
+A
+1.3 可适应
+感官特征
+Instructions provided for understanding and operating content do not rely solely on sensory characteristics of components such as shape, color, size, visual location, orientation, or sound.
+用于理解和操作内容的指引，不单独依赖形状、颜色、大小、视觉位置、方向或声音等感官特征。
+导购文案、表单提示、教程、规格对比
+检查提示语，确保不看颜色和位置也能完成操作。
+https://www.w3.org/TR/WCAG21/#sensory-characteristics
+可感知
+1.3.4
+AA
+1.3 可适应
+屏幕方向
+Content does not restrict its view and operation to a single display orientation, such as portrait or landscape, unless a specific display orientation is essential.
+内容不将其显示与操作限制为单一屏幕方向（竖屏或横屏），除非特定方向是本质必需。
+移动端首页、商详页、表单、视频/全屏模块
+手机横竖屏切换，内容和控件不丢失、不遮挡。
+https://www.w3.org/TR/WCAG21/#orientation
+可感知
+1.3.5
+AA
+1.3 可适应
+识别输入目的
+The purpose of each input field collecting information about the user can be programmatically determined when the input field serves a purpose in the Input Purposes section, and the content uses technologies that support identifying the expected meaning for form input data.
+当字段用途属于标准“输入用途”清单、且技术支持识别表单输入含义时，每个收集用户信息的字段用途都能被程序化识别。
+联系表单、保修查询、维修预约、结账
+浏览器自动填充和读屏能识别字段用途；移动端键盘类型正确。
+https://www.w3.org/TR/WCAG21/#identify-input-purpose
+可感知
+1.4.1
+A
+1.4 可辨别
+颜色使用
+Color is not used as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element.
+不把颜色作为传达信息、指示操作、提示响应或区分视觉元素的唯一视觉手段。
+价格、促销标签、色彩选择器、错误提示
+关闭颜色感知后仍能区分状态；读屏能读出状态和颜色名。
+https://www.w3.org/TR/WCAG21/#use-of-color
+可感知
+1.4.2
+A
+1.4 可辨别
+音频控制
+If any audio on a web page plays automatically for more than 3 seconds, either a mechanism is available to pause or stop the audio, or a mechanism is available to control audio volume independently from the overall system volume level.
+若页面上任何音频自动播放超过 3 秒，需提供暂停/停止机制，或提供独立于系统音量的音量控制。
+首页 hero、活动页、视频背景
+进入页面后能立即停止声音；键盘和读屏可操作该控件。
+https://www.w3.org/TR/WCAG21/#audio-control
+可感知
+1.4.3
+AA
+1.4 可辨别
+对比度（最低）
+The visual presentation of text and images of text has a contrast ratio of at least 4.5:1, except for: Large Text (at least 3:1); Incidental (inactive/decoration/invisible — no requirement); Logotypes (no requirement).
+文本及文本图像的视觉呈现对比度至少 4.5:1，以下除外：大号文本（≥18pt 或加粗≥14pt）至少 3:1；非活动/纯装饰/不可见文本无要求；徽标/品牌名文本无要求。
+首页 banner、商详页、CTA、脚注、表单
+用对比度工具抽查：普通文本达到 4.5:1，大文本达到 3:1。
+https://www.w3.org/TR/WCAG21/#contrast-minimum
+可感知
+1.4.4
+AA
+1.4 可辨别
+文本缩放
+Except for captions and images of text, text can be resized without assistive technology up to 200 percent without loss of content or functionality.
+除字幕和文本图像外，文本在不依赖辅助技术的情况下放大至 200% 时，不损失内容或功能。
+商品卡、导航、按钮、规格表、脚注
+浏览器缩放到 200%，页面仍可阅读、操作和购买。
+https://www.w3.org/TR/WCAG21/#resize-text
+可感知
+1.4.5
+AA
+1.4 可辨别
+文字图片
+If the technologies being used can achieve the visual presentation, text is used to convey information rather than images of text, except for: Customizable (image of text can be visually customized to the user); Essential (a particular presentation is essential).
+若所用技术能实现该视觉效果，则用真实文本而非文本图像，以下除外：可被用户自定义的文本图像；某种特定文本呈现是本质必需的。
+活动 banner、商详卖点图、促销海报
+放大、翻译、读屏和搜索时，重要文案仍可获取。
+https://www.w3.org/TR/WCAG21/#images-of-text
+可感知
+1.4.10
+AA
+1.4 可辨别
+重排
+Content can be presented without loss of information or functionality, and without requiring scrolling in two dimensions, for vertical content at a width of 320 CSS pixels (or horizontal content at a height of 256 CSS pixels), except for parts which require two-dimensional layout.
+内容在 320 CSS 像素宽（竖向滚动）或 256 CSS 像素高（横向滚动）下，不损失信息或功能、且无需双向滚动；本质需要二维布局的部分除外。
+移动端商详、规格表、产品对比、页脚
+模拟 320px 宽度或 400% 缩放，主要内容不需要横向滚动。
+https://www.w3.org/TR/WCAG21/#reflow
+可感知
+1.4.11
+AA
+1.4 可辨别
+非文本对比
+The visual presentation of the following has a contrast ratio of at least 3:1 against adjacent color(s): User Interface Components (visual info to identify components and states); Graphical Objects (parts of graphics required to understand the content).
+以下视觉呈现对相邻颜色对比度至少 3:1：识别 UI 组件及其状态所需的视觉信息；理解内容所需的图形部分。
+导航图标、按钮、表单、轮播、色块
+检查控件和图形对象对比度，关键边界/状态达到 3:1。
+https://www.w3.org/TR/WCAG21/#non-text-contrast
+可感知
+1.4.12
+AA
+1.4 可辨别
+文本间距
+In markup content supporting these style properties, no loss of content/functionality occurs by setting: line height ≥1.5× font size; spacing after paragraphs ≥2×; letter spacing ≥0.12×; word spacing ≥0.16×.
+在支持相关样式属性的标记语言内容中，将行高≥1.5 倍字号、段后距≥2 倍、字距≥0.12 倍、词距≥0.16 倍时，不损失内容或功能。
+商品卡、CTA、参数表、长文说明
+套用文本间距测试样式后，页面无重叠、无内容丢失。
+https://www.w3.org/TR/WCAG21/#text-spacing
+可感知
+1.4.13
+AA
+1.4 可辨别
+悬停或聚焦内容
+Where hover/focus triggers additional content to become visible then hidden: Dismissible (can dismiss without moving hover/focus); Hoverable (pointer can move over it without it disappearing); Persistent (remains visible until trigger removed, dismissed, or invalid).
+当悬停或聚焦触发额外内容显示再隐藏时：可消除（不移开指针/焦点即可关闭）；可悬停（鼠标可移至其上而不消失）；可持续（直到移开触发、用户消除或信息失效前保持可见）。
+导航菜单、tooltip、浮层、下拉菜单
+键盘和鼠标分别测试：能打开、移入、关闭，不遮挡必要内容。
+https://www.w3.org/TR/WCAG21/#content-on-hover-or-focus
+2.WCAG 2.1 A+AA - 可操作 Operable
+让用户能够操作界面：键盘、焦点、导航、时间限制、动效和输入方式
+POUR
+编号
+级别
+所属指南
+中文准则名
+原文
+中文释义
+适用页面/组件
+验收方式
+官方链接
+可操作
+2.1.1
+A
+2.1 键盘可访问
+键盘
+All functionality of the content is operable through a keyboard interface without requiring specific timings for individual keystrokes, except where the underlying function requires input that depends on the path of the user's movement and not just the endpoints.
+内容的功能都能通过键盘界面操作，且不要求单次按键的特定时序；除非底层功能依赖用户移动路径（而非仅起止点）的输入。
+导航、商详交互、弹窗、购买链路
+不用鼠标完整浏览核心路径，并能完成查询、选择和跳转。
+https://www.w3.org/TR/WCAG21/#keyboard
+可操作
+2.1.2
+A
+2.1 键盘可访问
+无键盘陷阱
+If keyboard focus can be moved to a component using a keyboard interface, then focus can be moved away using only a keyboard interface; and if it requires more than unmodified arrow/tab keys or other standard exit methods, the user is advised of the method for moving focus away.
+若焦点能用键盘移入某组件，则也能仅用键盘移出；若移出需要非标准方式，要告知用户移出方法。
+弹窗、侧栏、菜单、视频层
+Tab/Shift+Tab/Esc 测试，焦点可进入、循环或退出且不会丢失。
+https://www.w3.org/TR/WCAG21/#no-keyboard-trap
+可操作
+2.1.4
+A
+2.1 键盘可访问
+字符键快捷键
+If a keyboard shortcut uses only letter, punctuation, number, or symbol characters, then at least one is true: Turn off (a mechanism to turn it off); Remap (to include non-printable keys, e.g. Ctrl/Alt); Active only on focus.
+若快捷键仅用字母/标点/数字/符号字符实现，则至少满足其一：可关闭；可重映射（含 Ctrl/Alt 等非可打印键）；仅在组件获焦时生效。
+媒体播放器、360 展示、复杂互动模块
+键盘输入不触发意外操作；读屏用户输入字符不被页面抢占。
+https://www.w3.org/TR/WCAG21/#character-key-shortcuts
+可操作
+2.2.1
+A
+2.2 足够时间
+可调整时间
+For each time limit set by the content, at least one is true: Turn off; Adjust (over at least 10× default); Extend (warned, given ≥20s, with a simple action, at least 10 times); Real-time Exception; Essential Exception; 20 Hour Exception.

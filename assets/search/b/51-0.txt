@@ -1,0 +1,119 @@
+一、Artlist
+1
+2
+3
+📌 网站链接：https://artlist.io/
+不同付费所对应的约定：https://artlist.io/help-center/privacy-terms/artlist-license?familyPlanId=Unlimited
+用户条款：https://artlist.io/help-center/privacy-terms/terms-of-use
+（一）所获得的授权
+根据付费情况，获得相关资产的使用权。
+有机械复制、公开表演和广播的权利（但有可能会收来自版权协会的缴费通知）
+（二）限制
+不能单独使用所购买的音乐、素材等，只能作为作品的一部分。
+商用获利渠道是有数量限制的，上限根据所购买的付费包的不同而有差异。
+网站及版权所有权人保留知识产权，购买者不能随意使用原始资产名称/艺术家名称。
+All the information, the Assets and contents included in the Site and the services offered by the Company, inclusive without limitation of any text, illustrations, graphics, sound, sound recording, musical works, clips, graphic segments, software applications, graphs, photos, video templates, plugins, Company’s name, trademarks and logos, including without limitation those used in the Site, are protected by copyrights and intellectual property rights of the Company or of its artists (“Proprietary Content”).
+You are forbidden from using the Company’s name, trademarks and logos, including without limitation those used in the Site. Moreover, as further specified in the License, you are forbidden from using the original Assets names and/or the artists names or artistic names.
+技术使用方面的限制：不能爬虫，不能将所购买的内容喂给 AI，也不能对视频模板、插件等内容进行逆向工程、反编译等工作（不得绕过技术措施）。
+You are forbidden from accessing the Site or any Proprietary Content using any automated means or technology, such as robots, botnets, spiders, crawlers or scrapers, to extract, monitor, copy or collect information or data.
+You are forbidden from using any Proprietary Content and/or data and/or information and/or the Site for purposes of machine learning and/or Artificial Intelligence (“AI”) training, and/or for creation of generative AI and any similar acts.
+You may not reverse engineer, decompile, or disassemble any part of any source code contained within the Site, or any of the Proprietary Content, including the video templates and plugins or avoid, bypass, remove or impair any technological measure that limits access to them.
+网站不对内容做任何保证（包括是否侵权），内容不可用的风险由购买者承担（包括被下架等，且网站有是否删除某资源的决定权）。
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, YOU EXPRESSLY UNDERSTAND AND AGREE THAT:
+(I) THE SITE, ASSETS AND SERVICES PROVIDED BY THE COMPANY ARE PROVIDED ‘AS-IS’ AND‘AS AVAILABLE’WITHOUT WARRANTY OF ANY KIND, INCLUDING WITHOUT LIMITATION, TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, AND ANY OTHER WARRANTY THAT MIGHT ARISE UNDER ANY LAW;
+(III) COMPANY WILL BEAR NO LIABILITY IN CASE ANY OF THE ASSETS IS NOT AVAILABLE IN THE SITE, FOR ANY REASON WHATSOEVER, DURING THE TERM OF THE AGREEMENT;
+(V) COMPANY RESERVES ITS RIGHT TO REMOVE AND/OR ADD ASSETS TO THE SITE AT ANY TIME AT ITS EXCLUSIVE DISCRETION AND YOU WILL BEAR NO CLAIMS OR ARGUMENTS IN THIS REGARD;
+建议在购买后直接将资源保存到本地，网站对停止服务等情形所可能带来的损失不负责任。
+(VI) COMPANY WILL BEAR NO LIABILITY FOR ANY DIRECT OR INDIRECT, CONSEQUENTIAL, INCIDENTAL, PUNITIVE, AND EXEMPLARY DAMAGE, PECUNIARY OR ANOTHER, WHICH YOU MIGHT INCUR CONSEQUENT UPON:
+(1) YOUR USE, OR INABILITY TO USE THE SITE, THE LEARNING MATERIALS, THE SERVICES AND ANY WEBSITES LINKED TO IT;
+(2) CHANGES COMPANY MAY MAKE TO THE SITE AND ITS SERVICES, ALL OR ANY OF THEM;
+(3) CEASING, TEMPORARILY OR PERMANENTLY, THE PROVISION OF ITS SERVICES, ALL OR ANY OF THEM;
+(4) CHANGING, ADDING OR REMOVING ANY OF THE SERVICES’ CHARACTERS OR PROPERTIES, ALL OR ANY OF THEM;
+(5) CHANGING, ADDING OR REMOVING ANY CONTENTS, RECORDINGS OR ASSETS FROM THE SITE, ALL OR ANY OF THEM;
+(VII) COMPANY, OR ANY OF ITS DIRECTORS, OFFICERS, EMPLOYEES, SHAREHOLDERS OR AGENTS, WILL BEAR NO LIABILITY FOR ANY KIND OF DAMAGE IN CONNECTION WITH ANY CLAIM, LOSS OR DAMAGE ARISING UNDER OR OUT OF THIS AGREEMENT.
+二、CGTrader
+1
+2
+📌 网站链接：https://www.cgtrader.com/
+服务协议：https://www.cgtrader.com/pages/terms-and-conditions
+主要注意事项总结
+获得形式：（一般情形下为）免版税许可（使用此许可证发布的产品不得以从网站下载的形式出售、赠送或转让给其他个人或实体，但一次购买可在之后的商业活动中多次使用）
+注意事项：
+素材中涉及第三方版权时，我方承担所有责任：由我方负责注意是否存在第三方版权，并由我方前去获得第三方授权。
+将素材用于上述敏感内容时可能需要额外获得授权
+需要对素材数据进行保护，避免他人可以获得使用
+仅获得许可，而未获得所有权。该权利不具有排他性，不可转让。
+以下为网站内条款细则摘录
+（一）买方权利义务
+19.1. 买方不得使用下载的产品 从本网站以侵犯任何知识产权的方式 另一方。买方不得对任何产品进行逆向工程，必须遵守根据本一般条款授予买方的许可条款，以及 以及产品中包含的任何其他卖方条款。
+19.2. 买方不得执行自动批量下载（抓取）获取免费下载产品的技术。买方不得使用免费下载的产品 机器学习或训练神经网络的目的。
+1
+💡 注意事项：不得逆向工程、不得用于ai训练
+19.3. 支付任何适用的许可后对于任何产品，买方可以从网站下载产品并使用它符合适用的许可条款。买方必须确保对产品的任何使用均符合所有适用的法律和法规 并且不侵犯第三方的权利，包括任何知识产权。
+19.4. 在签订合同之前，买方应明确放弃其 14 天的撤销权数字内容（产品）。
+1
+💡 注意事项：购买后不可行使撤销权
+19.5. 当买方打算订购和购买产品时批量，CGTrader 可以帮助买方在 实现销售所需的地点 的产品（例如，将产品批量添加到购物车）。
+（二）三方一般许可条款
+20.1. 在支付任何适用的产品许可费后，买方根据本节的条款和条件获得许可。与产品相关的任何许可权都取决于买方向 CGTrader 的资金转移（免费产品除外）。如果销售因任何原因被撤销，所有许可权立即终止，恕不另行通知。
+1
+💡 注意事项：付费后获得使用许可
+20.2. 在将产品上传到本网站时，卖方应说明许可条款，根据这些条款，相关产品被许可给买方。如果卖方未在其公告中指明任何许可条件，则应适用免版税许可条款（参见第 21A 条“免版税许可”）。
+20.3. 某些带有第三方版权或商标的图像、徽标、品牌名称等的产品可能需要额外的许可、权利、权限、发布或许可才能使用。在购买、下载或使用任何“产品”之前，买方及其法律顾问应自行负责确定“产品”的预期用途是否需要额外的许可、权利、权限、释放或许可。获得任何许可、权利、权限或许可是买方的全部责任。如果产品的预期用途涉及宗教团体或隶属关系、药品、保健、烟草、酒类、成人电子产品，则买方应了解产品可能需要额外的许可、权利、权限、发布或许可。
+1
+2
+3
+💡 注意事项：
+1. 素材中涉及第三方版权时，我方承担所有责任
+2. 将素材用于上述敏感内容可能需要额外获得授权
+20.4. 买方不拥有任何产品，仅被授权根据适用许可的条款和条件使用产品。除非 CGTrader 在本网站产品描述部分提供的“自定义许可条款”专区中明确规定了自定义许可条款，否则卖方保留任何买方购买或下载的产品的版权。
+1
+💡 注意事项：仅获得使用权，不获得所有权
+20.5. 产品使用许可是非排他性的、不可转让的，且仅授予原始买方。为免生疑问，如果买方是法人实体，则许可证授予法人实体，产品可能在法人实体内部共享。
+1
+💡 注意事项：不可转让
+20.6. 无论出于何种原因，根据适用法律退还给 CGTrader 和（或）卖方的任何产品必须由买方立即销毁。任何产品的使用许可在产品退回时即被撤销。通过盗窃或任何形式的欺诈活动获得的产品不授予使用许可。
+20.7. 通过使用本网站和（或）接受本协议，卖方同意，在 CGTrader 明确提供的附加许可条款之外的任何区域插入到卖方产品中的任何附加最终用户许可协议、许可、自定义许可或卖方要求都是无效的，从一开始就是无效的，并且与在本网站上进行的购买无关。
+20.8. 本协议中的任何内容均不得解释为卖方不得提交或删除卖方提交的材料中的内容，作为卖方账户一般维护的一部分。
+（三）免版税许可
+21A.1. 产品不得以从本网站下载的形式或以 3D 打印的物理形式出售、赠送或转让给他人或实体。产品不得用于创建视觉内容，如场景、视频或设计，并通过其他库存媒体交换中心发布或销售，除非其符合“产品成立”的标准，且在视觉内容中不扮演关键角色。
+1
+💡 注意事项：只需支付一次费用即可在商业项目中多次使用，但不得放于网站上有偿/无偿供他人下载。
+21A.2. 买方在本款中对产品的许可严格限于“纳入产品”。严禁使用或再版，包括销售或分发非纳入产品的产品。举例说明，经批准作为“纳入产品”分发或使用的“产品”包括（但不限于）：
+作为渲染的静态图像或动态图像；作为故事片、广播或图片库的一部分转售；
+游戏创作者作为游戏的一部分购买的产品，如果产品包含在专有格式中，并在游戏过程中显示在游戏中，但用户不得将其重新包装为在虚拟世界中分发或销售的商品；
+虚拟世界、元世界、应用程序或平台（包括但不限于社交媒体平台）的创建者购买的产品，如果产品是提供给这些虚拟世界、元世界、应用程序或平台的用户创建嵌入内容并分发、修改、公开执行或显示这些嵌入内容，条件是：a) 这些虚拟世界、元世界、应用程序或平台的用户不得以从本网站下载的形式下载产品；b) 产品不得重新包装为在虚拟世界、元世界、应用程序或平台内销售的商品；
+在书籍、海报、T 恤衫或其他物品中发布的产品；
+作为玩具、玩偶或模型等实物的一部分；
+作为机器学习或训练神经网络模型（包括生成式人工智能）的输入（产品本身、其元数据、渲染图像等）。
+21A.3. 如果您在软件产品（如视频游戏、模拟或 VR 世界）中使用任何产品，您必须采取一切商业上合理的措施，防止最终用户访问产品。保护产品的方法包括但不限于
+使用专有光盘格式，如 Xbox 360、Playstation 3 等；
+使用专有的产品格式；
+使用专有和/或密码保护的数据库或资源文件存储产品数据；
+对产品数据加密。
+1
+💡 注意事项：对产品进行保护，避免被他人获得
+21A.4. 在不影响第 21.1-21.3 小段的前提下，卖方授予购买产品许可权并仅将其用作“集成产品”的买方非排他性的全球许可权，允许其在任何已知或此后发明的媒介中进行以下活动
+出于促销和商业目的，复制、张贴、推广、许可、销售、公开执行、公开展示、数字执行或传输；
+将产品中包含的任何商标、服务标志或商品名称用于与卖方材料相关的用途；
+仅在与您的材料有关的情况下使用产品中代表的任何个人的姓名和肖像。
+21A.5. 除非书面授予的权利大于第 21 条“免版税许可”中包含的权利，否则版权中一般包含的所有其他权利或权利的细分部分均不包括在本许可中，仍为卖方的财产。
+21A.6. 明确禁止买方转售或再分发从本网站获得的任何产品，除非该产品是上述许可的集成产品。
+21B.1 除不允许将产品用于机器学习或训练神经网络模型（包括生成式人工智能模型）外，适用与免版税许可相同的许可条款。
+1
+💡 注意事项：不允许用于ai训练
+三、Sketchfab
+1
+2
+📌 网站链接：https://sketchfab.com/
+服务条款：https://sketchfab.com/terms
+（一）编辑许可证和标准许可证有什么区别？
+1
+💡 总结：商用需要标准许可，标准许可下不允许编辑。
+某些 3D 资产仅在“编辑”许可下可用，该许可具有某些限制。特别是，这些资产（a）不能用于任何商业或促销用途；（b）不能用于暗示与任何个人、品牌或公司的赞助、隶属关系或关联；（c）只能用于评论或批评资产主题或与之相关的具有新闻价值或公共利益的事件（例如，新闻文章、评论、纪录片等）的作品。只有在资产的编辑质量不改变的情况下，您才能编辑资产。
+标准许可证没有适用于编辑许可证的所有限制，但下面详细介绍了一些限制。在这两种情况下，其他人都可以这样做，因为 Sketchfab 网站上没有一个许可证是排他性的。
+（二）Sketchfab 内容的所有权
+1
+💡 总结：仅获得有限的、可撤销的、非独占的、不可再许可且不可转让的许可，一次获得永久适用。
+3.1 一般情况。通过使用服务，您将遇到“Sketchfab 内容”，其中包括服务中包含或通过服务提供的所有图像、文本、信息、数据、音频、视频、图形和其他材料，不包括用户内容。“用户内容”包括用户上传的所有 3D 模型、图像、音频和相关内容以及用户评论。除非本协议另有规定，我们不主张对任何用户内容的所有权。
+3.2 所有权。所有 Sketchfab 内容均归 Sketchfab, Inc. 或其许可方所有，并受美国和国际版权法、商标法和/或其他专有权利和法律的保护。在您和 Sketchfab, Inc. 及其许可方之间，Sketchfab, Inc. 或其许可方单独且排他地拥有并保留服务以及我们或我们的许可方创建和使用的所有 Sketchfab 内容的所有权利、所有权和利益。我们通过服务向您提供的信息，包括但不限于其中的任何及所有版权、商标权、商业秘密权、专利权、数据库权以及其他知识产权和专有权。SKETCHFAB 商标和所有相关徽标以及服务上显示的或与服务相关的其他商标、服务标记、徽标和商号是 Sketchfab, Inc. 或第三方在美国和/或的注册和未注册商标和服务标记。或其他国家。您对服务的使用并不授予您对任何 Sketchfab 内容的任何所有权，并且除了我们根据本协议授予您的有限许可外，您对服务的使用并不授予您任何版权、商标或其他知识产权项下的任何许可或许可。Sketchfab, Inc. 或任何第三方的财产权。我们保留本协议中未明确授予您的所有权利。

@@ -1,0 +1,65 @@
+In some jurisdictions, a decision dismissing recognition of an arbitral award under Article IV of the New York Convention is treated as res judicata. This means that it precludes subsequent efforts to enforce the award within that jurisdiction. 在一些司法管辖区，根据《纽约公约》第四条驳回承认仲裁裁决的决定被视为既判力。这意味着它排除了随后在该管辖范围内执行该裁决的努力。
+However, critics argue that this interpretation undermines the Convention’s goal of promoting the enforcement of arbitral awards. 然而，批评者认为，这种解释破坏了公约促进仲裁裁决执行的目标。
+The preferred approach suggests that national laws should allow parties to cure recognition defects under Article IV, thereby fostering the broader purpose of the Convention. 首选的方法是，国家法律应允许缔约方纠正第四条规定的承认缺陷，从而促进《公约》的更广泛目标。
+Proof of Arbitral Award Under National Arbitration Legislation 国家仲裁立法下的仲裁裁决证明
+UNCITRAL Model Law (Article 35(2)) 贸易法委员会示范法（第 35(2) 条）：
+Requires parties to provide the original arbitral award and arbitration agreement, or their duly certified copies for recognition and enforcement. 要求当事人提供仲裁裁决和仲裁协议的原件或经过正式认证的副本，以供承认和执行。
+United States Federal Arbitration Act（FAA §13）美国联邦仲裁法（FAA §13）：
+Specifies detailed documentation requirements for enforcement: 规定了执行的详细文件要求：
+The arbitration agreement. 仲裁协议。
+Selection or appointment documents of any additional arbitrator. 任何额外仲裁员的选择或任命文件。
+Written extensions for making the award. 颁发裁决的书面延期。
+The arbitral award itself. 仲裁裁决本身。
+Accompanying notices, affidavits, and related documents. 随附通知、宣誓书和相关文件。
+Hong Kong Arbitration Ordinance 香港仲裁条例：
+Section 82 : Explicitly states that Article 35 of the UNCITRAL Model Law is not applicable. 第 82 条：明确规定《贸易法委员会示范法》第 35 条不适用。
+Section 85 : Outlines required evidence for enforcing arbitral awards not classified under Convention, Mainland, or Macao awards: 第 85 条：概述执行不属于公约、内地或澳门裁决的仲裁裁决所需的证据：
+The duly authenticated original award or a certified copy. 经正式认证的裁决原件或经认证的副本。
+The original arbitration agreement or a certified copy. 仲裁协议原件或经核证的副本。
+If the documents are in a foreign language, a translation certified by an official, sworn translator, or diplomatic/consular agent into one of the official languages. 如果文件为外语，则需由官方、宣誓翻译或外交/领事代表认证为其中一种官方语言的译文。
+Singapore International Arbitration Act 新加坡国际仲裁法：
+Section 19 : States that an arbitral award may be enforced as a high court judgment or order. 第 19 条：规定仲裁裁决可以作为高等法院判决或命令予以执行。
+Section 29 : Indicates that foreign awards can be enforced similarly to domestic awards under Section 19. 第 29 条：表明外国裁决的执行方式与第 19 条规定的国内裁决类似。
+Section 30 : Conditions for enforcement include: 第 30 条：执行条件包括：
+Producing the duly authenticated original award or a certified copy. 出示经过正式认证的裁决原件或经过认证的副本。
+Providing the original arbitration agreement or a certified copy. 提供仲裁协议原件或经认证的副本。
+If in a foreign language, providing a certified English translation. 如果是外语，请提供经过认证的英语翻译。
+Documents presented under this section are accepted as prima facie evidence upon mere production. 根据本节提供的文件只需出示即可作为表面证据。
+These varying requirements and legal interpretations highlight the complexity and necessity of understanding specific national laws and international conventions to effectively navigate the enforcement of arbitral awards.
+这些不同的要求和法律解释凸显了理解具体国家法律和国际公约以有效指导仲裁裁决执行的复杂性和必要性。
+国际仲裁裁决获得承认和执行的程序
+Obtaining recognition and enforcement of international arbitral awards involves a series of procedural steps that ensure the arbitral award is recognized as binding and enforceable across different jurisdictions. The cornerstone of these procedures is the New York Convention, particularly Article III, which harmonizes the enforcement mechanisms while emphasizing non-discrimination.
+获得国际仲裁裁决的承认和执行涉及一系列程序步骤，以确保仲裁裁决在不同司法管辖区被认为具有约束力和可执行性。这些程序的基石是《纽约公约》，特别是第三条，它在强调非歧视的同时协调了执行机制。
+Application of Local Rules
+The general procedure for enforcing arbitral awards is dictated by the local rules of the jurisdiction where enforcement is sought. Courts and legal frameworks within each country have their own set of procedural rules that parties must follow to recognize and enforce international arbitral awards.
+执行仲裁裁决的一般程序由寻求执行的司法管辖区的当地规则规定。每个国家的法院和法律框架都有自己的一套程序规则，当事方必须遵循这些规则来承认和执行国际仲裁裁决。
+Article III of the New York Convention
+Article III serves as a fundamental provision under the New York Convention, establishing two crucial requirements:
+第三条是《纽约公约》的一项基本条款，规定了两项关键要求：
+Recognition and Binding Nature : Each Contracting State must recognize arbitral awards as binding and enforce them in accordance with their procedural rules. 承认和约束性：各缔约国必须承认仲裁裁决具有约束力，并根据其程序规则执行仲裁裁决。
+Non-discrimination : It prohibits imposing substantially more onerous conditions, fees, or charges for the recognition or enforcement of foreign arbitral awards than those applied to domestic awards. 非歧视：禁止对外国仲裁裁决的承认或执行施加比国内裁决更为严格的条件、费用或收费。
+Non-discrimination Requirement 非歧视要求
+A critical aspect of Article III is ensuring that foreign arbitral awards are not subjected to more burdensome criteria compared to domestic awards. This principle promotes fair treatment and fosters international confidence in the arbitration process.
+第三条的一个关键方面是确保外国仲裁裁决不会受到比国内裁决更为繁琐的标准的约束。这一原则促进了公平待遇并增强了国际社会对仲裁程序的信心。
+Commentary on the New York Convention
+The commentary acknowledges that while Contracting States may devise distinct procedures for foreign and domestic awards, such procedures must remain reasonable. States are restricted by the “substantially more onerous conditions” rule, meaning any requirement beyond verifying the award’s coverage under the Convention would violate the non-discrimination principle.
+评注承认，虽然缔约国可以为外国和国内裁决制定不同的程序，但此类程序必须保持合理。各国受到“实质上更为严格的条件”规则的限制，这意味着除了核实《公约》规定的裁决覆盖范围之外的任何要求都将违反非歧视原则。
+Quigley, Yale Law Journal Reference
+Referencing Quigley’s analysis in the Yale Law Journal, the legislative history indicates that the New York Convention intends to prevent any condition that exceeds a straightforward method of determining the award’s applicability under the Convention. This interpretation limits the discretion of Contracting States, ensuring that awards are not unjustly encumbered.
+引用奎格利在《耶鲁法律杂志》上的分析，立法历史表明《纽约公约》旨在防止任何超出《公约》确定裁决适用性的直接方法的条件。这一解释限制了缔约国的自由裁量权，确保裁决不会受到不公正的阻碍。
+In conclusion, the New York Convention lays down a robust framework for the recognition and enforcement of international arbitral awards, primarily through Article III’s non-discrimination provision. Ensuring compliance with these principles across jurisdictions enhances the reliability and effectiveness of international arbitration as a dispute resolution mechanism.
+总之，《纽约公约》主要通过第三条的非歧视条款，为国际仲裁裁决的承认和执行奠定了强有力的框架。确保跨司法管辖区遵守这些原则可以增强国际仲裁作为争议解决机制的可靠性和有效性。
+《纽约公约》下承认仲裁裁决的推定义务概述
+The New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards (1958) is a cornerstone of international arbitration, aimed at ensuring the global enforceability of arbitration awards. Here we explore the purpose of the Convention, the legal burden it imposes, and its significant provisions.
+《承认及执行外国仲裁裁决纽约公约》（1958 年）是国际仲裁的基石，旨在确保仲裁裁决在全球的可执行性。在此，我们探讨该公约的目的、其施加的法律负担及其重要条款。
+Purpose of the New York Convention
+The New York Convention was established to facilitate the effective recognition and enforcement of foreign and nondomestic arbitral awards. This international treaty aims to:
+《纽约公约》的制定是为了促进外国和非国内仲裁裁决的有效承认和执行。该国际条约旨在：
+Ensure the presumptive validity of arbitral awards. 确保仲裁裁决的推定有效性。
+Limit the grounds for denying recognition. 限制拒绝承认的理由。
+Shift the burden of proof to the party resisting enforcement, strictly defined by the seven grounds in Article V. 将举证责任转移给拒绝执行方，严格按照第五条七项理由进行界定。
+Eliminate the cumbersome double exequatur requirement, creating a more efficient recognition process. 消除繁琐的双重认证要求，创建更高效的识别流程。
+Judicial Perspectives
+Courts around the world underscore the Convention’s purpose:
+世界各地的法院都强调该公约的宗旨：
+English Court of Appeal (IPCO Ltd v. Nigerian Nat’l Petroleum Corp) : Highlighted the Convention’s mission for effective and speedy enforcement of awards. 英国上诉法院（IPCO Ltd 诉尼日利亚国家石油公司）：强调了公约有效、迅速执行裁决的使命。

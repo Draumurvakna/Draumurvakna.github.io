@@ -1,0 +1,58 @@
+This official stance underscores that treaty applicability to SARs like Hong Kong and Macau is not presumed and requires explicit action and agreement. It highlights the importance of government consultations and negotiations to extend the protections and obligations of international agreements to these regions.
+这一官方立场强调，条约对香港和澳门等特区的适用性不是假定的，需要明确的行动和协议。它强调了政府磋商和谈判将国际协议的保护和义务扩展到这些地区的重要性。
+In summary, while the Sanum v. Laos case demonstrated judicial acknowledgment of treaty applicability to SARs, the central government of China maintains that such applications require deliberate and explicit agreements involving both the SAR governments and the original treaty parties. 总而言之，虽然 Sanum v. Laos 一案表明司法承认条约适用于特别行政区，但中国中央政府坚持认为，此类适用需要特别行政区政府和原条约缔约方双方达成审慎和明确的协议。
+投资条约概述
+Investment treaties are formal agreements between States designed to promote and protect foreign investment by reducing sovereign risks and offering various guarantees and protections to investors. They are pivotal in fostering international economic cooperation by making cross-border investments safer and more attractive.
+投资条约是国家之间的正式协定，旨在通过减少主权风险和向投资者提供各种保障和保护来促进和保护外国投资。它们通过使跨境投资更安全和更具吸引力，在促进国际经济合作方面发挥着关键作用。
+Key Features of Investment Treaties :
+Horizontal Agreements with Diagonal Rights : Investment treaties are horizontal agreements between States but grant diagonal rights to investors from one State who invest in another. This structure helps in ensuring that foreign investors receive specific protections directly from the host State.
+横向协议与对角权利：投资条约是国家之间的横向协定，但给予一国投资者在另一国投资的对角权利。这一结构有助于确保外国投资者直接从东道国获得具体保护。
+Promotion of Foreign Investment : By reducing sovereign risk and making business operations cheaper and more predictable, investment treaties significantly boost foreign investment in the participating countries. This, in turn, fosters economic development and bilateral trade.
+促进外国投资：通过降低主权风险和使商业运营更便宜和更可预测，投资条约大大促进了参与国的外国投资。这反过来又促进了经济发展和双边贸易。
+Substantive Protections : Investment treaties stipulate various protections for investors, including prohibitions against expropriation and assurances of fair and equitable treatment. These protections are crucial in ensuring that foreign investments are not arbitrarily or unfairly interfered with by the host State.实质性保护：投资条约规定了对投资者的各种保护，包括禁止征用和保证公平和公正待遇。这些保护对于确保外国投资不受东道国任意或不公平的干预至关重要。
+International Arbitration : A key feature of investment treaties is the provision for international arbitration (the “teeth” of the Investment Treaty). This allows investors to resolve disputes with host States impartially and outside the host State’s domestic legal system.
+国际仲裁：投资条约的一个关键特征是关于国际仲裁的规定（投资条约的“牙齿”）。这使投资者能够在东道国的国内法律的制度之外公正地解决与东道国的争端。
+Global Reach : There are over 3,000 investment treaties worldwide, each facilitating a safer and more predictable investment environment for parties involved.
+全球影响力：全世界有 3，000 多项投资条约，每项条约都为有关各方提供更安全和更可预测的投资环境。
+投资条约的运作机制
+Acess
+To avail themselves of the protections under an investment treaty, investors must satisfy specific “gateway requirements.” These include the treaty’s definitions of “national” or “investor” and “investment,” along with any admission requirements particular to the host State. 为了利用投资条约的保护，投资者必须满足具体的“门槛要求”。“其中包括条约对“国民”或“投资者”和“投资”的定义，沿着有东道国特有的任何准入要求。
+Enforcement via ISDS
+The Investor-State Dispute Settlement (ISDS) mechanism is the primary enforcement tool for the rights and obligations under investment treaties. It resolves disputes concerning the satisfaction of access requirements and jurisdictional objections. 投资者-国家争端解决机制是投资条约规定的权利和义务的主要执行工具。它解决有关是否满足访问要求和管辖权异议的争议。
+Hong Kong-Australia Bilateral Investment Treaty
+This treaty specifies that investments cover all kinds of assets, including movable and immovable property, shares, bonds, intellectual property rights, and business concessions. It also details the criteria for qualifying investors from both regions.
+该条约规定，投资涵盖各种资产，包括动产和不动产、股票、债券、知识产权和商业特许权。它还详细说明了来自这两个地区的合格投资者的标准。
+ISDS Procedure
+Dispute Resolution Process : Most ISDS provisions include a tiered dispute resolution process with a “cooling off” period for mandatory negotiations. If unresolved, disputes are submitted to international arbitration.
+大多数《投资者和国家争端解决办法》的规定都包括一个分层次的争端解决程序，并规定了强制性谈判的“冷却”期。如果不能解决，争端将提交国际仲裁。
+Arbitration Options : Parties may choose between ad hoc arbitration under UNCITRAL Rules or arbitration at ICSID under ICSID Rules. Each option provides a framework for carrying out the arbitration procedure, ensuring impartiality and fairness. 当事人可以选择根据贸易法委员会规则进行临时仲裁，也可以选择根据解决投资争端中心规则在解决投资争端中心进行仲裁。每一种选择都提供了一个执行仲裁程序的框架，确保公正和公平。
+Proceedings Structure : Ad hoc arbitrations are conducted similarly to international commercial arbitrations and may involve national courts for satellite proceedings. ICSID arbitrations take place on the international plane, independent of national court influence, often resembling litigation in their formality and process. 临时仲裁与国际商业仲裁类似，可能涉及卫星程序的国家法院。ICSID 仲裁在国际层面进行，独立于国家法院的影响，其形式和程序通常与诉讼相似。
+In conclusion, investment treaties are crucial legal instruments that facilitate and protect foreign investments while providing structured mechanisms for dispute resolution, thereby enhancing international economic relations.
+最后，投资条约是促进和保护外国投资的关键法律的文书，同时为解决争端提供结构化机制，从而加强国际经济关系。
+投资条约条款概述
+Investment treaties are designed to provide a robust framework for protecting and regulating foreign investments between states. These treaties ensure that investors from contracting states have specific rights and protections, and they outline the mechanisms for resolving disputes.
+投资条约旨在为保护和规范国家间的外国投资提供一个强有力的框架。这些条约确保来自缔约国的投资者享有特定的权利和保护，并概述了解决争端的机制。
+Direct Rights for Investors
+Investment treaties grant investors the ability to pursue direct claims against states. This provision empowers investors by allowing them to seek redress independently, bypassing the need for intervention by their home state.
+投资条约赋予投资者直接向国家索赔的能力。这一规定赋予投资者权力，允许他们独立寻求补救，而不必由其母国进行干预。
+Eligibility
+To benefit from the protections under an investment treaty:
+要受益于投资条约下的保护：
+Investor of a Contracting State : The claimant must be a recognized investor from one of the contracting states. 缔约国投资者：申请人必须是来自缔约国之一的公认投资者。
+Investment Requirement : There must be an “investment” as defined by the treaty, which triggers the protective provisions. 投资要求：必须有条约定义的“投资”，这触发了保护性条款。
+Substantive Protections
+Investment treaties include several core protections:
+投资条约包括若干核心保护：
+Fair and Equitable Treatment : States must treat investors in a just and impartial manner. 公平和公正待遇：各国必须以公正和公平的方式对待投资者。
+Prohibition on Expropriation without Compensation : Investors are safeguarded against the unlawful seizure of their investments. If expropriation occurs, it must be legally justified and accompanied by fair compensation. 禁止无偿征用：保护投资者的投资不被非法没收。如果发生征用，必须有合法理由，并给予公平的补偿。
+Most Favoured Nation Treatment : Investors receive treatment no less favorable than that accorded to investors from any third country. 最惠国待遇：投资者获得的待遇不低于给予任何第三国投资者的待遇。
+Umbrella Clause : This clause ensures that the state observes all obligations it has undertaken with respect to the investment. 保护伞条款：该条款确保国家遵守其对投资承担的所有义务。
+Procedural Provisions
+Investment treaties often streamline the dispute resolution process:
+投资条约通常简化争端解决程序：
+No Need to Exhaust Domestic Remedies : Investors are not required to pursue all possible remedies in the host state’s legal system before seeking arbitration. 无需用尽国内补救措施：投资者在寻求仲裁之前，不需要在东道国的法律的体系中寻求所有可能的补救措施。
+Pre-Arbitration Waiting Period : There is usually a stipulated period for attempting to resolve disputes amicably before arbitration can be initiated. 仲裁前等待期：通常有一个规定的期限，试图解决争议友好之前，可以启动仲裁。
+Arbitration Mechanisms
+To resolve disputes, investment treaties typically provide access to established international arbitration frameworks:
+为解决争议，投资条约通常提供诉诸既定国际仲裁框架的途径：
+ICSID : The International Centre for Settlement of Investment Disputes, a World Bank Group entity, specializes in arbitration and conciliation of investment disputes. ICSID：解决投资争端国际中心，世界银行集团的一个实体，专门从事投资争端的仲裁和调解。

@@ -1,0 +1,58 @@
+香港特别行政区的法院对仲裁裁决采取支持执行的态度。香港特别行政区的仲裁裁决执行适用的国内法律框架由《仲裁条例》（第 609 章）规定。
+在该国内法律框架下，香港特别行政区的法院一直展示出对仲裁的支持，并在判决中强调他们只会在有限的情况下进行干预。香港特别行政区法院的亲仲裁态度巩固了香港特别行政区作为争议解决热门地位，这将使公司确信他们有利的仲裁裁决可以在香港特别行政区执行。
+在作为《纽约公约》缔约方的司法管辖区内作出的裁决需要通过两阶段程序执行。鉴于香港特别行政区法院所采纳的亲仲裁态度，除非适用《仲裁条例》规定的某一拒绝执行的理由，该裁决将被认定。
+同时，由于与香港特别行政区的特别安排，在中国大陆和澳门特别行政区作出的裁决一般更为简单且无困难地执行。当公司在其合同中谈判争议解决条款时，他们应考虑香港特别行政区作为公认的争议解决论坛及易于对中国大陆或澳门特别行政区方强制执行的优势。
+Enforceable Arbitral Awards in Hong Kong SAR 在香港特别行政区可执行的仲裁裁决
+Once the court has granted permission to enforce an arbitral award, it may be enforced in the same manner as a court judgment regardless of whether it was made in or outside of Hong Kong SAR.
+The award should be in writing and be signed by the arbitral tribunal. If the award has not yet become binding on the parties or has been set aside or suspended by a competent authority, the award cannot be enforced.
+An award must result from an agreement to arbitrate and must represent the final decision of the arbitral tribunal on a substantive issue. An award includes an interim award and an award on the costs of the arbitration. However, a decision resolving a procedural issue is generally not considered an award.
+Arbitral awards that can be enforced in Hong Kong SAR include Convention awards, mainland awards, Macao SAR awards, and other awards which include awards made in Hong Kong SAR:
+A Convention award means an arbitral award made in a state or the territory of a state which is a party to the Convention on the Recognition and Enforcement of Foreign Awards, also known as the New York Convention. This does not include the People’s Republic of China (PRC) or any part of the PRC.
+For mainland and Macao SAR awards, arbitral awards made in mainland China by a recognized mainland arbitral authority in accordance with the Arbitration Law of the PRC or made in Macao SAR are enforceable in Hong Kong SAR pursuant to special arrangements in place.
+一旦法院允许执行仲裁裁决，该裁决可被如同法院判决一样执行，无论其是本地还是国外作出的。
+裁决应为书面的，并由仲裁庭签署。如果裁决尚未对双方有约束力或已被有权机关撤销或中止，则该裁决无法执行。
+裁决须基于仲裁协议并代表仲裁庭对实质问题的最终决定。裁决包括临时裁决和仲裁费用的裁决。然而，解决程序性问题的决定通常不被视为裁决。
+在香港特别行政区可执行的仲裁裁决包括《纽约公约》裁决、内地裁决、澳门特别行政区裁决及其他裁决（包括香港特别行政区作出的裁决）：
+《纽约公约》裁决指在缔约国或缔约国领土内作出的仲裁裁决，亦称为《承认与执行外国仲裁裁决公约》。这不包括中华人民共和国（中国大陆）或其任何部分。
+对于内地和澳门特别行政区裁决，由中国大陆认定的仲裁机构根据《中华人民共和国仲裁法》作出的仲裁裁决或在澳门特别行政区作出的裁决，根据特定的安排在香港特别行政区可执行。
+Enforcement of an Arbitral Award in Hong Kong SAR 在香港特别行政区执行仲裁裁决
+There are two stages in the enforcement of an arbitral award in Hong Kong SAR:
+Recognition Stage – An award is converted into a Hong Kong SAR judgment.
+Execution Stage – The judgment can be enforced using an acceptable method of enforcement.
+At the recognition stage, the court has to decide whether to grant permission to enforce the award. An application to the High Court for leave to enforce an award may be made ex-parte by affidavit. The applicant must make full and frank disclosure of relevant information to the court in support of the application. If the award is in order and the court grants permission, it will give judgment “in terms of” the award. A party may then enforce the arbitral award by pursuing the same enforcement methods for court judgments, such as statutory demand, charging order, or writ of execution.
+在香港特别行政区执行仲裁裁决有两个阶段：
+认可阶段 – 将裁决转换为香港特别行政区法院判决；
+执行阶段 – 使用认可的执行方法执行判决。
+在认可阶段，法院决定是否授予执行裁决的许可。可通过宣誓书向高等法院申请准许执行裁决。申请人必须向法院提供全部及坦率的相关信息披露以支持申请。如果裁决无误且法院授予许可，将给予“依裁决内容”的判决。此后，一方可以通过法院判决的相同执行方法来执行仲裁裁决，如法定偿还令、扣押令或执行令。
+Refusal of Enforcement of an Arbitral Award
+The grounds for the court to refuse to enforce an arbitral award are almost identical for all categories of awards. They are exclusively procedural as there is no right to appeal an award on a question of law.
+For Convention awards, mainland awards and Macao SAR awards, the reasons are exhaustive. The court cannot refuse to enforce these awards for other reasons.
+The court may refuse to enforce these awards if:
+a party to the arbitration agreement was under some incapacity;
+the arbitration agreement was not valid under the law applicable to the contract;
+the person was not given proper notice of the appointment of the arbitrator or of the arbitral proceedings or was unable to present their case;
+the award deals with a difference not contemplated by or not falling within the terms of submission to arbitration or contains decisions on matters beyond the scope of the submission to arbitration;
+the composition of the arbitral authority or the arbitral procedure was not in accordance with the agreement of the parties; or
+the award has not yet become binding on the parties or has been set aside or suspended by a competent authority.
+The court may also refuse to enforce an award if the subject matter of the award is not capable of settlement by arbitration under the law of Hong Kong SAR; or if it would be contrary to public policy to enforce the award.
+If an award is not a Convention award, a mainland award, or a Macao SAR award, the court can refuse to enforce an award if the applicant can prove one of the grounds for refusal of enforcement as discussed above. Additionally, the court in this case has the discretion to refuse to enforce an arbitral award for any other reason if the court considers it “just to do so”.
+法院拒绝执行仲裁裁决的理由对所有类别的裁决几乎是相同的。它们仅限于程序性事项，因为没有法律问题上上诉裁决的权利。
+对于《纽约公约》裁决、内地裁决和澳门特别行政区裁决，这些理由是详尽无遗的。法院不能以其他理由拒绝执行这些裁决。
+法院可以拒绝执行这些裁决的情况包括：
+仲裁协议当事方有某种无行为能力；
+仲裁协议在适用合同的法律下无效；
+未及时通知当事方仲裁员的任命或仲裁程序，或当事方无法陈述其案件；
+裁决处理的争议不在仲裁提交的术语内或包含超出仲裁提交范畴的决定；
+仲裁机构的组成或仲裁程序不符合当事人的协议；或
+裁决尚未对当事方有约束力或已被有权机关撤销或中止。
+法院也可以拒绝执行裁决如果裁决的标的事项在香港特别行政区法律下不能通过仲裁解决；如果执行裁决会违反公共政策。
+如果裁决不是《纽约公约》裁决、内地裁决或澳门特别行政区裁决，法院可以如上讨论的理由由申请人证明后拒绝执行裁决。在这种情况下，法院也有自由裁量权在认为“公正”的情况下拒绝执行仲裁裁决。
+Cost to Enforce an Arbitral Award 执行仲裁裁决的成本
+An enforcing party generally pays for its own costs of the enforcement application, unless otherwise ordered by the court. When enforcement is unsuccessfully challenged, the court will normally award costs against the challenging party on an indemnity basis, which means the recovery rate will be higher than on a standard basis.
+除非法院另有规定，执行方通常支付其执行申请的费用。当执行受到挑战且失败时，法院通常会依据赔偿性方式对挑战方判处费用，这意味着恢复率会高于标准方式。
+Arbitrability
+Arbitration is a private dispute resolution process in which parties agree to refer disputes to a tribunal and accept the outcome, rather than using a national court. It is grounded in the freedom of parties to contract, and so only matters which parties can make subject to a private contract can be referred to arbitration.
+仲裁是一种私人争议解决程序，当事人同意将争议提交给仲裁庭并接受其裁决，而不是使用国家法院。它基于当事人的合同自由，因此只有当事人可以通过私人合同解决的事项才能提交仲裁。
+This principle is reflected in several key international treaties and laws. For example, Article II (1) of the New York Convention (1958) provides that “Each Contracting State shall recognize an agreement in writing under which the parties undertake to submit to arbitration all or any differences which have arisen or which may arise between them in respect of a defined legal relationship, whether contractual or not, concerning a subject matter capable of settlement by arbitration.”
+Articles 34(2)(b)(i) and 36(1)(b)(i) of the UNCITRAL Model Law (with amendments as adopted in 2006) provide that an arbitral award can be set aside if “… the court finds that… the subject matter of the dispute is not capable of settlement by arbitration under the laws of this State…” and “Recognition or enforcement of an arbitral award, irrespective of the country in which it was made, may be refused only… if the court finds that… the subject matter of the dispute is not capable of settlement by arbitration under the law of this State…”
+这一点在几项关键的国际条约和法律中得到体现。例如，1958 年《纽约公约》第二条第一款规定：“每一缔约国应承认当事人书面协议约定将他们之间已经发生或可能发生的所有或任何争议提交仲裁解决，前提是这些争议涉及特定法律关系，不论为契约性质与否。”1985 年《联合国国际贸易法委员会国际商事仲裁示范法》（2006 年修订）第 34(2)(b)(i) 条和第 36(1)(b)(i) 条规定，如果“……法院认定……争议标的物根据该国法律不能通过仲裁解决……”，仲裁裁决可以被撤销，而“无论该裁决在哪个国家作出”，如果“法院认定……争议标的物根据该国法律不能通过仲裁解决……”可以拒绝承认或执行。

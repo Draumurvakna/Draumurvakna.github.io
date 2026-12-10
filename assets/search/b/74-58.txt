@@ -1,0 +1,60 @@
+HKIAC Rules Art 32(1) HKIAC 规则第 32(1) 条
+2013 SIAC Rules Art 28(5) 2013 SIAC 规则第 28(5) 条
+However, in jurisdictions or under rules without such provisions, deliberations must continue until a majority decision is reached, ensuring a collective decision-making process.
+然而，在没有此类规定的司法管辖区或规则下，审议必须继续进行，直至达成多数决定，以确保集体决策过程。
+These approaches highlight the flexibility and adaptability of arbitration as a dispute resolution mechanism, capable of addressing various challenges and complexities in achieving fair and timely outcomes.
+这些方法凸显了仲裁作为争议解决机制的灵活性和适应性，能够应对各种挑战和复杂性，以实现公平和及时的结果。
+国际仲裁裁决的形式要求
+International arbitration serves as a preferred method for resolving cross-border disputes, providing a mechanism that is often more efficient and specialized than traditional court litigation. However, for an arbitral award to be recognized and enforceable, it must comply with specific formal requirements. Adherence to these requirements is critical, as non-compliance can lead to annulment or non-recognition of the award.
+国际仲裁是解决跨境争议的首选方法，提供了一种比传统法院诉讼更高效、更专业的机制。然而，仲裁裁决要获得承认和执行，必须符合特定的形式要求。遵守这些要求至关重要，因为不遵守这些要求可能会导致裁决被撤销或不被承认。
+Importance of Compliance
+Failure to meet formal requirements can jeopardize the validity of an arbitral award. This can lead to annulment (having the award set aside) or non-recognition and non-enforcement by national courts, thereby undermining the entire arbitration process.
+不满足形式要求可能会危及仲裁裁决的有效性。这可能导致国家法院撤销（撤销裁决）或不承认和不执行裁决，从而破坏整个仲裁程序。
+Sources of Form Requirements
+The formal requirements for arbitral awards are typically derived from three main sources:
+仲裁裁决的正式要求通常来自三个主要来源：
+Lex Arbitri (law of the place of arbitration) : These are the mandatory rules established by the jurisdiction in which the arbitration takes place. Lex Arbitri（仲裁地法律）：这些是仲裁发生地司法管辖区制定的强制性规则。
+Parties’ Agreement : Parties can agree on specific requirements as part of their arbitration agreement. 双方协议：双方可以就具体要求达成一致，作为仲裁协议的一部分。
+Applicable Institutional Rules : Institutional rules, such as those from the International Chamber of Commerce (ICC) or the American Arbitration Association (AAA), also set forth formal requirements for arbitral awards. 适用的机构规则：国际商会（ICC）或美国仲裁协会（AAA）等机构规则也规定了仲裁裁决的正式要求。
+UNCITRAL Model Law on International Commercial Arbitration (Art. 31)
+The United Nations Commission on International Trade Law (UNCITRAL) Model Law is a widely adopted legal framework that provides guidelines on the recognition and enforcement of arbitral awards. Article 31 of the UNCITRAL Model Law outlines several key formal requirements:
+《贸易法委员会国际商事仲裁示范法》（第 31 条）
+联合国国际贸易法委员会（贸易法委员会）示范法是一个广泛采用的法律框架，为仲裁裁决的承认和执行提供指导方针。《贸易法委员会示范法》第 31 条概述了几项关键的正式要求：
+Writing Requirement : The award must be documented in writing. 书面要求：裁决必须以书面形式记录下来。
+Signature Requirement : The award must be signed by the arbitrator(s). If there is more than one arbitrator, the signatures of a majority are sufficient, provided the reason for any omitted signature is stated. 签名要求：裁决必须由仲裁员签名。如果仲裁员人数超过一名，则多数人签名即可，但须说明省略签名的原因。
+Date and Place : The award must indicate the date and place of arbitration. 日期和地点：裁决必须注明仲裁日期和地点。
+Reasoning : The award must state the reasons upon which it is based unless the parties have agreed that no reasons are to be given. 理由：裁决必须说明其所依据的理由，除非双方同意不给出理由。
+Example of Compliance in Legislation
+In Hong Kong, the formal requirements for arbitral awards are codified in Section 67 of the Arbitration Ordinance (Cap 609). This provision largely mirrors the requirements set forth in the UNCITRAL Model Law, ensuring that awards made in Hong Kong comply with internationally recognized standards.
+在香港，仲裁裁决的正式要求载于《仲裁条例》（第 609 章）第 67 条。该规定很大程度上反映了《贸易法委员会示范法》中规定的要求，确保在香港作出的裁决符合国际公认的标准。
+In summary, the integrity and enforceability of international arbitral awards hinge on strict adherence to formal requirements dictated by legal frameworks, agreements between parties, and institutional rules. Ensuring compliance with these requirements is fundamental to the efficacy of the international arbitration process.
+总之，国际仲裁裁决的完整性和可执行性取决于严格遵守法律框架、当事人之间的协议和机构规则所规定的形式要求。确保遵守这些要求对于国际仲裁程序的有效性至关重要。
+Recourse Against Arbitral Award and Setting Aside Applications 针对仲裁裁决的追索权和撤销申请
+Arbitral awards, while usually final and binding, can be challenged in court under certain circumstances. The UNCITRAL Model Law on International Commercial Arbitration, adopted by many jurisdictions, provides a comprehensive framework for this process.
+仲裁裁决虽然通常是终局裁决并具有约束力，但在某些情况下可以在法庭上受到质疑。许多司法管辖区采用的《贸易法委员会国际商事仲裁示范法》为这一过程提供了全面的框架。
+Application to Set Aside Arbitral Awards Under UNCITRAL Model Law 根据《贸易法委员会示范法》申请撤销仲裁裁决
+Article 34(1) stipulates that recourse against an arbitral award is strictly limited to applications for setting aside the award.
+第 34 条第（1）款规定，对仲裁裁决的追索权严格限于申请撤销裁决。
+Key Grounds for Setting Aside :
+搁置的主要理由：
+Notice and Presentation : The applicant was not given proper notice of the arbitrator’s appointment or the arbitral proceedings and was unable to present their case (Art. 34(2)(a)(ii) ). 通知和陈述：申请人没有收到有关仲裁员的任命或仲裁程序的适当通知，并且无法陈述其案件（第 34(2)(a)(ii) 条）。
+Public Policy : The award conflicts with the public policy of the forum where the court is based (Art. 34(2)(b)(ii) ). 公共政策：该裁决与法院所在地的公共政策相冲突（第 34(2)(b)(ii) 条）。
+Timing for Applications 申请时间：
+The application must be made within three months from the date the applicant received the award or from the date on which any request was disposed of by the arbitral tribunal (Art. 34(3) ). 申请必须在申请人收到裁决之日或仲裁庭处理任何请求之日起三个月内提出（第 34(3) 条）。
+Hong Kong Context
+Hong Kong’s Arbitration Ordinance (Cap 609, Section 81) follows the same principles set by the UNCITRAL Model Law, providing a legal basis for setting aside arbitral awards within the jurisdiction. 香港《仲裁条例》（第 609 章第 81 条）遵循《贸易法委员会示范法》所规定的相同原则，为在管辖范围内撤销仲裁裁决提供了法律依据。
+Case Study: Sun Tian Gang v Hong Kong & China Gas (Jilin) Ltd [2016] HKEC 2128
+案例研究：孙天刚诉香港中华煤气（吉林）有限公司 [2016] HKEC 2128
+This landmark case confirms the grounds on which Hong Kong courts may set aside an arbitral award. 这一具有里程碑意义的案件证实了香港法院可以撤销仲裁裁决的理由。
+Case Details : 案例详情：
+The plaintiff was detained in Mainland China due to criminal charges and could not participate in the arbitration held in Hong Kong. 原告因刑事指控被拘留在中国内地，无法参加在香港举行的仲裁。
+The arbitration proceeded without the plaintiff’s knowledge, and the plaintiff did not receive proper notice. 仲裁在原告不知情的情况下进行，原告也没有收到适当的通知。
+The court found the invalid notice and absence from proceedings as a breach of natural justice, fairness, due process, and public policy. 法院认为无效通知和缺席诉讼违反了自然正义、公平、正当程序和公共政策。
+Despite the late application, the court recognized the exceptional circumstances of the plaintiff’s detention and extended the statutory period, emphasizing the importance of upholding natural justice. 尽管申请较晚，法院还是承认原告被拘留的特殊情况，延长了法定期限，强调维护自然正义的重要性。
+The Sun Tian Gang case demonstrates the Hong Kong courts’ commitment to upholding the fundamental principles of natural justice when considering applications to set aside arbitral awards, ensuring fairness and due process in international arbitration practice.
+孙天罡案表明香港法院在考虑撤销仲裁裁决的申请时致力于维护自然正义的基本原则，确保国际仲裁实践中的公平性和正当程序。
+仲裁费用
+International arbitration offers a specialized framework for resolving global disputes but involves significant costs that can impact the overall outcome for the parties involved. Understanding these costs, as defined by the UNCITRAL Arbitration Rules 2013, is critical for anyone engaging in or studying international arbitration.
+国际仲裁为解决全球争议提供了一个专门的框架，但涉及大量成本，可能会影响有关各方的整体结果。了解《2013 年贸易法委员会仲裁规则》所定义的这些费用对于任何从事或研究国际仲裁的人都至关重要。
+Categories of Costs
+Arbitration Costs（Procedural Costs）仲裁费用（程序费用）These costs include fees and expenses for arbitrators, administrative charges from arbitral institutions, and any additional assistance required by the tribunal, ensuring a structured process. 这些费用包括仲裁员的费用和开支、仲裁机构的行政费用以及仲裁庭为确保结构化流程所需的任何额外协助。

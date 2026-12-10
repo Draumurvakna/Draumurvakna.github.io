@@ -1,0 +1,48 @@
+The tribunal’s discretion extends not only to the allocation of costs but also to determining the reasonableness of the costs incurred. Considerations include:
+The number of issues determined in favor of each party
+The amount claimed versus the amount awarded
+The resources allocated to specific issues in pleadings and evidence
+Any interlocutory applications made
+The parties’ behavior during the proceedings
+A comparison of the parties’ respective costs
+This process is essentially a balancing exercise aimed at achieving a fair allocation of costs based on the totality of the circumstances.
+A recent development in the Arbitration Act 2025 has introduced an amendment that allows tribunals to make a costs order even if they lack jurisdiction over the dispute. This means that even if the tribunal finds it does not have the power to hear the case, it retains the authority to determine and allocate costs. This amendment ensures procedural fairness, allowing a party that has been involved in defending against an improper or improperly initiated arbitration to recover its legal expenses.
+C. Factors Affecting the Award of Costs
+The allocation of costs in international arbitration is ultimately guided by the principles of fairness and reasonableness. While the general rule favors the prevailing party recovering its costs, various factors, including the complexity of the case, the conduct of the parties, and the relative success of the parties on the claims, can influence the final decision. Tribunals are granted significant discretion in this area, ensuring that each case is assessed on its individual merits.
+1. Relative Success of the Parties
+Determining the “winner” or “loser” in an arbitration case is not always straightforward. Unlike a clear-cut win in a sports game, one party may succeed on several points but fail on a key issue that impacts the overall outcome. For instance, a party might win on minor claims but lose on a major issue, significantly affecting the party’s ability to recover funds. In such cases, the tribunal must carefully assess whether the successful party should be entitled to recover all legal costs or if a more equitable distribution is appropriate. In some instances, the tribunal may decide that both parties should bear their own costs or that the losing party only covers part of the costs.
+2. Complexity of the Dispute
+The scale and complexity of the dispute play a major role in cost allocation. In some cases, high costs may arise from the use of expert witnesses. A party might argue that the dispute requires expert evidence, while the opposing party may claim that the dispute is relatively straightforward. Ultimately, the tribunal will assess whether expert evidence was genuinely necessary or if it unnecessarily inflated the costs. If the tribunal finds that certain complexities, such as lengthy expert testimony, were not essential, it may adjust the cost allocation accordingly.
+3. Conduct of the Parties
+The conduct of the parties during the arbitration is a crucial factor in determining cost allocation. If one party is found to have introduced unnecessary complexity or acted in bad faith, the tribunal may be less inclined to award that party full reimbursement for its costs. For instance, engaging in overly technical arguments that complicate the proceedings without significantly advancing the resolution of the dispute may lead the tribunal to view the party unfavorably when allocating costs.
+Similarly, a party’s lack of cooperation in disclosing evidence or causing delays in the proceedings can impact the cost allocation. This includes failure to respond to requests, submitting contradictory statements, or introducing expert evidence late in the process, which can lead to additional time and costs. In such cases, the tribunal may decide not to allow the party to recover costs, even if they ultimately prevail in the arbitration, due to their conduct.
+Examples of Unhelpful Conduct:
+Failing to disclose requested evidence or documents
+Submitting contradictory statements
+Introducing expert testimony at a late stage, requiring further time for the opposing party to respond
+These actions can be seen as unhelpful or as wasting time, which the tribunal will consider when allocating costs.
+D. Costs allocation case example
+1. The Renco Group Inc v The Republic of Peru (UNCT/13/1)
+A notable case highlights how the tribunal handles cost allocation when the unsuccessful party has failed to meet procedural requirements. In this case, a party that acquired a mine in Peru brought a claim against Peru regarding environmental requirements. However, the waiver provided by the claimant, which was required under the governing law, was defective. As a result, the claim was dismissed, and the tribunal had to address the issue of cost allocation.
+Tribunal decided to depart from the presumption that the unsuccessful party bears the costs of the arbitration, and instead ordered each party to bear its own costs and half of the arbitration costs.
+Key Facts of the Case:
+The claimant submitted a defective waiver, which did not comply with the arbitration requirements
+Peru raised the issue of the waiver’s defect in 2014, after the arbitration had been ongoing for several years
+The tribunal dismissed the claim due to the defective waiver but had to determine the appropriate allocation of costs
+1
+💡 Why?
+The tribunal departed from the normal rule because both parties had some fault:
+Renco obviously made a big mistake by submitting a defective waiver.
+But Peru also did not act perfectly — it waited several years before officially complaining about the defective waiver.
+(Maybe if Peru had acted earlier, time and money could have been saved.)
+In short: The tribunal thought that both sides contributed to the waste of time and money, so it was fairer for each to bear their own costs and split the arbitration costs.
+Even though Renco lost the case, because Peru delayed raising the defect issue, the tribunal thought it was fairer for both sides to share the burden of the costs.
+(1) Background
+Renco claimed damages from Peru after Peru failed to fulfil its promise to clean up contamination in the soil at a smelting and refining complex, which it had sold to Renco in 1997.
+Article 10.18(2) of the US-Trade Promotion Agreement (“TPA”) contained a condition that no claim may be submitted to arbitration unless the relevant Notice of Arbitration is accompanied by a written waiver by the claimant of any right to initiate or continue before any administrative tribunal or court under the law of any party, or other dispute settlement procedures, any proceeding with respect to any measure alleged to constitute a breach referred to in Article 10.16 of the TPA.
+(2) The Dispute
+Renco filed an amended Notice of Arbitration in August 2011, which was accompanied by a written waiver. The final sentence of the waiver stated: “… the Claimant reserves the right to bring such claims in another forum for resolution on the merits.”
+Peru challenged the tribunal’s jurisdiction and argued that Renco’s waiver did not conform to the requirements of Article 10.18(2) as it contained a reservation of rights. However, Peru did not raise this objection until March 2014, after Renco had filed its Memorial on Liability, including witness statements and expert reports.
+The tribunal dismissed Renco’s claims, in a partial award on jurisdiction on 15 July 2016, on the basis that its waiver did not comply with the requirements of the TPA. The tribunal said that Article 10.18(2) did not permit any reservation of rights, which was exactly what Renco’s waiver was purporting to do.
+The Tribunal reserved its decision on the question of costs
+(3) The Parties’ Positions

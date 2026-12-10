@@ -1,0 +1,48 @@
+Party Costs : Each party incurs legal fees and expenses, including those for outside counsel, experts, witnesses, and translators, reflecting the bespoke nature of arbitration and its complex procedural requirements. 各方都会产生法律费用和开支，包括外部律师、专家、证人和翻译的费用和开支，这反映了仲裁的定制性质及其复杂的程序要求。
+UNCITRAL Arbitration Rules 2013
+Article 40: Definition of Costs : The tribunal is responsible for fixing arbitration costs in the final award or a separate decision. Costs include arbitrators’ fees, reasonable travel and other expenses, expert advice, witness expenses, legal costs, and fees of appointing authorities and the PCA Secretary-General.
+第 40 条 成本的定义：仲裁庭负责在最终裁决或单独决定中确定仲裁费用。费用包括仲裁员费用、合理差旅费和其他费用、专家建议、证人费用、法律费用以及指定机构和常设仲裁法院秘书长的费用。
+Article 41: Fees and Expenses of Arbitrators : Arbitrators’ fees should be reasonable, considering dispute complexity, amounts involved, time spent, and relevant case circumstances. Appointing authority schedules may guide fee determination, ensuring fairness and transparency.
+第 41 条：仲裁员的费用和开支：考虑到争议的复杂性、涉及金额、花费的时间以及相关案件情况，仲裁员的费用应合理。指定机构时间表可以指导费用确定，确保公平和透明。
+Article 42: Allocation of Costs : Generally, the unsuccessful party bears arbitration costs, but the tribunal can apportion costs based on case specifics. The final award or subsequent decisions outline any payable amounts between parties, emphasizing the tribunal’s equitable discretion.
+第 42 条：费用分配：一般情况下，败诉方承担仲裁费用，但仲裁庭可以根据案件具体情况分摊费用。最终裁决或随后的决定概述了双方之间的任何应付金额，强调仲裁庭的公平自由裁量权。
+Article 43: Deposit of Costs : Tribunals may request equal deposits from parties as an advance on costs, with supplementary deposits as proceedings continue. Failure to meet deposit requests can result in suspension or termination of proceedings, highlighting the importance of financial diligence. Post-termination or final award, the tribunal provides an accounting of deposits and refunds any unspent amounts.
+第 43 条：费用押金：仲裁庭可以要求当事人缴纳等额押金作为费用预付款，并在诉讼程序继续进行时补充押金。未能满足存款要求可能会导致程序暂停或终止，这凸显了财务尽职调查的重要性。终止或最终裁决后，仲裁庭会提供押金账目并退还任何未用金额。
+Cost Considerations
+Due to the high stakes involved, arbitration costs can be substantial, frequently exceeding US$1 million and sometimes reaching tens of millions for significant disputes. Parties value cost recovery as part of total compensation claims, with cost decisions significantly influencing the overall case outcome. However, unpredictable standards for cost decisions by arbitrators can affect parties’ strategies, making the choice between litigation and settlement more complex.
+由于涉及高风险，重大争议的仲裁费用可能会很高，通常超过 100 万美元，有时甚至高达数千万美元。各方将成本回收视为总赔偿索赔的一部分，成本决策对整个案件结果有重大影响。然而，仲裁员成本决策的不可预测的标准可能会影响当事人的策略，使诉讼与和解之间的选择变得更加复杂。
+Understanding these detailed aspects of arbitration costs ensures better prepared, informed participation in the international arbitration process, reflecting the nuanced balance of procedural fairness and financial consideration inherent in these proceedings.
+了解仲裁费用的这些详细方面可确保更好地准备、知情地参与国际仲裁程序，反映这些程序固有的程序公平性和财务考虑之间的微妙平衡。
+Yukos v the Russian Federation Arbitration Costs
+The arbitration costs in the landmark case of Yukos v the Russian Federation have been meticulously documented, providing a comprehensive view of the financial burdens incurred during various phases of the proceedings.
+尤科斯诉俄罗斯联邦这一具有里程碑意义的案件中的仲裁费用已被详细记录，提供了诉讼各个阶段所产生的财务负担的全面视图。
+Phase 1 Costs
+The first phase involved substantial legal representation costs, where Claimants employed 4 legal assistants and 31 attorneys. The total expenses amounted to USD 27,960,598.79 and GBP 996,962.10, covering extensive hours billed by both legal assistants and attorneys.
+第一阶段涉及大量法律代理费用，索赔人雇用了 4 名法律助理和 31 名律师。总费用达 27,960,598.79 美元和 996,962.10 英镑，涵盖法律助理和律师的大量工作时间。
+Phase 2 Costs
+The second phase saw an increase in the number of legal assistants to 7 and attorneys to 27, leading to an aggregate cost of USD 51,667,456.77 and GBP 69,500.00. This phase also included expenses, expert fees, and compensation for witnesses, highlighting the increased complexity and duration of the arbitration process.
+第二阶段将法律助理人数增加到 7 名，律师人数增加到 27 名，总费用为 51,667,456.77 美元和 69,500.00 英镑。这一阶段还包括费用、专家费用和证人报酬，凸显了仲裁过程的复杂性和持续时间的增加。
+Tribunal’s Decision on Costs
+The tribunal allocated a total arbitration cost of EUR 8,440,000, equally shared by both Claimants and Respondent, with detailed breakdowns of fees for each arbitrator reflecting their significant contributions. Furthermore, the tribunal recognized the Claimants’ higher costs due to the burden of proof and noted some expert fees as excessive but justified part of the cost awards due to the egregious nature of the Respondent’s actions.
+仲裁庭分配的仲裁费用总额为 8,440,000 欧元，由申请人和被申请人双方平均分担，并详细列出了每位仲裁员的费用细目，反映了他们的重大贡献。此外，仲裁庭承认原告因举证责任而承担较高费用，并指出，由于被申请人行为的恶劣性质，一些专家费用过高，但属于费用裁决的合理部分。
+In conclusion, the extensive documentation of costs in the Yukos arbitration showcases the financial complexities and burdens of international arbitration, underscoring the importance of careful cost management and allocation in high-stakes legal disputes.
+总之，尤科斯仲裁案中大量的费用记录显示了国际仲裁的财务复杂性和负担，强调了在高风险法律纠纷中仔细管理和分配费用的重要性。
+提高国际仲裁效率的努力
+In recent years, the arbitration community has focused on addressing escalating concerns about the rising costs and prolonged duration of arbitral proceedings. This effort has led to various innovative techniques and guidelines aimed at promoting time- and cost-efficiency in arbitration, as well as enhancing the overall transparency and predictability of cost decisions.
+近年来，仲裁界一直致力于解决人们对仲裁程序成本上升和持续时间延长的担忧。这项努力催生了各种创新技术和指南，旨在提高仲裁的时间和成本效率，并提高成本决策的整体透明度和可预测性。
+Techniques and Guidelines for Time- and Cost-Efficiency 时间和成本效率的技术和指南
+Expedited Procedures for Small Claims 小额索赔加急程序
+These streamlined procedures are designed for minor disputes, aiming to reduce both the time and costs associated with arbitration by simplifying and accelerating the process. 这些简化的程序是针对轻微争议而设计的，旨在通过简化和加速流程来减少与仲裁相关的时间和成本。
+Cost Orders to Deter Disruptive Tactics 阻止破坏性策略的成本命令：
+Arbitrators issue cost orders to penalize parties who engage in behavior that unnecessarily prolongs or complicates proceedings, thereby encouraging more efficient conduct. 仲裁员发布费用令来惩罚那些不必要地延长诉讼程序或使诉讼程序复杂化的当事人，从而鼓励更有效的行为。
+Incentives for Arbitrators 对仲裁员的激励：
+Arbitrators are motivated to issue their awards promptly through a system that adjusts their fees based on how quickly they complete their work. This could involve fee reductions for delays or increases for expedited resolutions. 仲裁员有动力通过一个系统迅速颁发裁决，该系统根据他们完成工作的速度调整费用。这可能涉及因延误而减少费用或因加急解决而增加费用。
+Increasing Transparency and Predictability 提高透明度和可预测性
+Establishing ‘Best Practices’ 建立“最佳实践”：
+The arbitration community is working towards developing standardized best practices for awarding costs, providing greater clarity and fairness in cost decisions. 仲裁界正在努力制定裁决费用的标准化最佳实践，以提高费用决策的清晰度和公平性。
+ICC Commission Report（2015）国际商会委员会报告（2015）：
+The ICC’s 2015 report on “Decisions on Costs in International Arbitration” is a pivotal document aimed at guiding arbitrators and parties in making more informed and transparent cost-related decisions. 国际商会 2015 年关于“国际仲裁费用决定”的报告是一份关键文件，旨在指导仲裁员和当事人做出更明智、更透明的费用相关决定。
+Revised Arbitration Rules 修改后的仲裁规则：
+Recent revisions to several sets of arbitration rules now include a rebuttable presumption that the successful party is entitled to recover its reasonable costs. This change promotes fairness while allowing the tribunal to consider specific circumstances of each case. 最近对几套仲裁规则的修订现在包括一项可反驳的推定，即胜诉方有权收回其合理费用。这一变化促进了公平，同时允许仲裁庭考虑每个案件的具体情况。
+Queen Mary University of London’s 2015 Survey
+The survey on Improvements and Innovations in International Arbitration highlighted that costs and delays are perceived as the worst characteristics of international arbitration. This finding underscores the necessity for ongoing reforms to address these critical issues. 关于国际仲裁的改进和创新的调查强调，成本和延误被认为是国际仲裁最糟糕的特征。这一发现强调了持续改革以解决这些关键问题的必要性。

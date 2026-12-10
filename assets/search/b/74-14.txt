@@ -1,0 +1,46 @@
+Mediation After Negotiation Failure : In the event of a dispute, parties agree to first attempt resolution through negotiation. If unsuccessful within forty-five days (or a mutually agreed longer period), the dispute will be submitted to mediation under the Commercial Mediation Rules of the American Arbitration Association (AAA). Costs of mediation are shared equally, but each party bears its own related expenses. Parties commit to participate in good faith for at least thirty days following the initial mediation session, facilitating constructive dialogue and potential resolution. 发生争议时，双方同意首先通过协商解决。如果在四十五天内（或双方商定的更长期限）未能成功，争议将根据美国仲裁协会（AAA）的商业调解规则提交调解。调解费用均摊，但各方自行承担相关费用。各方承诺在初次调解会议后至少三十天内真诚参与，以促进建设性对话和可能的解决方案。
+Written Dispute Notice: A party can issue a written dispute notice with a brief description of the issue, activating the mediation process. Following the notice, representatives from both sides have thirty days to resolve the issue through mediation. The mediator is selected by mutual agreement, and the Company is responsible for the mediator’s fees, promoting a fair and balanced mediation environment.
+书面争议通知：一方可以发出书面争议通知并简要描述问题，启动调解程序。通知发出后，双方代表有三十天的时间通过调解解决问题。调解员由双方协商选定，公司负责调解员费用，促进公平、平衡的调解环境。
+Sample Mediation Clauses in Treaties
+Central American Free Trade Agreement (Article 10.15) : This clause emphasizes initial dispute resolution through consultation and negotiation, potentially utilizing non-binding third-party procedures such as conciliation and mediation. It encourages the parties to engage in dialogue before escalation, promoting amicable settlements.
+中美洲自由贸易协定（第 10.15 条）：该条款强调通过协商和谈判初步解决争议，可能会利用调解和调停等不具约束力的第三方程序。它鼓励各方在事态升级之前进行对话，促进友好解决。
+Investment Agreement for the COMESA Common Investment Area (Article 26) : The agreement mandates a six-month cooling-off period during which parties must seek a mediator’s assistance to resolve disputes. This cooling-off period provides time for reflection and reconciliation, unless the parties mutually agree on an alternative dispute settlement method.
+COMESA 共同投资区投资协议（第 26 条）：该协议规定了六个月的冷静期，在此期间各方必须寻求调解员的协助来解决争端。冷静期为反思和和解提供了时间，除非双方共同商定替代的争端解决方法。
+These mediation clauses highlight the preference for resolving disputes amicably, efficiently, and confidentially, providing a neutral forum that minimizes costs and preserves business relationships.
+这些调解条款强调了友好、高效和保密地解决争议的偏好，提供了一个中立的论坛，最大限度地降低成本并维护业务关系。
+投资者与国家争端和国际协议的调解
+Mediation has become a pivotal mechanism in resolving investor-state disputes, with numerous international bodies and conventions enhancing its effectiveness and enforceability.
+调解已成为解决投资者与国家争端的关键机制，众多国际机构和公约增强了其有效性和可执行性。
+ICSID Services
+The International Centre for Settlement of Investment Disputes (ICSID) plays a crucial role in supporting mediation efforts. ICSID provides comprehensive services, including:
+解决投资争端国际中心（ICSID）在支持调解工作方面发挥着至关重要的作用。ICSID 提供全面的服务，包括：
+Facilities and Administrative Services : ICSID assists parties throughout the mediation process by offering dedicated staff to manage logistics and coordination. 设施和行政服务：ICSID 通过提供专门的工作人员来管理后勤和协调，在整个调解过程中为各方提供协助。
+Mediator Identification : Helps parties to identify qualified mediators tailored to their specific dispute needs. 调解员识别：帮助当事人确定适合其特定争议需求的合格调解员。
+Facilitation : Ensures effective communication between parties and the mediator, handling all organizational aspects of mediation sessions. 协助：确保当事人和调解员之间的有效沟通，处理调解会议的所有组织方面。
+Financial Management : Manages all financial aspects related to the mediation process. 财务管理：管理与调解过程相关的所有财务方面。
+Global Conference Facilities : Utilizes state-of-the-art facilities at the World Bank’s offices worldwide, providing an optimal environment for mediation sessions. 全球会议设施：利用世界银行世界各地办事处最先进的设施，为调解会议提供最佳环境。
+Customizable Services : Parties can choose the specific services they need, enhancing the flexibility and efficiency of the process. 可定制的服务：各方可以选择他们需要的具体服务，提高流程的灵活性和效率。
+调解和解协议执行公约 Convention on the Enforcement of Mediated Settlement Agreements
+The international framework for enforcing mediated settlement agreements is set to be significantly strengthened with the introduction of the Singapore Mediation Convention. This development marks a milestone in the field of international dispute resolution.
+随着《新加坡调解公约》的出台，执行调解和解协议的国际框架将得到显着加强。这一进展标志着国际争端解决领域的一个里程碑。
+UNCITRAL Approval
+Final Drafts Approval : In June at the 51st session of the United Nations Commission on International Trade Law (UNCITRAL), final drafts for the Convention on the Enforcement of Mediation Settlements and corresponding Model Law were approved. 最终草案批准：6 月，联合国国际贸易法委员会（UNCITRAL）第 51 届会议批准了《执行调解和解公约》及相应示范法的最终草案。
+Singapore Mediation Convention : Expected to be officially named and signed in Singapore in 2019. 新加坡调解公约：预计 2019 年在新加坡正式命名并签署。
+Ratification Process 批准程序
+Requirement : The Convention comes into force once ratified by at least three member states. 要求：该公约一旦获得至少三个成员国批准即生效。
+UNCITRAL Working Group II : The approval culminated years of effort by UNCITRAL Working Group II, aiming to create an international regime to enforce mediated settlements. 贸易法委员会第二工作组：该批准是贸易法委员会第二工作组多年努力的结果，旨在建立一个执行调解和解的国际制度。
+Similarity to New York Convention : The Convention is aimed at providing a regime similar to the 1958 New York Convention for the enforcement of arbitral awards. 与《纽约公约》的相似之处：该公约旨在提供类似于 1958 年《纽约公约》的仲裁裁决执行制度。
+Benefits : This framework is expected to enhance the appeal of mediation for international parties, offering cost efficiencies and supporting the global enforceability of mediated agreements. 好处：该框架预计将增强调解对国际当事人的吸引力，提供成本效率并支持调解协议的全球可执行性。
+By providing a neutral and structured environment, along with an effective enforcement framework, international mediation through ICSID services and the forthcoming Singapore Mediation Convention represents a significant advancement in resolving investor-state disputes.
+通过提供中立和结构化的环境以及有效的执行框架，通过 ICSID 服务进行的国际调解以及即将出台的新加坡调解公约代表了解决投资者与国家争端方面的重大进步。
+调解和仲裁的区别
+In commercial and international disputes, mediation and arbitration are two prominent methods utilized for resolving conflicts. Both approaches serve to offer alternative pathways compared to traditional litigation, promoting efficiency, neutrality, and enforceability.
+在商业和国际纠纷中，调解和仲裁是解决冲突的两种重要方法。与传统诉讼相比，这两种方法都提供了替代途径，提高了效率、中立性和可执行性。
+Mediation
+Mediation involves the appointment of a neutral mediator who aids the parties in reaching a resolution. Unlike other dispute resolution methods, mediation is a party-driven process, meaning the parties have significant control and flexibility. The mediator assists in facilitating discussions and negotiations, but the parties ultimately control the outcome. They can accept or reject the proposed mediated settlement agreement.
+调解涉及任命一名中立调解员，帮助各方达成解决方案。与其他争议解决方法不同，调解是一个当事人驱动的过程，这意味着当事人拥有显著的控制权和灵活性。调解员协助促进讨论和谈判，但各方最终控制结果。他们可以接受或拒绝拟议的调解和解协议。
+In certain jurisdictions, mediation is guided by a statutory framework that establishes the legal context and rules for the process. The mediated settlement agreement, once accepted by the parties, is enforceable as a contract. However, the enforceability of such agreements has been further enhanced with the introduction of the Singapore Convention, which provides a uniform framework for the cross-border enforcement of mediated settlements.
+在某些司法管辖区，调解受法定框架的指导，该框架规定了流程的法律背景和规则。调解达成的和解协议一旦被当事人接受，即可作为合同强制执行。然而，随着《新加坡公约》的出台，此类协议的可执行性得到了进一步增强，该公约为调解和解的跨境执行提供了统一框架。
+Arbitration
+Arbitration involves the appointment of a neutral tribunal to adjudicate the dispute. The parties have the autonomy to agree on the procedural rules governing the arbitration, providing a flexible and tailored process. However, they must also comply with the mandatory laws of the legal seat of the arbitration, which sets the legal context and boundaries for the arbitration process.
+仲裁涉及任命一个中立法庭来裁决争议。当事人可以自主商定仲裁程序规则，提供灵活且量身定制的程序。然而，他们还必须遵守仲裁合法所在地的强制性法律，该法律为仲裁程序设定了法律背景和边界。

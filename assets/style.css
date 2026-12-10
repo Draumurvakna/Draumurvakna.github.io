@@ -289,6 +289,16 @@ h3 { font-synthesis: none; }
   mask-image: linear-gradient(to top, #000 0%, #000 30%, transparent 100%);
 }
 @keyframes drift { to { transform: translate3d(7%, -5%, 0); } }
+/* 玻璃上停着、滑落的雨滴：assets/rain.js 画在这层 canvas 上，位置在照片之上、雾之下 */
+.hero-rain {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  transition: filter .6s ease;
+}
 
 .hero-title {
   grid-column: 3 / 4;
@@ -529,7 +539,8 @@ h3 { font-synthesis: none; }
   background: radial-gradient(closest-side, rgb(255 232 196 / .085), rgb(255 232 196 / .03) 55%, transparent);
 }
 :root[data-theme="dark"] .plate img { filter: brightness(.82) contrast(.96); }
-:root[data-theme="dark"] .hero-plate img { filter: brightness(.9) saturate(.95); }
+:root[data-theme="dark"] .hero-plate img,
+:root[data-theme="dark"] .hero-rain { filter: brightness(.9) saturate(.95); }
 :root[data-theme="dark"] .hero-plate::before { opacity: .35; }
 
 /* ---------- 7. 最新一件 ---------- */
@@ -1012,23 +1023,6 @@ h3 { font-synthesis: none; }
 .row-title .ico { width: 15px; height: 15px; margin-left: 8px; color: var(--ink-3); vertical-align: -1px; }
 .row-cat { font-size: 12.5px; letter-spacing: .2em; color: var(--ink-3); white-space: nowrap; }
 .row-no { font: italic 500 16px/1 var(--f-latin); color: var(--ink-3); text-align: right; white-space: nowrap; }
-.peek {
-  position: fixed;
-  left: 0;
-  top: 0;
-  z-index: 60;
-  width: 250px;
-  overflow: hidden;
-  border-radius: 14px;
-  background: var(--paper);
-  box-shadow: var(--shadow-lift);
-  pointer-events: none;
-  opacity: 0;
-  transform: translate(-50%, -104%) scale(.96);
-  transition: opacity .25s, transform .25s;
-}
-.peek.is-on { opacity: 1; transform: translate(-50%, -110%) scale(1); }
-.peek img { display: block; width: 100%; height: auto; }
 .tag-index { padding-top: clamp(28px, 4vw, 60px); align-items: start; row-gap: 22px; }
 .tag-index .ti-head { grid-column: 1 / 4; }
 .tag-index .ti-head h2 { margin: 0; font: 400 30px/1.3 var(--f-display); }
@@ -1142,6 +1136,22 @@ h3 { font-synthesis: none; }
 .res-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .res-thumb.is-empty { display: grid; place-items: center; font: italic 500 28px/1 var(--f-latin); color: var(--ink-3); background: linear-gradient(160deg, rgb(var(--paper-rgb) / .9), rgb(var(--wall-rgb) / .9)); }
 .res-empty { padding: 40px 22px; color: var(--ink-2); }
+.res-more { padding: 22px 0 4px; text-align: center; }
+.res-more button {
+  font: inherit;
+  font-size: 14px;
+  letter-spacing: .1em;
+  color: var(--ink-2);
+  background: rgb(var(--paper-rgb) / .72);
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 28px;
+  cursor: pointer;
+  box-shadow: var(--shadow-soft);
+  transition: background .3s ease, color .3s ease;
+}
+.res-more button:hover { color: var(--ink); background: var(--paper); }
+.res-more button:disabled { opacity: .5; cursor: default; }
 
 /* ---------- 16. 关于 ---------- */
 .about-head { padding-top: clamp(44px, 7vw, 112px); align-items: center; row-gap: 36px; }
@@ -1270,6 +1280,23 @@ h3 { font-synthesis: none; }
 .plate img,
 .room { transition: none !important; }
 }
+
+/* 页面过渡：换页时整页像隔着起雾的玻璃淡出淡入；点开的那一篇，标题和图版从列表移到文章页上。
+   开关是主题配置的 transitions，开启的那条规则写在 layout.ejs 的 <head> 里；名字的分配见 app.js「页面之间」。
+   浏览器不支持、或系统设置了「减少动态效果」时，照常直接换页，下面这些样式不起作用。 */
+.post-title { view-transition-name: aw-title; }
+.post-cover .plate { view-transition-name: aw-plate; }
+::view-transition-old(root) { animation: .3s cubic-bezier(.4, 0, 1, 1) both aw-mist-out; }
+::view-transition-new(root) { animation: .5s cubic-bezier(.2, .7, .2, 1) .06s both aw-mist-in; }
+::view-transition-group(aw-title),
+::view-transition-group(aw-plate) { animation-duration: .6s; animation-timing-function: cubic-bezier(.22, .8, .24, 1); }
+::view-transition-old(aw-title) { animation-duration: .26s; }   /* 两边断行不同，旧标题早点淡掉，免得留下残影 */
+::view-transition-new(aw-title) { animation-duration: .42s; }
+::view-transition-group(aw-plate) { overflow: clip; border-radius: var(--r-plate); }
+::view-transition-old(aw-plate),
+::view-transition-new(aw-plate) { height: 100%; object-fit: cover; }
+@keyframes aw-mist-out { to { opacity: 0; filter: blur(6px); } }
+@keyframes aw-mist-in { from { opacity: 0; filter: blur(6px); } }
 
 /* ---------- 21. 平板 ---------- */
 @media (max-width: 1099px) {

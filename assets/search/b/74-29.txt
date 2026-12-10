@@ -1,0 +1,45 @@
+The judicial stance, as seen in the Paris Cour d’appel’s judgment in OIAETI v. SOFIDIF (1986), reinforces that the consensual nature of arbitration does not extend to third parties. It restricts the effects of a contract to the contracting parties, barring any involuntary intervention or guarantee procedures.
+国内判例法：
+从巴黎上诉法院对 OIAETI 诉 SOFIDIF（1986 年）一案的判决中可以看出，司法立场强调仲裁的合意性质不适用于第三方。它将合同的效力限于缔约方，禁止任何非自愿的干预或担保程序。
+Arbitration Case Law :
+Arbitration-specific case law, such as the Ad Hoc Award in Banque Arabe et Int’l d’Inv. v. Inter-Arab Inv. Guar. Corp. (1994), upholds that only those parties who have expressly agreed in writing to arbitrate can participate in proceedings. This principle underscores the voluntary nature of arbitration, as recognized internationally by the New York Convention.
+仲裁判例法：
+具体仲裁判例法，如阿拉伯银行和国际投资银行案中的特设裁决。五.阿拉伯国家间投资公司瓜尔 Corp.（1994 年）坚持认为，只有那些以书面形式明确同意仲裁的当事人才能参加仲裁程序。这一原则强调了《纽约公约》在国际上承认的仲裁的自愿性质。
+Institutional Rules :
+Under institutional frameworks, Article 1(1) of the 2010 UNCITRAL Rules stipulates that these rules apply to disputes arising from a defined legal relationship, regardless of whether it is contractual, provided the parties have agreed to arbitration. This reinforces privity by ensuring only those in agreement are bound and can engage in arbitration.
+机构规则：
+在体制框架下，2010 年《贸易法委员会规则》第 1 条第（1）款规定，本规则适用于由确定的法律的关系产生的争议，而不论这种关系是否是合同关系，但当事人必须同意仲裁。这通过确保只有那些达成协议的人受到约束并可以参与仲裁来加强当事人之间的关系。
+In summary, privity of contract in arbitration is a widely acknowledged principle across various legal and institutional frameworks, ensuring that arbitration remains a consensual and structured process confined to the parties expressly agreeing to it.
+总之，仲裁中的合同相对性是各种法律的和体制框架中广泛承认的一项原则，确保仲裁仍然是一个仅限于明确同意仲裁的当事人的合意和结构化的程序。
+仲裁协议的签署人和非签署人
+In most arbitration agreements, the parties involved are typically only those who have formally executed the underlying contract containing the arbitration clause. To establish who the parties to the arbitration agreement are, it is often sufficient to examine the contract’s signature page or the recitals to see the designated entities. Other entities, known as “non-signatories,” are generally not considered parties to the arbitration agreement and thus cannot enforce or be bound by its terms.
+在大多数仲裁协议中，所涉当事方通常只是正式执行了载有仲裁条款的基础合同的当事方。要确定谁是仲裁协议的当事人，通常只需查看合同的签字页或陈述部分，以确定指定的实体。被称为“非签署方”的其他实体一般不被视为仲裁协议的当事方，因此不能执行其条款或受其约束。
+Signatories Issues | Agency 签署国问题|机构
+The party executing a contract does not automatically become a party to that contract or its associated arbitration clause. Under many legal systems, an agent or representative may sign an agreement on behalf of a principal, rendering the principal a party to the agreement while the agent or representative, in their individual capacity, is not. This rule frequently applies when officers or agents sign agreements on behalf of corporate entities, resulting in the corporation being a party to the agreement, but not the individual officer or agent.
+执行合同的当事人并不自动成为该合同或其相关仲裁条款的当事人。在许多法律的制度下，代理人或代表可代表委托人签署协议，使委托人成为协议的当事人，而代理人或代表以其个人身份不是。这一规则经常适用于高级职员或代理人代表公司实体签署协议的情况，导致公司成为协议的一方，而不是个别高级职员或代理人。
+Signatory status often serves as a basis for concluding that an entity is a party to a contract. However, this conclusion ultimately depends on the applicable contract law, which usually provides that signatories are parties to the agreements they execute, although there can be exceptions.
+签署人地位往往是认定一实体为合同当事人的依据。然而，这一结论最终取决于适用的合同法，合同法通常规定，签字人是其执行的协议的当事人，尽管可能有例外。
+Signatories Issues | Non-Signatories 签署国问题|非签署
+Interestingly, entities that have not formally executed an arbitration agreement, or the underlying contract containing the arbitration clause, may still be bound by the arbitration agreement. This binding can occur despite their non-signatory status under circumstances supported by contract, agency, and corporate law principles. Thus, non-signatories may find themselves both bound and benefitted by the terms of an arbitration agreement.
+有意思的是，尚未正式执行仲裁协议或载有仲裁条款的基本合同的实体可能仍受仲裁协议的约束。这种约束力可以发生，尽管他们的非签字人地位的情况下，支持合同，代理，和公司法原则。因此，非签署方可能会发现自己既受仲裁协议条款的约束又从中受益。
+Case Law Reference: Thomson-CSF, SA v. Am. Arbitration Ass’n 判例法参考：Casson-CSF，SA v. Am.仲裁协会
+The case of Thomson-CSF, SA v. Am. Arbitration Ass’n (64 F.3d 773, 776 (2d Cir. 1995)) underlines that arbitration, although consensual by nature, does not restrict the obligation to arbitrate solely to those who have personally signed the agreement. The court clarified that a non-signatory party might be bound by an arbitration agreement if ordinary principles of contract and agency dictate so. Determining when a non-signatory is bound or benefitted by an international arbitration agreement typically requires the application of generally applicable contract, agency, and corporate law principles, ensuring fair and equitable enforcement.
+1999 年，在美国，Anv.仲裁协会（64 F.3d 773，776（2d Cir. 1995 年）强调，仲裁虽然具有合意性质，但并不将仲裁义务仅限于亲自签署协议的人。法院澄清说，如果合同和代理的一般原则要求这样做，非签字方当事人可能受仲裁协议的约束。确定非签署方何时受国际仲裁协议的约束或受益通常需要适用普遍适用的合同，代理和公司法原则，确保公平和公正的执行。
+This nuanced approach to arbitration agreements emphasizes the importance of understanding the roles and responsibilities ascribed to both signatories and non-signatories, ensuring that the arbitration process remains effective and just.
+对仲裁协议采取这种细致入微的做法，强调了理解赋予签署方和非签署方的作用和责任的重要性，以确保仲裁程序保持有效和公正。
+理解国际仲裁协议中的非签字问题
+In the realm of international arbitration, resolving disputes about non-signatory parties presents a complex challenge, primarily due to the absence of clear legislative provisions.
+在国际仲裁领域，解决涉及非签署方的争议是一项复杂的挑战，主要是由于缺乏明确的立法规定。
+Absence of Legislative Provisions Regarding Non-Signatory Issues :
+International arbitration conventions like the New York Convention and national arbitration legislation such as the UNCITRAL Model Law provide no explicit guidelines for identifying parties to an arbitration agreement. They merely state that such agreements are binding. Few national statutes, such as Peruvian Arbitration Law (Art. 14), exceptionally clarify that active participation in a contract’s negotiation or performance might bind non-signatories.
+缺乏关于非签署问题的立法规定：
+《纽约公约》等国际仲裁公约和《贸易法委员会示范法》等国家仲裁立法没有为确定仲裁协议当事人提供明确的准则。他们只是说这些协议具有约束力。很少有国家法规，如《秘鲁仲裁法》（第 14 条），例外地澄清，积极参与合同的谈判或履行可能对非签字人具有约束力。
+Generally-Applicable Rules of Contract Law :
+Courts and tribunals often resort to a variety of legal theories based on contract and commercial laws to bind non-signatories to arbitration agreements. Key principles include agency (both actual and apparent), implied consent, estoppel, and the notion of alter ego, among others. These legal theories enable entities who have not signed an arbitration agreement to be still subjected to, or invoke, the arbitration clause.
+合同法的一般适用规则：
+法院和法庭经常诉诸以合同法和商法为基础的各种法律的理论，以约束非仲裁协议签署方。主要原则包括代理（包括实际的和表面的）、默示同意、禁止反言和另一个自我的概念等。这些法律的理论使未签署仲裁协议的实体仍受仲裁条款约束或援引仲裁条款。
+Application of Legal Bases for Subjecting Non-Signatories to Arbitration Agreement :
+Identifying whether a non-signatory is bound by an arbitration agreement generally requires detailed, case-specific analysis. Factors considered include the nature of the commercial relationship, corporate linkage, the parties’ intentions (express or implied), and the extent of involvement in the contract. A notable viewpoint, highlighted in interim awards such as ICC Case No. 9517, stresses that examining the scope of obligations and rights concerning non-signatories is central to resolving these disputes.
+使非签署人服从仲裁协议的法律的依据的适用：
+确定非签署方是否受仲裁协议约束，一般需要进行详细的、针对具体案件的分析。考虑的因素包括商业关系的性质、公司联系、当事人的意图（明示或暗示）以及参与合同的程度。国际商会第 9517 号案件等临时裁决中强调的一个值得注意的观点强调，审查非签署方的义务和权利的范围是解决这些争端的核心。
+Different Characterizations of Non-Signatory Status :

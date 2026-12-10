@@ -1,0 +1,58 @@
+In equating “national” policy with United States “public” policy, the appellant quite plainly misses the mark. To read the public policy defense as a parochial device protective of national political interests would seriously undermine the Convention’s utility. This provision was not meant to enshrine the vagaries of international politics under the rubric of “public policy.” Rather, a circumscribed public policy doctrine was contemplated by the Convention’s framers and every indication is that the United States, in acceding to the Convention, meant to subscribe to this supranational emphasis. Cf. Scherk v. Alberto-Culver Co., U.S., 42 U.S.L.W. 4911, 4915-16 n. 15 (June 17, 1974).5
+To deny enforcement of this award largely because of the United States falling out with Egypt in recent years would mean converting a defense intended to be of narrow scope into a major loophole in the Convention’s mechanism for enforcement. We have little hesitation, therefore, in disallowing Overseas proposed public policy defense.
+(2) Ministry of Defense & Iran Case (US, 2011)
+Background: A challenge to enforce an award in favor of Iran based on US sanctions and foreign policy.
+Iran’s Ministry of Defense (successor to Iran’s old Ministry of War) won an arbitration award against Cubic Defense Systems, Inc. (a U.S. company) in an international arbitration (ICC case).
+Cubic tried to block enforcement of the award in U.S. court, arguing that U.S. sanctions and hostile relations with Iran made it against U.S. public policy to enforce the ruling.
+The U.S. government (as a “friend of the court” or amicus curiae) supported enforcing the award, saying it did not violate U.S. policy.
+Court Ruling: The court confirmed that national policy expressions cannot override international enforcement principles under the New York Convention. National policy is relevant but must be weighed against the international framework.
+“National Policy” ≠ Automatic Bar to Enforcement
+Just because the U.S. and Iran have bad relations or sanctions doesn’t automatically mean enforcing an arbitration award is against U.S. public policy.
+Courts have ruled before (like in Parsons Whittemore) that letting political disputes block arbitration awards would weaken international business law.
+But the U.S. Government’s Opinion Matters
+Since Cubic argued that U.S.-Iran tensions should prevent enforcement, the court looked at what the U.S. government said.
+The government confirmed that enforcing this award would NOT harm U.S. policy—so the court gave that view heavy weight.
+The Ministry of Defense and Support for the Armed Forces of the Islamic Republic of Iran, as Successor in Interest to the Ministry of War of the Government of Iran v. Cubic Defense Systems, Inc, Court of Appeals, Ninth Circuit, United States of America, 15 December 2011, 665 F.3d 1091.
+Finally, as noted, the United States as amicus curiae supports affirmance of the district court’s confirmation of the ICC’s award. An expression of national policy is not necessarily dispositive of the public policy issue under the Convention. See Parsons Whittemore, 508 F.2d at 974 (“To read the public policy defense as a parochial device protective of national political interests would seriously undermine the Convention’s utility.”). Nonetheless, given Cubic’s invocation of our country’s fraught relationship with Iran as expressed through various trade sanctions, the government’s confirma- tion that the ICC’s award comports with the national and for- eign policy of the United States is entitled to great weight.
+Political tensions alone usually aren’t enough to ignore an arbitration award. Courts won’t let companies use “public policy” as an excuse just because their government doesn’t like the other country. But if the U.S. government itself says enforcement is okay, that’s a strong argument in favor.
+(3) Eco Swiss China Time Ltd v. Benetton (1999, EU)
+Background: A case concerning whether mandatory EU law (Article 85 EC Treaty) could override an arbitral award.
+Court Ruling: The court ruled that EU competition law was so fundamental that the award was void under EU law, demonstrating the supremacy of mandatory national laws.
+Eco Swiss China Time Ltd v. Benetton International NV, [1999] ECR 1–3055
+However, according to Article 3(g) of the EC Treaty (now, after amendment, Article 3(1)(g)EC), Article 85 of the Treaty constitutes a fundamental provision which is essential for the accomplishment of the tasks entrusted to the Community and, in particular, for the functioning of the internal market. The importance of such a provision led the framers of the Treaty to provide expressly, in Article 85(2) of the Treaty, that any agreements or decisions prohibited pursuant to that article are to be automatically void.
+4. Mandatory Rules of Law (Non-Derogable by Contract)
+Certain legal principles are so essential that they cannot be waived by agreement in arbitration. These principles are embedded in public policy and mandatory rules of law.
+In the context of the European Union (EU), for instance, certain provisions of the EC Treaty (now part of EU law) create mandatory rules, such as those related to the internal common market. These rules bind member states together and cannot be violated by private agreements, including arbitral awards.
+In Eco Swiss v. Benetton (1999), Article 85 of the EC Treaty (on competition law) was treated as a mandatory rule. The Court held that an arbitral award that violated such mandatory EU rules could not be enforced, as this would breach public policy.
+Mandatory rules reflect deep, core values of a legal system. If an arbitral award violates these rules, enforcement may be refused on public policy grounds. However, the threshold remains very high — trivial or procedural issues are not enough. Public policy includes domestic public policy applied to international disputes (per Hebei case).
+“Public Policy” is not about every little rule. It’s about the core values of justice and fairness in a country. Courts apply their own deep values, even in international cases.
+e.g. In Hong Kong (Hebei case), actual bias is a serious issue, but small procedural mistakes won’t stop enforcement.
+Jurisdiction
+Key Principle
+Case
+Outcome
+France
+Creditors’ actions must be suspended during bankruptcy
+Mandataires judiciaires Associés v. ICCE (2009)
+The court said this rule is part of public policy. If ignored, the award won’t be enforced.
+China
+Futures trading offshore forbidden
+ED & F Man v. China National Sugar (2003)
+The award was refused because it involved illegal futures trading.
+Germany
+Arbitration of insolvency disputes permitted
+OLG Karlsruhe (2012)
+The court said arbitrating bankruptcy disputes does not break public policy.
+Hong Kong
+Only serious breaches justify refusal based on public policy
+Hebei Import & Export v. Polytek (1999)
+Actual unfairness (“actual bias”) is needed. Mere “appearance of bias” (looking unfair) is not enough.
+It is recognized that it would be impossible to create a full, universal list of what constitutes public policy globally.
+Notable Cases Involving Mandatory Rules of Law:
+Mandataires judiciaires Associés v. International Company for Commercial Exchanges (France, 2009)
+The principle that creditor actions are stayed during bankruptcy was held to be part of public policy.
+ED & F Man v. China National Sugar & Wines Group (China, 2003)
+The court refused to recognize an award related to offshore futures transactions, considering it in conflict with Chinese mandatory rules forbidding futures contracts.
+Oberlandesgericht [OLG] Karlsruhe, Germany, 9 Sch 02/09, 4 January 2012.
+The arbitration of insolvency disputes is not contrary to public policy.
+Hebei Import & Export Corp v Polytek Engineering Co Ltd, Court of Final Appeal, Hong Kong, 9 February 1999, [1999] 2 HKC 205

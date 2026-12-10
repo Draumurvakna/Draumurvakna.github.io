@@ -1,0 +1,48 @@
+National courts are involved only as the final enforcers of awards, rather than as active participants in the arbitration process. 国家法院仅作为裁决的最终执行者，而不是仲裁过程的积极参与者。
+Limited National Court Involvement 国家法院的有限参与：
+The enforcement mechanism under the ICSID Convention does not provide national courts with the authority to review awards. 《ICSID 公约》下的执行机制并未赋予国家法院审查裁决的权力。
+This enhances the finality and stability of awards issued under the ICSID framework. 这增强了 ICSID 框架下颁发的裁决的最终性和稳定性。
+In summary, while both the New York Convention and the ICSID Convention aim to facilitate and strengthen the investor-State arbitration system, they do so through different mechanisms and with varying degrees of judicial non-interference. The New York Convention integrates closely with national legal systems, allowing for limited judicial review, whereas the ICSID Convention establishes a more autonomous framework with minimal court interference, ensuring the finality and enforceability of arbitral awards.
+总之，虽然《纽约公约》和《ICSID 公约》都旨在促进和加强投资者与国家之间的仲裁制度，但它们通过不同的机制和不同程度的司法不干涉来实现这一目标。《纽约公约》与国家法律体系紧密结合，允许有限的司法审查，而《ICSID 公约》则建立了一个更加自主的框架，将法院干预降至最低，确保了仲裁裁决的终局性和可执行性。
+Procedural Conduct in International Arbitration 国际仲裁的程序行为
+In international arbitration, procedural conduct is a critical factor that significantly influences the efficiency and fairness of the dispute resolution process. Unlike domestic court proceedings, international arbitration does not adhere to a rigid procedural code. Instead, the procedural elements are predominantly in the hands of the parties and the arbitral tribunal, providing a high degree of flexibility.在国际仲裁中，程序行为是显着影响争议解决过程效率和公平性的关键因素。与国内法院诉讼不同，国际仲裁不遵守严格的程序规则。相反，程序要素主要掌握在当事人和仲裁庭手中，提供了高度的灵活性。
+概述
+Control Over Procedure :The procedural conduct of international arbitration allows parties to tailor their dispute resolution process to their specific needs. Both parties and arbitral tribunals have substantial latitude in designing the proceedings, which includes determining the applicable laws and selecting arbitrators with relevant expertise. This autonomy can lead to more efficient and specialized dispute resolution.
+控制程序：国际仲裁的程序性允许当事人根据自己的具体需求定制争议解决流程。当事人和仲裁庭在设计程序时拥有很大的自由度，包括确定适用的法律和选择具有相关专业知识的仲裁员。这种自主权可以带来更高效、更专业的争议解决。
+No General Procedural Code :The absence of a universal procedural code for international arbitration can be seen as both an advantage and a disadvantage. On one hand, it provides parties with the flexibility to create a custom process that suits their particular circumstances. On the other hand, it can lead to uncertainty and inconsistency in how different arbitrations are conducted.
+无通用程序：国际仲裁缺乏通用程序守则既可以被视为优点，也可以被视为缺点。一方面，它为各方提供了创建适合其特定情况的自定义流程的灵活性。另一方面，它可能导致不同仲裁的进行方式存在不确定性和不一致。
+Domestic Rules of Civil Procedure :In international arbitration, the mandatory application of domestic civil procedure rules is generally avoided. Instead, the procedural rules are either agreed upon by the parties or specified by the arbitrators. This freedom allows for a more streamlined process, free from the often complex and stringent requirements of domestic litigation.
+国内民事诉讼规则：在国际仲裁中，一般避免强制适用国内民事程序规则。相反，程序规则要么由当事人商定，要么由仲裁员指定。这种自由使得程序更加简化，不受国内诉讼通常复杂和严格的要求的影响。
+Institutional Rules :Certain institutions, such as the International Chamber of Commerce (ICC), provide that arbitral tribunals may determine their procedural rules. These can include, but are not limited to, the procedural rules of national law. Arbitrators have the liberty to accept these rules, but they are not compelled to do so, allowing for further flexibility.
+机构规则：某些机构，例如国际商会（ICC），规定仲裁庭可以决定其程序规则。这些可以包括但不限于国家法律的程序规则。仲裁员可以自由地接受这些规则，但他们并非被迫这样做，从而具有更大的灵活性。
+Institutional vs. Ad Hoc Arbitration：机构仲裁与临时仲裁
+Institutional Arbitration : Governed by the established rules of an arbitral institution, providing a structured framework that can enhance predictability and reliability.机构仲裁：受仲裁机构既定规则管辖，提供可增强可预测性和可靠性的结构化框架。
+Ad Hoc Arbitration : Offers greater flexibility as it is not bound by institutional rules, but necessitates a higher degree of agreement between parties on procedural matters.临时仲裁：提供更大的灵活性，因为它不受机构规则的约束，但需要各方就程序事项达成更高程度的协议。
+HKIAC Administered Arbitration Rules – Section IV
+The Hong Kong International Arbitration Centre (HKIAC) provides specific guidelines under its administered arbitration rules, covering various aspects of procedural conduct:
+HKIAC 机构仲裁规则 – 第四节：香港国际仲裁中心（HKIAC）根据其管理仲裁规则提供了具体指南，涵盖程序行为的各个方面：
+General Provisions (Article 13) : Establishes the basic framework and principles.一般规定（第 13 条）：建立基本框架和原则。
+Seat and Venue (Article 14) : Determines the location of arbitration.地点和地点（第 14 条）：确定仲裁地点。
+Language (Article 15) : Specifies the language for proceedings.语言（第 15 条）：指定诉讼程序的语言。
+Statement of Claim and Defence (Articles 16 & 17) : Outlines requirements for initial submissions.索赔和答辩声明（第 16 条和第 17 条）：概述了初次提交的要求。
+Amendments (Article 18) , Jurisdiction (Article 19) , Further Written Statements (Article 20) : Detail procedures for modifying claims, establishing authority, and submitting additional statements.修正案（第 18 条）、管辖权（第 19 条）、进一步书面声明（第 20 条）：修改权利要求、建立权限和提交附加声明的详细程序。
+Evidence and Hearings (Article 22) : Governs the submission and evaluation of evidence.证据和听证会（第 22 条）：管辖证据的提交和评估。
+Interim Measures (Article 23) and Security for Costs (Article 24) : Provide guidelines for protective and emergency measures.临时措施（第 23 条）和费用保障（第 24 条）：提供保护和紧急措施指南。
+Tribunal-Appointed Experts (Article 25) : Rules on the use of expert testimony.仲裁庭指定的专家（第 25 条）：关于使用专家证词的规则。
+Default (Article 26) : Addresses non-participation by a party.默认（第 26 条）：解决一方不参与的问题。
+Joinder of Additional Parties (Article 27) and Consolidation of Arbitrations (Article 28) : Rules for involving additional parties or combining proceedings.追加当事人的加入（第 27 条）和仲裁的合并（第 28 条）：涉及追加当事人或合并程序的规则。
+Single Arbitration under Multiple Contracts (Article 29) : Provisions for arbitrations involving multiple agreements.多份合同下的单一仲裁（第 29 条）：涉及多份协议的仲裁的规定。
+Closure of Proceedings (Article 30) and Waiver (Article 31) : Procedures for formally closing proceedings and conditions for waiving procedural rights.程序结束（第 30 条）和放弃（第 31 条）：正式结束程序的程序和放弃程序权利的条件。
+The procedural conduct in international arbitration, with its emphasis on flexibility, expertise, and efficiency, provides a robust platform for resolving complex disputes, ensuring that the parties’ interests are adequately addressed.国际仲裁的程序行为强调灵活性、专业性和效率，为解决复杂争议提供了强大的平台，确保当事人的利益得到充分考虑。
+第 1 号程序令中概述的程序行为
+Procedural Order No. 1 sets out clear directives and timelines for the conduct of the arbitration process, ensuring an organized and efficient resolution of the dispute. These procedures provide structure for the submission of claims, defence, and any necessary expert evidence, while also allowing for flexibility where necessary.第 1 号程序令规定了仲裁程序进行的明确指示和时间表，确保有组织、高效地解决争议。这些程序为提交索赔、辩护和任何必要的专家证据提供了结构，同时在必要时也允许灵活性。
+Submissions Timeline：提交时间表
+Statement of Claim 索赔声明：
+The Claimant is required to submit a comprehensive Statement of Claim, supported by witness statements, expert reports (if any), and all relevant documentation by a specified date.索赔人必须在指定日期之前提交一份全面的索赔声明，并附有证人陈述、专家报告（如果有）以及所有相关文件。
+Statement of Defence and Counterclaim 抗辩及反诉声明：
+The Respondent must submit its Statement of Defence and any Counterclaim, accompanied by the same types of supporting documents, by another set deadline.被申请人必须在另一个规定的截止日期前提交其答辩书和任何反诉，并附上相同类型的证明文件。
+Statement of Reply and Defence to Counterclaim 反诉答辩及答辩声明：
+The Claimant then submits a Statement of Reply addressing the Counterclaim, along with supporting witness statements and expert reports, by a subsequent date.然后，索赔人在随后的日期提交针对反索赔的答复声明，以及支持证人陈述和专家报告。
+Rejoinder and Reply to Defence to Counterclaim 对反诉答辩的反驳和答复：
+Finally, the Respondent has a deadline to submit a Rejoinder and reply to the Defence to Counterclaim, with all necessary supportive materials.最后，被申请人必须在截止日期前提交答辩并对反诉答辩作出答复，并附上所有必要的支持材料。
+Highlighting Relevant Passages 突出显示相关段落：

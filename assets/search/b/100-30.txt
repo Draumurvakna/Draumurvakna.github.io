@@ -1,0 +1,81 @@
+(ii) in connection with the making of the award.
+New Zealand’s arbitration law gives concrete examples of what counts as a public policy violation:
+The award was obtained through fraud or corruption, or
+There was a breach of natural justice, either during the arbitration or in making the award.
+This is helpful because it shows how broad or narrow a country might interpret public policy.
+4. Key Principles and Differences Between Countries
+In arbitration, when a country is asked to enforce a foreign arbitral award, it has the right to refuse only in very limited situations. One of those is if enforcing the award would violate that country’s public policy.
+This is called “national public policy.”
+✅ Why is it considered “national”?
+The text of Article V(2)(b) says enforcement can be refused if it’s contrary to the public policy “of that country”.
+Courts are not applying international standards, but their own domestic legal values and principles. That’s why different countries may interpret public policy in different ways.
+The court in the country where enforcement is being sought (the judicial enforcement forum) decides whether public policy has been breached. The idea is: each country has the sovereign right to protect its fundamental legal principles.
+1️⃣ Germany
+Treats “may” as “shall” → If there’s a violation of public policy, enforcement must be refused.
+This approach is strict.
+2️⃣ England
+Treats “may” as discretionary → Even if public policy is affected, the court can still enforce the award if appropriate.
+This approach is flexible and pragmatic.
+3️⃣ France
+French arbitration law sets a very high bar for public policy violations. To succeed, the violation must be:
+“Of such a nature as to affect in a manifest manner a central rule of law or a principle of fundamental importance.”
+This wording highlights the extraordinary nature of the exception — it is not enough to show mere legal error.
+4️⃣ New Zealand
+New Zealand has gone further in defining public policy. Under the New Zealand Arbitration Act, an award may be set aside only if its making was:
+Induced or affected by fraud or corruption
+Involved a breach of natural justice (i.e., due process)
+Violated public policy in connection with the proceedings or the making of the award
+This is a precise formulation — moving away from ambiguity and toward clearly defined triggers.
+5. Pro-Enforcement Bias of the New York Convention
+To properly interpret “public policy,” we must remember the overarching goal of the New York Convention:
+To promote the global enforcement of arbitral awards and provide international commercial parties with a reliable dispute resolution mechanism.
+It favors enforcement.
+The exceptions (like public policy) are interpreted narrowly.
+This is different from the older 1927 Geneva Convention, which had broader grounds to refuse enforcement, like:
+…contrary to the public policy or the principles of the law of the country…
+In short, the NY Convention implies a pro-enforcement bias, and courts should be cautious when applying exceptions like public policy, ensuring they do not undermine the Convention’s purpose.
+II. How is Public Policy Defined?
+A. Open Discussion: How Should It Be Defined?
+💭 Eric King posed a hypothetical: Suppose the Hong Kong government asked you to redefine public policy in more concrete terms. What would you suggest?
+📚 Suggested definitions from students:
+State-reserved matters: Issues only the state should decide (e.g., criminal law)
+Justice and morality: Fundamental conceptions of fairness
+Perversity test: Decisions so unreasonable that no rational arbitrator could have made them
+Violation of domestic law
+Contravention of mandatory rules
+Matters affecting third parties (e.g., family law, competition law)
+International public policy violations
+All of the above have been raised in real cases, showing that while “public policy” is elusive, it is not unlimited. Courts strive to balance:
+Respect for party autonomy and arbitration
+Protection of core legal values and public interest
+Examples of What Might Constitute a Public Policy Violation:
+Criminal matters: Arbitrators cannot impose criminal penalties; such matters lie with courts
+Procedural injustice: Gross denial of due process
+Awards affecting non-parties: Breach of procedural or substantive fairness involving third-party rights
+Contravention of international obligations or national economic regulation
+Awards based on fraud or corruption
+B. The Unreasonableness Test
+One fundamental question arises when determining whether an arbitral award should be challenged based on public policy: What constitutes unreasonableness? If an arbitral decision is so extreme or perverse that no reasonable arbitrator would have issued it, then it may fall under the category of violating public policy. However, it is crucial to note that merely disagreeing with the outcome of an award or finding it unfair does not make it a public policy violation. This principle has been consistently raised in applications to set aside or refuse enforcement of awards.
+The concept of public policy can often be linked to domestic law, with some suggesting that any violation of a country’s domestic law should be enough to set aside an award. But it is more complex. Public policy may also involve violations of mandatory rules, such as those pertaining to criminal law, family law, or areas affecting third parties, like competition law. A key example is when an arbitral award might violate international policies or treaties.
+In discussing public policy, we are not just considering domestic laws but also international laws, including treaties. The overarching principle, however, is that public policy exceptions are to be interpreted restrictively.
+C. Restrictive Approach
+Despite the potentially expansive character of public policy, courts in most jurisdictions are very reluctant to invoke the public policy exception.
+Courts have underscored the narrow, exceptional character of the public policy defence in recognition proceedings.
+To avoid opening the floodgates, courts are reluctant to use public policy as a ground for refusal unless the violation is so fundamental that it affects the core values of the legal system. Courts often emphasize that public policy exceptions are narrow and only apply in exceptional cases where the fundamental principles of justice are breached.
+Courts would uphold a public policy ground to refuse recognition and enforcement of an award only when the most fundamental and core values of a legal system have been deviated from.
+Jurisdiction
+Test for Public Policy
+USA
+Only if enforcement violates basic morality and justice
+England
+Only if enforcement is clearly injurious or wholly offensive
+Switzerland
+Only if award disregards essential legal values
+Australia
+Only if enforcement violates core morality and justice
+Hong Kong
+Only if award is fundamentally offensive to justice
+1. United States — Parsons & Whittemore case
+According to the Second Restatement of Conflict of Laws, a foreign arbitral award can only be refused on public policy grounds if enforcing the award would violate the basic notions of morality and justice. While these terms are vague, they reflect the need for public policy exceptions to be reserved for the most extreme cases.
+Parsons & Whittemore Overseas Co. v. Societe General de l’Industrie du Papier (RAKTA), 508 F2d 969, 977 (2d Cir 1974).
+Perhaps more probative, however, are the inferences to be drawn from the history of the Convention as a whole. The general pro-enforcement bias informing the Convention and explaining its supersession of the Geneva Convention points toward a narrow reading of the public policy defense. An expensive construction of this defense would vitiate the Convention’s basic effort to remove preexisting obstacles to enforcement.

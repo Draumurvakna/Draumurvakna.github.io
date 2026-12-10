@@ -1,0 +1,57 @@
+Under Article V(1)(d) of the New York Convention, recognition of an arbitral award can be refused if “the composition of the arbitral authority or the arbitral procedure was not in accordance with the agreement of the parties, or, failing such agreement, was not in accordance with the law of the country where the arbitration took place.” This provision applies in cases where:
+根据《纽约公约》第五条第（1）款（d）项，如果“仲裁机构的组成或者仲裁程序不符合当事人的约定，或者不符合当事人的约定，或者不符合当事人的约定，可以拒绝承认仲裁裁决”。协议不符合仲裁发生地国家的法律。”本规定适用于以下情况：
+The agreed procedures in the arbitration agreement were not followed, such as an improper selection of the chairman. 未遵循仲裁协议约定的程序，如主席选任不当等。
+The agreed arbitral procedures violated the mandatory laws of the arbitral seat. 约定的仲裁程序违反了仲裁地的强制性法律。
+Courts typically resist micro-managing arbitrators’ compliance with procedural details, requiring a serious violation of the parties’ agreement to uphold this ground for non-recognition. For instance, in the Third Millennium Company srl v. Guess? Inc. case in Florence, Italy, the court determined that only significant procedural violations that concretely harm the rights of a party could lead to the refusal of enforcement.
+法院通常会抵制微观管理仲裁员遵守程序细节，要求严重违反当事人的协议才能维持不承认的理由。例如，在 Third Millennium Company srl 诉 Guess？在意大利佛罗伦萨的 Inc.案中，法院认定，只有具体损害当事人权利的重大程序违规行为才可能导致拒绝执行。
+Lack of Independence or Impartiality 缺乏独立性或公正性
+Although the New York Convention lacks an explicit provision addressing tribunal bias or lack of independence, it implicitly accepts this ground for non-recognition through several articles:
+尽管《纽约公约》没有明确规定解决仲裁庭偏见或缺乏独立性的问题，但它通过几项条款隐含地接受了不承认的理由：
+Article V(1)(d) : Non-recognition where tribunal composition does not align with the parties’ agreement. 第五条（1）（d）：如果仲裁庭的组成与当事人的协议不一致，则不予承认。
+Article V(1)(b) : Non-recognition when a party is unable to present its case due to procedural unfairness. 第五条第（1）款（b）项：当一方当事人因程序不公平而无法陈述案情时，不予承认。
+Article V(2)(b) : Non-recognition for violations of public policy. 第五条第（2）款（b）项：不承认违反公共政策的行为。
+Different standards apply for the non-recognition of an award versus the removal of an arbitrator. Non-recognition necessitates a substantial demonstration of bias, resulting in potentially higher expenses and more significant delays. Conversely, removing an arbitrator may only require showing “doubts” or “risks” concerning impartiality or independence.
+不承认裁决与罢免仲裁员适用不同的标准。不承认就需要大量表现出偏见，从而可能导致更高的费用和更严重的延误。相反，罢免仲裁员可能只需要表现出对公正性或独立性的“怀疑”或“风险”。
+仲裁员缺乏独立性或公正性
+Independence and impartiality of arbitrators are cornerstones of the arbitration process. Ensuring neutrality is paramount for the legitimacy and fairness of arbitral awards. The legal standards for challenging an arbitral award on the grounds of an arbitrator’s lack of independence or impartiality are stringent. Articles V(1)(b), V(1)(d), and V(2)(b) provide the conditions under which an award may be denied recognition due to such concerns.
+仲裁员的独立性和公正性是仲裁程序的基石。确保中立性对于仲裁裁决的合法性和公平性至关重要。以仲裁员缺乏独立性或公正性为由质疑仲裁裁决的法律标准非常严格。第 V(1)(b)、V(1)(d) 和 V(2)(b) 条规定了因此类问题而拒绝承认裁决的条件。
+Neutrality and Independence : The integrity of the arbitration process hinges on arbitrators remaining neutral and independent. This ensures a fair hearing and impartial decision-making. The threshold for challenging an award on these grounds is set very high to prevent frivolous objections that could undermine the arbitration process.
+中立性和独立性：仲裁程序的完整性取决于仲裁员保持中立和独立。这确保了公平的听证会和公正的决策。基于这些理由对裁决提出质疑的门槛设置得非常高，以防止可能破坏仲裁程序的轻率反对。
+Legal Grounds for Non-Recognition : Non-recognition of an arbitral award can be considered under Articles V(1)(b), V(1)(d), and V(2)(b). Specifically:
+不承认的法律依据：根据第五条（1）（b）、第五条（1）（d）和第五条（2）（b），可以考虑不承认仲裁裁决。具体来说：
+Article V(1)(b) : If a party was unable to present their case. 第五条（1）（b）：如果一方无法陈述其案件。
+Article V(1)(d) : If the arbitral procedure was not in accordance with the agreement of the parties. 第五条（1）（d）：如果仲裁程序不符合当事人的约定。
+Article V(2)(b) : If the recognition or enforcement of the award would be contrary to public policy. 第五条（2）（b）：如果裁决的承认或执行违反公共政策。
+Case Analysis - RZS Holdings AVV v. PDVSA Petroleos : In this case, the court addressed concerns over an arbitrator’s interaction with a lawyer from one of the parties outside of the arbitration context. Despite this interaction:
+案例分析 - RZS Holdings AVV 诉 PDVSA Petroleos：在本案中，法院解决了对仲裁员与其中一方律师在仲裁范围之外进行互动的担忧。尽管有这种相互作用：
+The arbitration award was unanimous. 仲裁裁决是一致的。
+There were no claims of bias against the other two arbitrators. 没有人声称对其他两名仲裁员存在偏见。
+The court concluded that the interaction did not influence the arbitrator’s decision-making process. 法院的结论是，这种互动并不影响仲裁员的决策过程。
+Consequently, the party seeking to vacate the award failed to meet the necessary criteria outlined in Article V of the Inter-American Convention. 因此，寻求撤销裁决的一方未能满足《美洲公约》第五条规定的必要标准。
+This case underscores the rigorous standards applied when questioning the independence and impartiality of arbitrators. It illustrates that mere interactions or claims of bias must be substantiated by demonstrating a tangible impact on the arbitrator’s decision-making to challenge the validity of an arbitral award effectively.
+本案凸显了在质疑仲裁员的独立性和公正性时所采用的严格标准。它表明，单纯的互动或偏见主张必须通过证明对仲裁员决策的切实影响来证实，以有效质疑仲裁裁决的有效性。
+In summary, the New York Convention balances the enforceability of international arbitral awards with protections against procedural irregularities and biases. These safeguards ensure the integrity and fairness of the arbitration process, maintaining trust and reliability in international dispute resolution mechanisms.
+总之，《纽约公约》平衡了国际仲裁裁决的可执行性与针对程序违规和偏见的保护。这些保障措施确保仲裁过程的完整性和公平性，维护国际争议解决机制的信任和可靠性。
+裁决不“binding”
+The New York Convention provides a framework for the recognition and enforcement of foreign arbitral awards, emphasizing the importance of the awards being “binding” to ensure enforceability.
+《纽约公约》为承认和执行外国仲裁裁决提供了框架，强调裁决具有“约束力”以确保可执行性的重要性。
+New York Convention Article V (1)(e) :
+《纽约公约》第五条（1）（e）款：
+Recognition of an award can be denied if it has not become binding on the parties or has been set aside or suspended by a competent authority from the country where the award was made or under whose law the award was made. 如果裁决尚未对当事人产生约束力，或者已被裁决所在国或裁决所依据的国家的主管当局撤销或暂停，则可以拒绝承认该裁决。
+Removal of “Double Exequatur”
+The “double exequatur” requirement, which necessitated confirming the award in the arbitral seat before seeking its recognition abroad, has been removed. This simplifies the process of international recognition and enforcement. “双重执行”要求已被删除，该要求要求在寻求国外承认之前必须在仲裁地确认裁决。这简化了国际承认和执行的过程。
+Article V(1)(2) Requirements :
+Awards need to be “binding,” as opposed to “final”. This distinction highlights the enforceability of the award rather than the conclusion of all possible reviews. 裁决必须是“有约束力的”，而不是“最终的”。这种区别强调了裁决的可执行性，而不是所有可能的审查的结论。
+Definitions of “Binding”
+Without Regard to Review 不考虑审查：
+The award is made by the arbitral tribunal and is considered binding even if there is a possibility of a review, reflecting confidence in the tribunal’s decision. 该裁决由仲裁庭做出，即使有可能进行复审，也被视为具有约束力，反映了对仲裁庭裁决的信心。
+No Internal Appellate Review 无内部上诉审查：
+The award is binding if no internal appellate review within the relevant arbitral institution has been invoked. 如果相关仲裁机构未援引内部上诉审查，则该裁决具有约束力。
+No Judicial Review Filed 未提交司法审查：
+The award is binding if no application for judicial review has been filed in the arbitral seat, ensuring there are no pending challenges. 如果仲裁地未提出司法审查申请，则该裁决具有约束力，确保不存在悬而未决的质疑。
+Expired Judicial Challenge Period 已过期的司法质疑期：
+The binding nature is confirmed once the period for ordinary judicial challenges has expired, solidifying the award’s finality within the given timeframe. 一旦普通司法质疑期限届满，其约束力即得到确认，从而巩固了裁决在规定时间内的终局性。
+Court Confirmation 法庭确认：
+An award that has been confirmed by a local court is considered binding, integrating judicial validation into the enforcement process. 经当地法院确认的裁决被视为具有约束力，将司法效力纳入执行过程。
+Exhausted Judicial Review 耗尽司法审查：
+An award is binding when all possible avenues of judicial review have been exhausted, marking the end of all potential objections. 当所有可能的司法审查途径均已用尽时，裁决即具有约束力，标志着所有潜在异议的结束。

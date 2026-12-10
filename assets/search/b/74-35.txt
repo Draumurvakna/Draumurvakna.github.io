@@ -1,0 +1,37 @@
+将仲裁员合同归类为雇佣合同的情况很少见，因为这会损害公正性和独立性的核心品质。如果仲裁员是雇员，则意味着从属于指定当事人，这与仲裁的基本原则相矛盾。
+特殊或混合形式 Sui Generis or Hybrid Form
+Considered the most accurate classification, a sui generis or hybrid form of agreement acknowledges the unique nature of the arbitrator’s role, which doesn’t fit neatly into conventional contract categories. This sui generis nature reflects the quasi-judicial functions an arbitrator performs. The UK Supreme Court, in Jivraj v. Hashwani [2011] UKSC 40, held that an arbitrator operates as an independent provider of services, not under the direction of the parties, underscoring their impartiality and autonomy.
+独特或混合形式的协议被认为是最准确的分类，它承认仲裁员角色的独特性质，这并不完全适合传统的合同类别。这种特殊性质反映了仲裁员所履行的准司法职能。英国最高法院在 Jivraj v. Hashwani [2011] UKSC 40 中裁定，仲裁员作为独立的服务提供者运作，不受当事人的指导，强调了仲裁员的公正性和自主性。
+Case Study: Jivraj v. Hashwani [2011] UKSC 40
+The case of Jivraj v. Hashwani provides a critical examination of the nature of an arbitrator’s contract. The dispute arose from an arbitration clause in a joint venture agreement requiring arbitrators to be respected members of the Ismaili community. This requirement was challenged under the Employment Equality (Religion and Belief) Regulations 2003.
+Jivraj 诉 Hashwani 案对仲裁员合同的性质进行了严格审查。该争议源于合资协议中的仲裁条款，该条款要求仲裁员必须是受人尊敬的伊斯玛仪派成员。这一要求受到 2003 年《就业平等（宗教和信仰）条例》的质疑。
+First Instance: It was held that arbitrators are not employees under the scope of the Regulations. Even if applicable, the Genuine Occupational Requirement (GOR) exception would apply due to the religious ethos involved. 一审：认为仲裁员不属于《条例》规定范围内的雇员。即使适用，由于涉及宗教精神，真实职业要求（GOR）例外也将适用。
+Court of Appeal: This decision was overturned, ruling that arbitrators are employees providing services under a “contract personally to do any work,” and the GOR exception was deemed inapplicable. 上诉法院：该判决被推翻，裁定仲裁员是根据“个人从事任何工作的合同”提供服务的雇员，GOR 例外被视为不适用。
+Supreme Court: Ultimately, the Supreme Court unanimously overruled the Court of Appeal, defining the arbitrator’s role as quasi-judicial rather than employment-based. The court emphasized that arbitrators do not perform services under the direction of the parties but act as independent providers of services. 最高法院：最终，最高法院一致否决了上诉法院的裁决，将仲裁员的角色定义为准司法角色，而不是基于雇佣角色。法院强调，仲裁员不是在当事人的指导下提供服务，而是作为独立的服务提供者。
+This pivotal case underscores the unique and independent nature of an arbitrator’s contract, distinguishing it from traditional employment relationships and reinforcing the principle of impartiality in arbitration proceedings.
+这一关键案件凸显了仲裁员合同的独特性和独立性，使其有别于传统的雇佣关系，并强化了仲裁程序的公正性原则。
+国际仲裁员合同的订立
+The formation of an international arbitrator’s contract is a nuanced process governed by a combination of communications, actions, institutional arbitration rules, and principles of national law. This process establishes the arbitrator’s role and responsibilities in resolving international disputes impartially and effectively.
+国际仲裁员合同的形成是一个微妙的过程，受通信、诉讼、机构仲裁规则和国内法原则的综合约束。这一过程确立了仲裁员在公正有效解决国际争端方面的作用和责任。
+Agreement Formation
+The agreement to appoint an arbitrator is shaped by various elements:
+任命仲裁员的协议由多种因素组成：
+Series of Communications and Actions
+The formation process often initiates through a series of communications and actions between the involved parties and the prospective arbitrator. 形成过程通常是通过有关各方和未来仲裁员之间的一系列沟通和行动开始的。
+Institutional rules, such as those of the International Chamber of Commerce (ICC), play a crucial role. In ICC arbitration, for example, the arbitrator’s contract formalizes when they sign a declaration of acceptance and the terms of reference. 国际商会（ICC）等机构规则发挥着至关重要的作用。例如，在国际商会仲裁中，仲裁员的合同在签署接受声明和职权范围后正式生效。
+Offer and Acceptance :
+The process usually begins with parties approaching a potential arbitrator with a request to serve as an arbitrator, which constitutes an offer. 该过程通常始于当事人联系潜在仲裁员并请求担任仲裁员，这构成了要约。
+The arbitrator’s acceptance of this offer can be explicit, such as a formal acceptance, or implied through actions like drafting the terms of reference or convening a status conference. These actions signal the arbitrator’s commitment to the role, solidifying the contractual relationship. 仲裁员对该要约的接受可以是明确的，例如正式接受，也可以通过起草职权范围或召开状况会议等行动来暗示。这些行为表明了仲裁员对这一角色的承诺，巩固了合同关系。
+Nominations and Appointment
+In many arbitration frameworks, each party has the right to nominate a co-arbitrator. This system ensures that the arbitrator’s appointment serves the interests of all parties involved in the dispute, promoting fairness and impartiality. 在许多仲裁框架中，各方均有权提名一名共同仲裁员。该制度确保仲裁员的任命符合争议各方的利益，促进公平和公正。
+A notable perspective from a French judgment in Raffineries de pétrole d’Homs et de Banias v. Chambre de Commerce Internationale (1985 Rev. arb.) elucidates that an arbitrator’s judicial authority originates from the collective agreement of all parties, despite being nominated by a single party. The court emphasized that an arbitrator is a judge and not merely a representative of the appointing party, reinforcing the commitment to impartiality and justice. 法国在 Raffineries de pétrole d’Homs et de Banias v. Chambre de Commerce Internationale（1985 Rev. arb.）案中的判决中的一个值得注意的观点阐明，仲裁员的司法权威源自各方的集体协议，尽管仲裁员是由仲裁员提名的。单身派对。法院强调，仲裁员是法官，而不仅仅是指定方的代表，这强化了对公正和正义的承诺。
+The formation of an international arbitrator’s contract is a carefully structured process that balances the needs and inputs of all parties involved. Through a combination of communications, compliance with institutional rules, and acknowledgment of national legal principles, the integrity and fairness of the arbitration process are preserved. This structured approach ensures that arbitrators can perform their duties impartially, free from undue influence by any single party, thus contributing to the effective resolution of international disputes.
+国际仲裁员合同的形成是一个精心设计的过程，可以平衡所有相关方的需求和投入。通过沟通、遵守机构规则和承认国家法律原则相结合，仲裁过程的完整性和公平性得到了维护。这种结构化方法确保仲裁员能够公正地履行职责，不受任何一方的不当影响，从而有助于有效解决国际争端。
+国际仲裁员合同终止和仲裁员辞职
+In the realm of international arbitration, the contract of the arbitrator and the circumstances under which it might be terminated or the arbitrator might resign are governed by various rules and regulations. Understanding these provisions is vital for both practitioners and parties involved in arbitration.
+在国际仲裁领域，仲裁员合同及其终止或仲裁员辞职的情况受到各种规则和条例的管辖。了解这些规定对于仲裁从业者和当事人都至关重要。
+Natural Termination of Arbitrator’s Contract : The general rule is that an arbitrator’s contract terminates upon the issuance of the final award. This is supported by the UNCITRAL Model Law, Art. 32(3), which states that the mandate of the arbitral tribunal terminates with the termination of the arbitral proceedings. This clause ensures that arbitrators fulfill their duties up to the conclusion of the arbitration. 一般规则是，仲裁员的合同在最终裁决发布后终止。这得到了《贸易法委员会示范法》第 1 条的支持。第 32 条第（3）款规定，仲裁庭的职权随着仲裁程序的终止而终止。本条款确保仲裁员履行其职责直至仲裁结束。
+Early Termination
+Just like other contracts, an arbitrator’s contract can be subject to early termination under certain conditions. 就像其他合同一样，仲裁员合同可以在某些条件下提前终止。
+According to the 2010 UNCITRAL Rules, Art. 13(3), if an arbitrator is challenged by a party, all parties may agree to the challenge, or the arbitrator may choose to withdraw. Notably, such withdrawal does not imply acceptance of the challenge’s validity. 根据 2010 年《贸易法委员会规则》，Art.第 13 条第（3）款规定，如果仲裁员受到一方当事人的质疑，则各方当事人可以同意该质疑，或者仲裁员可以选择回避。值得注意的是，这种撤回并不意味着接受挑战的有效性。
+Similarly, the 2010 SCC Rules, Art. 15(4), state that if the other party agrees to the challenge, the arbitrator shall resign. These rules provide mechanisms to address concerns about impartiality and ensure that the arbitration process retains its integrity. 同样，2010 年 SCC 规则第 1 条。第 15（4）条规定，如果另一方当事人同意回避，仲裁员应辞职。这些规则提供了解决公正性问题并确保仲裁过程保持完整性的机制。

@@ -1,0 +1,51 @@
+Canadian Supreme Court (Yugraneft Corp. v. Rexx Mgt Corp) : Emphasized the Convention’s role in facilitating uniform cross-border recognition and enforcement. 加拿大最高法院（Yugraneft Corp. v. Rexx Mgt Corp）：强调了《公约》在促进统一跨境承认和执行方面的作用。
+Burden and Standard of Proof 举证责任和标准
+The New York Convention clearly allocates the burden of proof to the party challenging an award’s enforcement. Article V(1) outlines specific defenses that the resisting party can invoke, and the burden lies on them to prove these defenses. Moreover, Article V(2) allows courts to raise defenses ex officio.
+《纽约公约》明确将举证责任分配给对裁决执行提出质疑的一方。第五条第（1）款概述了抵抗方可以援引的具体抗辩理由，并且他们有责任证明这些抗辩理由。此外，第五条第（2）款允许法院依职权提出抗辩。
+No Double Exequatur Requirement 不需要双重执行
+One of the Convention’s central achievements was the elimination of the double exequatur requirement, which previously necessitated awards to be confirmed in the arbitral seat before recognition abroad. The removal of this requirement, as evident from Article V and its drafting history, aimed to simplify and expedite the enforcement process.
+该公约的核心成就之一是消除了双重执行要求，此前该要求要求裁决在国外得到承认之前必须在仲裁地得到确认。从第五条及其起草历史可以看出，取消这一要求的目的是简化和加快执行过程。
+Exclusivity of Article V Exceptions 第五条例外的排他性
+The Convention sets out exhaustive and exclusive grounds under Article V for denying recognition of an arbitral award. Jurisdictions adhering to the Convention agree that these grounds are limitative, ensuring a narrow and consistent application of defenses against recognition.
+该公约第五条规定了拒绝承认仲裁裁决的详尽且排他性的理由。加入《公约》的司法管辖区一致认为这些理由是有限的，确保了针对承认的抗辩的适用范围狭窄且一致。
+Permissive Non-Recognition 允许不承认
+Crucially, the New York Convention does not compel courts to deny recognition of awards; rather, Article V’s language indicates that non-recognition is permissive. Courts have the discretion to refuse recognition, but it is not mandatory, allowing for flexibility in enforcement based on the merits of each case.
+至关重要的是，《纽约公约》并没有强迫法院拒绝承认裁决；相反，第五条的语言表明不承认是允许的。法院有权拒绝承认，但这不是强制性的，允许根据每个案件的具体情况灵活执行。
+In summary, the New York Convention establishes a robust framework for the global recognition and enforcement of arbitral awards, providing predictability, efficiency, and legal uniformity. Its principles ensure that arbitration remains a viable and effective means of resolving international commercial disputes.
+总之，《纽约公约》为全球承认和执行仲裁裁决建立了一个强有力的框架，提供了可预测性、效率和法律统一性。其原则确保仲裁仍然是解决国际商事纠纷的可行且有效的手段。
+Waiving Rights to Oppose Recognition of Awards 放弃承认
+In international arbitration, agreements sometimes include clauses that waive the parties’ rights to oppose the recognition and enforcement of an arbitral award. The enforceability of these waivers is a complex issue that touches on principles of party autonomy and public policy, with different jurisdictions having varying approaches.
+在国际仲裁中，协议有时会包含放弃当事人反对承认和执行仲裁裁决的权利的条款。这些豁免的可执行性是一个复杂的问题，涉及当事人意思自治和公共政策的原则，不同的司法管辖区有不同的做法。
+Enforceability Context
+Silence of Major Frameworks : The New York Convention and the UNCITRAL Model Law, two principal frameworks governing international arbitration, do not explicitly address the enforceability of waivers that prevent parties from opposing the recognition and enforcement of awards. This silence leaves room for interpretation and reliance on national legislation and judicial interpretation.
+主要框架的沉默：《纽约公约》和《贸易法委员会示范法》这两个管理国际仲裁的主要框架没有明确规定豁免的可执行性，以防止当事人反对承认和执行裁决。这种沉默为解释和依赖国家立法和司法解释留下了空间。
+Party Autonomy 意思自治：
+The principle of party autonomy, which underpins international arbitration, suggests that parties should have the freedom to agree on the terms of their arbitration, including waiving certain rights. 国际仲裁的基础是当事人意思自治原则，该原则表明当事人应有就仲裁条款达成一致的自由，包括放弃某些权利。
+Swiss, Belgian, and French laws permit parties to waive their right to seek annulment of arbitral awards. 瑞士、比利时和法国法律允许当事人放弃寻求撤销仲裁裁决的权利。
+Nonetheless, such waivers must not contravene public policy or render the arbitration agreement null and void. 尽管如此，此类弃权不得违反公共政策或导致仲裁协议无效。
+Institutional Rules with Waiver Provisions 具有豁免条款的机构规则
+2017 ICC Rules, Article 35(6) 2017 年国际商会规则，第 35(6) 条：
+This provision ensures that every arbitral award is binding on the parties. 该规定确保每项仲裁裁决对当事人均具有约束力。
+By submitting to ICC arbitration, parties are deemed to have waived their right to any form of recourse against the award, to the extent that such a waiver is legally valid. 通过提交国际商会仲裁，当事人被视为放弃对裁决进行任何形式追索的权利，只要此类放弃具有法律效力。
+2014 LCIA Rules, Article 26(8) 2014 年 LCIA 规则，第 26(8) 条：
+Awards, including reasons, are final and binding. 裁决（包括理由）是最终的且具有约束力。
+Parties agree to enforce awards immediately and waive their rights to any form of appeal, review, or recourse to state courts, except where such waiver is prohibited by applicable law. 各方同意立即执行裁决，并放弃任何形式的上诉、复审或向州法院追索的权利，除非适用法律禁止此类放弃。
+2013 SIAC Rules, Article 28(9) :
+Awards are final and binding from the date they are made. 裁决是最终的，自作出之日起具有约束力。
+Parties irrevocably waive their rights to appeal, review, or seek recourse through state courts, provided the waiver is valid under the applicable legal framework. 各方不可撤销地放弃上诉、复审或通过州法院寻求追索的权利，前提是该放弃在适用的法律框架下有效。
+These examples demonstrate how major arbitration institutions incorporate waiver mechanisms in their rules to expedite dispute resolution and enhance the finality of arbitral awards. However, the enforceability of such waivers will ultimately depend on the legal context and public policy considerations in the jurisdiction where enforcement is sought.
+这些例子展示了主要仲裁机构如何在其规则中纳入弃权机制，以加快争议解决并提高仲裁裁决的终局性。然而，此类豁免的可执行性最终将取决于寻求执行的司法管辖区的法律背景和公共政策考虑。
+仲裁裁决撤销权的探讨 The Power to Set Aside an Award
+The ability to set aside an arbitral award is a powerful tool in arbitration-related litigation. This power allows courts to annul an arbitral award as if it never existed, potentially undoing years of proceedings and substantial legal expenses. It is codified in instruments like the New York Convention and the UNCITRAL Model Law, and is widely upheld in most arbitration-friendly jurisdictions worldwide. While both the power to enforce and the power to set aside an award are fundamental to the system of international arbitration, their application and the parties’ rights regarding them differ significantly.
+撤销仲裁裁决的能力是仲裁相关诉讼中的一个强大工具。这项权力允许法院撤销仲裁裁决，就好像它从未存在过一样，这可能会抵消多年的诉讼程序和大量的法律费用。它被编入《纽约公约》和《贸易法委员会示范法》等文书中，并在全球大多数有利于仲裁的司法管辖区得到广泛支持。虽然执行权和撤销裁决的权力都是国际仲裁制度的基础，但它们的适用和当事人的权利却存在很大差异。
+Enforcing Awards vs. Setting Aside Awards 执行裁决与撤销裁决
+The right to enforce an arbitral award is indispensable and cannot be contracted away. Arbitration would lose its purpose if the enforcement of awards could be waived, rendering the process futile. Therefore, no rational party would agree to waive the right to enforce an award.
+执行仲裁裁决的权利是不可或缺的，不能通过合同剥夺。如果可以放弃执行裁决，仲裁就会失去其目的，从而使整个过程徒劳无功。因此，任何理性的当事人都不会同意放弃执行裁决的权利。
+The Right to Waive Setting Aside an Award 放弃撤销裁决的权利
+In contrast, there is considerable debate within the arbitration community about waiving the right to set aside an award. While the ability to set aside an award is recognized globally, waiving this right primarily depends on the principle of freedom to contract. If parties can choose arbitration over litigation, they should also be able to waive further court interactions, including the right to set aside an award.
+相比之下，仲裁界内部对于放弃撤销裁决的权利存在相当多的争论。虽然撤销裁决的能力在全球得到认可，但放弃这一权利主要取决于合同自由原则。如果当事人可以选择仲裁而不是诉讼，他们也应该能够放弃进一步的法庭互动，包括撤销裁决的权利。
+Jurisdictional Approaches 管辖权方法
+Most jurisdictions uphold the parties’ freedom to contract and thus recognize contractual waivers of the right to set aside an award, though exceptions do exist. For example:
+大多数司法管辖区都维护当事人的合同自由，因此承认通过合同放弃撤销裁决的权利，但也存在例外情况。例如：
+Greece : A waiver of civil rights, including waivers of court recourse, is considered invalid. 希腊：放弃公民权利，包括放弃法院追索权，被视为无效。
+Russia : In a 2012 case, the Federal Commercial Court of the Moscow Circuit respected a waiver clause in an arbitration agreement, limiting remedies to resisting enforcement. 俄罗斯：在 2012 年的一起案件中，莫斯科巡回联邦商事法院尊重仲裁协议中的弃权条款，将补救措施限制为抵制执行。

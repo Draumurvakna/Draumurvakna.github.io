@@ -1,0 +1,61 @@
+The legal framework governing international arbitral awards is multifaceted, involving both international guidelines and national legislation. This framework is crucial for ensuring that arbitration remains a viable and efficient means of resolving international commercial disputes.
+管辖国际仲裁裁决的法律框架是多方面的，涉及国际准则和国家立法。这一框架对于确保仲裁仍然是解决国际商事纠纷的可行且有效的手段至关重要。
+Legal Framework of International Arbitral Awards Under the UNCITRAL Model Law
+The “UNCITRAL Model Law on International Commercial Arbitration” , adopted on 21 June 1985 by the United Nations Commission on International Trade Law (UNCITRAL), plays a pivotal role in standardizing arbitration procedures globally. It aims to help states reform and modernize their arbitration laws, ensuring a cohesive approach to handling international commercial disputes. The Model Law encompasses all aspects of the arbitral process, addressing:
+联合国国际贸易法委员会（UNCITRAL）于 1985 年 6 月 21 日通过的《贸易法委员会国际商事仲裁示范法》在全球仲裁程序标准化方面发挥着关键作用。它旨在帮助各国对其仲裁法进行改革和现代化，确保采用统一的方法来处理国际商业纠纷。《示范法》涵盖仲裁程序的所有方面，涉及：
+The arbitration agreement : Stipulating how parties can agree to resolve disputes through arbitration. 仲裁协议：规定当事人如何约定通过仲裁解决争议。
+The composition and jurisdiction of arbitral tribunals : Defining how tribunals are formed and their authority over disputes. 仲裁庭的组成和管辖权：定义仲裁庭的组成方式及其对争议的管辖权。
+The recognition and enforcement of arbitral awards : Outlining the process for recognizing and enforcing awards, ensuring they are implemented effectively across different jurisdictions. 仲裁裁决的承认和执行：概述承认和执行裁决的程序，确保裁决在不同司法管辖区得到有效执行。
+Legal Framework of International Arbitral Awards Under National Arbitration Legislation
+National arbitration legislation complements the international framework, with most nations enacting laws that promote arbitration. These laws typically feature:
+国家仲裁立法补充了国际框架，大多数国家都颁布了促进仲裁的法律。这些法律通常具有以下特点：
+Pro-arbitration regimes : Laws that support and facilitate arbitration as a preferred dispute resolution method. 支持仲裁制度：支持和促进仲裁作为首选争议解决方法的法律。
+Award-making procedures : Addressing the creation of awards at arbitration seats, ensuring clarity and consistency in arbitral decisions. 裁决程序：解决在仲裁地作出裁决的问题，确保仲裁决定的明确性和一致性。
+Recognition and annulment : Providing statutory mechanisms for recognizing and confirming awards, as well as grounds for annulling them if necessary. 承认和撤销：提供承认和确认裁决的法定机制，以及必要时撤销裁决的理由。
+Enforcement provisions : Ensuring local awards are enforced with minimal exceptions. These laws often include pro-enforcement measures to recognize and enforce foreign awards, promoting international cooperation in upholding arbitral decisions. 执行条款：确保当地裁决得到执行，极少有例外。这些法律通常包括承认和执行外国裁决的支持执行措施，促进维护仲裁裁决的国际合作。
+The intersection of the UNCITRAL Model Law and national arbitration legislation establishes a robust legal framework that supports the efficacy and reliability of international arbitration. This framework is instrumental in fostering confidence among parties opting for arbitration, knowing their awards will be recognized and enforced across borders, thereby enhancing the overall efficiency of international commerce.
+《贸易法委员会示范法》与国家仲裁立法的交叉建立了一个强有力的法律框架，支持国际仲裁的有效性和可靠性。该框架有助于增强选择仲裁的当事人的信心，因为他们知道他们的裁决将得到跨境承认和执行，从而提高国际商务的整体效率。
+“仲裁裁决”概念
+An “arbitral award” is central to the effectiveness and enforceability of arbitration decisions under international arbitration conventions and national arbitration statutes. Defining a decision as an “arbitral award” has several critical implications:
+“仲裁裁决”对于国际仲裁公约和国家仲裁法规下仲裁决定的有效性和可执行性至关重要。将决定定义为“仲裁裁决”有几个重要含义：
+Res judicata or preclusive effects apply exclusively to arbitral awards. 既判力或排除效力仅适用于仲裁裁决。
+Arbitral awards can be annulled under national arbitration legislation. 根据国家仲裁立法，仲裁裁决可以被撤销。
+They are eligible for recognition and enforcement under international arbitration conventions. 它们有资格根据国际仲裁公约获得承认和执行。
+Absence of Legislative Definition
+Interestingly, despite the importance of arbitral awards, there is no explicit legislative definition. This gap does not necessarily result in inconsistent limitations on what constitutes an arbitral award. Instead, certain structural conditions help identify a decision as an arbitral award.
+有趣的是，尽管仲裁裁决很重要，但并没有明确的立法定义。这种差距并不一定会导致对仲裁裁决的构成限制不一致。相反，某些结构性条件有助于将决定确定为仲裁裁决。
+Structural Conditions
+Result from an Agreement to Arbitrate 仲裁协议的结果：
+The award must originate from a valid arbitration agreement between the parties. 裁决必须源自双方之间有效的仲裁协议。
+Formal Characteristics 形式特征：
+The award must be made by appointed arbitrators. 裁决必须由指定的仲裁员做出。
+It should be in writing, signed, and dated. 它应该是书面形式，签名并注明日期。
+It must represent the final disposition of substantive matters involved in the dispute. 它必须代表争议涉及的实质性事项的最终处理。
+Substantive Resolution 实质性决议：
+The award must resolve a substantive issue rather than procedural issues. 裁决必须解决实质性问题而不是程序性问题。
+Non-Qualified ‘Awards’
+Certain decisions do not qualify as arbitral awards 某些决定不符合仲裁裁决的条件：
+Procedural or Interim Orders : Temporary decisions or orders concerning procedural issues within the arbitration. 程序或临时命令：有关仲裁中程序问题的临时决定或命令。
+Expert Determinations : Decisions made by experts, not arbitral tribunals. 专家裁决：由专家而非仲裁庭做出的决定。
+Judgments : Court decisions rather than arbitration results. 判决：法院判决而非仲裁结果。
+Conciliation Reports and Recommendations : Non-binding advisories arising from conciliation processes. 调解报告和建议：调解过程中产生的不具约束力的建议。
+Understanding the features and requirements of an arbitral award is crucial for practicing international arbitration effectively. By meeting specific structural conditions, decisions gain the formal recognition necessary for enforcement and other legal effects under international conventions and domestic statutes, ensuring that arbitration remains a reliable and authoritative method of dispute resolution.
+了解仲裁裁决的特点和要求对于有效开展国际仲裁至关重要。通过满足特定的结构性条件，决定获得国际公约和国内法规下执行和其他法律效力所需的正式承认，确保仲裁仍然是解决争议的可靠和权威的方法。
+裁决的类型
+In arbitration, decision-making processes and the determination of awards can vary based on the statutes and institutional rules governing the proceedings. While unanimous decisions are the norm, there are provisions for non-unanimous awards, including majority decisions and awards rendered by the presiding arbitrator under specific circumstances.
+在仲裁中，决策过程和裁决的确定可能会根据管理程序的法规和机构规则而有所不同。虽然一致裁决是常态，但也有非一致裁决的规定，包括多数裁决和首席仲裁员在特定情况下作出的裁决。
+Majority Awards
+Arbitration statutes and institutional rules generally permit decisions to be made by a majority of arbitrators, even if it is not unanimous. According to Article 29 of the UNCITRAL Model Law , in arbitral proceedings involving multiple arbitrators, any decision of the tribunal shall be made by a majority, unless the parties agree otherwise. Additionally, procedural questions can be decided solely by the presiding arbitrator if authorized by the parties or tribunal members. These provisions ensure that the arbitration process is efficient and does not get stalled due to a lack of unanimous agreement.
+仲裁法规和机构规则通常允许大多数仲裁员做出决定，即使并非一致同意。根据《贸易法委员会示范法》第 29 条，在涉及多名仲裁员的仲裁程序中，仲裁庭的任何决定均应以多数票作出，除非当事人另有约定。此外，如果当事人或仲裁庭成员授权，程序问题只能由首席仲裁员决定。这些规定确保仲裁程序高效，不会因缺乏一致同意而陷入停滞。
+Awards by Presiding Arbitrator
+There can be instances where each of the three arbitrators has a different opinion on the resolution of a dispute. In such cases, where no majority can be established, certain arbitration statutes and institutional rules allow the presiding arbitrator to make a decisive award independently. This mechanism ensures that the arbitration does not face an impasse and a resolution is reached. Examples of such provisions include:
+在某些情况下，三名仲裁员中的每一位都可能对争议的解决有不同的意见。在这种情况下，无法达成多数意见，某些仲裁法规和机构规则允许首席仲裁员独立做出决定性裁决。这一机制确保仲裁不会陷入僵局并达成解决方案。此类规定的示例包括：
+UK Arbitration Act（20.4）英国仲裁法（20.4）
+French Code of Civil Procedure (Art. 1513(3)) 法国民事诉讼法（第 1513(3) 条）
+Swiss Law on Private International Law (Article 189(2)) 瑞士国际私法法（第 189(2) 条）
+Belgian Judicial Code (Article 1711(3)) 比利时司法法典（第 1711(3) 条）
+Chinese Arbitration Law（Article 53）中国仲裁法（第 53 条）
+Institutional rules supporting such provisions:
+支持此类规定的机构规则：
+ICC Rules Art 31(1) 国际商会规则第 31(1) 条
+LCIA Rules Art 26(3) LCIA 规则第 26(3) 条

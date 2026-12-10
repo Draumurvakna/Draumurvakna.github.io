@@ -1,0 +1,53 @@
+Appointing Authority : If the parties cannot agree on an arbitrator, an appointing authority steps in to make the selection, ensuring the arbitration process moves forward. 任命当局：如果各方无法就仲裁员达成一致，指定机构将介入进行选择，以确保仲裁程序继续进行。
+Ad Hoc Committee Member (ICSID) : These members are part of a committee that reviews awards in cases handled by the International Centre for Settlement of Investment Disputes, providing oversight and ensuring the integrity of the arbitral process. 特别委员会成员（ICSID）：这些成员是审查国际投资争端解决中心处理的案件奖项的委员会的一部分，提供监督并确保仲裁程序的完整性。
+Independent Examiner of Documents : This role involves reviewing and verifying documents submitted during arbitration to ensure accuracy and authenticity, which is vital for the integrity of the process. 独立文件审查员：此角色涉及审查和核实仲裁过程中提交的文件，以确保准确性和真实性，这对于过程的完整性至关重要。
+其他仲裁机构
+A notable example is a member of a standing arbitral body like the Iran-U.S. Claims Tribunal, which handles specific claims between countries. Members of such bodies bring specialized knowledge and consistency to the arbitration process.
+一个显著的例子是伊朗-美国索赔法庭这样的常设仲裁机构成员，该机构处理国家间的具体索赔。此类机构的成员为仲裁过程带来了专业知识和一致性。
+Emergency Arbitrator
+Defined in the Ordinance and HKIAC rules, an emergency arbitrator is crucial for addressing urgent matters requiring immediate intervention before the main tribunal is established. This role excludes certain references, such as those to the ‘arbitral tribunal’ or ‘award’, in some arbitration rules, ensuring clarity in procedural aspects.
+在条例和 HKIAC 规则中定义，紧急仲裁员对于在主要仲裁庭成立之前需要立即干预的紧急事项至关重要。此角色排除了某些引用，例如某些仲裁规则中对“仲裁庭”或“裁决”的引用，确保程序方面的清晰性。
+In summary, the roles and responsibilities of arbitrators and other decision-making figures in arbitration emphasize the importance of impartiality, expertise, and procedural integrity. These elements collectively ensure that arbitration remains an effective and reliable method for dispute resolution.
+总的来说，仲裁员和其他决策人物在仲裁中的角色和责任强调了公正性、专业性和程序完整性的重要性。这些要素共同确保仲裁始终是有效且可靠的争议解决方法。
+仲裁员/裁判员简介
+Arbitration is an alternative dispute resolution mechanism where appointed arbitrators or umpires resolve disputes outside of traditional court systems. Various rules and procedures guide the arbitration process, ensuring fairness, impartiality, and binding resolutions for involved parties.
+仲裁是一种替代性争议解决机制，由指定的仲裁员或裁判员在传统法院系统之外解决争议。各种规则和程序指导仲裁过程，确保涉及各方的公平、公正和具有约束力的裁决。
+2015 年 HKIAC 程序下的仲裁条款 Arbitration Clause under 2015 HKIAC Procedures
+Arbitration conducted under the 2015 Hong Kong International Arbitration Centre (HKIAC) Procedures follows clearly defined steps for arbitrator appointment and decision-making:
+2015 年香港国际仲裁中心（HKIAC）程序下的仲裁遵循明确的仲裁员任命和决策步骤：
+Appointment Procedure : Each disputing party appoints one arbitrator. If the two arbitrators cannot agree on a decision, a third arbitrator is nominated by them. Should they fail to nominate within seven days, the Chairman of HKIAC steps in to appoint the third arbitrator. This ensures the arbitration process proceeds efficiently even in cases of disagreement. 会议程序：每个争议方指派一名仲裁员。如果两名仲裁员无法就决定达成一致，他们将提名第三名仲裁员。如果他们七天内未能提名，HKIAC 主席将介入指派第三名仲裁员。这确保了即使在有争议的情况下，仲裁程序也能高效进行。
+Binding Decision : The panel’s majority decision is final, conclusive, and binding on all parties, enforceable in any court with jurisdiction, providing resolution certainty. 决定：该小组的多数决定是最终、明确且具有约束力的，对所有当事人具有约束力，在任何有管辖权的法院均可执行，提供了解决的确定性。
+《条例》下仲裁条款中的仲裁员角色
+Arbitration under this Ordinance provides for either a singular or dual arbitrator approach, with the potential appointment of an umpire:
+本条例下的仲裁规定了一种或两种仲裁员的方法，并可能任命一名仲裁员：
+Single Arbitrator : Parties agree on a single arbitrator to resolve disputes. 单仲裁员：各方同意由一名仲裁员解决争议。
+Two Arbitrators and Umpire : Each party appoints one arbitrator if they can’t agree on a single arbitrator. The two arbitrators then appoint an umpire under provisions of the Arbitration Ordinance 1963. The decision by the arbitrator(s) or umpire is final and binding, ensuring dispute resolution and compliance with legal standards. 两位仲裁员和裁判：如果双方不能就单一仲裁员达成一致，则每方指派一位仲裁员。然后，两位仲裁员根据 1963 年仲裁条例的规定指派一位裁判。仲裁员或裁判的决定是最终且具有约束力的，确保争议解决和符合法律标准。
+指定机构（UNCITRAL Arbitration Rules）
+The appointing authority under UNCITRAL Arbitration Rules holds extensive powers to ensure effective arbitration processes:
+联合国国际贸易法委员会仲裁规则下的指定当局拥有广泛的权力，以确保有效的仲裁程序：
+Appoint Arbitrators : Includes the authority to revoke, re-appoint arbitrators, and designate the presiding arbitrator. 指定仲裁员：包括撤销、重新指定仲裁员以及指定首席仲裁员的权力。
+Decide Challenges : Authority to rule on challenges to arbitrators, maintaining impartiality and integrity. 决定挑战：裁决员挑战的裁决权，保持公正和诚信。
+Substitute Arbitrator : Right to deprive a party from appointing a substitute arbitrator if necessary. 替代仲裁员：在必要时剥夺一方指定替代仲裁员的权利。
+Tribunal Proceedings : Can authorize a truncated tribunal to proceed. 法庭程序：可授权缩短法庭继续进行。
+Review Fees and Expenses : Conducts binding reviews of arbitrators’ fees and expenses. 审查费用和支出：对仲裁员的费用和支出进行具有约束力的审查。
+ICSID Ad Hoc Committee 临时委员会
+Upon annulling an arbitral award, the ICSID Chairman appoints an ad hoc committee:
+在撤销仲裁裁决后，ICSID 主席任命一个临时委员会：
+Formation : Three persons from the Panel of Arbitrators form the committee to decide on annulment applications. 仲裁员小组的三人组成委员会，决定撤销申请。
+Statutory Grounds for Annulment : As per Article 52 of the ICSID Convention, these include improper tribunal constitution, tribunal exceeding its powers, member corruption, serious procedural rule departures, or an award lacking reasons. 法定撤销理由：根据《国际投资争端解决中心公约》第 52 条，包括不当组成仲裁庭、仲裁庭越权、成员腐败、严重违反程序规则或裁决缺乏理由。
+Independent Examiner of Documents 独立文件审查员
+At times, a tribunal may prefer appointing an independent examiner for document review:
+有时，法庭可能更倾向于指派独立审查员对文件进行审查：
+Role : The examiner reviews and reports on objections to document production, often due to claims of confidentiality or privilege, ensuring fairness and compliance without the tribunal directly handling potentially sensitive material. 角色：审查员审查并报告对文件生产的异议，通常是因为保密或特权主张，确保公平和合规，而无需法庭直接处理可能敏感的材料。
+These comprehensive guidelines and authorities within arbitration frameworks ensure that arbitration as a dispute resolution method remains effective, fair, and reliable for all parties involved.
+这些全面的指南和仲裁框架内的权威机构确保仲裁作为一种争议解决方法对所有相关方都保持有效、公平和可靠。
+香港仲裁的委任程序及仲裁员人数 Appointment Process and Number of Arbitrators in Hong Kong Arbitration
+仲裁员人数
+Under the Hong Kong Arbitration Ordinance (Cap. 609), “arbitral tribunal” encompasses a sole arbitrator or a panel of arbitrators, including an umpire (§ 2(1)). The parties involved in arbitration are granted the autonomy to determine the number of arbitrators required for their case (§ 23/Art. 10). This flexibility includes the right to authorize a third party or an arbitral institution to make this determination on their behalf. In instances where the parties fail to agree on the number of arbitrators, the HKIAC has the authority to decide, defaulting to either one or three arbitrators.
+根据《香港仲裁条例》（第 609 章），“仲裁庭”包括独任仲裁员或仲裁员小组，包括一名公断人（§ 2(1)）。参与仲裁的各方有权自主决定其案件所需的仲裁员人数（第 23 条/第 10 条）。这种灵活性包括授权第三方或仲裁机构代表其做出决定的权利。如果当事人未能就仲裁员人数达成一致，HKIAC 有权决定，默认使用一名或三名仲裁员。
+指定仲裁员
+The process of appointing arbitrators also entails specific guidelines, particularly concerning nationality restrictions, as outlined in the HKIAC Practice Note (effective 28 September 2021):
+正如 HKIAC 实践指南（2021 年 9 月 28 日生效）中所述，任命仲裁员的过程还需要具体准则，特别是有关国籍限制的准则：
+Nationality Restrictions on Sole or Presiding Arbitrators 独任仲裁员或首席仲裁员的国籍限制：
+Generally, the HKIAC will not appoint a sole or presiding arbitrator who shares the same nationality as any party involved if the parties are of different nationalities, unless there is a mutual agreement to do so (3.1). 一般而言，如果当事人国籍不同，HKIAC 不会指定与当事人国籍相同的独任仲裁员或首席仲裁员，除非双方同意这样做（3.1）。
+In certain circumstances where no objections are raised within a specified time frame, the HKIAC may appoint an arbitrator of the same nationality as a party (3.2). 在某些情况下，如果在指定期限内没有提出异议，HKIAC 可以指定一名与当事人国籍相同的仲裁员（3.2）。

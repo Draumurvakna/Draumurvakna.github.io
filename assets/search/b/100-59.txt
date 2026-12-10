@@ -1,0 +1,45 @@
+The tribunal’s decision highlights the importance of presenting a compelling and transparent case, as the absence of malicious intent and lack of evidence of improper conduct were key factors in the ruling. Nevertheless, the delay in raising the objection led to unnecessary costs and procedural complications, which could have been avoided with earlier action.
+C. Jurisdictional Objections and Strategic Considerations
+This situation serves as a reminder of the strategic considerations involved in raising jurisdictional objections in arbitration. As discussed in previous sessions, parties may decide to waive objections at the outset for strategic reasons. However, if these objections are raised later in the proceedings, especially after significant steps have already been taken, the party may be held liable for the additional costs incurred as a result of the delay. Raising objections too late could be seen as an attempt to delay proceedings or increase costs unnecessarily, potentially influencing the tribunal’s cost allocation decisions.
+D. The Importance of Full Disclosure in Enforcement Applications
+A similar issue arises in the enforcement of arbitral awards. For instance, if a party fails to disclose that there is an ongoing challenge to the award at the seat of arbitration, this omission may not directly affect the enforcement process, but it remains a material fact that must be disclosed. In such cases, courts expect parties to be fully transparent, even if the omitted information is detrimental to their position.
+In an enforcement application, failure to disclose significant facts—such as an ongoing challenge to the award—can lead to serious consequences. Even if the challenge ultimately does not succeed, the court may consider the omission to be material and may refuse to grant the enforcement order. In this particular case, the failure to disclose the challenge resulted in the respondent being required to pay the applicant’s costs for the enforcement application.
+E. Key Takeaways
+Timeliness Matters: Raising objections and addressing procedural issues at the earliest opportunity can prevent unnecessary delays and costs.
+Cost Allocation: Parties who cause delays by raising objections late may be held liable for the additional costs incurred.
+Full Disclosure in Enforcement Applications: Parties must disclose all material facts, including those that may not be favorable to their case, to avoid negative consequences in the enforcement process.
+Strategic Decisions: Strategic choices regarding when to raise objections or disclose information can significantly impact the outcome of the arbitration, both in terms of procedural efficiency and cost allocation.
+This case underscores the importance of adhering to procedural timelines, maintaining transparency, and being mindful of the costs associated with delays and strategic decisions.
+IX. Cost Recovery
+The issue of cost recovery is often contentious in arbitration, particularly when the success of a claim is marginal. Courts and tribunals assess whether the costs incurred by a party are reasonable, and failing to provide sufficient evidence can lead to reduced recoverable costs or even the requirement to pay the other party’s costs.
+A. Case Example: Minimal Success and Cost Allocation
+In a particular case, the claimant succeeded in only 0.5% of the total amount in dispute, a very minimal success. While technically the claimant was considered the successful party, the tribunal found that this did not justify awarding the claimant full costs. Instead, the tribunal ordered the claimant to pay the respondent’s costs, with only minor reductions made for certain travel costs that were deemed unreasonable.
+This decision underscores that success in an arbitration is not always directly correlated to the allocation of costs. Even a technically successful party may find itself bearing significant costs if the tribunal perceives that the success achieved was limited in scope and impact.
+B. Importance of Detailed Cost Evidence
+When submitting cost claims, it is essential to provide detailed and specific evidence of the costs incurred. While you are not required to group costs into categories, you must set out sufficient particulars for the tribunal or court to understand the justification for each cost. This may include explaining why certain expenses were necessary and directly related to the arbitration proceedings.
+The tribunal’s decision in this case involved some minor reductions to the claimant’s costs, despite a lack of detailed evidence for every expense. This highlights the tribunal’s recognition that some costs may not have been fully justified, even if they were not explained in detail.
+C. Contesting Costs: The Risks of Insufficient Detail
+In most arbitration cases, costs are contested. It is rare that a tribunal or court will simply accept a schedule of costs without scrutiny. The opposing party will often challenge the reasonableness of the costs incurred, questioning whether certain expenses were necessary or whether the time spent on particular tasks was justified.
+For example, the opposing party might argue that research hours should not be recoverable because the research was not sufficiently relevant to the issues at hand. Such challenges can result in a “mini-trial” on the costs, where both parties must justify the reasonableness of their claimed costs. This process can be time-consuming and complex, requiring careful preparation of cost schedules and explanations.
+D. The Risk of Inadequate Cost Documentation
+If a party fails to provide sufficient particulars for the costs claimed, the tribunal may not be able to assess the reasonableness of each item. In this case, the tribunal may decide not to go through each cost item in detail and could instead make a general reduction, such as awarding only 60% of the claimed costs. This could leave the party with a significantly reduced amount of recoverable costs, even if their overall claim was valid.
+Key Takeaways
+Cost Allocation Is Not Automatic: Even if a party is successful, they may not automatically recover all of their costs, particularly if the success is marginal.
+Detailed Cost Evidence Is Crucial: Parties must provide detailed and clear evidence to justify each cost incurred, including explaining the relevance and necessity of each expense.
+Contested Costs Are Common: It is rare for costs to be accepted without challenge. The opposing party may scrutinize the costs in detail, and tribunals will expect justification for each item.
+Risks of Insufficient Detail: Failure to provide sufficient particulars or evidence for claimed costs can result in significant reductions, as tribunals may not have the time or information to assess costs on a line-by-line basis.
+This case highlights the importance of meticulous preparation when it comes to cost submissions in arbitration. Providing clear, detailed evidence not only supports the reasonableness of the costs but also reduces the risk of arbitrary reductions by the tribunal.
+Class 10 - Interest
+I. Overview
+A. What is interest?
+Interest is the money paid as compensation for borrowing money or delaying payment. It’s like a “fee” for using someone else’s money.
+Interest is calculated as a percentage of the amount borrowed (called the principal). It reflects the time-value of money, meaning money is worth more now than in the future.
+Types of interest:
+Pre-award interest: This is the interest you can get before an award is made in arbitration.
+Post-award interest: This is the interest that starts after the arbitration award is made.
+Simple vs. Compound interest:
+Simple interest is calculated only on the original amount borrowed (the principal).
+Compound interest is calculated on the original amount plus any accumulated interest.
+B. Arbitration Ordinance Cap 609
+This is the law that guides how interest works in arbitration in Hong Kong.
+Section 79: Arbitral tribunal may award interest

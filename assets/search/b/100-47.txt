@@ -1,0 +1,119 @@
+Bank guarantee instead of cash.
+Other forms depending on the case and tribunal discretion.
+Quality of Security:
+A high-quality guarantee (e.g., from HSBC or a reputable Hong Kong bank) is almost as good as cash.
+Weaker guarantees:
+Guarantees from banks in less stable jurisdictions or smaller banks might be insufficient.
+Tribunal must assess the solvency and credibility of the guarantor.
+Risks in Requiring Security:
+If the security provided fails later, the arbitration could be derailed unfairly.
+Equally, if no security is provided, the respondent could be exposed to unrecoverable costs even if they win.
+Balancing fairness to both parties is key.
+2. Core Questions for Tribunal or Advocate
+First step:
+Confirm power to order security (Section 56(1)(a), Arbitration Ordinance).
+Second step:
+Check negative stipulations (Section 56(2)) — foreign residence alone is not sufficient to justify security.
+3. Factors from Leading Case Law (mainly under English Law)
+Note: Applicability depends on whether English law governs the arbitration, but principles are generally persuasive.
+The tribunal should consider:
+Factor
+Explanation
+Financial Position
+Whether the claimant’s financial situation indicates a risk of non-payment.
+Enforcement Difficulties
+Whether the claimant is in a jurisdiction where enforcing an award would be problematic.
+Nature of the Claim
+If the claim appears weak or unmeritorious, this may weigh in favor of granting security.
+Risk of Stifling the Claim
+Tribunal must avoid security orders that would prevent a legitimate claim from proceeding simply because the claimant cannot afford security.
+Prospect of Success
+If there’s clear evidence the claim is weak, it supports ordering security. (However, merits assessment should be light-touch; no mini-trials.)
+Timing of the Application
+An application made too late (e.g., right before trial) might seem oppressive or tactical, undermining its credibility.
+4. Checklist
+Not to be used as an instrument of oppression.
+Tribunal must guard against security applications used:
+Oppressively to burden or exhaust the claimant.
+Tactically to block a meritorious claim.
+Not to stifle a genuine claim.
+Not to be used as a tactical device to intimidate a weaker party or delay the hearing on substantive issues.
+Be made as early as possible in the proceedings.
+Technically, security can be applied for at any time during proceedings.
+However:
+Earlier applications are generally seen as more bona fide.
+Late applications could be perceived as tactical (e.g., to disrupt or delay the proceedings).
+Unreasonable delay is an important factor against the making of an order.
+Not to go into the merits in more details than is absolutely necessary.
+While merits can be considered, the tribunal must avoid:
+Conducting a detailed inquiry into the merits at this stage.
+Turning the interlocutory application into a mini-trial.
+Merits consideration should only arise if there is:
+Clear and obvious weakness in the claim.
+Not when the case depends on substantial disputed facts.
+A balance of competing interest between the interest of preventing one party from getting an empty award and that of stifling a bona fide claim.
+S.905 of the Companies Ordinance (Cap.622)
+The Court may order security where (i) the plaintiff is a limited company or a company incorporated outside Hong Kong and (ii) by credible testimony there is reason to believe that the plaintiff will be unable to pay the defendant’s costs if the defendant succeeds in the defence.
+2. Grounds for Granting Security: Beyond Foreign Residence
+More compelling reasons are required, depending on the facts of the case.
+Possible grounds could include:
+Financial difficulties:
+Evidence of a deterioration in financial position since the arbitration agreement was made.
+Concern that the claimant might not be able to pay the respondent’s legal costs if the claim fails.
+Risk of non-payment:
+Proof that the claimant has no substantial assets within the jurisdiction.
+Terms of the arbitration agreement:
+Clauses that imply or require that parties must be financially sound or must provide security under certain conditions.
+Practical Tip:
+When making an application, you should identify multiple reasons (perhaps five or six) to support the request for security.
+Use a multi-pronged strategy:
+Financial insolvency.
+Lack of local assets.
+Deterioration of financial status.
+Terms of the arbitration agreement.
+Any delay or bad faith conduct by the claimant.
+F. How to determine the quantum of costs?
+The arbitrator must act judicially in fixing the amount.
+Figures must not be nominal, nor on a full indemnity basis – should be assessed on a party and party basis.
+“Sufficient” security does not mean “complete” security.
+Quantum is generally the easier aspect to approach first.
+Key considerations:
+Should security cover the entirety of the respondent’s expected legal costs?
+From the defendant’s perspective:
+It is preferable to seek as much security as possible to:
+Ensure full recovery of legal costs if successful.
+Increase the financial pressure on the claimant.
+Argue that the claim will involve complex and costly litigation to justify a higher security amount.
+From the tribunal’s perspective:
+A stage-by-stage approach might be fairer:
+Order security for early stages first (e.g., statement of case and defense).
+Later stages (e.g., document production, hearing) could trigger further security orders if necessary.
+This staged approach:
+Avoids overburdening the claimant.
+Ensures that security remains proportionate and responsive to the progress of the arbitration.
+It is rare for a tribunal (or court) to order that the full legal costs be totally (i.e., dollar-for-dollar or pound-for-pound) recovered. For example, if a party believes that the litigation could cost USD 1 million, it is unlikely that they would be able to recover 100% of that amount.
+More commonly, courts and tribunals will award “reasonable costs”, which typically represent about 50–60% of the actual costs incurred.
+Consequently:
+The amount of security for costs ordered should also not be calculated on a full indemnity (dollar-for-dollar) basis.
+Instead, it should reflect what is reasonably recoverable, meaning a lower amount than the full legal costs incurred.
+G. In what form should security be given?
+Different forms of security can be ordered (e.g., bank guarantees, payment into escrow or court, etc.).
+Consequences for non-compliance:
+If a party fails to comply with a security for costs order, the tribunal can:
+Stay the claim (i.e., temporarily halt the proceedings), or
+Dismiss the claim altogether.
+However, from a practical perspective, tribunals are reluctant to dismiss claims purely for failure to comply with a security for costs order.
+Why?
+The fundamental purpose of arbitration is for parties to have their disputes resolved.
+Because security for costs should be harder to obtain in arbitration than in court, dismissing a claim solely on this ground would be a drastic step and generally unusual.
+Therefore, a stay is generally preferred over dismissal.
+H. What are the consequences for non-compliance?
+Imagine the client is currently involved in applications where the applicant does not pay security because the company is essentially already not a going concern (i.e., not operating properly as a business).
+When to apply for security?
+Dismissal vs Stay:
+Generally, stay is more appropriate if the concern is holding the line while waiting for security to be provided.
+Dismissal may be more appropriate in specific cases such as cancellation of stock exchange listings, where:
+The companies often argue that they have sufficient revenue or investments lined up.
+If their claim is credible (i.e., they truly have financial backing), then they should be able to pay the security without difficulty.
+If they cannot pay, it questions the credibility of their case itself.
+s.56(4) of AO

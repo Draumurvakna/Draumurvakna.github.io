@@ -1,0 +1,53 @@
+We conclude, therefore, that the Convention’s public policy defense should be construed narrowly. Enforcement of foreign arbitral awards may be denied on this basis only where enforcement would violate the forum state’s most basic notions of morality and justice.
+Cf. 1 RESTATEMENT (SECOND) OF THE CONFLICT OF LAWS S 117, comment c, at 340 (1971); Loucks v. Standard Oil Co., 224 N.Y. 99，111 (1918).
+The public policy defence must be interpreted narrowly.
+Enforcement can only be refused if it violates the most basic ideas of morality and justice in the United States.
+Courts should not lightly use public policy to block enforcement, or it would defeat the whole point of the New York Convention (which is to make enforcement easier).
+2. England — Deutsche Schachtbau case
+In cases like the Deutsche Schöpfung case, the English courts have held that an arbitral award may only be set aside if it is clearly injurious to the public good or wholly offensive to the ordinary, reasonable, and fully informed public.
+Deutsche Schachtbau-und Tiefbohrgesellschaft m.b.H. v. Shell International Petroleum Co. Ltd., Court of Appeal, England and Wales, 24 March 1987, [1990] 1 A.C. 295
+[e]ncompasses cases where “the enforcement of the award would be clearly injurious to the public good or, possibly, enforcement would be wholly oﬀensive to the ordinary reasonable and fully informed member of the public on whose behalf the powers of the state are exercised”; [c]onsiderations of public policy can never be exhaustively deﬁned, but they should be approached with extreme caution.
+The English Court said public policy means enforcement would have to be:
+Clearly harmful to the public good, or
+Totally offensive to an ordinary, reasonable, well-informed member of the public.
+Courts should use the public policy exception very carefully and cautiously.
+3. Switzerland — X S.p.A. v. Y S.r.l.
+Swiss courts allow an award to be set aside if it disregards widely recognized values that form the basis of any legal order.
+X S.p.A. v. Y S.r.l., Federal Tribunal, Switzerland, 8 March 2006, Arrêts du Tribunal Fédéral (2006) 132 III 389
+An arbitral award contravenes public policy “if it disregards essential and widely recognized values which, according to the conceptions prevailing in Switzerland, should form the basis of any legal order”.
+In Switzerland, a public policy violation happens only if an award ignores essential and widely accepted values — values that are foundational to any legal system in Switzerland.
+Again, a very high threshold is required.
+4. Australia — Traxys case
+Traxys Europe S.A. v. Balaji Coke Industry Pvt Ltd., Federal Court, Australia, 23 March 2012, [2012] FCA 276
+It is only those aspects of public policy that go to the fundamental, core questions of morality and justice in [the] jurisdiction [where enforcement is sought] which enliven this particular statutory exception to enforcement.
+In Australia, only violations of fundamental morality and justice in Australia would justify refusing enforcement.
+Minor disagreements or unfairness do not qualify — it must go to the heart of basic justice.
+5. Hong Kong — Hebei Import & Export case
+In Hong Kong, the landmark case of Hebei Imported Export v. Polytech (1999) offers the leading judicial position on public policy. The judgment, issued by Justice Bukhari, holds that an arbitral award may be set aside if it is so fundamentally offensive to the jurisdiction’s notions of justice that it cannot reasonably be overlooked. This case remains a cornerstone in Hong Kong’s legal framework on public policy.
+Hebei Import & Export Corp. v. Polytek Engineering Co. Ltd., Court of Final Appeal, Hong Kong, 9 February 1999, [1999] 2 HKC 205
+In my judgment, the position is as follows. Before a Convention jurisdiction can, in keeping with its being a party to the Convention, refuse enforcement of a Convention award on public policy grounds, the award must be so fundamentally offensive to that jurisdiction’s notions of justice that, despite its being a party to the Convention, it cannot reasonably be expected to overlook the objection.
+In Hong Kong, the court said an award must be so fundamentally offensive to Hong Kong’s concept of justice that it would be unreasonable to enforce it.
+Hong Kong courts also apply the narrow, exceptional approach to public policy defenses.
+D. Public Policy ≠ National Policy
+1. National Policy vs. International Public Policy
+The distinction between national policy and international public policy is key when discussing challenges to the enforcement of arbitral awards.
+National Policy: This refers to a country’s domestic laws and political interests. However, in international arbitration, national policy alone is generally not enough to prevent enforcement of an award.
+International Public Policy: This considers broader principles, often embedded in international conventions like the New York Convention, and must align with global legal standards. Public policy in this context is more supranational and focuses on principles that apply across borders.
+As seen in various cases, when we deal with public policy in arbitration, it is not enough to simply focus on domestic law. Instead, we must consider international legal instruments and agreements like the New York Convention. This broadens the scope of what constitutes public policy and includes considerations that go beyond national legal interests.
+For instance, a US court addressed a case where an arbitral award was challenged on the grounds that it conflicted with US domestic law. However, the court rejected the challenge, emphasizing that public policy in this context is not just about national legal positions but must align with the broader international framework, such as the New York Convention.
+A similar issue arose in the US case involving the Ministry of Defense and the Islamic Republic of Iran (2011), where a challenge was raised against the enforcement of an award in favor of Iran. The court ruled that national policy alone does not suffice to justify the non-enforcement of an award, especially when international law is involved.
+2. Key Case Examples
+(1) Parsons & Whittemore Overseas Co. v. Societe General de l’Industrie du Papier (RAKTA), 508 F2d 969, 977 (2d Cir 1974).
+Background: A challenge was raised against enforcing an arbitral award in favor of Egypt, arguing it conflicted with US national policy (political disagreement with Egypt).
+What Overseas Is Arguing:
+The U.S. cut ties with Egypt, and the government (specifically AID) stopped funding Overseas’ contract with an Egyptian company (RAKTA).
+Overseas says: “As a loyal American company, we had to drop the project because the U.S. government no longer supported it.”
+They claim that if a court forces them to go back and finish the project (despite U.S. policy), it would violate U.S. public policy—meaning U.S. courts shouldn’t enforce such a ruling.
+Court Ruling: The court rejected the challenge, clarifying that national policy alone cannot prevent enforcement. The public policy defense must be narrow and aligned with international legal standards, particularly the New York Convention.
+Why the Court Disagrees:
+“National Policy” ≠ “Public Policy”
+Overseas is mixing up government political decisions (like cutting ties with Egypt) with legal public policy (fundamental moral/legal principles).
+The court says: “Just because the U.S. and Egypt had a fight doesn’t mean enforcing this contract is morally or legally unacceptable.”
+The Convention (International Agreement) Has a Strict Definition of “Public Policy”
+The New York Convention (which governs international arbitration) only allows courts to reject foreign rulings in extreme cases (like fraud or serious injustice).
+If courts could block rulings just because of political disputes, it would create a huge loophole—every country could ignore arbitration awards they don’t like.

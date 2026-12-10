@@ -1,0 +1,54 @@
+The timing of a challenge to an arbitrator and the status of awards or orders made before the challenge are important aspects of arbitration proceedings.
+1. Challenge During Ongoing Arbitration Proceedings
+Section 26 of the Arbitration Ordinance (AO) and Article 13(2) & (3) of the UNCITRAL Model Law provide that even if an arbitrator has been challenged, they may continue with the arbitral proceedings and issue an award, despite the pending challenge.
+This helps to avoid delays, particularly when a challenge is seen as frivolous or lacking merit.
+The use of the word “may” gives the challenged arbitrator discretion whether to proceed with the arbitration or suspend their involvement until the challenge is resolved.
+This provision is crucial for ensuring efficiency in the arbitration process and minimizing interruptions to the arbitration timeline.
+2. Court’s Role in Relation to the Challenge
+If a party challenges an arbitrator, they may request that the court decide on the validity of the challenge (depending on the jurisdiction). However, this brings some nuances about enforcement:
+Court May Not Enforce the Award: While the arbitration can continue, the court may not enforce an award made by a challenged arbitrator if a challenge is pending and the court is asked to decide the matter.
+Court May Set Aside the Award: If the court ultimately upholds the challenge, it may set aside the award made by the challenged arbitrator. This reinforces the principle that the integrity of the tribunal is paramount, and if the challenge to the arbitrator is successful, the resulting award can be invalidated.
+3. Timing Considerations for Awards or Orders Made Before the Challenge
+Awards or orders made before the challenge are generally considered valid and enforceable, provided that they were issued in good faith and under the assumption that the arbitrator was impartial and independent at the time of their decision.
+However, if a party challenges an arbitrator after an award has been rendered, the court may revisit the validity of that award during the challenge process.
+Potential for Setting Aside: If the court finds that the arbitrator should have been removed from the proceedings (for instance, if they were not impartial or independent), the court may set aside the award, even if it was issued before the challenge was formally made.
+4. Practical Considerations
+Pre-challenge Orders or Awards: While the challenged arbitrator may continue issuing awards or procedural orders, parties must consider the risks of relying on an award made by an arbitrator who may later be removed due to a successful challenge.
+If a party is concerned about the possibility of a challenge, they may opt to suspend the process temporarily until the challenge is resolved to avoid investing in potentially invalid awards.
+Delay Due to Challenge: Even though a challenge does not automatically halt the arbitration proceedings, it may cause delays in the enforcement of the award or the arbitration process as a whole. Parties involved should be prepared for possible procedural complications.
+In summary, timing is crucial in arbitrator challenges. While an arbitrator may continue with proceedings and issue awards despite a challenge, the court’s power to set aside an award upon upholding the challenge could render earlier decisions void if the challenge is successful. Therefore, both parties and the tribunal must carefully consider the timing of challenges and their potential impact on the arbitration process.
+E. The Respondent to the Challenge
+1. Gong Benhai v HKIAC [2015] 2 HKLRD 537
+Three-arbitrator Tribunal ordered only partial disclosure of certain documents – Plaintiff brought challenge against two arbitrators on the grounds they were not impartial and unfair, incompetent or unqualified.
+HKIAC dismissed challenge (HKIAC Challenge Rules applied)
+Plaintiff then applied to court naming the HKIAC as sole defendant to set aside HKIAC decision.
+HKIAC applied for striking out claim which was granted by the court:
+The court should interfere in the arbitration of a dispute only as expressly provided for in the Arbitration Ordinance (Cap. 609) (the “Ordinance”) and the Model Law.
+Art. 12 of the Model Law specified the only grounds for a challenge to an arbitrator, namely there were justifiable doubts as to the arbitrator’s impartiality or independence, or he lacked any of the qualifications agreed to by the parties. Errors of fact or law were not a ground of challenge. There was no evidence of any justifiable doubt as stipulated in Art. 12 or any error in the Partial Disclosure Decision.
+Section 105 of the Ordinance, any person who appointed an arbitral tribunal or performed any administrative function connected to such proceedings was liable in law only if it was proved that his act or omission was dishonest. There was no basis to suggest that HKIAC was acting dishonestly in its determination of the Challenge.
+The HKIAC was not the proper defendant to the Court Proceeding. The proper defendant should have been respondent in the arbitration.
+The court also confirmed that pursuant to Art. 13(3) of the Model Law, an arbitration should continue pending a Court’s decision on a challenge to an arbitrator – there is no reason to stay proceedings.
+2. Haliburton v Chubb
+1
+💡 What gives rise to justifiable doubts?
+The test for apparent bias is central to determining whether there are justifiable doubts regarding an arbitrator’s impartiality. The key question is:
+…whether the fair-minded and informed observer, having considered the facts, would conclude that there was a real possibility that the tribunal was biased.
+This standard examines whether a reasonable person, fully informed of the facts and circumstances, would perceive a real possibility of bias in the arbitrator’s conduct. The focus is on the appearance of bias, not necessarily actual bias.
+1
+💡 What’s a fair minded observer to do?
+A fair-minded observer should:
+Take a balanced approach to any information provided about the arbitrator’s situation.
+Consider the context of arbitration, including:
+The difficulty of appealing arbitration awards, which means that ensuring impartiality is crucial from the start.
+Arbitrators often have multiple appointments, and involvement in several cases is common.
+Confidentiality of arbitration proceedings, meaning that the existence of other arbitrations involving the same arbitrator may not be immediately apparent to parties or the public.
+Arbitrators come from diverse jurisdictions and professions, and this diversity can influence how they handle conflicts.
+Parties may expect some degree of favour from the arbitrator they nominate, which could influence how the fair-minded observer interprets potential conflicts of interest.
+In short, the observer must weigh the reputation of the arbitrator and their experience in the field while considering the particular circumstances of the arbitration.
+1
+💡 What’s a fair minded arbitrator to disclose?
+An arbitrator has a duty to disclose facts or circumstances that may give rise to the appearance of bias. This includes:
+Disclosure obligation: The arbitrator must inform the parties of any situation that could potentially be perceived as a conflict of interest.
+IBA Guidelines on Conflict of Interest in Arbitration: These guidelines assist arbitrators in identifying situations that require disclosure. They establish what might constitute an unacceptable conflict of interest and what should be disclosed to the parties.
+Extent of disclosure: The extent of the disclosure depends on the customs and practices in the particular arbitration framework, as well as the jurisdiction-specific rules.
+Failure to disclose a relevant conflict doesn’t automatically mean the arbitrator is partial or lacks independence. However, it can indicate that the arbitrator did not show sufficient regard for the interests of the non-common party.

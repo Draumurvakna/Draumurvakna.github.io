@@ -1,0 +1,68 @@
+While arbitration offers flexibility and autonomy in managing the dispute resolution process, it also places a greater burden on the parties to manage and pay for all associated costs. Understanding what constitutes “costs” in both arbitration and litigation, as well as recognizing the differences in how these costs are handled, is essential for a successful and cost-effective dispute strategy. It is important to plan for these costs from the beginning to avoid surprises later in the process.
+B. Types and Categories of costs
+1
+💡 What do the costs of arbitration include?
+The Arbitration Ordinance does not define arbitration costs (although many institutional arbitration rules do – see, for example, Article 34 of the HKIAC Rules)
+Generally, costs are broad and include:
+Costs of the tribunal (including the charges for administration of the arbitration by any arbitral institution)
+Costs of the arbitration (including hiring the hearing rooms, interpreters, transcript preparation, among other things)
+Costs of the parties (including the costs of legal representation, expert witnesses, witness and other travel-related expenditure, among other things)
+C. Common Costs Orders
+“Costs in the cause” : Usually at interlocutory stage, indicating the party that loses the overall action will have to cover costs of that stage.
+“[Party’s] costs in any event” : Usually at interlocutory stage, indicating that party awarded costs will recover such costs even if other party ends up winning the action.
+“Costs Reserved” : Usually at interlocutory stage, indicating that no cost order is made yet and costs will be decided together with the costs for the full action.
+“No Order As To Costs” : Each party pays their own legal fees.
+“Costs be to [Party]” : Final cost order entitling party awarded costs to recover same from other party.
+D. Concerns in Legal Practice: Cost Considerations
+One of the main concerns in legal practice, especially in arbitration, revolves around managing costs. This issue often comes up early in a legal discussion, particularly when a client first approaches a solicitor.
+Timing is crucial when dealing with costs in arbitration. You need to address cost concerns as early as possible to avoid complications later in the process.
+1. Client Concerns About Cost
+When a client walks into a lawyer’s office, the very first question they often ask is: “How much will this cost me?” Even before diving into the specifics of the case, clients are primarily concerned about the financial implications. This concern is particularly evident in Hong Kong, where it remains the norm for clients to pay for legal services upfront, rather than working on a contingency basis or relying on third-party funding to cover the costs initially.
+As a legal counsel, this question puts immediate pressure on you. Before fully understanding the details of the case, you’re expected to provide a cost estimate. This is tricky because you might not have a complete grasp of the situation yet, but you still need to offer some guidance.
+The legal market is highly competitive, with many firms offering services. If you provide a conservative cost estimate, say $5 million USD, the client might immediately go elsewhere, looking for a lower figure, perhaps $100,000, even though that might not be realistic in the end. This creates a dilemma for lawyers in how they estimate costs and balance client expectations.
+2. Estimating and Minimizing Costs
+One of the challenges in legal practice is how to accurately estimate and minimize costs, especially in the context of arbitration. It’s important to make cost estimates that are as realistic as possible without underestimating or overestimating the expenses. A major aspect of this is to consider the potential outcome of the arbitration.
+Arbitration often leads to an outcome where the awarded amount might not match the client’s expectations. Sometimes, despite the legal effort, the client might walk away with little or no compensation. In such cases, the legal fees that the client has paid out-of-pocket become a significant concern. These costs, the legal expenses incurred during the arbitration process, are often a major point of contention.
+Clients are usually very keen on recovering legal costs, especially if the arbitration result does not go in their favor. For instance, even if the case is unsuccessful in terms of the claim, the client will still want to recover the costs of the legal services they’ve paid for. This makes the issue of recovering legal costs a critical part of any arbitration process.
+If a lawyer provides incorrect advice regarding how to recover these costs or fails to adequately position the case for a favorable outcome regarding cost recovery, clients may be dissatisfied. They may feel that their legal counsel has not done enough to help them recover the costs or settle outstanding legal bills.
+3. Legal Counsel’s Perspective
+From a legal counsel’s perspective, it’s essential to ensure that your bills are covered, especially at the outset of arbitration. Ideally, you want to ensure that you’re not relying solely on the arbitration’s outcome to recover your fees. If you’ve agreed to a contingency fee arrangement, that’s a different story, but in most cases, lawyers cannot afford to wait until the arbitration outcome to cover their expenses.
+E. Early Strategic Thinking
+There’s an important strategic consideration mentioned during the session of interlocutory applications:
+If you are thinking about applying for an injunction to freeze the other side’s assets, you should simultaneously consider two related questions:
+Which assets should you freeze? Ideally, they should be assets you could enforce a judgment against.
+Should you apply for security for costs at the same early stage?
+Although the considerations behind freezing injunctions and security for costs applications overlap in some ways, they are not identical.
+For now, it is important to recognize that as early as possible, you should think carefully about:
+What will my costs be over the full course of the arbitration?
+Is the other side financially able to pay my costs if they lose?
+II. Controlling Costs
+A. HKIAC Costs and Duration of Arbitration Data
+The data below reflects all cases administered by HKIAC under the HKIAC Administered Arbitration Rules in which a final award was issued between 1 November 2013 and 30 April 2023
+Costs of arbitration include the arbitral tribunal’s fees and expenses and HKIAC’s registration fee and administrative fee only.
+Duration of arbitration refers to the period between the date of commencement of the arbitration and the date of the final award, inclusive of any stay periods.
+Expedited Arbitration and Emergency Arbitration are also included.
+See https://www.hkiac.org/arbitration/costs-duration
+Median
+Mean
+Duration of Arbitration
+15 months
+17.7 months
+Costs of Arbitration (US$)
+75,458
+161,984
+B. Controlling Costs
+1. Drafting the right arbitration clause
+Having the right dispute resolution strategy + selecting the right lawyers and counsel
+Selecting the right arbitral tribunal
+https://iccwbo.org/dispute-resolution-services/arbitration/costs-and-payments/cost-calculator/
+Important points to note:
+A number of arbitral institutions use different ways to calculate costs. For instance:
+based on the value of the claim or fixed costs irrespective of amount in dispute; and
+fixed arbitrator fees or fees based on hourly or daily rates.
+Higher degree of party autonomy means parties can work together to cut down costs significantly
+2. Case management
+Case management by parties
+Case management by arbitrators
+See ICC Report on controlling time and costs: https://iccwbo.org/content/uploads/sites/3/2018/03/icc-arbitration-commission-report-on-techniques-for-controlling-time-and-costs-in-arbitration-english-version.pdf
+3. Clear Articulation and Documentation of Legal Costs

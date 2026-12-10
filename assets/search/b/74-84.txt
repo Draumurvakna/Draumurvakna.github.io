@@ -1,0 +1,69 @@
+Litigation is the process of taking legal action and resolving disputes through the court system. It is generally more formal and rigid, involving judges, attorneys, and adherence to procedural laws and rules.
+诉讼是通过法院系统采取法律行动并解决争议的过程。它通常更加正式和严格，涉及法官、律师，并遵守程序法和规则。
+Arb-Med-Arb Protocol（仲裁-调解-仲裁程序）：
+The Arb-Med-Arb protocol refers to a hybrid dispute resolution process where arbitration proceedings are paused to attempt mediation. If the mediation is successful, the mediated settlement is formalized in a consent award. If the mediation fails, the arbitration resumes, and a final award is rendered by the tribunal.
+Arb-Med-Arb 协议是指暂停仲裁程序以尝试调解的混合争议解决流程。如果调解成功，调解和解将以同意书的形式正式确定。如果调解失败，则恢复仲裁，并由仲裁庭作出最终裁决。
+Orfs (Outcome Related Fee Structures 结果关联费用结构）
+Outcome Related Fee Structures, or ORFS, are arrangements where legal fees are contingent upon the outcome of the case. This structure includes conditional fees, where fees depend partly on the outcome, and success fees, where a lawyer’s remuneration is tied to the success of the client’s case.
+结果相关费用结构（ORFS）是法律费用取决于案件结果的安排。这种结构包括按条件收费（收费部分取决于结果）和成功收费（律师的报酬与客户案件的成功挂钩）。
+Third Party Funding
+Third party funding refers to financial support provided by an outside entity (third party) to a party involved in arbitration. The third party covers the arbitration costs in exchange for a portion of any monetary award or settlement achieved. This arrangement helps parties with limited financial resources pursue their claims.
+第三方资助是指外部实体（第三方）向仲裁当事人提供的资金支持。第三方承担仲裁费用，以换取所达成的任何金钱裁决或和解的一部分。这种安排有助于财力有限的当事人寻求索赔。
+UNCITRAL Model Law
+The UNCITRAL Model Law on International Commercial Arbitration is a template of laws designed by the United Nations Commission on International Trade Law (UNCITRAL) to help countries harmonize their arbitration laws. It provides a comprehensive legal framework for the conduct of international commercial arbitration.
+《贸易法委员会国际商事仲裁示范法》是联合国国际贸易法委员会（贸易法委员会）为帮助各国协调其仲裁法而设计的法律模板。它为国际商事仲裁的进行提供了全面的法律框架。
+Multi-Tier Arbitration Clause
+A multi-tier arbitration clause requires parties to engage in one or more preliminary steps, such as negotiation or mediation, before initiating formal arbitration proceedings. This approach aims to resolve disputes amicably before resorting to arbitration.
+多层仲裁条款要求当事人在启动正式仲裁程序之前进行一项或多项初步步骤，例如谈判或调解。这种做法旨在在诉诸仲裁之前友好解决争议。
+Friendly Negotiations
+Friendly negotiations refer to informal discussions between disputing parties aimed at reaching a mutually acceptable resolution. This process fosters open communication and cooperation, reducing the need for formal dispute resolution mechanisms.
+友好谈判是指争议双方进行非正式讨论，以达成双方都能接受的解决方案。这一过程促进了开放的沟通与合作，减少了对正式争议解决机制的需求。
+Pathological Arbitration Clause
+A pathological arbitration clause is a defective or poorly drafted arbitration agreement that creates ambiguity or inconsistency in how arbitration should be conducted. These flaws can lead to disputes over the clause’s interpretation and enforceability.
+病态仲裁条款是指有缺陷或起草不当的仲裁协议，导致仲裁的进行方式含糊或不一致。这些缺陷可能会导致对该条款的解释和可执行性产生争议。
+Inoperable or Incapable of Being Performed
+This term refers to situations where an arbitration agreement cannot be executed due to legal or practical reasons, such as the unavailability of named arbitrators or invalidity of the agreement. It renders the arbitration clause ineffective.
+本术语是指因无法指定仲裁员或协议无效等法律或实际原因导致仲裁协议无法执行的情况。从而导致仲裁条款无效。
+Jurisdictional Challenge
+A jurisdictional challenge is an objection raised by a party to dispute the arbitral tribunal’s authority to hear and decide a case. The challenging party argues that the tribunal lacks jurisdiction based on the arbitration agreement or applicable laws.
+管辖权质疑是当事人对仲裁庭审理和裁决案件的权力提出的异议。异议方辩称，根据仲裁协议或适用的法律，仲裁庭缺乏管辖权。
+Seat of Arbitration
+The seat of arbitration is the legal jurisdiction where the arbitration is formally based. It determines the legal framework governing the arbitration proceedings and the extent of court intervention.
+仲裁地是仲裁正式所在地的法律管辖区。它决定了管辖仲裁程序的法律框架和法院干预的程度。
+Place of Arbitration
+The place of arbitration refers to the physical location where arbitration hearings and meetings take place. It can differ from the seat of arbitration and does not necessarily determine the legal framework applicable to the arbitration.
+仲裁地点是指仲裁听证会和会议举行的实际地点。它可能与仲裁地不同，并不一定决定适用于仲裁的法律框架。
+Arbitration Venue
+The arbitration venue is the specific location or facility where arbitration proceedings are conducted. It provides the setting for hearings, meetings, and other procedural activities.
+仲裁地点是进行仲裁程序的具体地点或设施。它为听证会、会议和其他程序活动提供了场所。
+Arbitral Tribunal
+The arbitral tribunal is the panel of one or more arbitrators appointed to hear and resolve a dispute in arbitration. The tribunal conducts the proceedings, evaluates evidence, and renders binding decisions.
+仲裁庭是由一名或多名仲裁员组成的小组，被指定在仲裁中审理并解决争议。仲裁庭进行诉讼、评估证据并做出具有约束力的决定。
+Dissenting Opinion
+A dissenting opinion is a separate statement written by a member of the arbitral tribunal who disagrees with the majority decision. The dissenting arbitrator presents their reasoning and alternative view on the case.
+异议意见是仲裁庭成员不同意多数决定的单独声明。持异议的仲裁员提出了他们对案件的推理和替代观点。
+Remedy
+A remedy is the relief or compensation sought by a party in arbitration to address a legal injury or breach of contract. Remedies can include monetary compensation, specific performance, or declaratory relief.
+补救措施是仲裁一方为解决法律损害或违约而寻求的救济或赔偿。补救措施可以包括金钱补偿、具体绩效或声明性救济。
+Relief Sought
+Relief sought refers to the specific remedies or outcomes that a party requests from the arbitral tribunal. It outlines the resolution the party seeks for its claims and disputes.
+寻求救济是指当事人向仲裁庭请求的具体补救措施或结果。它概述了该方为其索赔和争议寻求的解决方案。
+Counterclaim（反诉）
+A counterclaim is a claim made by the respondent against the claimant in arbitration. It allows the respondent to assert its own claims and seek relief within the same arbitration proceeding.
+反诉是被申请人在仲裁中向申请人提出的请求。它允许被申请人在同一仲裁程序中主张自己的主张并寻求救济。
+Reasonable Opportunity to Present a Case
+This principle ensures that all parties in arbitration are given a fair and equal opportunity to present their arguments, evidence, and defenses. It upholds the principles of due process and procedural fairness.
+这一原则确保仲裁中的所有当事人都有公平、平等的机会提出自己的论点、证据和抗辩。它坚持正当程序和程序公平的原则。
+Lex Arbitri（仲裁法）
+Lex arbitri refers to the set of laws governing the arbitration process, typically based on the legal framework of the seat of arbitration. It determines procedural issues such as the appointment of arbitrators, conduct of hearings, and recourse against awards.
+仲裁法是指管辖仲裁程序的一套法律，通常基于仲裁地的法律框架。它决定仲裁员的任命、听证会的进行以及对裁决的追索等程序问题。
+Lex Loci Arbitri（仲裁地法）
+Lex loci arbitri refers to the law of the place where the arbitration is held. It can influence procedural aspects of arbitration and the level of court support available for the arbitration process.
+仲裁地法是指仲裁地的法律。它可以影响仲裁的程序方面以及法院对仲裁过程的支持水平。
+Lex loci arbitri is the Latin term for “the law of the place where arbitration is to occur” in the context of conflict of laws. The fundamental basis for arbitration is referred to as lex arbitri, which is the law governing arbitration. The seat of arbitration is sometimes also called Lex Arbitri. The lex loci arbitri is of critical importance to the seat of arbitration because it is the courts of the seat that have supervisory authority over the arbitral process.
+Lex loci arbitri 是拉丁语术语，在法律冲突的情况下表示“仲裁发生地的法律”。仲裁的基本依据称为仲裁法，即管辖仲裁的法律。仲裁地有时也称为 Lex Arbitri。仲裁地法对于仲裁地至关重要，因为仲裁地法院对仲裁程序拥有监督权。
+“The law of the place where arbitration is to occur” refers to the arbitration law applicable in the location chosen by the parties as the “seat of arbitration.” This means that the legal framework governing the arbitration proceedings will be defined by the jurisdiction of the chosen seat.
+是的，“仲裁地法律”是指当事人选择的“仲裁地”所在地适用的仲裁法。这意味着管辖仲裁程序的法律框架将由所选所在地的管辖区确定。
+Exhaustive List
+An exhaustive list is a comprehensive and complete enumeration of items, factors, or elements.
+详尽的列表是对项目、因素或元素的全面且完整的列举。

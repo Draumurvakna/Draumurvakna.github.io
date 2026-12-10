@@ -1,0 +1,61 @@
+Nonarbitrability is a critical concept in international arbitration, dictated by Article V(2)(a) of the New York Convention. This article empowers a country to refuse recognition of an arbitral award if the nature of the dispute is unsuitable for arbitration under the local laws of the enforcement forum. This exception to enforcement lacks a universal definition, allowing national laws to dictate its scope, serving as an “exceptional escape device” that overrides contractual arbitration agreements in specific contexts.
+不可仲裁性是国际仲裁中的一个关键概念，由《纽约公约》第五条第（2）款（a）项规定。该条授权，如果争议的性质不适合根据执行地当地法律进行仲裁，国家可以拒绝承认仲裁裁决。这种执行例外缺乏通用的定义，允许国家法律规定其范围，作为一种“特殊的逃避手段”，在特定情况下凌驾于合同仲裁协议之上。
+Typical Nonarbitrable Matters 典型的不可仲裁事项
+Certain categories of disputes are universally recognized as nonarbitrable, including:
+某些类别的争议被普遍认为是不可仲裁的，包括：
+Criminal matters 刑事事项
+Domestic relations and succession 家庭关系和继承
+Bankruptcy 破产
+Trade sanctions and export controls 贸易制裁和出口管制
+Consumer claims 消费者索赔
+Labor or employment grievances 劳工或就业申诉
+Certain competition claims 某些竞争声明
+Intellectual property disputes 知识产权纠纷
+Hong Kong Arbitration Ordinance (Cap 609)
+The Hong Kong Arbitration Ordinance (Cap 609) illustrates a pro-enforcement approach consistent with the New York Convention. Hong Kong courts generally promote the facilitation and enforcement of arbitral awards. However, they maintain the discretion to refuse enforcement in exceptional cases involving significant procedural breaches or misconduct. Instances where enforcement has been refused include:
+《香港仲裁条例》（第 609 章）体现了与《纽约公约》一致的支持执行方法。香港法院普遍促进仲裁裁决的便利和执行。然而，在涉及重大程序违规或不当行为的特殊情况下，他们保留拒绝执行的酌处权。拒绝执行的情况包括：
+Denial of opportunity to cross-examine tribunal-appointed experts. 剥夺对法庭指定专家进行盘问的机会。
+Tribunal conducting independent investigations without party notification. 仲裁庭在未通知当事人的情况下进行独立调查。
+Awards obtained through unlawful and oppressive conduct. 通过非法和压迫行为获得的裁决。
+Judicial Interpretations and Influential Cases
+Several key decisions underscore the balance courts strike in applying nonarbitrability principles:
+几项关键判决强调了法院在适用不可仲裁性原则方面的平衡：
+KB v S [2015] HKEC 2042 : KB 诉 S [2015] HKEC 2042 :
+Emphasizes the court’s role in supporting arbitration and minimizing interference, barring necessary safeguards in the public interest. 强调法院在支持仲裁和尽量减少干扰方面的作用，除非为公共利益提供必要的保障。
+Re PetroChina International (Hong Kong) Corp Ltd [2011] : 关于中石油国际（香港）有限公司[2011]：
+Promotes almost administrative enforcement procedures with mechanistic court involvement. 促进几乎行政执法程序与机械法院的参与。
+Grand Pacific Holdings Ltd v Pacific China Holdings Ltd [2012] : Grand Pacific Holdings Ltd 诉 Pacific China Holdings Ltd [2012]：
+Focuses on structural integrity, requiring serious and egregious conduct to refuse enforcement, avoiding substantive examination of underlying transactions. 注重结构完整性，要求严重且过分的行为拒绝执行，避免对基础交易进行实质性审查。
+Xiamen Xingjingdi Group Ltd v Eton Properties Limited [2009] : 厦门兴景地集团有限公司诉 Eton Properties Limited [2009]：
+Courts do not delve into merits or transaction substance when refusing enforcement. 法院在拒绝执行时不会深入研究案情或交易实质。
+Hebei Import & Export Corp v Polytek Engineering Co Ltd (1999) : 河北进出口公司诉 Polytek Engineering Co Ltd 案（1999 年）：
+Residency discretion permits enforcement despite valid grounds for refusal, emphasizing the duty of good faith in arbitration. 尽管有正当理由拒绝，居住自由裁量权仍允许执行，强调仲裁中的诚信义务。
+Nonarbitrability and the New York Convention
+Article V(2)(a) represents an essential safeguard in the New York Convention framework, balancing the objective of upholding international arbitration agreements with the protection of national legal principles. While fostering a pro-enforcement paradigm, the convention acknowledges the sovereignty of national laws in defining nonarbitrable subject matters. Courts are instructed to apply these exceptions narrowly, ensuring that refusal to enforce is grounded in significant procedural or substantive violations.
+第五条第（2）款（a）项是《纽约公约》框架中的一项重要保障措施，平衡了维护国际仲裁协议的目标与保护国家法律原则。在培育支持执行范式的同时，该公约承认国家法律在定义不可仲裁主题事项方面的主权。法院被指示严格适用这些例外情况，确保拒绝执行是基于重大的程序或实质性违规。
+In conclusion, nonarbitrability under Article V(2)(a) exemplifies the intersection of international arbitration’s global aspirations and the preservation of national legal integrity. Courts consistently strive to support arbitral processes and enforce awards, applying nonarbitrability exceptions judiciously and sparingly to uphold the legitimacy and finality of arbitration.
+总之，第五条第（2）款（a）项规定的不可仲裁性体现了国际仲裁的全球愿望与维护国家法律完整性的交集。法院一贯努力支持仲裁程序并执行裁决，审慎而谨慎地适用不可仲裁性例外，以维护仲裁的合法性和终局性。
+第十节 更正、解释、补充、撤销
+Correction, Interpretation, and Supplementation 更正、解释和补充
+Correction : Tribunals may correct any clerical, computational, or typographical errors in the award. This ensures that minor mistakes do not undermine the effectiveness of the final resolution. 更正：仲裁庭可以更正裁决中的任何文书、计算或印刷错误。这确保了小错误不会破坏最终决议的有效性。
+Interpretation : Parties or tribunals can seek clarification on ambiguous aspects of the award, ensuring the decision’s intent is clear and accurately understood. 解释：当事人或仲裁庭可以就裁决中不明确的方面寻求澄清，以确保裁决的意图清晰且准确理解。
+Supplementation : Additional awards can be granted to address claims presented during the arbitration but inadvertently omitted from the final decision, ensuring comprehensive dispute resolution. 补充：可以针对仲裁期间提出的但最终决定中无意遗漏的索赔授予额外裁决，以确保全面的争议解决。
+Annulment of Awards 撤销裁决
+While the principle of finality is paramount, certain exceptional circumstances may warrant the annulment of an arbitral award, such as: 虽然终局性原则至关重要，但某些特殊情况可能需要撤销仲裁裁决，例如：
+Lack of Jurisdiction : Tribunal acted beyond its authority. 缺乏管辖权：仲裁庭超越其权限行事。
+Procedural Errors : Significant procedural irregularities that impact the fairness of the proceedings. 程序错误：影响诉讼程序公平性的重大程序违规行为。
+Public Policy Concerns : Award violates fundamental principles of public policy or morality. 公共政策问题：裁决违反公共政策或道德的基本原则。
+The balance between finality and correctness is critical. It ensures awards are both conclusive and fair, providing parties with the confidence that arbitral decisions are reliable and just. This balance maintains the integrity of arbitration and upholds its role as a preferred mechanism for international dispute resolution.
+最终性和正确性之间的平衡至关重要。它确保裁决具有决定性和公平性，让当事人相信仲裁裁决是可靠和公正的。这种平衡维护了仲裁的完整性，并维护了其作为国际争议解决首选机制的作用。
+In conclusion, the correction, interpretation, supplementation, and, in rare cases, annulment of international arbitral awards, reinforce arbitration’s dual goals of achieving finality and ensuring justice, making it a robust and dependable method for resolving global disputes.
+总之，对国际仲裁裁决的更正、解释、补充，以及在极少数情况下的撤销，强化了仲裁实现终局性和确保正义的双重目标，使其成为解决全球争端的稳健而可靠的方法。
+The Functus Officio Doctrine in International Arbitration 国际仲裁中的职权原则
+The functus officio doctrine plays a pivotal role in the finality and reliability of arbitral awards in international arbitration. Derived from the Latin term meaning “office performed,” the doctrine signifies that once arbitrators have issued their final award, their authority over the case concludes, and they cannot subsequently amend, reconsider, or alter the award.
+职权原则在国际仲裁中对仲裁裁决的终局性和可靠性发挥着举足轻重的作用。该原则源自拉丁语，意思是“履行职务”，它意味着一旦仲裁员发布了最终裁决，他们对案件的权力就结束了，他们随后不能修改、重新考虑或更改裁决。
+Application in International Frameworks 在国际框架中的应用：
+The New York Convention 纽约公约
+Although the Convention does not explicitly mention the functus officio doctrine, it implicitly acknowledges it through its emphasis on “binding awards.” This term suggests a status that prevents subsequent changes, underscoring the finality and enforceability of arbitral awards. 尽管《公约》没有明确提及职权原则，但它通过强调“有约束力的裁决”含蓄地承认了这一原则。该术语暗示了一种防止后续变更的状态，强调了仲裁裁决的最终性和可执行性。
+UNCITRAL Model Law 贸易法委员会示范法
+Article 32 of the Model Law explicitly addresses the termination of arbitral proceedings: 《示范法》第 32 条明确规定了仲裁程序的终止：
+Proceedings are concluded by the issuance of a final award or an order by the arbitral tribunal. 仲裁庭发布最终裁决或命令即结束诉讼程序。
+Correspondingly, the mandate of the arbitral tribunal terminates alongside the conclusion of the proceedings. 相应地，仲裁庭的职权随着程序的结束而终止。

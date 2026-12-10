@@ -1,0 +1,46 @@
+This highlights the ongoing debate on whether allowing appeals on points of law undermines the key benefit of finality in arbitration, or if it improves fairness by allowing a higher court to review legal interpretations. As of now, Singapore has not included the ability to appeal on a question of law in international cases.
+2. The UK’s Arbitration Act 1996: Appeal on Points of Law
+Section 69 of the UK Arbitration Act 1996 provides parties to an arbitration seated in England & Wales with an opportunity to appeal against an award on a point of law.
+No need to opt-in
+In contrast, the UK’s Arbitration Act 1996 does allow for an appeal on a point of law, provided certain conditions are met. This is unique compared to many other jurisdictions, as it provides a mechanism for judicial review of legal errors in arbitration awards.
+However, this appeal is not automatic. The parties must demonstrate that the legal error has significant consequences on the outcome of the case. Even then, the court will not automatically overturn the tribunal’s decision but will consider the implications of the legal error in the broader context of the dispute.
+While this option exists, it is still rarely exercised, as many parties prefer the finality arbitration provides, and the procedural barriers to appealing can be substantial. The fact that the option exists, though, provides an additional layer of legal recourse for those who feel that an error of law has occurred.
+3. Institutional Internal Appeal Procedures: A Growing Trend
+Arbitral Institutions - Internal appellate procedures
+CPR, JAMS, AAA → US based
+SCA, ECA → European based
+Interestingly, arbitral institutions have started to introduce internal appellate procedures within their own rules. This allows for an appeal within the institution itself, rather than going through national courts.
+For example:
+CPR JAMS and ICDR-AAA in the US have internal procedures for appealing awards, provided that both parties agree to this in their arbitration agreement.
+In Europe, both the Spanish Court of Arbitration and the European Court of Arbitration offer similar mechanisms.
+These procedures are based on the principle of party autonomy—meaning the parties can agree in advance to allow a review or appeal process. This allows for some flexibility and may appeal to parties seeking more certainty or fairness in their disputes.
+B. The Possibility of Setting Aside an Award
+While finality is a key benefit, the possibility of setting aside an award does exist in certain circumstances. In Hong Kong, under Section 81 of the Arbitration Ordinance, there are very limited grounds for setting aside an award, as there are in many jurisdictions worldwide. The grounds for setting aside an award are typically narrow and focused on egregious procedural issues, such as:
+Lack of notification
+Failure to provide due process
+Public policy violations
+These issues must be serious enough to warrant the setting aside of an award. Therefore, while it’s possible to challenge the award in these cases, it is rare for the challenge to succeed unless there is something particularly egregious about the process.
+One interesting aspect of Hong Kong’s arbitration system is that negative jurisdictional decisions—for instance, when a tribunal rules that it does not have jurisdiction over a party—cannot be set aside under current law. It highlights the complexity of arbitration law and its evolving nature. Even though there are mechanisms in place to challenge awards, jurisdictional decisions made during the arbitration process are generally not subject to setting aside.
+However, parties often try to find creative ways to challenge such decisions. In these situations, counsel may come up with novel arguments to dispute the tribunal’s jurisdiction, but the law, as it stands in Hong Kong, does not allow the setting aside of such jurisdictional decisions.
+C. Correction/Clarification of award?
+Even after an award is issued, there are still opportunities for correction or clarification. This is especially true when there are ambiguities in the award that need interpretation.
+For example, the ICC and SIAC both allow for correction or interpretation of an award, typically to resolve clerical errors or to provide clarity on specific points. This ensures that the award is properly understood and implemented. However, this is a limited process and does not involve a reassessment of the substance of the case.
+For ad hoc arbitration—where there may not be an overseeing institution—there are more applications for corrections or clarifications. Without an institution to review the award, the parties may resort to seeking judicial intervention to correct or clarify the award.
+Section 69 of the Arbitration Ordinance (Cap 609) (Article 11 of UNCITRAL Model Law):
+Article 33. Correction and interpretation of award; additional award
+(1) Within thirty days of receipt of the award, unless another period of time has been agreed upon by the parties:
+(a) a party, with notice to the other party, may request the arbitral tribunal to correct in the award any errors in computation, any clerical or typographical errors or any errors of similar nature;
+(b) if so agreed by the parties, a party, with notice to the other party, may request the arbitral tribunal to give an interpretation of a specific point or part of the award.
+If the arbitral tribunal considers the request to be justified, it shall make the correction or give the interpretation within thirty days of receipt of the request. The interpretation shall form part of the award.
+(2) The arbitral tribunal may correct any error of the type referred to in paragraph (1)(a) of this article on its own initiative within thirty days of the date of the award.
+(3) Unless otherwise agreed by the parties, a party, with notice to the other party, may request, within thirty days of receipt of the award, the arbitral tribunal to make an additional award as to claims presented in the arbitral proceedings but omitted from the award. If the arbitral tribunal considers the request to be justified, it shall make the additional award within sixty days.
+HKIAC Rules Articles 38, 39, 40 and ICC Rules Article 36 (correction of award, interpretation of award, additional awards)
+Section 69 of the Arbitration Ordinance (Cap 609) (Article 11 of UNCITRAL Model Law)
+Article 33. Correction and interpretation of award; additional award
+(1)Within thirty days of receipt of the award, unless another period of time has been agreed upon by the parties:
+(a)a party, with notice to the other party, may request the arbitral tribunal to correct in the award any errors in computation, any clerical or typographical errors or any errors of similar nature;
+(b)if so agreed by the parties, a party, with notice to the other party, may request the arbitral tribunal to give an interpretation of a specific point or part of the award.
+If the arbitral tribunal considers the request to be justified, it shall make the correction or give the interpretation within thirty days of receipt of the request. The interpretation shall form part of the award.
+(2)The arbitral tribunal may correct any error of the type referred to in paragraph (1)(a) of this article on its own initiative within thirty days of the date of the award.
+(3)Unless otherwise agreed by the parties, a party, with notice to the other party, may request, within thirty days of receipt of the award, the arbitral tribunal to make an additional award as to claims presented in the arbitral proceedings but omitted from the award. If the arbitral tribunal considers the request to be justified, it shall make the additional award within sixty days.
+HKIAC Rules Articles 38, 39, 40 and ICC Rules Article 36

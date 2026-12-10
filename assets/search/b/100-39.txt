@@ -1,0 +1,89 @@
+(Example: Stopping the sale of a disputed building.)
+Sale of Goods: Order the sale of goods that might spoil or lose value if they wait too long.
+(Example: Selling perishable goods like fresh fruits before they rot.)
+Interim Injunction: Temporarily stopping a party from doing something harmful.
+(Example: Stopping a company from using a secret formula during the arbitration.)
+Appointment of Receiver: Appointing someone (a “receiver”) to manage property or a business during the dispute.
+(Example: Appointing a receiver to run a hotel while two business partners are fighting over ownership.)
+III. Injunctions
+A. Introduction
+1. What is an injunction?
+At a high level, an injunction is:
+An order from a court or a tribunal
+That requires or prevents a person or company from doing or not doing something.
+An order restraining a person from beginning or continuing an action threatening or invading the legal right of another, or compelling a person to carry out a certain act.
+There are two main types:
+A prohibitory injunction prevents the doing or continuation of an act that allegedly interferes with another’s legal rights.
+A mandatory injunction requires someone to take positive action.
+Note: When granted by the Tribunal, an injunction only binds the parties to the arbitration agreement but not third parties. A court can hold a party that fails to follow an injunction in contempt of court. The Tribunal cannot do that.
+Other types of injunctions include: freezing orders, “quia timet” injunctions (to stop threats before harm happens), and others.
+In arbitration, everything is consensual—parties have agreed to be bound by the arbitration process. Therefore, a tribunal-ordered injunction can only bind the parties to the arbitration agreement, not third parties.
+If you need to bind a third party (someone not bound by the arbitration agreement), you would likely need to seek relief from a court directly, rather than through the tribunal.
+2. Court vs. Tribunal
+A key distinction between court injunctions and tribunal injunctions lies in enforcement.
+If a party disobeys a tribunal injunction, the tribunal has no power to hold the party in contempt.
+In contrast, a court order, even though civil in nature, can be enforced through contempt proceedings, potentially resulting in imprisonment.
+Thus, a court-issued injunction generally has more “bite” than one issued by a tribunal.
+B. Requirements for Granting an Injunction
+1. Discretionary Jurisdiction
+The power to grant an injunction is discretionary.
+The court or tribunal will weigh the elements and determine whether the applicant has justified the need for an injunction on the balance of probabilities.
+Standard: “On the balance of probabilities” (i.e., more likely than not).
+2. Purpose: Preserving the Status Quo
+The primary purpose of an injunction is generally to preserve the status quo until the final resolution of the dispute.
+However, sometimes granting an injunction can actually decide the whole case early on.
+Example: Preventing the convening of a directors’ or shareholders’ meeting could determine the final outcome (e.g., the PCCW saga years ago).
+According to s. 36 Arbitration Ordinance – Art. 17A of UNCITRAL Model Law, the party applying for interim measures has to satisfy the Tribunal that:
+Harm caused by counterparty:
+not adequately reparable by an award of damages;
+substantially outweighs the harm that is likely to result to the party against whom the measure is directed.
+Reasonable possibility that applicant succeeds on merits of claim (however, the Tribunal retains full discretion).
+3. Interim vs. Final Effect
+Some injunctions are clearly interim (e.g., freezing orders over assets pending litigation).
+Others, though formally interim, may effectively provide a final remedy.
+C. Legal Test for Court-Granted Injunctions
+Requirements for an interlocutory injunction are set out in the seminal case American Cyanamid Co v Ethicon Ltd (1975) AC 396 – three essential conditions must be satisfied:
+Three Conditions to Satisfy
+Serious Issue to be Tried
+This is a low threshold. The court only examines if there is a serious question to be tried — not a detailed investigation of prospects of success. Courts cannot resolve factual conflicts at this stage, as there is no cross-examination.
+Consequently, it is usually very difficult to oppose an injunction by arguing there is no serious issue.
+Adequacy of Damages
+Injunctions will not be granted if damages would be an adequate remedy.
+Example:
+If someone seeks an injunction to stop the sale of 2,000 HSBC shares, the court may refuse because:
+HSBC shares are readily available on the market.
+Damages could easily compensate for any loss.
+In contrast:
+If a party breaches a contract to sell a unique item, such as a Ming dynasty vase, damages may not be adequate.
+The unique nature of the asset makes an injunction more appropriate.
+Balance of Convenience
+The harm caused to the applicant if the injunction is not granted must substantially outweigh the harm to the respondent if the injunction is granted.
+This consideration often tips the balance in deciding whether or not to award the injunction.
+In addition, the applicant usually has to provide an undertaking to pay damages if the injunction is found to have been improperly obtained.
+1
+💡 Contrast with final injunction – different tests – why? Consider sections 16-18 of the Arbitration Ordinance.
+D. Statutory Framework: Arbitration Ordinance
+1. Section 36: Conditions for Tribunal-Ordered Interim Measures
+Under Section 36 of the Arbitration Ordinance: There must be a reasonable possibility that the applicant will succeed on the merits.
+It is crucial to understand that:
+This is merely a provisional view at the application stage.
+It does not bind the tribunal’s final adjudication on the substantive dispute.
+⚡ Important:
+Section 36 criteria do not apply when interim measures are sought from the court under Section 5.
+Different legal tests govern court applications and tribunal applications — care must be taken to apply the correct standard.
+2. Court-Ordered Interim Measures (Section 45)
+Section 45 governs the Hong Kong Court’s ability to grant interim measures in support of arbitration proceedings.
+These measures can be granted whether the arbitration is commenced or yet to be commenced, and whether inside or outside Hong Kong.
+However, there are limits: The arbitral award must be one that can be enforced in Hong Kong—whether under the Arbitration Ordinance or other laws.
+Section 45(5) of the Arbitration Ordinance
+In relation to arbitral proceedings which have been or are to be commenced outside Hong Kong, the Court may grant an interim measure under subsection (2) only if—
+(a) the arbitral proceedings are capable of giving rise to an arbitral award (whether interim or final) that may be enforced in Hong Kong under this Ordinance or any other Ordinance; and
+(b) the interim measure sought belongs to a type or description of interim measure that may be granted in Hong Kong in relation to arbitral proceedings by the Court.
+To seek assistance from the Hong Kong courts in aid of arbitration, two conditions must be satisfied:
+The arbitral proceedings must be capable of giving rise to an award that may be enforced under the Arbitration Ordinance or any other ordinance.
+The type of interim measure sought must be one that the court itself has jurisdiction to grant.
+In simple terms:
+You can only ask the Hong Kong courts for help in arbitration matters if the courts already have the power to grant that type of order. It must be a remedy recognized under Hong Kong law.
+For example, if your arbitration is seated in a foreign jurisdiction that recognizes a very unusual type of property transfer, you cannot expect the Hong Kong courts to enforce that kind of order if it’s unfamiliar to Hong Kong law.
+This is a jurisdictional limitation.
+See: Onwel Sales Limited v Sketchers SARL [2021] HKCFI 790 at §16

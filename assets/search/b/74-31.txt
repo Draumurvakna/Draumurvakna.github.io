@@ -1,0 +1,43 @@
+Implied consent is a significant aspect when determining whether a non-signatory is bound by an arbitration agreement. Under most developed legal systems, entities can become parties to contracts, including arbitration agreements, not only through explicit agreements but also through implied consent, typically derived from their conduct or non-explicit declarations.
+默示同意是确定非签字人是否受仲裁协议约束的一个重要方面。在大多数发达的法律的制度下，实体不仅可以通过明示协议，而且可以通过默示同意，通常是通过其行为或不明确的声明，成为包括仲裁协议在内的合同的当事方。
+Legal Framework and Ordinary Contract Principles 法律的框架和普通合同原则：
+In general, the principles of ordinary contract law apply to issues of implied consent concerning arbitration agreements. Courts and tribunals analyze the conduct of the parties to discern if there is implied consent. 一般而言，普通合同法的原则适用于有关仲裁协议的默示同意问题。法院和法庭分析当事人的行为，以辨别是否存在默示同意。
+Express vs. Implied Consent 明示与默示同意：
+While some jurisdictions have required express consent to arbitration agreements, these decisions are often outdated and contradict Article II of the New York Convention. The fundamental question is whether the parties objectively intended for a particular entity to be bound by the arbitration agreement. 虽然有些法域要求对仲裁协议表示同意，但这些裁决往往已经过时，并与《纽约公约》第二条相抵触。根本问题是当事人是否客观上有意使某一实体受仲裁协议的约束。
+Key Factors and Factual Settings 关键因素和事实背景：
+Implied consent often arises in various factual settings. Some arbitral tribunals have held that active participation in negotiations or performance of contract obligations can bind a party to an arbitration agreement, even if unsigned. Example: 默示同意经常出现在各种实际情况中。有些仲裁庭认为，积极参与谈判或履行合同义务可使一方当事人受仲裁协议的约束，即使该仲裁协议尚未签署。范例：
+Final Award in ICC Case No. 6519 : 国际刑事法院第 6519 号案件的最终裁决：
+The arbitration clause can be extended to non-signatory entities if they played an active role in negotiations or were directly implicated in the agreement. Incidental involvement, however, does not amount to consent. 如果非签署方实体在谈判中发挥了积极作用或直接涉及协议，则仲裁条款可延伸适用于非签署方实体。然而，偶然参与并不等于同意。
+Related Agreements and Conduct After Dispute Arises 争议发生后的相关协议和行为：
+Implied consent can also be inferred from a party’s actions related to the contract or a related agreement. Courts and tribunals might find implied consent if a party’s conduct after a dispute arises, such as invoking the arbitration clause or not objecting when it is invoked, demonstrates agreement. 默示同意也可以从一方当事人与合同或相关协议有关的行为中推断出来。如果一方当事人在争议发生后的行为，例如援引仲裁条款或在援引仲裁条款时不提出反对，表明同意，法院和仲裁庭可能会认定默示同意。
+Courts might refer to the notion of incorporation by reference, whereby conduct connects a non-signatory to the arbitration agreement based on related contract terms. 法院可以提及以提及方式纳入的概念，即行为将非签署人与基于相关合同条款的仲裁协议联系起来。
+Importance of the Separability Presumption 分离性假设的重要性：
+It is crucial to consider implied consent in the context of the separability presumption. The focus is on whether there is implied consent to arbitrate disputes, regardless of consent to other contract obligations like delivering or purchasing goods. 至关重要的是，在分离推定的背景下考虑默示同意。重点是是否存在对仲裁争议的默示同意，而不管是否同意交付或购买货物等其他合同义务。
+Understanding implied consent is essential for recognizing how non-signatories might be bound by arbitration agreements, ensuring fair and equitable dispute resolution in complex commercial contexts.
+理解默示同意对于认识非签署方如何可能受仲裁协议约束、确保在复杂的商业环境中公正和公平地解决争议至关重要。
+国际仲裁中的自我变更与面纱穿透
+The doctrines of alter ego and veil-piercing play a critical role in international arbitration, especially when determining the binding nature of arbitration agreements on non-signatories. These doctrines allow for exceptions to the principle that each company is a separate legal entity, addressing situations where equity and justice demand otherwise.
+改变自我和揭开面纱的理论在国际仲裁中发挥着关键作用，特别是在确定仲裁协议对非签署方的约束力时。这些理论允许每个公司都是一个单独的法律的实体的原则有例外，处理公平和正义要求有例外的情况。
+Binding Non-Signatories :
+Under the alter ego doctrine, if a non-signatory entity exercises substantial control over a signatory entity, it may be bound by the arbitration clause. This concept, upheld by authorities across multiple jurisdictions, signifies a departure from treating corporate entities within a group as separate legal entities.
+具有约束力的非签署方：根据自我变更原则，如果非签署方实体对签署方实体行使实质性控制，则该实体可能受仲裁条款约束。这一概念得到多个法域主管部门的支持，意味着不再将集团内的公司实体视为单独的法律的实体。
+Case Law Reference :
+The Case Concerning the Barcelona Traction, Light & Power Co. (1970) by the International Court of Justice (ICJ) illustrates the circumstances under which corporate veils are lifted. The ICJ affirmed that disregarding separate legal identities is justified to prevent misuse of the legal personality, protect third parties, and prevent evasion of legal obligations.
+判例法参考：国际法院（ICJ）审理的巴塞罗那电车公司、轻工电力公司案（1970）说明了揭开公司面纱的情况。国际法院申明，为了防止滥用法律的人格、保护第三方和防止逃避法律的义务，不考虑单独的法律的身份是合理的。
+Theory and Application :
+The fundamental theory of alter ego is that one entity’s dominance and misuse of another’s operations can lead to treating them as a single entity. In arbitration, proving an alter ego relationship requires substantial evidence of such dominance and misuse, often to perpetrate fraud or injustice or evade legal responsibilities. Unlike agency or implied consent theories, the alter ego doctrine is grounded in overriding considerations of equity and fairness, making it a more rigid and principle-driven approach.
+理论与应用：另一个自我的基本理论是，一个实体的支配地位和对另一个实体操作的滥用可能导致将它们视为一个单一实体。在仲裁中，证明另一个自我的关系需要有大量证据证明这种支配和滥用，往往是为了进行欺诈或不公正或逃避法律的责任。与代理理论或默示同意理论不同，“改变自我”理论基于对公平和公正的压倒一切的考虑，使其成为一种更加严格和原则驱动的方法。
+Establishing Alter Ego Status :
+Establishing alter ego status typically involves demonstrating direct or indirect share ownership or a corporate role within a company. However, in rare cases, other forms of control relationships may suffice to establish this status.
+改变自我状态：建立另一个自我地位通常涉及证明直接或间接的股份所有权或在公司内的公司角色。然而，在极少数情况下，其他形式的控制关系可能足以确立这一地位。
+Choice of Law :
+The law applied to determine corporate veil piercing varies; some authorities use the law of the company’s state of incorporation, the law governing the arbitration agreement, or the underlying contract law. However, the prevalent approach favors applying international principles or general principles of law. The First Nat’l City Bank decision emphasized applying internationally recognized equitable principles to avoid injustice without relying on a rigid formula.
+法律选择：适用于确定公司面纱是否被揭开的法律各不相同；有些当局使用公司成立地所在国的法律、管辖仲裁协议的法律或基本合同法。然而，普遍的做法倾向于适用国际原则或一般法律原则。第一国家城市银行的决定强调，应适用国际公认的公平原则，避免不公正现象，而不依赖于僵化的公式。
+In conclusion, alter ego and veil-piercing doctrines serve as crucial mechanisms to address and rectify inequities in international arbitration, ensuring that justice prevails even when dealing with complex, multi-entity corporate structures. These doctrines underscore the importance of equity, control, and misuse in determining the true extent of an arbitration agreement’s binding force.
+最后，改变自我和揭开面纱理论是解决和纠正国际仲裁中不公平现象的关键机制，确保即使在处理复杂的多实体公司结构时也能伸张正义。这些学说强调了公平、控制和滥用在确定仲裁协议约束力的真实范围方面的重要性。
+国际仲裁中的公司集团原则
+The Group of Companies Doctrine addresses the complexities of involving non-signatories in arbitration within the context of corporate groups. This principle has stirred debates and has seen varied adoption across different jurisdictions due to its expansive reach beyond those who have directly signed arbitration agreements.
+公司集团原则解决了在公司集团背景下让非签署人参与仲裁的复杂性。这一原则引起了争论，并在不同的司法管辖区得到了不同的采用，因为它的范围超出了直接签署仲裁协议的人。
+Doctrine Overview
+The doctrine allows non-signatories within a corporate group to be considered parties to an arbitration clause. The inclusion is based on factors roughly paralleling those used in alter ego analysis. Specifically, if a company either controls or is controlled by a corporate affiliate that has signed a contract containing an arbitration clause and is actively involved in related negotiations or performance, it may invoke or be subjected to that clause. This holds true even if the company did not sign the contract. 该原则允许将公司集团内的非签署人视为仲裁条款的当事人。这种包含是基于与改变自我分析中使用的因素大致相似的因素。具体而言，如果一个公司控制或被一个公司关联公司控制，而该公司关联公司签署了包含仲裁条款的合同，并积极参与相关谈判或履行，则该公司可以援引或受制于该条款。即使公司没有签署合同，这也是正确的。
+Jurisdictional Acceptance

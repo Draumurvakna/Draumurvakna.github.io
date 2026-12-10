@@ -1,0 +1,57 @@
+Arbitration for Offshore Parties: Even when the parties involved are offshore entities without direct assets, arbitration can still be a useful tool, particularly if the dispute involves guarantees or assets located in a jurisdiction where interim measures are possible.
+Interim Relief in Arbitration: The ability to obtain interim relief to freeze assets (especially in the PRC, where enforcement can be challenging) plays a critical role in influencing the outcome of the dispute. This can provide a tactical advantage, forcing parties to negotiate.
+Arbitration Clauses and Consolidation: If arbitration clauses are incompatible across multiple agreements, it may be necessary to find creative solutions, such as focusing on the guarantee agreement or a specific clause that permits arbitration.
+In this case, arbitration served as a powerful mechanism not only for resolving the dispute but also for exerting pressure on the counterparty to come to the table for negotiations.
+Example 2: Enforcing an Arbitration Award in a Complex International Dispute
+This case presents another scenario in which a large multinational company (the client) sought to enforce an arbitration award in a dispute involving mismanagement and embezzlement of assets. Let’s break down the case details:
+(1) The Dispute Overview
+Parties Involved:
+Client: A large multinational corporation that had invested in an offshore company. The client had shares in the Hong Kong-listed company (HK Listco), which owned subsidiaries operating in the PRC.
+Counterparty: Allegedly mismanaged the target company and embezzled assets.
+The Investment:
+The client invested in an offshore company with key operating subsidiaries in the PRC. However, after discovering that the counterparty had mismanaged the company and embezzled funds, a dispute arose.
+The Arbitration: The client engaged a Singapore-based law firm to pursue the dispute, leading to a successful SIAC (Singapore International Arbitration Centre) award. The arbitration awarded in the client’s favor, but enforcement became problematic, as the client did not engage a Hong Kong/China law firm until several years after the arbitration, during the enforcement phase.
+(2) Difficulties Encountered
+No Asset Searches During Arbitration:
+One of the major issues was that no contemporaneous asset searches were conducted during the ongoing arbitration. Typically, asset searches can help identify available assets for enforcement purposes, but in this case, it was not done early on.
+Parallel Structure Setup by Counterparty:
+While the arbitration was ongoing, the counterparty set up a parallel structure in the PRC. This structure was used to transfer key assets, including key employees, away from the original target company. As a result, the target company (the one involved in the dispute) lost its assets, and the remaining PRC structure became an empty shell with no substantial value.
+Empty Shell at Time of Award:
+By the time the arbitration award was issued, the remaining structure of the company in the PRC had been hollowed out. There were no valuable assets remaining that could be used for enforcing the award, which made the enforcement process incredibly difficult.
+(3) The Solution and Steps Taken
+Realization of Asset Shift and Lack of Enforceable Assets:
+Since the asset shift to the parallel structure had gone unnoticed during the arbitration, there were no remaining assets in the target company that could be used to enforce the arbitration award.
+Criminal Complaint and Blacklisting:
+To take action against the counterparty, a criminal complaint was filed in the PRC, targeting the involved director/shareholder. Additionally, a blacklisting process was initiated in China to prevent the involved parties from engaging in certain business activities. This was a strategy to put pressure on the counterparty, even if it did not directly recover assets.
+Appointment of Liquidators:
+To access books and records and trace the dispersed assets, liquidators were appointed both offshore and in Hong Kong. Their role was to dig deeper into the structure and financials of the offshore company and its PRC subsidiaries to try to locate the hidden assets and understand the full scale of the asset transfers.
+Costly Asset Searches and Investigations:
+As the assets were not easy to trace, costly and extensive asset searches and investigations were initiated. However, these processes were resource-intensive and uncertain. The investigation was unclear in terms of whether it would lead to meaningful recovery of the misappropriated funds or assets.
+(4) Challenges with Recovery
+The primary issue here was that while the SIAC award was in favor of the client, the counterparty had already transferred assets to a parallel structure, and those assets were not easily traceable. Additionally, by the time enforcement efforts were initiated, much of the PRC structure had become an empty shell, rendering enforcement difficult.
+The asset searches were costly and time-consuming, and it was not immediately clear if the client would be able to recover any significant amount. The criminal complaint and blacklisting were strategic steps to apply pressure on the counterparty, but these actions alone could not ensure a meaningful recovery.
+Key Takeaways
+Importance of Asset Searches Early On:
+One of the key lessons here is the importance of conducting asset searches during the arbitration process itself. This would have allowed the client to identify available assets to target for enforcement before the counterparty moved them.
+Parallel Structures and Asset Concealment:
+The case underscores how parallel structures (especially in jurisdictions like the PRC) can be used to shield assets from enforcement. This strategy makes it harder for the winning party to recover any funds, even when the award is in their favor.
+Post-Award Enforcement Challenges:
+The case illustrates that even after obtaining a favorable arbitration award, the enforcement phase can be extremely complex and costly, especially when the counterparty is actively trying to hide or transfer assets to another jurisdiction.
+Use of Liquidators and Investigators:
+The appointment of liquidators and the reliance on asset tracing experts are essential in international disputes where assets are hidden or transferred to avoid enforcement. However, these measures can be time-consuming and expensive with no guaranteed success.
+In essence, this case highlights the challenges involved in enforcing an arbitration award when the counterparty has taken steps to hide or transfer assets, and it shows how the client was forced to pursue costly and complicated enforcement measures.
+Class 2 - Discovery and Disclosure of Documents in International Arbitration
+I. Introduction
+1
+💡 What is discovery / document production?
+Discovery is a term usually used in common law countries to identify a process by which, commonly before the hearing / trial, evidence can be obtained.
+The available tools to obtain evidence through discovery include:
+Requests for document production
+Interrogatories
+Inspection of documents, goods, etc.
+Requests for a person to be provided as a witness
+In civil procedures, parties can apply to the court’s assisting in collecting documents from counter-parties and non-parties. They are ways to collect evidence too, but strictly speaking not the “discovery / document production” process in common law proceedings.
+In arbitration, discovery of documents is called document production and is not automatic / mandatory as in litigation (under common law).
+II. Discovery in Hong Kong Litigation
+After the close of pleadings, discovery by the parties of the documents “which are or have been in their possession, custody or power relating to matters in question in the action.” (O.24, r.1, RHC Cap. 4A)
+Possession, custody, or power: including documents of other parties.

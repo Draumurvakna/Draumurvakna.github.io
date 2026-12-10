@@ -1,0 +1,52 @@
+If there is no agreement, the tribunal has the authority to conduct the arbitration as it considers appropriate. The tribunal is not bound by the traditional rules of evidence but must give the weight it views as suitable to the evidence presented. 如果没有达成一致，仲裁庭有权进行其认为适当的仲裁。仲裁庭不受传统证据规则的约束，但必须给予其认为适合所提供证据的权重。
+UNCITRAL Arbitration Rules 2010, Article 17 2010 年贸易法委员会仲裁规则，第 17 条：
+These rules mandate that the tribunal must conduct proceedings to avoid unnecessary delay and expense, while ensuring fairness and an efficient process to resolve disputes. 这些规则规定仲裁庭必须进行诉讼程序以避免不必要的延误和费用，同时确保公平和高效的争议解决程序。
+Limits on Arbitrators’ Discretion 仲裁员自由裁量权的限制
+The discretion of arbitrators is not limitless and is bound by several critical principles to maintain fairness and efficiency:
+仲裁员的自由裁量权并非无限，并受几个关键原则的约束，以保持公平和效率：
+Equal Treatment and Due Process 平等待遇和正当程序：
+Arbitrators must ensure fairness and uphold due process, ensuring all parties are treated equally and fairly. 仲裁员必须确保公平并遵循正当程序，确保各方得到平等和公正的对待。
+Efficiency 效率：
+The process should be managed efficiently to avoid unnecessary delays and costs. 应有效管理该流程，以避免不必要的延误和成本。
+General Obligation 一般义务：
+There is an underlying obligation to respect and implement the procedural agreements made by the parties, reinforcing the autonomy of their agreement. 尊重和执行当事人达成的程序协议，加强其协议的自主性是一项基本义务。
+优先各方协议 Overriding Parties’ Agreement
+Once an agreement on procedures has been established between the parties, it cannot be revoked unilaterally or jointly. This clause underscores the importance of stability and commitment in the agreed arbitral process.
+当事人之间一旦订立程序协议，不得单方面或共同撤销。该条款强调了商定的仲裁程序中稳定性和承诺的重要性。
+In conclusion, while the tribunal’s discretion in determining procedural matters provides the necessary flexibility for effective arbitration, it is balanced by the need for fairness, efficiency, and respect for the parties’ agreements. This equilibrium ensures that arbitration remains a reliable and equitable method for resolving international disputes.
+总之，虽然仲裁庭在确定程序事项方面的自由裁量权为有效仲裁提供了必要的灵活性，但它需要公平、效率和尊重当事人协议的需要来平衡。这种平衡确保仲裁仍然是解决国际争端的可靠和公平的方法。
+仲裁中的强制性程序
+概述
+Arbitration provides a flexible dispute resolution mechanism, but it operates within a framework of mandatory procedural requirements dictated by national and international law. These requirements are designed to ensure fairness, equality, and regularity in arbitral proceedings.
+仲裁提供了一种灵活的争议解决机制，但它是在国家和国际法规定的强制性程序要求的框架内运作的。这些要求旨在确保仲裁程序的公平、平等和规范。
+Freedom vs. Mandatory Law : While arbitration grants parties significant freedom to define the procedural aspects of dispute resolution and allows the tribunal discretion to shape these procedures, this freedom is bounded by mandatory requirements. These mandatory requirements are laid down by relevant national and international laws to ensure that the fundamental principles of justice are upheld.
+自由与强制性法律：虽然仲裁赋予当事人很大的自由来定义争议解决的程序方面，并允许仲裁庭自由裁量权制定这些程序，但这种自由受到强制性要求的限制。这些强制性要求是由相关国家和国际法律规定的，以确保维护正义的基本原则。
+Scope of Mandatory Law : The mandatory laws typically impose limited but essential guarantees of procedural fairness and regularity. While these laws aim to provide a fair and balanced arbitration environment, they do not overly restrict the flexibility that makes arbitration an attractive option. The essential guarantees include ensuring that all parties have the opportunity to present their case and that the tribunal acts impartially and within its jurisdiction.
+强制性法律的范围：强制性法律通常对程序公平性和规律性施加有限但必要的保证。虽然这些法律旨在提供公平和平衡的仲裁环境，但它们并没有过度限制使仲裁成为有吸引力的选择的灵活性。基本保障包括确保所有各方都有机会陈述案情，并确保仲裁庭在其管辖范围内公正行事。
+International Conventions : International conventions play a crucial role in maintaining procedural fairness in arbitration. These conventions permit the setting aside of arbitral awards and deny their recognition if the basic procedural fairness requirements are not satisfied. This mechanism ensures that arbitral proceedings adhere to international standards of fairness and regularity. Additionally, the conventions allow for national laws to implement non-discriminatory rules that uphold procedural fairness and equality, thereby providing a balanced approach that respects both international and domestic legal principles.
+国际公约：国际公约在维护仲裁程序公正方面发挥着至关重要的作用。这些公约允许撤销仲裁裁决，并在不满足基本程序公正要求的情况下拒绝承认仲裁裁决。这一机制确保仲裁程序遵守公平和规范的国际标准。此外，这些公约允许国家法律实施维护程序公平和平等的非歧视性规则，从而提供尊重国际和国内法律原则的平衡方法。
+In conclusion, while arbitration offers a flexible and party-centric approach to dispute resolution, it is regulated by mandatory procedural requirements to ensure fairness and regularity, thereby maintaining the integrity and credibility of the arbitral process.
+总之，仲裁虽然提供了灵活且以当事人为中心的争议解决方式，但它受到强制性程序要求的约束，以确保公平性和规范性，从而维护仲裁程序的完整性和可信性。
+The New York Convention
+The New York Convention is a cornerstone in the enforcement of international arbitration agreements and awards. Key provisions include:
+《纽约公约》是执行国际仲裁协议和裁决的基石。主要条款包括：
+Article II : Mandates that signatory states enforce arbitration agreements, ensuring that parties adhere to their contractual commitment to resolve disputes through arbitration. 第二条：授权签署国执行仲裁协议，确保各方遵守通过仲裁解决争议的合同承诺。
+Article V(1)(b) : Allows for non-recognition of arbitral awards if a party was not given proper notice or was otherwise unable to present their case, ensuring procedural fairness. 第五条（1）（b）：如果一方未收到适当通知或因其他原因无法陈述案情，则允许不承认仲裁裁决，从而确保程序公正。
+Article V(1)(d) : Awards can be refused if the arbitration procedure was not followed as agreed by the parties. 第五条第（1）款（d）项：如果未按照当事人约定进行仲裁程序，则可以拒绝裁决。
+Article V(2)(b) : Awards can be refused enforcement if they violate the public policy of the enforcing country. 第五条第（2）款（b）项：如果裁决违反执行国的公共政策，可以拒绝执行。
+National Legislation
+National laws typically provide minimal standards for procedural fairness and equality while allowing substantial autonomy to the parties and discretion to the tribunal. For example:
+国家法律通常规定程序公正和平等的最低标准，同时允许当事人有很大的自主权和仲裁庭的自由裁量权。例如：
+UNCITRAL Model Law, Article 18 : Although not applicable in all jurisdictions, it stipulates that parties must be treated equally and given a full opportunity to present their case. 《贸易法委员会示范法》第 18 条：虽然并不适用于所有司法管辖区，但它规定各方必须受到平等对待并给予充分的机会陈述案情。
+National Legislation in Hong Kong
+Hong Kong Arbitration Ordinance, Section 46 : 香港仲裁条例，第 46 条：
+Section 46(2) : Requires equal treatment of the parties. 第 46(2) 条：要求各方平等对待。
+Section 46(3) : Mandates that tribunals act independently, fairly, and impartially, providing a reasonable opportunity for parties to present their cases and addressing their opponents’ cases. Tribunals must use appropriate procedures to avoid unnecessary delay or expense, thus ensuring a fair resolution process. 第 46(3) 条：规定仲裁庭独立、公平、公正地行事，为当事人提供陈述案件和处理对方案件的合理机会。仲裁庭必须使用适当的程序，以避免不必要的延误或费用，从而确保公平的解决过程。
+Mimmie Chan’s Sun Tian Gang Set-Aside Judgment 陈美美（Mimmie Chan）孙天刚撤销判决
+This high-profile case in Hong Kong illustrates the application of natural justice principles in arbitration. Sun Tian Gang, imprisoned during the arbitration, successfully argued for the award to be set aside due to a lack of due process. The judge found that Sun was deprived of a fair opportunity to know and contest the claims against him, thus violating fundamental notions of natural justice.
+香港这起备受瞩目的案件体现了自然正义原则在仲裁中的应用。仲裁期间入狱的孙天刚因缺乏正当程序而成功主张撤销裁决。法官认为，孙被剥夺了了解和质疑针对他的指控的公平机会，从而违反了自然正义的基本概念。
+Understanding these procedural requirements is crucial for ensuring the legitimacy and enforceability of arbitral awards, maintaining the integrity of the arbitration process, and protecting the rights of the parties involved.
+了解这些程序要求对于确保仲裁裁决的合法性和可执行性、维护仲裁程序的完整性以及保护当事人的权利至关重要。
+仲裁中的司法不干预
+Judicial Non-Interference is a principle that underscores the importance of minimal court involvement in the arbitration process to uphold its efficacy and integrity. This principle advocates for arbitration proceedings to move forward in accordance with the agreements between parties, without unnecessary judicial interventions that could cause delays and complications.
+司法不干涉原则强调法院最少程度地参与仲裁过程以维护其有效性和完整性的重要性。该原则主张仲裁程序按照当事人之间的协议进行，而不需要不必要的司法干预，以免造成延误和复杂化。

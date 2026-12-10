@@ -1,0 +1,61 @@
+Interest in international arbitration serves crucial functions, primarily to compensate the receiving party for the lost opportunity to use money it is entitled to while preventing the counterparty from benefiting unjustly by holding onto money it does not own. Given the often significant time lapse between initiating a dispute and receiving a final award, interest can play a critical role in bridging financial gaps and can form a substantial portion of the total awarded amount.
+国际仲裁的利益发挥着至关重要的作用，主要是为了补偿接收方失去的使用其有权获得的资金的机会，同时防止交易对手通过持有不属于其的资金而获得不公正的利益。鉴于发起争议和获得最终裁决之间通常存在很长的时间间隔，利息在弥合财务缺口方面可以发挥关键作用，并且可以构成裁决总额的很大一部分。
+Challenges for Arbitrators
+Arbitrators face challenges due to the differing approaches in various legal systems regarding interest. National laws and arbitration rules typically provide limited guidance on handling interest requests and calculating it, adding layers of complexity. Additionally, some jurisdictions prohibit interest due to religious beliefs, while others view certain types of interest as contrary to public policy. Despite these challenges, arbitrators often possess broad discretion to award interest, unless expressly prohibited by the arbitration agreement or the law of the place of arbitration (lex arbitri).
+由于不同法律体系对利益的处理方式不同，仲裁员面临着挑战。国家法律和仲裁规则通常对处理利息请求和计算利息提供有限的指导，从而增加了复杂性。此外，一些司法管辖区因宗教信仰而禁止利息，而另一些司法管辖区则认为某些类型的利息违反公共政策。尽管存在这些挑战，仲裁员通常拥有广泛的自由裁量权来裁定利息，除非仲裁协议或仲裁地法律（仲裁法）明确禁止。
+In Hong Kong, for example, the Arbitration Ordinance (Cap 609) sections 79 and 80 explicitly allow arbitral tribunals to award interest on money and costs.
+例如，在香港，《仲裁条例》（第 609 章）第 79 条和第 80 条明确允许仲裁庭裁定金钱和费用的利息。
+Principles for Awarding Interest
+Arbitrator’s Powers : Arbitrators must ascertain their authority to award interest under the arbitration agreement, any applicable arbitration rules, and the substantive and procedural laws related to the dispute.
+仲裁员的权力：仲裁员必须确定其根据仲裁协议、任何适用的仲裁规则以及与争议相关的实体法和程序法裁决利息的权力。
+Party Submissions :Early in the proceedings, arbitrators should invite the parties to present their submissions and evidence on whether interest should be awarded, at what rates, on what sums, and for what periods.
+当事人提交材料：在仲裁程序的早期，仲裁员应邀请当事人就是否应支付利息、利息多少、金额多少以及期限多等问题提交意见和证据。
+Considerations :The decision on awarding interest should be based on the circumstances of the case and the economic realities of the parties involved, aiming for a fair outcome.
+注意事项：利息的决定应当根据案件情况和当事人的经济实际，力求公平。
+Nature of the Award : Interest should be awarded to compensate the receiving party, not to punish the paying party. Decisions regarding interest must be reasoned, detailing the rates, dates, and whether interest is simple or compound.
+裁决性质：利息的发放应该是为了补偿接收方，而不是为了惩罚支付方。有关利息的决定必须经过论证，详细说明利率、日期以及单利还是复利。
+计息期间 Period of Interest Accrual
+Arbitrators need to pinpoint the start dates for the liability of interest and ensure their awards include:
+仲裁员需要确定利息责任的开始日期，并确保其裁决包括：
+Pre-Award Interest : Interest payable up to the date of the award. 授予前利息：截至授予之日应付的利息。
+Post-Award Interest : The necessary information to calculate interest due between the award date and the payment date. 授予后利息：计算授予日期和付款日期之间到期利息的必要信息。
+Rate of Interest
+After determining the accrual period, arbitrators should decide the applicable interest rates. While it is common to use the same rate for both pre-award and post-award interest, arbitrators should consider if different rates are more appropriate for each period.
+确定计提期限后，仲裁员应决定适用的利率。虽然裁决前和裁决后利息使用相同的利率是很常见的，但仲裁员应考虑不同的利率是否更适合每个时期。
+By understanding and implementing these principles, arbitrators can ensure that the awards of interest in international arbitration are fair, just, and well-reasoned, addressing the financial impacts of delays in dispute resolution comprehensively.
+通过理解和执行这些原则，仲裁员可以确保国际仲裁中利益的裁决公平、公正、合理，全面解决争议解决延误所造成的财务影响。
+第九节 仲裁的承认、执行、强制执行
+Proof of International Arbitral Awards 国际仲裁裁决证明
+The proof of international arbitral awards is governed primarily by the New York Convention and supplemented by national arbitration statutes. These legal frameworks aim to expedite and simplify the process, ensuring efficient recognition and enforcement of awards across jurisdictions.
+国际仲裁裁决的证明以《纽约公约》为主，各国仲裁法规为辅。这些法律框架旨在加快和简化流程，确保跨司法管辖区有效承认和执行裁决。
+Legal Framework
+The New York Convention, a cornerstone of international arbitration, establishes formalistic requirements for proving the existence of an arbitral award. These requirements are designed to streamline the recognition and enforcement process across the convention’s contracting states.
+《纽约公约》是国际仲裁的基石，它规定了证明仲裁裁决存在的形式要求。这些要求旨在简化公约缔约国的承认和执行流程。
+Article VI
+Maximum Standard of Proof
+Article VI of the New York Convention sets out the maximum standard for proving the existence of an arbitral award, prohibiting contracting states from imposing stricter requirements than those specified.
+第六条 - 最高证明标准：《纽约公约》第六条规定了证明仲裁裁决存在的最高标准，禁止缔约国提出比规定更严格的要求。
+Specific Proof Requirements 具体证明要求
+Article IV mandates that a party seeking recognition and enforcement of an award must provide:
+第四条规定寻求承认和执行裁决的当事人必须提供：
+The duly authenticated original arbitral award or a certified copy thereof. 经正式认证的仲裁裁决原件或其核证副本。
+The original arbitration agreement or a certified copy thereof. 仲裁协议原件或其核证副本。
+A certified translation of these documents if they are not in the official language of the country where enforcement is sought. 如果这些文件不是寻求执行的国家/地区的官方语言，则提供经过认证的翻译。
+Similar Provisions 类似规定
+These requirements are mirrored in Article 35(2) of the UNCITRAL Model Law, ensuring consistency in international arbitration practices.
+这些要求反映在《贸易法委员会示范法》第 35(2) 条中，确保了国际仲裁实践的一致性。
+Burden of Proof 举证责任
+The award-creditor bears the burden of proving the existence of an award under Article IV. 裁决债权人有责任证明第四条规定的裁决的存在。
+Conversely, the award-debtor must establish exceptions to recognition and enforcement under Article V. 相反，裁决债务人必须根据第五条规定承认和执行的例外情况。
+Interpretation and Application
+The interpretation of Article IV should adhere to the New York Convention’s general pro-enforcement policies. Judicial rulings, such as those by the Swiss Federal Tribunal and the Amsterdamer Rechtsbank, emphasize a minimalistic approach to formal requirements, focusing on substance over form.
+对第四条的解释应遵循《纽约公约》的总体支持执行政策。瑞士联邦法庭和阿姆斯特丹法律银行等司法裁决强调对形式要求采取简约的方法，注重实质而非形式。
+No Requirement for Validity Proof 无需提供有效性证明
+Article VI clarifies that the creditor need only present specified documents under Article IV. There is no requirement to prove the substantive or formal validity of the arbitration agreement. Courts, such as the Bermuda Court of Appeal in Sojuynefteexport v. JOC Oil ltd , have affirmed that producing the required documents fulfills the creditor’s obligations. 第六条明确债权人只需提交第四条规定的特定文件。无需证明仲裁协议的实质或形式有效性。法院，例如百慕大上诉法院在 Sojuynefteexport 诉 JOC Oil ltd 案中确认，提供所需文件即履行了债权人的义务。
+In summary, the New York Convention provides a robust framework for proving the existence of international arbitral awards. By setting clear requirements and limiting formalistic barriers, it facilitates the efficient enforcement of arbitral awards, thus promoting international commercial arbitration.
+总之，《纽约公约》为证明国际仲裁裁决的存在提供了一个强有力的框架。通过明确要求、限制形式障碍，有利于仲裁裁决的高效执行，从而促进国际商事仲裁的发展。
+不同司法管辖区既判力
+In the complex landscape of international arbitration, understanding the doctrines and statutory requirements surrounding the enforcement of arbitral awards is crucial. Key elements include the application of the res judicata doctrine to recognition applications under Article IV of the New York Convention and the specific evidentiary requirements for proving an arbitral award under various national arbitration legislations.
+在国际仲裁的复杂格局中，了解仲裁裁决执行的原则和法定要求至关重要。关键要素包括对《纽约公约》第四条规定的承认申请适用既判力原则，以及根据不同国家仲裁立法证明仲裁裁决的具体证据要求。
+根据第四条驳回承认申请的决定的既判力 Res Judicata Effect of Decision Dismissing Recognition Application Under Article IV
+Res Judicata Doctrine : 既判力原则：

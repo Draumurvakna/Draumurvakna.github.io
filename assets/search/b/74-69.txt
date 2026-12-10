@@ -1,0 +1,47 @@
+This provision reinforces the doctrine by formally ending the tribunal’s authority once the arbitration process is completed. 该条款通过在仲裁程序完成后正式终止仲裁庭的权力来强化这一原则。
+Significance of the Doctrine 该学说的意义
+The functus officio doctrine ensures the finality and integrity of the arbitration process by preventing arbitrators from revisiting and modifying their decisions post-award. This fosters trust in the arbitral process by providing certainty and closure to the parties involved, facilitating the smooth enforcement of final awards in international jurisdictions.
+职权原则通过防止仲裁员在裁决后重新审查和修改其决定来确保仲裁程序的最终性和完整性。这通过为相关各方提供确定性和终结性，促进对仲裁程序的信任，促进最终裁决在国际司法管辖区的顺利执行。
+In summary, the functus officio doctrine is a fundamental principle in international arbitration that ensures arbitral awards remain final and binding, once issued. It is implicitly supported by the New York Convention’s emphasis on “binding awards” and explicitly reinforced by the UNCITRAL Model Law’s provisions on the termination of arbitral proceedings and the arbitrator’s mandate. This principle maintains the credibility and reliability of the arbitration process in resolving international disputes.
+总之，职权原则是国际仲裁的一项基本原则，可确保仲裁裁决一经发布即保持终局性并具有约束力。《纽约公约》对“具有约束力的裁决”的强调隐含地支持了这一点，而《贸易法委员会示范法》关于仲裁程序终止和仲裁员授权的规定则明确强化了这一点。这一原则维护了仲裁程序解决国际争端的可信性和可靠性。
+仲裁裁决的更正
+The correction and supplementation of arbitral awards are critical mechanisms for ensuring accuracy without undermining the finality of arbitration. While the New York Convention does not expressly address the correction or supplementation of awards, it neither mandates nor prohibits such corrections. Instead, it defers these matters to national laws and the agreements between the parties.
+仲裁裁决的更正和补充是确保仲裁裁决准确性且不影响仲裁终局性的重要机制。虽然《纽约公约》没有明确规定裁决的更正或补充，但它既不强制也不禁止此类更正。相反，它将这些事项交给国家法律和双方之间的协议处理。
+National Law and Lex Arbitri 国家法律和仲裁法
+The Lex Arbitri, or the law governing the arbitration seat, primarily determines an arbitral tribunal’s authority to correct awards. Most national laws empower arbitrators to correct awards to address computational, clerical, or similar errors, even without explicit authorization from the parties. These statutory provisions help overcome potential constraints on a tribunal’s powers after rendering a final award. However, the functus officio doctrine, a principle which limits the tribunal’s ability to alter its decisions after making a final award, means that national arbitration laws usually restrict the grounds for corrections to prevent undermining the award’s finality.
+Lex Arbitri（仲裁地法律）主要决定仲裁庭纠正裁决的权力。大多数国家法律都授权仲裁员纠正裁决以解决计算、文书或类似错误，即使没有当事人的明确授权。这些法律规定有助于克服做出最终裁决后仲裁庭权力的潜在限制。然而，职权原则是一项限制仲裁庭在做出最终裁决后改变其决定的能力的原则，这意味着国家仲裁法通常会限制更正的理由，以防止损害裁决的终局性。
+UNCITRAL Model Law 贸易法委员会示范法
+Article 33 of the UNCITRAL Model Law exemplifies this restrictive approach by allowing parties to request the correction of any errors in computation, clerical, or typographical nature within thirty days of receiving the award. Such corrections are tolerated but regulated narrowly to uphold the award’s finality and certainty. Correcting errors in the tribunal’s reasoning is not permitted; the only remedy for such errors is the annulment of the award.
+《贸易法委员会示范法》第 33 条举例说明了这种限制性做法，允许当事人在收到裁决书后三十天内请求更正计算、文书或印刷方面的任何错误。这种更正是可以容忍的，但受到严格监管，以维护裁决的最终性和确定性。不允许纠正仲裁庭推理中的错误；对此类错误的唯一补救办法是撤销裁决。
+Institutional Arbitration Rules
+Various leading arbitration institutions provide specific guidelines for the correction of awards:
+各主要仲裁机构针对裁决更正提供了具体指南：
+HKIAC Rules 2013 2013 年香港国际仲裁中心规则：
+Article 37 authorizes the tribunal to correct errors in computation, clerical or typographical errors within fifteen days of the award. 第 37 条授权仲裁庭在裁决后十五天内纠正计算错误、文书或印刷错误。
+SIAC Rules 2016 2016 年新加坡国际仲裁中心规则：
+Article 33 allows the tribunal to correct similar types of errors within thirty days of the award issuance. 第 33 条允许仲裁庭在裁决作出后三十天内纠正类似类型的错误。
+ICC Rules 2012 2012 年国际商会规则：
+Article 33 entails a process of constructive scrutiny before the finalization of the award. 第 33 条规定了在裁决最终确定之前进行建设性审查的过程。
+Article 35 grants the tribunal authority to correct clerical, computational, typographical, or similar errors. 第 35 条授予仲裁庭纠正文书、计算、印刷或类似错误的权力。
+These provisions across various institutional rules showcase a harmonized approach to ensuring arbitral awards’ accuracy while maintaining their finality and integrity.
+这些跨越不同机构规则的规定展示了一种协调一致的方法，可确保仲裁裁决的准确性，同时保持其最终性和完整性。
+In conclusion, while the New York Convention does not specify procedures for the correction and supplementation of arbitral awards, a consistent approach across national laws and institutional rules allows limited corrections to avoid undermining the finality of arbitral decisions. The statutory and regulatory frameworks strike a balance between addressing inadvertent mistakes and upholding the principle of finality, crucial for the efficacy and reliability of international arbitration.
+总之，虽然《纽约公约》没有具体规定仲裁裁决的更正和补充程序，但各国法律和机构规则之间的一致做法允许进行有限的更正，以避免损害仲裁裁决的最终性。法律和监管框架在解决无意错误和维护终局性原则之间取得了平衡，这对于国际仲裁的有效性和可靠性至关重要。
+仲裁裁决的解释
+The interpretation of arbitral awards is a critical aspect of ensuring clarity and finality in arbitration proceedings. However, international arbitration conventions do not explicitly address the power of arbitral tribunals to interpret their awards, leaving this authority to be determined by the applicable Lex Arbitri (national arbitration law governing the arbitration process).
+仲裁裁决的解释是确保仲裁程序的明确性和终局性的一个关键方面。然而，国际仲裁公约并未明确规定仲裁庭解释其裁决的权力，这一权力由适用的仲裁法（管辖仲裁程序的国家仲裁法）决定。
+UNCITRAL Model Law (Article 33)
+Article 33 of the UNCITRAL Model Law provides a framework for award interpretation, stipulating that parties may request the arbitral tribunal to interpret a specific point or part of the award within 30 days, provided there is mutual agreement. This provision underscores a more limited scope compared to corrections of awards, focusing strictly on clarification rather than revision.
+《贸易法委员会示范法》第 33 条规定了裁决解释的框架，规定当事人可以在双方同意的情况下请求仲裁庭在 30 天内对裁决的具体要点或部分进行解释。与裁决更正相比，该规定强调了更为有限的范围，严格侧重于澄清而不是修订。
+National Legislation
+The authority to interpret awards varies by jurisdiction. Notably, countries such as England, Switzerland, and the United States do not universally grant this power to arbitral tribunals through their national statutes. Nonetheless, judicial decisions in many jurisdictions recognize the inherent authority of arbitral tribunals to interpret their awards, reflecting an understanding of the need for clarity and precision in arbitral decisions.
+裁决的解释权因司法管辖区而异。值得注意的是，英国、瑞士和美国等国家并未通过其国家法规普遍授予仲裁庭这一权力。尽管如此，许多司法管辖区的司法判决承认仲裁庭解释其裁决的固有权力，反映了对仲裁判决清晰和精确的必要性的理解。
+Judicial Recognition
+Globally, courts tend to support the notion that arbitral tribunals can interpret their awards, particularly when it enhances the enforceability and understanding of the award. This judicial recognition often fills the gap left by the absence of explicit statutory authorization, thereby providing a practical solution for parties seeking clarification.
+在全球范围内，法院倾向于支持仲裁庭可以解释其裁决的观点，特别是当它增强裁决的可执行性和理解时。这种司法承认往往填补了缺乏明确法定授权所留下的空白，从而为寻求澄清的当事人提供了切实可行的解决方案。
+Institutional Arbitration Rules
+Institutional arbitration rules often mirror the principles found in national arbitration legislation and international conventions. These rules generally permit request for interpretation under specific circumstances, ensuring consistency and predictability in arbitration.
+机构仲裁规则通常反映国家仲裁立法和国际公约中的原则。这些规则通常允许在特定情况下请求解释，确保仲裁的一致性和可预测性。
+Constraints on Interpretation Requests
+It is crucial to understand that requests for interpretation must not serve as a means to challenge the tribunal’s reasoning or to revisit unresolved issues. Interpretation is strictly for clarifying specific points or parts of the award, ensuring that the original intentions and conclusions of the tribunal are upheld without reopening the dispute.
+重要的是要明白，解释请求不得作为质疑仲裁庭推理或重新审视未解决问题的手段。解释严格是为了澄清裁决的具体要点或部分，确保仲裁庭的初衷和结论得到维护，而不重新引发争议。

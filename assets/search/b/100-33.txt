@@ -1,0 +1,83 @@
+Mr Justice Bokhary PJ: “In regard to the refusal of enforcement of Convention awards on public policy grounds, there are references in the cases and texts to what has been called “international public policy”. Does this mean some standard common to all civilized nations? Or does it mean those elements of a State’s own public policy which are so fundamental to its notions of justice that its courts feel obliged to apply the same not only to purely internal matters but even to matters with a foreign element by which other States are affected? I think that it should be taken to mean the latter. If it were the former, it would become so difficult of ascertainment that a court may well feel obliged as the Supreme Court of India did in Renusagar Power Co. Ltd v. General Electric Co. Yearbook Comm. Arb’n XX (1995) 681 at p.700  to abandon the search for it.
+“In the present context, I think that a distinction can and should be made between the effect of actual bias and that of apparent bias. [……] Actual bias would be more than our courts could overlook even where the award concerned is a Convention award. But short of actual bias, I do not think that the Hong Kong courts would be justified in refusing enforcement of a Convention award on public policy grounds as soon as appearances fall short of what we insist upon in regard to impartiality where domestic cases or arbitrations are concerned. Our stance must be that something more serious even than that is required for refusing such enforcement. In adopting such a stance, we would be proceeding in conformity with the stance generally adopted in regard to Convention award enforcement by the commercial jurisdictions whose decisions from around the globe have been cited to us by leading counsel for the buyer.”
+C. ILA Report on Public Policy (2002)
+In 2002, the International Law Association (ILA) tried to make it easier for courts around the world to understand and apply public policy in arbitration cases.
+They published a report to give clear guidance on when a court should refuse to enforce an arbitral award based on public policy.
+Respect the final decision of arbitrators.
+Only reject awards in very exceptional situations, when enforcing the award would break international public policy.
+Final Report on Public Policy as a Bar to Enforcement of International Arbitral Awards made recommendations in relation to public policy as a ground for refusal to enforce.
+Key recommendations:
+Courts must respect the finality of international arbitration awards.
+Public policy defenses should be very limited — only used in rare and serious cases.
+Such exceptional circumstances may in particular be found to exist if recognition or enforcement of the international arbitral award would be against international public policy. Courts must think about international public policy, not just their own domestic rules.
+In order to identify which rules are forming the public policy of any State, the ILA Recommendations provided three categories:
+Fundamental principles
+Public Policy Rules
+International Obligations
+Category
+Meaning
+Example
+Fundamental Principles
+Basic rules of justice/morality in a country
+Impartial tribunal, no abuse of rights
+Public Policy Rules
+Laws protecting vital national interests
+Antitrust/competition law
+International Obligations
+Duties to the international community
+UN sanctions, anti-corruption rules
+1. Fundamental principles
+Category 1: Fundamental principles pertaining to justice or morality, that the state wishes to protect even when it is not directly concerned. ➡️ Basic principles of justice or morality that every country protects, even if the country is not directly involved in the case.
+The court verifying the arbitral award conformity with fundamental principles should do so by reference to those (substantive and procedural) principles considered fundamental in its own legal system.
+Substantive principles
+e.g. No abuse of rights (you can’t use your rights to harm others unfairly).
+Procedural principles
+e.g. The arbitrators must be impartial (fair and neutral).
+No party can waive (give up) these protections.
+Courts must check awards based on their own country’s fundamental principles.
+2. Public Policy Rules (“Lois de police”)
+Category 2: Public Policy Rules designed to serve the essential political, social or economic interests of the State, these being known as “lois de police” or “public policy rules”. ➡️ Special laws made to protect the country’s essential political, social, or economic interests.
+e.g. Competition law (antitrust laws) — making sure companies compete fairly, not form illegal monopolies.
+An award contrary to a rule of public policy is to be refused to enforcement if:
+(i) the scope of said rule is intended to encompass the situation under consideration; and
+(ii) recognition or enforcement of the award would manifestly disrupt the essential political, social or economic interests protected by the rule.
+3. International Obligations
+Category 3: Obligations – the duty of the State to respect its obligations towards other States or international organisations.
+An example of an international obligation is a United Nations resolution imposing sanctions.
+Some rules, such as those prohibiting corruption, fall into more than one category.
+III. What Constitutes Public Policy?
+A. Illegality
+In arbitration, sometimes the contract or its performance might involve illegal acts.
+But — not all illegalities automatically destroy a contract or award! Courts look very carefully at how serious the illegality is.
+1. Illegality in Place of Performance
+It is important to understand that illegality in the place of performance does not automatically render a contract (or its related arbitral award) unenforceable.
+In England, for instance, if a contract is legal under the governing law of the contract and legal under the law of the seat, the fact that its performance would be illegal in the place of performance does not, by itself, make the award unenforceable.
+Standard: Enforcement must be clearly injurious to the public good or wholly offensive to public policy to refuse recognition (Shoprite case reference).
+2. Seriousness of Illegality
+Courts will balance two things:
+Respect the finality of arbitration decisions.
+Protect the public good against serious illegality.
+Key Points (from RBRG Trading v Sinocore and other cases):
+If the contract itself is deeply illegal (e.g., a contract to share stolen goods), enforcement can be refused.
+Minor illegality in performance is usually not enough.
+Courts must separate domestic policy from international public policy.
+If a contract was clearly made to break foreign law, enforcement might be refused.
+Public policy is a very serious matter — it should only block enforcement if the award is clearly harmful to society.
+3. Important Cases
+Case
+Key Takeaway
+RBRG Trading v Sinocore (2018)
+Forged documents → no actual harm → award enforced.
+Honeywell v Meydan (2014)
+Allegations of bribery → court still enforced the award.
+Soleimany v Soleimany (1999
+Smuggling carpets (illegal contract) → award refused.
+ED & F Man v Haryanto (Indonesia)
+Illegal sugar contract → award refused.
+Betamax v State Trading (Mauritius, 2021)
+Contract not illegal → setting aside the award was wrong.
+A v R (Hong Kong, 2009)
+Alleged illegality → should be dealt with by the supervising court, not enforcement court.
+⚖️ RBRG Trading (UK) Limited v Sinocore International Co Ltd [2018] EWCA Civ 838 (quoting from Dicey, Morris and Collins Conflict of Laws)
+Principles to be drawn from English authorities:
+If the underlying contract is in itself contrary to public policy (e.g. a contract to share the proceeds of crime), the award may be refused enforcement on the grounds of public policy

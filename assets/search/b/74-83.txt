@@ -1,0 +1,47 @@
+An “Arbitrator Agreement” refers to the contractual arrangement between the parties involved in the arbitration and the appointed arbitrators. This agreement outlines the terms and conditions under which the arbitrators will conduct the arbitration proceedings.
+Procedural Order
+A procedural order is an instruction or directive issued by the arbitral tribunal to manage the procedural aspects of the arbitration. It can cover a wide range of matters, including timelines for submissions, the schedule of hearings, the exchange of documents, and other procedural steps necessary for the efficient conduct of the arbitration.
+Default Award
+A default award is rendered by the arbitral tribunal when one party fails to participate in the arbitration process, such as by not attending hearings or not submitting required documents. If the non-participation is without valid reason, the tribunal may proceed and issue an award based on the evidence and submissions of the participating party.
+当一方当事人未参加仲裁程序（例如未出席听证会或未提交所需文件）时，仲裁庭会作出缺席裁决。如果无正当理由不参与，仲裁庭可以根据参与方的证据和意见继续进行裁决并作出裁决。
+Settlement
+Settlement refers to the resolution of a dispute between the parties through mutual agreement, without the need for a formal arbitral award. The parties agree on the terms to resolve the conflict, which can be confirmed in writing and, upon request, incorporated into a consent award by the tribunal.
+和解是指当事人之间通过双方协议解决争议，无需正式仲裁裁决。双方就解决冲突的条款达成一致，可以书面形式确认，并根据要求纳入仲裁庭的同意裁决中。
+Interim Measure
+An interim measure is a temporary order issued by the arbitral tribunal to preserve the status quo, protect assets, or prevent harm or prejudice to the arbitration process. Examples of interim measures include orders to maintain or restore the status quo, preserve evidence, or prevent the removal or dissipation of assets. Interim measures are also known as provisional or conservatory measures.
+临时措施是仲裁庭为维持现状、保护资产或防止仲裁程序受到损害或损害而发布的临时命令。临时措施的例子包括维持或恢复现状、保存证据或防止资产转移或耗散的命令。临时措施也称为临时措施或保全措施。
+Award
+According to both the New York Convention and domestic arbitration laws, a document must meet three essential criteria to be considered an “award” in arbitration:
+根据《纽约公约》和国内仲裁法，文件必须满足三个基本标准才能被视为仲裁“裁决”：
+(a) The award must be made based on an agreement to “arbitrate” between the parties. This implies that the parties have contractually agreed to settle their disputes through arbitration. 裁决必须根据双方之间的“仲裁”协议作出。这意味着双方已按照合同同意通过仲裁解决争议。
+(b) The award must embody the fundamental characteristics inherent in the concept of “award.” This means it should reflect the formal decision and judgment of the arbitral tribunal concerning the matters submitted for arbitration. 裁决必须体现“裁决”概念固有的基本特征。这意味着它应反映仲裁庭对提交仲裁事项的正式决定和判断。
+(c) The award must resolve substantive issues of law, not merely procedural issues. This indicates that the decision should address the core legal and factual disputes between the parties, providing a resolution to the core controversy. 裁决必须解决实质性法律问题，而不仅仅是程序问题。这表明该判决应当针对当事人之间的核心法律和事实争议，为核心争议提供解决方案。
+Only when these conditions are met can a legal document be considered an award, making it subject to the provisions of the New York Convention and domestic arbitration laws.
+只有满足这些条件，法律文件才能被视为裁决，从而受到《纽约公约》和国内仲裁法规定的约束。
+Consent Award
+In practice, it is not uncommon for parties to reach a settlement agreement during arbitration. If the parties successfully negotiate a resolution to their dispute, they may choose to withdraw from arbitration and record the settlement terms in a contract. Alternatively, the parties may wish to obtain a “consent award” (or “settlement award”) that documents the terms of their settlement.
+Security for Costs（费用担保）
+Security for costs is a measure used in arbitration where one party is ordered to provide a guarantee or deposit to cover potential costs that the other party may incur. This is typically requested when there is a concern that the claimant may not be able to pay the costs if the arbitration award is unfavorable to them.
+费用担保是仲裁中使用的一种措施，要求一方当事人提供担保或押金，以支付另一方可能产生的潜在费用。当担心仲裁裁决对其不利时，申请人可能无法支付费用时，通常会提出这一请求。
+Partial Award（部分裁决）
+A “partial award” refers to an arbitral decision that definitively addresses some, but not all, of the parties’ claims in arbitration, leaving the remaining claims to be considered and resolved in subsequent arbitration proceedings. For the claims addressed in such an award, the partial award may become a “final” award and be binding on the parties. It may also be recognized and enforced (or set aside).
+Discretionary Power
+Discretionary power refers to the authority granted to arbitrators to make decisions based on their judgment and experience. This power allows arbitrators flexibility in determining procedural and substantive matters to ensure fair and efficient resolution of the dispute.
+自由裁量权是指授予仲裁员根据其判断和经验做出决定的权力。这一权力使仲裁员可以灵活地确定程序和实质性事项，以确保公平有效地解决争议。
+Waiver of Right to Recourse Against an Award（放弃对裁决的追索权）
+There is a trend where some arbitral institutions’ rules allow for the waiver of the rights of recourse against an arbitral award. These rights of recourse are typically found in articles 34 and 36 of the UNCITRAL Model Law, rooted in Article V of the New York Convention. Article 34 allows applications to set aside an award to be made to the court at the seat of arbitration, while Article 36 permits requests to refuse recognition and enforcement of an award to be made in any court where enforcement is sought.
+目前有一种趋势，一些仲裁机构的规则允许放弃对仲裁裁决的追索权。这些追索权通常在《联合国国际贸易法委员会仲裁示范法》（UNCITRAL Model Law）的第 34 和 36 条中找到，其基础是《纽约公约》第五条。第 34 条允许向仲裁地法院提出撤销仲裁裁决的申请，而第 36 条允许在任何寻求执行的法院提出拒绝承认和执行仲裁裁决的请求。
+The UNCITRAL Arbitration Rules (revised in 2010) introduced the concept of waiver clauses, suggesting that parties could agree to waive their rights of recourse against an award to any court or other competent authority, provided that such a waiver is valid under the applicable law. This clause serves as a model and has been adopted and modified by many arbitral institutions.
+2010 年修订的《联合国国际贸易法委员会仲裁规则》（UNCITRAL Arbitration Rules）引入了放弃条款的概念，建议当事人可以同意放弃他们对任何法院或其他有权机关对裁决的追索权，只要这种放弃在适用法律下是有效的。该条款作为一个模型，并已被许多仲裁机构采纳和修改。
+Institutions like the ICC, LCIA, SIAC, and others have incorporated waiver clauses into their arbitration rules. For instance, Article 35(6) of the ICC Rules and Article 26.8 of the LCIA Rules state that by agreeing to arbitration under these rules, parties waive their rights to recourse against the award as long as such a waiver is not prohibited by applicable law. These clauses help arbitral institutions to gain a competitive edge but raise public policy concerns regarding the validity and notice of such waivers in the parties’ agreements.
+像 ICC、LCIA、SIAC 等机构已经在其仲裁规则中纳入了放弃条款。例如，ICC 规则第 35(6) 条和 LCIA 规则第 26.8 条规定，通过同意根据这些规则进行仲裁，当事人放弃对裁决的追索权，只要这种放弃不受适用法律的禁止。这些条款帮助仲裁机构获得竞争优势，但也引起了关于公共政策的担忧，即在当事人协议中，这种放弃的有效性和通知程度问题。
+Mediation
+Mediation is a voluntary and confidential process where a neutral third party, called a mediator, facilitates negotiations between disputing parties to help them reach a mutually agreeable solution. The mediator does not impose a decision but assists the parties in finding common ground.：
+调解是一个自愿和保密的过程，中立的第三方（称为调解员）促进争议双方之间的谈判，帮助他们达成双方都同意的解决方案。调解员并不强加决定，而是协助各方找到共同点。
+Conciliation
+Conciliation is a process similar to mediation, involving a neutral third party who helps the disputing parties to resolve their conflict by suggesting possible solutions. The conciliator may take a more active role than a mediator in proposing terms for settlement.
+调解是一个类似于调解的过程，涉及中立的第三方，通过提出可能的解决方案来帮助争议各方解决冲突。在提出和解条款方面，调解员可能比调解员发挥更积极的作用。
+Negotiation
+Negotiation is a direct dialogue between parties to a dispute, aiming to reach a common agreement or resolve the issue without the involvement of third parties. Negotiation involves discussions, compromises, and arrangements made voluntarily by the parties.
+谈判是争端各方之间的直接对话，旨在在没有第三方参与的情况下达成共同协议或解决问题。谈判是双方自愿做出的讨论、妥协和安排。
+Litigation

@@ -1,0 +1,57 @@
+State responsibility and attribution play pivotal roles in international law, outlining when a State is accountable for internationally wrongful acts.
+国家责任和归属在国际法中发挥着关键作用，概述了国家何时应对国际不法行为负责。
+General Principles : Under the International Law Commission’s (ILC) Draft Articles on Responsibility of States for Internationally Wrongful Acts, every wrongful act by a State involves its international responsibility (Article 1). A State is liable for the conduct of all its organs and territorial units, irrespective of the official’s rank, per Article 4. This includes any entity recognized as a state organ under internal law.
+一般原则：根据国际法委员会关于国家对国际不法行为的责任的条款草案，一国的每一不法行为都涉及其国际责任（第 1 条）。第 4 条规定，国家对其所有机关和领土单位的行为负责，不论官员的级别如何。这包括根据国内法被承认为国家机关的任何实体。
+Case Law Examples
+CMS v Argentina : Reinforces that a State’s responsibility encompasses actions across all government branches. CMS 诉阿根廷案：强调国家的责任包括所有政府部门的行动。
+Vivendi v Argentina : Highlights that actions by federal subdivisions are attributable to the central government, underscoring that internal constitutional arrangements do not negate international obligations. Vivendi 诉阿根廷案：强调联邦各分支机构的行为应归咎于中央政府，强调内部宪法安排并不否定国际义务。
+Excess of Authority 越权
+According to Article 7, a State cannot escape liability by claiming that its organs acted beyond their authority or against instructions (ultra vires actions).
+根据第 7 条，国家不能声称其机关超越权限或违反指示行事（越权行动）而逃避责任。
+Complexity of Attribution
+Attribution involves determining if a State’s entities’ actions can bind the State. General principles dictate separation but with exceptions:
+归属涉及确定一国实体的行动是否对该国具有约束力。一般原则规定了分离，但有例外：
+Fraud and Evasion : Where entities are used to conceal improper conduct (Barcelona Traction). 欺诈和逃税：利用实体掩盖不当行为（巴塞罗那电车公司案）。
+Public Power : When entities exercise governmental authority (Philips Petroleum v Iran). 公共权力：实体行使政府权力（Philips Petroleum 诉伊朗）。
+Ownership and Control : Applying tests to ascertain State control. 所有权和控制：通过测试确定国家控制。
+投资仲裁司法实践
+Maffezini v Spain : Distinguishes between governmental and commercial functions, the latter typically not attributable to the State. Maffezini 诉西班牙：区分政府职能和商业职能，后者通常不属于国家。
+Salini v Morocco : Assessed the ownership, control, and functional roles of state-owned enterprises, linking State control with attribution of responsibilities under international law. Salini 诉摩洛哥案：评估了国有企业的所有权、控制权和职能作用，将国家控制与国际法规定的责任归属联系起来。
+These principles and precedents underscore the robust mechanisms in international law to ensure States are held accountable for the actions of their various organs and entities, fortifying the system designed to uphold international obligations and rights.
+这些原则和先例强调了国际法中确保各国对其各机关和实体的行动负责的强有力机制，加强了旨在维护国际义务和权利的制度。
+第五节 当事人和机构
+Parties to the Arbitration Agreements 仲裁协议当事人
+In international arbitration, identifying the entities bound by an arbitration agreement is crucial, as only those who have consented are generally considered parties to the agreement. However, various legal doctrines have expanded this scope to include “non-signatories” under certain conditions.
+在国际仲裁中，确定受仲裁协议约束的实体至关重要，因为只有那些同意的实体通常被视为协议的当事方。然而，各种法律的学说扩大了这一范围，在某些条件下将“非签署国”包括在内。
+Recurrent Issue : A central recurring issue in the enforcement of international arbitration agreements is determining the entities that are bound by, and those that can invoke, such agreements. Typically, only the entities that have formally consented are bound by these agreements. However, this does not always capture the full scope of parties involved. 经常性问题：在执行国际仲裁协议的一个中心经常性问题是确定受约束的实体，以及那些可以援引，这样的协议。通常，只有正式同意的实体才受这些协议的约束。然而，这并不总是涵盖所涉各方的全部范围。
+Binding Nature : International arbitration agreements, being consensual documents, are binding solely on the entities that have agreed to them. Yet, several legal doctrines can extend this binding nature to non-signatory entities: 约束性：国际仲裁协议是双方同意的文件，仅对同意协议的实体具有约束力。然而，若干法律的学说可以将这种约束性质扩大到非签字实体：
+Agency : When an agent signs on behalf of a principal. 代理：代理人代表委托人签字。
+Alter Ego Status (Veil Piercing) : Entities treated as the same due to intertwined corporate existence. 改变自我状态（面纱刺穿）：由于相互交织的公司存在，实体被视为相同。
+Group of Companies : Companies within a closely-knit group may be deemed parties. 公司集团：组织紧密的集团内的公司可被视为当事方。
+Estoppel : Prevents a party from denying the arbitration clause after acting on the contract. 禁止反言：防止一方当事人在履行合同后否认仲裁条款。
+Guarantor Relations : Guarantors of the contract might be bound by its arbitration clause. 担保人关系：合同的担保人可能受合同仲裁条款的约束。
+Third Party Beneficiary Rights : Beneficiaries of the contract have rights under the arbitration agreement. 第三人受益权：合同受益人享有仲裁协议规定的权利。
+Succession : Successors in interest inherit the arbitration clause. 继承：利益继承人继承仲裁条款。
+Assignment : Assigned rights include the arbitration obligations. 转让：仲裁权利包括仲裁义务。
+Assumption : Taking on contract obligations means accepting the arbitration clause. 假设：承担合同义务意味着接受仲裁条款。
+Miscellaneous Doctrinal Bases : Other relevant doctrines may apply in specific circumstances. 其他理论基础：其他相关理论可能适用于具体情况。
+Basics of International Arbitration 国际仲裁基础知识
+International commercial arbitration fundamentally relies on the parties’ consensual agreement. This foundational principle ensures that only the parties who have agreed to resolve their disputes through arbitration are bound by the arbitration agreement.
+国际商事仲裁从根本上依赖于当事人的合意。这一基本原则确保只有同意通过仲裁解决争议的当事方才受仲裁协议的约束。
+Consensual Nature : The foundation of international arbitration is the mutual consent of the involved parties. 国际仲裁的基础是当事人的相互同意。
+Effect Extends Only to Parties : The arbitration agreement’s effects are limited to those who have formally agreed to it, not extending to others unless covered by specific legal doctrines. 效力仅限于当事人：仲裁协议的效力仅限于那些正式同意的人，除非有特定的法律的原则，否则不延伸至其他人。
+Presumptive Parties : In most cases, the parties to an arbitration agreement are its formal signatories, ensuring a clear and mutual understanding of the arbitration commitment. 推定当事人：在大多数情况下，仲裁协议的当事人是其正式签署人，以确保对仲裁承诺有明确的相互理解。
+Understanding these principles and doctrines is essential for navigating and effectively managing international arbitration agreements, ensuring parties are aware of their rights and obligations within this dispute resolution framework.
+理解这些原则和学说对于指导和有效管理国际仲裁协议至关重要，确保当事人了解他们在争议解决框架内的权利和义务。
+仲裁协议中合同的相对性
+The concept of privity of contract is crucial in arbitration agreements, asserting that only those who have entered into the arbitration agreement are bound by its terms and can participate in arbitration proceedings. This principle is recognized in various international legal instruments, national legislation, domestic case law, arbitration case law, and institutional rules, as detailed below:
+合同的相对性概念在仲裁协议中至关重要，该概念主张，只有已订立仲裁协议的人才受其条款的约束，并可参与仲裁程序。这一原则在各种国际法律的文书、国家立法、国内判例法、仲裁判例法和机构规则中得到承认，详情如下：
+International Legal Instruments :
+Article II(1) of the New York Convention highlights the subjective limits on the binding nature of arbitration agreements, implicitly recognizing privity of contract. It mandates Contracting States to recognize written agreements where parties undertake to submit their disputes to arbitration, thus confining arbitration’s scope to those explicitly agreeing in writing.
+国际法律的文书：
+《纽约公约》第二条第（1）款强调了对仲裁协议约束性质的主观限制，默示承认合同的相对性。它要求缔约国承认当事人承诺将其争端提交仲裁的书面协议，从而将仲裁的范围限制在那些以书面形式明确同意的协议。
+National Legislation :
+The UNCITRAL Model Law’s Article 7(1) defines an arbitration agreement as one where parties agree to submit all or certain disputes to arbitration. Similarly, China’s Arbitration Law (Article 4) emphasizes that the will of the parties is paramount, requiring an agreement to arbitrate to be reached voluntarily. In contrast, the English Arbitration Act of 1996 (§6) omits the term “parties,” indicating a different legislative approach but still fundamentally hinging on the consensual participation in arbitration.
+国家立法：
+《贸易法委员会示范法》第 7（1）条将仲裁协议定义为当事人同意将全部或某些争议提交仲裁的协议。同样，中国《仲裁法》（第 4 条）强调当事人的意愿至上，要求仲裁协议应当自愿达成。相比之下，1996 年《英国仲裁法》（第 6 节）省略了“当事人”一词，表明了一种不同的立法方法，但基本上仍然取决于双方同意参与仲裁。
+Domestic Case Law :

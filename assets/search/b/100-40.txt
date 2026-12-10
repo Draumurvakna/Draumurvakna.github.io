@@ -1,0 +1,99 @@
+Refer to paragraph 16 of the judgment to see how real-world facts can limit the seemingly broad scope of court assistance under Section 45.
+The Onwel Sales case provides a real-life example of these limitations.
+It involved a dispute between joint venture parties concerning the Sketchers brand.
+Although Section 31 of the Arbitration Ordinance appears to be very broad, in practice there are limits.
+This case demonstrated that even if arbitration is possible (whether already commenced or contemplated), practical limitations still arise.
+Another useful case is the Minerals case (2016, 3 HKC 444), decided by Madam Justice Chan, who specializes in arbitration matters.
+In this case:
+Madam Justice Chan laid out a helpful checklist for applying Section 45.
+It clarifies what courts consider when deciding whether to grant assistance in arbitration-related matters.
+Enforcement mechanisms include:
+Common Law Action on the Award: Recognizing an implied promise to perform according to the award (reference to the Eaton case and the Court of Final Appeal’s confirmation of this principle).
+Registration of an Award under the Arbitration Ordinance: A mechanistic procedure which, once complete, allows enforcement as if it were a court judgment, enabling remedies like garnishing bank accounts, etc.
+Definition of “Court”:
+Under Section 21, “court” refers to the Court of First Instance (i.e., the High Court).
+Therefore, if seeking an injunction under Section 45, one must apply to the High Court, not the District Court.
+E. Types of Injunctions
+1. Mandatory Injunction
+Definition: Mandatory injunctions compel a party to take positive action (e.g., “you must do X”).
+Example: In the context of a shareholders’ agreement, requiring someone to sign documents or execute actions as stipulated in the agreement.
+Courts apply a higher standard: The applicant must demonstrate a strong prima facie case or provide a high degree of assurance.
+This higher threshold makes sense: Imposing positive obligations is more serious than merely maintaining the status quo.
+2. Prohibitory Injunction
+Definition: Prevents someone from doing something.
+Example:
+If a neighbor plays piano at midnight, disturbing your sleep, you might seek a prohibitory injunction based on your right to the quiet enjoyment of your home.
+Apart from calling the police, you can ask the court for an order prohibiting the neighbor from continuing the disturbance.
+3. Mareva / Freezing Injunctions
+(1) What is a Mareva Injunction?
+A Mareva injunction (named after a shipping case) is the court’s power to freeze assets to prevent them from being dissipated before a dispute is resolved.
+It can be granted before arbitration, before litigation, or after an award.
+After winning an arbitration, it becomes easier to obtain a freezing order because your entitlement has already been confirmed.
+Court has the power to grant so-called Mareva injunctions freezing a party’s assets when there is a risk of dissipation (Mareva Compania Naviera SA v International Bulkcarriers SA (1975) 2 Lloyd’s Rep 509).
+(2) Can be pre-arbitration and post-award
+Applications for a Mareva injunction must be made in a timely manner
+Applicant must demonstrate:
+Good arguable case on substantive claim;
+Assets within the jurisdiction;
+Balance of convenience is in favour of grant; and
+Real risk of dissipation of assets or removal of assets from the jurisdiction, which would render the plaintiff’s judgment of no effect.
+4. Ex Parte Applications
+When seeking ex parte injunctions (i.e., without notifying the other side), there is a heightened duty of full and frank disclosure.
+Normally, justice systems like Hong Kong’s are adversarial and open—both sides appear in court and argue their case.
+Inter partes proceedings: Both sides are present.
+Ex parte proceedings: Only one party appears without informing the other.
+Ex parte applications are exceptional and permitted only when giving notice would cause irreparable harm.
+Important:
+Urgency alone is not enough to justify an ex parte application.
+Secrecy must be necessary to prevent harm.
+Because only one party is present in an ex parte application:
+That party has a higher duty to be completely honest and transparent.
+This includes disclosing facts and possible defenses that might harm your case.
+Example: If I go to court alone and accuse someone (say, Duncan) of breaching a contract, I must also inform the court about any possible defense Duncan might raise (e.g., that the contract was forged) — even though that could weaken my case.
+If you fail to comply:
+The court can set aside your injunction without even examining the merits of your case.
+Breaching the duty of full and frank disclosure is treated very seriously
+Case Study:
+A trade finance dispute where the applicant sought an ex parte injunction against a supplier and a bank.
+Problems:
+No notice was given to the opposing side when it should have been.
+Allegations of forgery were unsupported or exaggerated.
+Inaccurate or misleading presentation of facts.
+Outcome:
+The injunction was barely maintained for one month.
+Applicant was forced to produce an affidavit explaining procedural failures.
+Likely significant cost liabilities (paying own costs, opponent’s costs, and bank’s costs).
+Practice Tip:
+Be cautious: An improperly obtained injunction can backfire badly.
+Always prepare carefully, especially when making serious allegations (like fraud or forgery).
+5. Chabra Jurisdiction (Third-Party Asset Freezing Orders)
+Chabra jurisdiction – freezing injunction on assets over which Plaintiff has no cause of action – freezing assets held by nominees: Company A v Company D [2018] HKCFI 2240
+Under the Chabra jurisdiction, courts can grant injunctions freezing assets held by third parties against whom the claimant has no direct cause of action, if those assets are effectively under the defendant’s control.
+Key Point:
+Court orders (such as freezing injunctions) can sometimes bind third parties who are not parties to the arbitration.
+This is different from tribunal orders, which can only bind parties to the arbitration agreement.
+Requirements:
+Evidence showing that the third party is not the true owner of the asset.
+The third party is merely holding assets as a nominee for the defendant.
+Good reason to suppose that the assets would be amenable to execution of a judgment against the defendant.
+Meaning: After obtaining a judgment, when enforcing it (e.g., garnishing bank accounts, seizing properties), the claimant could reach these assets, even if they are legally owned by another.
+Examples:
+Property legally registered under a third party’s name, but beneficially owned or controlled by the defendant.
+Purpose:
+To prevent defendants from shielding their assets by parking them under third-party names.
+6. Anti-Suit Injunctions
+A court order preventing a party from starting or continuing proceedings in a different forum (court or arbitration), in breach of an agreement (usually an arbitration agreement).
+Legal Basis:
+Freedom of contract — parties must honor the arbitration agreement they entered into.
+Typically sought when a party breaches an agreement to arbitrate by initiating court proceedings elsewhere.
+Relevant Case:
+Ever Judger case, summarized by Godfrey Lam J.
+Key Points:
+Discretionary remedy: Granting an anti-suit injunction is not automatic even if there is a breach.
+Factors considered:
+Delay in making the application (e.g., if one participates in the foreign proceedings for years before objecting).
+Stage of foreign proceedings (how advanced they are).
+The balance of convenience and whether granting the injunction would be fair.
+Parties may apply:
+to Court to restrain another party from bringing proceedings in other national courts in breach of an arbitration agreement;
+to Court to restrain another party from bringing or continuing arbitration proceedings (pursuant to an allegedly invalid arbitration agreement); or

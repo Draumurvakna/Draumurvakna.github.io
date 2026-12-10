@@ -1,0 +1,61 @@
+The legal community holds varying perspectives on non-signatory issues. Some characterize it as concerning the scope of an arbitration agreement, examining who the agreement encompasses. Others see it as a question of contract formation—whether an agreement has been formed between the non-signatory and existing parties. The more accepted view is that such concerns are matters of scope rather than contract formation.
+非签署国地位的不同特征：
+法律的界对非签署方问题持有不同的观点。有些人将其定性为涉及仲裁协议的范围，审查协议包括哪些人。另一些人则将其视为合同订立的问题非签约方与现有当事方之间是否已达成协议。较被接受的观点是，这种关切是范围问题，而不是合同订立问题。
+Non-Signatories | Scope of Arbitration Agreement :
+In most instances, non-signatories are closely linked to one of the signing parties through agency, guarantor status, or similar relationships. The primary question revolves around interpreting these commercial relationships to determine the application scope of the arbitration agreement.
+非签署|仲裁协议的范围：
+在大多数情况下，非签署方通过代理、担保人身份或类似关系与签署方之一密切相关。首要的问题是如何解释这些商业关系，以确定仲裁协议的适用范围。
+Legal Bases for Binding Non-Signatories to International Arbitration Agreements :
+Legal frameworks to bind non-signatories fall under:
+对国际仲裁协议非签署方具有约束力的法律的依据：
+约束非签署方的法律的框架包括：
+Purely Consensual Theories : 物理理论：
+Agency 机构
+Apparent or ostensible authority 明显的或表面上的权威
+Implied consent 默示同意
+Assumption 假设
+Assignment 分配
+Non-Consensual Theories : 非理性理论：
+Estoppel 不容反悔
+Alter ego 另一个自我
+Understanding these nuances and adopting a structured approach to assessing the role of non-signatories in arbitration agreements ensures a more effective and thorough resolution of disputes in the international commercial arena.
+理解这些细微差别并采取有条理的方法来评估非签署方在仲裁协议中的作用，可确保更有效和彻底地解决国际商业竞技场中的争议。
+国际仲裁中的代理关系
+The agency relationship is a well-established legal concept that plays a crucial role in binding non-signatories to arbitration agreements. This principle allows a party, referred to as a principal, to be legally bound by the actions of their agent, who executes contracts on their behalf, including those containing arbitration clauses.
+代理关系是一个确立已久的法律的概念，在约束仲裁协议的非签署方方面发挥着至关重要的作用。这一原则允许被称为委托人的当事人受其代理人行为的法律约束，代理人代表当事人执行合同，包括载有仲裁条款的合同。
+Agency Relationship 代理关系：
+The simplest scenario in which a non-signatory is bound by an arbitration agreement is when an agent signs the contract for a principal. This scenario is widely accepted across developed legal systems. Agents are legally empowered to execute contracts, making them binding on their principals. However, such agreements do not necessarily bind the agent. 非签字人受仲裁协议约束的最简单情形是代理人代表委托人签署合同。这种设想在发达的法律的制度中得到广泛接受。代理人在法律上有权执行合同，使合同对委托人具有约束力。但是，这种协议不一定对代理人具有约束力。
+Proof of Agency 代理证明：
+To substantiate an agency relationship, principles of agency law in various legal systems require evidence that the agent had express or implied authority to enter into contractual relationships for the principal. For instance: 为了证实代理关系，各种法律的制度中的代理法原则要求提供证据，证明代理人有明示或默示的权力为委托人订立合同关系。例如：
+Swiss Federal Tribunal Judgment (19 July 1988) : Establishes that an arbitration clause can bind a party that did not sign it if an authorized entity or third party signed on its behalf. 瑞士联邦法庭的判决（1988 年 7 月 19 日）：裁定仲裁条款可对未签署该条款的一方当事人具有约束力，但须经授权的实体或第三方代表其签署。
+Specificity of the Agency Relationship 代理关系的特殊性：
+It is essential that the agency relationship specifically pertains to the contract and arbitration agreement in question. This focus on specificity aligns with the separability principle, distinguishing the arbitration agreement from the underlying contract. 代理关系必须与所涉合同和仲裁协议具体相关。这种对具体性的侧重符合可分离性原则，将仲裁协议与基础合同区分开来。
+National Laws and Agency 国家法律和机构：
+Generally, an agency relationship will cover both the underlying contract and the arbitration agreement. Nonetheless, the agency relationship may exclude the conclusion of an arbitration agreement or impose special requirements by national law. These provisions can conflict with the New York Convention. 一般来说，代理关系将涵盖基础合同和仲裁协议。尽管如此，代理关系可以排除缔结仲裁协议，或由国内法规定特殊要求。这些规定可能与《纽约公约》相冲突。
+Agency issues often present choice-of-law questions. Most authorities apply national law to determine agency status. 代理问题常常引起法律选择问题。大多数机关适用国内法来确定机构地位。
+Gary Born’s View on Law Governing Agency 加里·玻恩的代理法律观
+Gary Born suggests that the law applicable to an agency relationship should determine if a principal is bound by an arbitration agreement. Alternatively, the applicable law could be: 加里波恩建议，适用于代理关系的法律应确定委托人是否受仲裁协议的约束。或者，适用法律可以是：
+The law of the agent’s headquarters or place of action. 代理人总部或行动地的法律。
+The law governing the arbitration agreement, insofar as it concerns other parties to the agreement. 管辖仲裁协议的法律，只要它涉及协议的其他当事人。
+Validation Principle（Gary Born）确认原则（加里波恩）：
+Applying a validation principle, if either the law governing the arbitration agreement or the law governing the agency relationship would bind the principal or agent to the agreement, the non-signatory should be bound. This approach reflects the likely intentions of the parties and promotes efficiency and fairness by centralizing disputes in a single forum. 适用有效性原则，如果管辖仲裁协议的法律或管辖代理关系的法律对委托人或代理人有约束力，则非签字人应受约束。这种办法反映了当事方的可能意图，并通过将争端集中在一个单一的论坛来促进效率和公平。
+Understanding the nuances of agency relationships in international arbitration helps in resolving disputes where non-signatories are involved by determining binding obligations based on the actions and authority of designated agents.
+了解国际仲裁中代理关系的细微差别，有助于通过根据指定代理人的行为和权力确定具有约束力的义务，解决涉及非签署方的争议。
+仲裁协议中的表观或表面权威
+In the context of arbitration agreements, apparent or ostensible authority is closely related to the concept of agency. This legal doctrine can bind an entity to an agreement, even if a formal consent was not provided, under specific circumstances.
+就仲裁协议而言，表面上的或表面上的权力与代理概念密切相关。这一法律的原则可以使一个实体受协议约束，即使在特定情况下没有提供正式同意。
+Principle of Apparent Authority 表观权威原则：
+Also known as the “principle of appearance” or “mandat apparent,” apparent authority allows a party to be bound by actions taken on its behalf by another entity. This can occur even if the actions were unauthorized, provided the entity (the principal) created the appearance of authorization. 也称为“外观原则”或“表面授权”，表面授权允许一方受另一实体代表其采取的行动的约束。即使操作未经授权，只要实体（主体）创建了授权的外观，也会发生这种情况。
+For this principle to apply, the counter-party must reasonably believe that the authorization existed, based on the principal’s words or conduct. 为了适用这一原则，对手方必须根据委托人的言论或行为合理地相信授权存在。
+Application in Contracts and Arbitration Agreements 在合同和仲裁协议中的适用：
+The theory of apparent authority is significant in determining whether an arbitration agreement binds the principal by the acts of the apparent agent. 表见代理理论对于仲裁协议是否以表见代理人的行为约束被代理人具有重要意义。
+It rests on both principles of contract law and good faith while also incorporating notions of estoppel and abuse of right, which operate separate from direct consent principles. 它既以合同法原则和诚信原则为基础，同时也纳入了禁止反言和滥用权利的概念，这些概念与直接同意原则分开运作。
+Apparent Authority and Choice of Law 表观权力和法律选择：
+The doctrine of apparent authority, as illustrated in Kett v. Shannon , focuses on representations by the principal which the third party perceives as binding the principal to the arrangements made by the agent. 如 Kett v. Shannon 一案所述，表见授权理论侧重于委托人的陈述，第三方认为这种陈述使委托人受代理人所作安排的约束。
+This principle raises important choice-of-law issues, which can include: 这一原则提出了重要的法律选择问题，其中包括：
+The law governing the arbitration agreement. 管辖仲裁协议的法律。
+The law of the state where the presumed principal’s or agent’s conduct took place. 推定的委托人或代理人的行为发生地的州的法律。
+The law of the state where the counter-party perceives the principal’s representations. 对方当事人感知委托人陈述的所在州的法律。
+Thus, apparent or ostensible authority plays a critical role in international arbitration by determining when a party can be held accountable for the actions of another, based on perceived authority rather than explicit consent. This requires careful consideration of various applicable laws to ensure that the principle is appropriately applied.
+因此，表面上的或表面上的权威在国际仲裁中发挥着关键作用，它决定了一方何时可以根据感知的权威而不是明确的同意对另一方的行为负责。这就需要认真考虑各种适用的法律，以确保该原则得到适当适用。
+仲裁协议中的默示同意

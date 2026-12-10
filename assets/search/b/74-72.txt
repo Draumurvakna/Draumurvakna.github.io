@@ -1,0 +1,49 @@
+Article 4, Chapter 9 of the TPP outlines various arbitration options for claimants, including the ICSID Convention, ICSID Additional Facility Rules, UNCITRAL Arbitration Rules, or any mutually agreed arbitral institution or rules.
+TPP 第 9 章第 4 条概述了申请人的各种仲裁选择，包括 ICSID 公约、ICSID 附加便利规则、UNCITRAL 仲裁规则或任何共同商定的仲裁机构或规则。
+ICSID’s “Self-Contained” System ICSID 的“独立”系统
+Exclusivity (Article 26) : Once parties consent to ICSID arbitration, it becomes the sole remedy. 排他性（第 26 条）：一旦当事人同意 ICSID 仲裁，它就成为唯一的补救措施。
+Diplomatic Protection (Article 27) : Member states cannot provide diplomatic protection, except in limited circumstances. 外交保护（第 27 条）：除有限情况外，成员国不能提供外交保护。
+Immunity (Articles 21 and 22) : Participants in ICSID arbitration enjoy immunity from legal processes. 豁免权（第 21 条和第 22 条）：ICSID 仲裁参与者享有法律程序豁免权。
+Post-Award Remedies (Articles 49 to 52) : Remedies are limited to supplementation or rectification, interpretation, revision, and annulment as defined by the Convention. 裁决后补救措施（第 49 条至第 52 条）：补救措施仅限于《公约》规定的补充或纠正、解释、修订和废止。
+Finality (Article 53) : ICSID awards are final and binding, and courts of member states cannot annul them. 最终性（第 53 条）：ICSID 裁决是最终裁决并具有约束力，成员国法院不能撤销裁决。
+Enforcement (Article 54) : All member states are obligated to recognize and enforce the monetary parts of ICSID awards. 执行（第 54 条）：所有成员国都有义务承认和执行 ICSID 裁决的货币部分。
+Place of Proceedings (Articles 62 and 63) : The location of arbitration hearings does not affect the legal significance of the proceedings. 诉讼地点（第 62 条和第 63 条）：仲裁审理地点不影响诉讼程序的法律意义。
+In conclusion, while both the ICSID and New York Conventions play vital roles in supporting the investor-state arbitration system, their differences in scope, focus, reliance on national courts, and review powers illustrate the varying degrees of national court involvement. The ICSID Convention’s self-contained nature underscores its autonomy from national legal systems, ensuring a more predictable and uniform arbitration process.
+总之，虽然《投资争端解决中心》和《纽约公约》在支持投资者与国家仲裁制度方面发挥着至关重要的作用，但它们在范围、重点、对国家法院的依赖和审查权方面的差异说明了国家法院参与程度的不同。ICSID 公约的独立性强调其独立于国家法律体系，确保仲裁程序更加可预测和统一。
+国家法院的作用——《纽约公约》下的执行职能
+In the realm of international arbitration, the interplay between the arbitral process and national courts is indispensable. Neil Kaplan aptly highlights this necessity by contrasting the unrealistic ideal of a perfect arbitration world with the pragmatic realities of arbitration practice. In practice, the national courts’ enforcement function is crucial to ensure the efficacy and finality of arbitral awards.
+在国际仲裁领域，仲裁程序与各国法院之间的相互作用是不可或缺的。尼尔·卡普兰通过将完美仲裁世界的不切实际理想与仲裁实践的务实现实进行对比，恰当地强调了这种必要性。在实践中，各国法院的执行职能对于确保仲裁裁决的有效性和终局性至关重要。
+Enforcement Role under the New York Convention (NYC)
+The New York Convention (NYC) is a cornerstone of international arbitration, with 156 state parties committed to recognizing and enforcing arbitral awards. Under Articles II and III of the NYC, contracting states must treat non-domestic awards similarly to domestic awards, ensuring their enforceability.
+《纽约公约》（NYC）是国际仲裁的基石，有 156 个缔约国承诺承认和执行仲裁裁决。根据《纽约公约》第二条和第三条，缔约国必须以与国内裁决类似的方式对待非国内裁决，以确保其可执行性。
+Court Obligations 法院义务
+National courts under the NYC have two primary obligations:
+纽约市下属的国家法院有两项主要义务：
+Uphold and enforce arbitration agreements. 维护并执行仲裁协议。
+Deny parties court access in contravention of their arbitration agreement, promoting the arbitration process and respecting parties’ intentions. 拒绝当事人违反仲裁协议进入法院，促进仲裁进程并尊重当事人的意愿。
+Grounds for Refusal of Enforcement 拒绝执行的理由
+Article V of the NYC sets out specific grounds upon which courts can refuse to enforce an arbitral award:
+《纽约公约》第五条规定了法院拒绝执行仲裁裁决的具体理由：
+Incapacity or Invalidity : The parties to the arbitration agreement lacked capacity, or the agreement was not valid under governing law. 无行为能力或无效：仲裁协议当事人无行为能力，或协议根据适用法律无效。
+Procedural Fairness : The party against whom the award is invoked was not given proper notice or was unable to present their case adequately. 程序公平性：裁决所针对的一方没有得到适当的通知或无法充分陈述其案件。
+Scope of Arbitration : The award contains decisions beyond what was submitted to arbitration. 仲裁范围：裁决包含超出提交仲裁范围的决定。
+Arbitration Procedure : The procedure or composition of the arbitral tribunal was not in accordance with the parties’ agreement or local law. 仲裁程序：仲裁庭的程序或组成不符合当事人的协议或当地法律。
+Binding Nature : The award is not yet binding or has been set aside/suspended in its country of origin. 约束性质：该裁决尚未具有约束力或已在其原籍国被搁置/暂停。
+Arbitrability : The subject matter is not capable of settlement by arbitration under local law. 可仲裁性：根据当地法律，标的事项不能通过仲裁解决。
+Public Policy : Enforcement would be contrary to the public policy of the enforcement state. 公共政策：执行将违反执行国的公共政策。
+Recognition Across Jurisdictions 跨司法管辖区的认可
+In theory, awards rendered in one signatory state should be enforceable in any other signatory state, except under the exceptional circumstances delineated in Article V. National courts, therefore, play an exclusive role in processing and enforcing these awards, emphasizing the need for judicial support in the international arbitration framework.
+理论上，除第五条规定的特殊情况外，一个签署国作出的裁决应在任何其他签署国可执行。因此，国家法院在处理和执行这些裁决方面发挥着排他性作用，强调司法支持的必要性在国际仲裁框架内。
+ICSID Annulment vs. NYC Set-Aside ICSID 撤销与纽约公约撤销
+While the NYC focuses on enforcement, ICSID (International Centre for Settlement of Investment Disputes) and UNCITRAL (United Nations Commission on International Trade Law) systems also address annulment:
+虽然纽约市侧重于执行，但 ICSID（国际投资争端解决中心）和 UNCITRAL（联合国国际贸易法委员会）系统也处理撤销问题：
+ICSID System : Annulment follows a structured process within the ICSID framework. ICSID 系统：撤销遵循 ICSID 框架内的结构化流程。
+UNCITRAL System : Annulment is governed by national law, specifically the law of the arbitration seat. Only the courts at the seat of arbitration are competent to annul the award, following grounds specified in Article 34 of the UNCITRAL Model Law. 联合国国际贸易法委员会制度：撤销受国家法律管辖，特别是仲裁地的法律。只有仲裁地法院有权根据《贸易法委员会示范法》第 34 条规定的理由撤销裁决。
+In conclusion, the national courts’ role in enforcing arbitral awards under the New York Convention is pivotal. Their involvement ensures adherence to international arbitration agreements and awards, maintaining the integrity and consistency of the arbitration process globally. Courts must balance their national interests with international obligations, fostering a cooperative international arbitration environment.
+总之，各国法院在执行《纽约公约》下的仲裁裁决方面的作用至关重要。他们的参与确保了国际仲裁协议和裁决的遵守，维护全球仲裁程序的完整性和一致性。法院必须平衡国家利益与国际义务，营造合作的国际仲裁环境。
+附录：期末重点
+Consent
+In the context of international arbitration, “consent” refers to the mutual agreement between parties to submit their disputes to arbitration rather than resolving them through litigation in national courts. This consent is considered the cornerstone of arbitration because it serves as the fundamental basis for the arbitrator’s authority to resolve disputes. The arbitration agreement, where the parties explicitly express this consent, is crucial for the initiation and legitimacy of the arbitration process.
+Over time, the concept of consent in arbitration has evolved due to the complexities introduced by multiparty disputes, investment arbitration, and other modern developments. While traditionally, arbitration was purely consensual and based on direct agreements, today’s consent can also be derived through various forms such as national investment laws, bilateral and multilateral treaties, and asymmetrical agreements where one party initiates arbitration unilaterally. Despite these developments, the foundational principle that arbitration rests on the parties’ agreement remains critical.
+在国际仲裁的背景下，“同意”是指双方同意将争议提交仲裁解决，而不是通过国家法院诉讼解决。这种同意被认为是仲裁的基石，因为它是仲裁员解决争议的根本依据。通过仲裁协议，双方明确表达这种同意，这对仲裁程序的启动和合法性至关重要。
+随着时间的推移，由于多方争议、投资仲裁和其他现代发展的复杂性，仲裁中的同意概念已经演变。虽然传统上仲裁是纯粹自愿且基于直接协议的，但今天的同意也可以通过各种形式获得，如国家投资法、双边和多边条约以及一方单方面启动仲裁的不对称协议等形式。尽管这些发展存在，仲裁以当事人协议为基础的基本原则仍然是至关重要的。

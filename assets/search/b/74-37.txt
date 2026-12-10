@@ -1,0 +1,53 @@
+LCIA Rules (Article 14(4)(i)) : The LCIA rules emphasize the arbitral tribunal’s duty to act fairly and impartially, ensuring that all parties have a reasonable opportunity to present their cases and engage with their opponent’s case.
+LCIA 规则（第 14(4)(i) 条）：LCIA 规则强调仲裁庭有公平、公正行事的义务，确保各方都有合理的机会陈述自己的案件并参与对方的案件。
+These rules and statutes collectively underscore the importance of fairness, impartiality, and equality in arbitration proceedings. Arbitrators must adhere to these obligations to maintain the integrity and effectiveness of the arbitration process, ultimately ensuring a just resolution for all parties involved.
+这些规则和法规共同强调了仲裁程序中公平、公正和平等的重要性。仲裁员必须遵守这些义务，以维护仲裁程序的完整性和有效性，最终确保所有相关方得到公正的解决。
+公正性和独立性义务
+In the realm of international arbitration, the obligations of arbitrators to remain impartial and independent are fundamental to the integrity and fairness of the arbitration process.
+在国际仲裁领域，仲裁员保持公正和独立的义务对于仲裁程序的诚信和公平至关重要。
+Impartiality
+Definition and Importance :
+Impartiality is the absence of bias or favoritism towards any party involved in the dispute. 公正是指对争议涉及的任何一方不存在偏见或偏袒。
+It is crucial for ensuring that the proceedings are fair and that the final decision is just. 这对于确保诉讼程序的公平性和最终判决的公正性至关重要。
+Requirements for Arbitrators :
+Arbitrators must be free from subjective biases, predispositions, or affinities. 仲裁员必须没有主观偏见、倾向或亲和力。
+They should conduct the arbitration without letting personal feelings or relationships influence their judgment. 他们应该在不让个人感情或关系影响他们的判断的情况下进行仲裁。
+This requirement ensures that all parties can have confidence in the fairness of the process and the arbitral award. 这一要求确保各方都能对程序和仲裁裁决的公正性充满信心。
+Independence
+Definition and Significance
+Independence refers to the absence of relationships or interests that might affect an arbitrator’s impartiality. 独立性是指不存在可能影响仲裁员公正性的关系或利益。
+Upholding independence is critical for maintaining the trust and credibility of the arbitration process. 坚持独立性对于维护仲裁程序的信任和可信度至关重要。
+Requirements for Arbitrators :
+Arbitrators must be free of personal, contractual, institutional, or other relationships that could compromise their independence. 仲裁员不得存在可能损害其独立性的个人、合同、机构或其他关系。
+They should avoid any interactions or associations that may raise questions about their ability to provide an unbiased judgment. 他们应该避免任何可能引起人们对他们提供公正判断能力的质疑的互动或关联。
+This requirement prevents conflicts of interest and ensures the integrity of the arbitration process. 这一要求可以防止利益冲突并确保仲裁过程的完整性。
+Maintaining Impartiality and Independence
+Ongoing Duty :
+Arbitrators have an ongoing duty to disclose any circumstances that may affect their impartiality or independence. 仲裁员有持续义务披露任何可能影响其公正性或独立性的情况。
+This includes any potential conflicts of interest or relationships that arise during the arbitration. 这包括仲裁期间出现的任何潜在的利益冲突或关系。
+Remedies for Breach :
+If an arbitrator’s impartiality or independence is compromised, parties may challenge the arbitrator’s appointment. 如果仲裁员的公正性或独立性受到损害，当事人可以对仲裁员的任命提出质疑。
+Remedies may include the removal of the compromised arbitrator and the appointment of a new one to ensure a fair and impartial process. 补救措施可能包括罢免受影响的仲裁员并任命一名新仲裁员，以确保公平公正的程序。：
+The obligations of impartiality and independence are cornerstone principles in international arbitration. Arbitrators must continuously ensure they are free from biases and relationships that could affect their judgment. These obligations help maintain the trust of the parties in the arbitration process, thereby upholding the integrity and effectiveness of international arbitration as a dispute resolution mechanism.
+公正和独立的义务是国际仲裁的基石原则。仲裁员必须不断确保他们不存在可能影响其判断的偏见和关系。这些义务有助于维持当事人对仲裁过程的信任，从而维护国际仲裁作为争议解决机制的完整性和有效性。
+披露潜在冲突的义务 Obligation of Disclosure of Potential Conflicts
+In international arbitration, maintaining impartiality and independence is paramount, which is underpinned by the obligation of arbitrators to disclose potential conflicts of interest. This process is critical to ensuring the integrity of the arbitration process and providing parties with the reassurance they need to entrust the resolution of their disputes to an impartial arbitrator.
+在国际仲裁中，保持公正和独立至关重要，仲裁员有义务披露潜在的利益冲突。这一过程对于确保仲裁过程的公正性以及让当事人放心将其争议委托给公正的仲裁员解决至关重要。
+General Obligation
+Prospective arbitrators are required to disclose any circumstances that might impact their impartiality and independence. This disclosure allows parties to assess whether the arbitrator meets the necessary standards of fairness and neutrality expected in the arbitration process. This duty of disclosure helps uphold the credibility and integrity of arbitration as a dispute resolution mechanism.
+未来的仲裁员必须披露任何可能影响其公正性和独立性的情况。该披露允许当事人评估仲裁员是否符合仲裁过程中预期的公平和中立的必要标准。这种披露义务有助于维护仲裁作为争议解决机制的可信性和完整性。
+Legal Precedent - Karlseng v. Cooke
+A U.S. court in Karlseng v. Cooke, 346 S.W.3d 85, 97 (Tex. Ct. App. 2011) , emphasized the vital role of disclosure, given the significant power, responsibility, and limited judicial review involved in arbitration. Arbitrators are expected to conduct reasonable efforts to uncover and divulge any potential conflicts of interest. This case underscores that arbitrators do not need to investigate every aspect of their past but should exercise due diligence and careful introspection to identify and disclose relevant interests and relationships.
+美国法院在 Karlseng v. Cooke, 346 SW3d 85, 97（Tex. Ct. App. 2011）案中强调了披露的重要作用，因为仲裁涉及重大权力、责任和有限的司法审查。仲裁员应采取合理的努力来发现和披露任何潜在的利益冲突。本案强调，仲裁员无需调查其过去的方方面面，而应进行尽职调查和仔细反省，以识别和披露相关利益和关系。
+Guidance by the ICC
+The ICC International Court of Arbitration issued a guidance note in March 2016 to assist arbitrators in identifying conflicts of interest and disclosure requirements. The note highlights several scenarios that may cast doubt on an arbitrator’s independence or impartiality, such as any representation by the arbitrator or their law firm to a party or its affiliates, business relationships, and professional or close personal relationships with any counsel involved.
+国际商会国际仲裁院于 2016 年 3 月发布了指导说明，协助仲裁员识别利益冲突和披露要求。该说明强调了可能对仲裁员的独立性或公正性产生怀疑的几种情况，例如仲裁员或其律师事务所向一方或其附属公司提供的任何陈述、业务关系以及与所涉及的任何律师的专业或密切的个人关系。
+Jurisdictional Requirements and Guidelines
+Different jurisdictions impose various degrees of obligation for disclosure. For instance, France imposes legal liability for failing to disclose conflicts of interest. The IBA Guidelines on Conflicts of Interest in International Arbitration are widely adopted and provide practical standards for managing conflicts in arbitration. However, unlike the IBA Guidelines, the ICC does not mandate the disclosure of third-party funding, but it does provide robust standards for the practical application of conflict rules.
+不同的司法管辖区规定了不同程度的披露义务。例如，法国对未披露利益冲突规定法律责任。《IBA 国际仲裁利益冲突指南》被广泛采用，为管理仲裁冲突提供了实用标准。然而，与 IBA 指南不同的是，ICC 并不强制要求披露第三方资助，但它确实为冲突规则的实际应用提供了强有力的标准。
+In conclusion, the obligation of disclosure for international arbitrators is a cornerstone of ensuring a fair and impartial arbitration process. By adhering to these standards, arbitrators maintain the credibility and reliability of arbitration as an effective means of resolving international disputes.
+综上所述，国际仲裁员的信息披露义务是确保仲裁程序公平公正的基石。通过遵守这些标准，仲裁员可以保持仲裁作为解决国际争端的有效手段的可信性和可靠性。
+Obligation of Care, Skill, and Integrity
+An international arbitrator must perform their duties with care, skill, and professional integrity. This includes dedicating adequate time and attention to the arbitration process, ensuring that awards are well-reasoned and enforceable, and participating actively in tribunal deliberations. The arbitrator must resolve all disputes thoroughly, as failure to do so may result in enforcement issues. In exceptional cases, arbitrators may need to report criminal behavior by fellow arbitrators to the appropriate authorities.
+国际仲裁员必须以谨慎、技能和职业操守履行职责。这包括在仲裁过程中投入足够的时间和精力，确保裁决合理且可执行，并积极参与仲裁庭的审议。仲裁员必须彻底解决所有争议，否则可能会导致执行问题。在特殊情况下，仲裁员可能需要向有关当局报告其他仲裁员的犯罪行为。
+Obligation of Diligence

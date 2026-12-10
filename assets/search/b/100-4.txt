@@ -1,0 +1,71 @@
+Choose their own arbitrators, subject to institutional rules or mutual agreement.
+Tailor the procedural rules to suit the specific needs of their dispute, as long as these procedures are compatible with the relevant arbitration rules.
+Select the venue (or “seat”) of arbitration, which can influence the applicable legal framework.
+This flexibility allows parties to design a process that is more efficient and suited to their specific needs, which is harder to achieve in court proceedings, where procedures are largely standardized and controlled by the court system.
+1
+💡 Is arbitration cheaper and quicker than litigation?
+Arbitration is often cheaper and quicker than litigation, but this is not always the case. Here’s why:
+Cheaper:
+Arbitration can be more cost-effective because parties have greater control over the proceedings (e.g., fewer procedural delays). Moreover, arbitration avoids the extensive costs associated with public court procedures, like lengthy trials and extensive discovery processes.
+Quicker:
+Arbitration can be faster due to its streamlined procedures, limited opportunities for appeal, and flexible scheduling. However, delays may still occur depending on the complexity of the case, the efficiency of the arbitrators, or the availability of witnesses and experts.
+1
+💡 Arbitrators better suited to deal with international / highly technical disputes?
+Arbitrators can often be better suited to handle international or highly technical disputes for the following reasons:
+Expertise:
+Arbitrators are often selected for their specialized knowledge in a particular field, such as construction, technology, or intellectual property, which makes them well-equipped to handle complex and technical matters.
+International Scope:
+In international disputes, arbitrators are usually well-versed in cross-border legal issues, cultural differences, and international law, which makes them better suited than judges in a national court who might not have this expertise.
+1
+💡 Is arbitration more convenient?
+Arbitration can indeed be more convenient, but it depends on the procedure adopted by the parties:
+Convenience:
+Arbitration allows the parties to choose the time, place, and manner of the proceedings, which can make it more convenient than court proceedings, especially in international disputes where courts may be located in different jurisdictions.
+Depends on Parties’ Choices:
+If the parties agree on a streamlined process and an efficient arbitrator, arbitration can be very convenient. However, if the process is poorly designed or if there are significant delays in appointing arbitrators or securing documents, it can become less convenient.
+1
+💡 Is arbitration greener?
+Arbitration can be greener, but it requires party commitment to adopt relevant procedures:
+Sustainability:
+Arbitration can be made more environmentally friendly by reducing the need for travel (via virtual hearings), minimizing paper use (through electronic submissions), and adopting more sustainable venues and logistics. Some arbitration institutions and parties are increasingly adopting “green” initiatives to reduce the environmental impact of proceedings.
+Commitment from Parties:
+While arbitration offers the potential for more eco-friendly practices, this depends on the parties’ willingness to adopt them. For example, if the parties insist on in-person hearings or refuse to go paperless, the environmental impact may still be significant.
+B. Strategy in Cross Border Disputes
+Important points to consider to identify the most appropriate dispute resolution mechanism:
+What are the available counterparties?
+Where are the assets of such counterparties located?
+What is the value of the contract / dispute?
+How / where would a potential award / judgment have to be enforced?
+Availability of interim relief?
+At the time when a dispute arises, the options are usually limited and depend on the relevant dispute resolution / arbitration clause in the contract.
+It is therefore important to consider these issues before or at the time a contract is entered into between the parties.
+C. Case Study
+Example 1: Investment Dispute Resolution via Arbitration
+This case highlights how arbitration can be used as a mechanism to resolve disputes in complex international investment situations. Let’s break it down step by step:
+(1) The Dispute Overview:
+Parties Involved:
+Client (Offshore Holdco), with a Hong Kong-listed company (HK Listco) and main operations in the PRC (People’s Republic of China).
+Counterparty, with a similar structure (offshore Holdco and PRC operations).
+Investment Structure:
+The parties jointly invested in a target company through a Share Purchase Agreement (SPA), with the ultimate goal of listing the target company on the stock exchange. The client secured a put option, allowing them to withdraw from the investment after a set period if the listing did not happen.
+Dispute Trigger:
+The target company did not list as planned. Consequently, the client wanted to exercise the put option to exit the investment, but the dispute arose regarding how to unwind or end the investment.
+(2) Difficulties in Resolving the Dispute:
+Offshore Holdcos with No Direct Assets:
+The contracting parties (client and counterparty) were offshore Holdcos (holding companies), meaning they did not have direct assets. This made it difficult to enforce any claims directly against them, as they were essentially shell companies with no significant tangible assets.
+Assets Located in PRC:
+The real assets were held by the parent company of the Holdcos, based in the PRC. The issue here was that the offshore Holdcos did not have direct access to or control over these assets, making the dispute more complicated to resolve.
+Incompatible Arbitration Clauses:
+The arbitration clauses in the various agreements (SPA, guarantee agreement, etc.) were not compatible, meaning the different agreements could not be consolidated into a single arbitration proceeding. This posed a logistical challenge in terms of trying to resolve all issues in one place, as the arbitration rules would differ.
+(3) The Solution
+To overcome these challenges, the legal team used the following approach:
+Commence HKIAC Arbitration under a Guarantee Agreement:
+The arbitration was initiated through the Hong Kong International Arbitration Centre (HKIAC) under the guarantee agreement. Importantly, this agreement involved the PRC-based parent companies, who had assets within China. By focusing on the guarantee provided by the parent companies, they were able to bring the dispute into the scope of arbitration, even though the main contracting parties were offshore entities.
+Use of Interim Relief to Freeze Assets in the PRC:
+A key strategy was to request interim relief in the form of freezing the assets in the PRC. This allowed the parties to effectively secure the value of the dispute by freezing assets in excess of RMB 550 million. This step was crucial because it gave the client leverage in the negotiations and ensured that the assets were protected while the dispute was being resolved.
+Negotiation Pressure:
+With over RMB 550 million in assets frozen, the pressure on the parties significantly increased. As a result, both parties were compelled to return to the negotiation table to seek a settlement, as the frozen assets made it clear that the status quo could not continue indefinitely.
+(4) Outcome
+The interim relief (asset freeze) was successful in forcing the parties to negotiate and reach a resolution. The threat of losing access to valuable assets in the PRC created sufficient pressure for both sides to find common ground.
+Arbitration provided a structured, neutral platform to address the dispute, with the option for interim measures to protect the client’s position while the dispute was resolved.
+Key Takeaways:

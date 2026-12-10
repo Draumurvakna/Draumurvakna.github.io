@@ -1,0 +1,48 @@
+Under Article V(1)(a), the Convention also provides grounds for non-recognition if one of the parties lacked the capacity to conclude a binding arbitration agreement:
+根据第五条第（1）款（a）项，如果一方当事人缺乏缔结具有约束力的仲裁协议的能力，《公约》还规定了不予承认的理由：
+The capacity is determined under the applicable national laws. In civil law jurisdictions, it is governed by the law of the entity’s seat. In common law jurisdictions, the law of the place of incorporation applies. 该容量根据适用的国家法律确定。在大陆法系司法管辖区，受实体所在地法律管辖。在普通法司法管辖区，适用公司成立地的法律。
+This facet of capacity is also captured in Article 36(1)(a)(i) of the UNCITRAL Model Law, ensuring that parties to an arbitration agreement possess the necessary legal ability to enter into such agreements. 《贸易法委员会示范法》第 36(1)(a)(i) 条也体现了这一方面的能力，确保仲裁协议的当事人拥有签订此类协议所需的法律能力。
+Through these provisions, the New York Convention aims to uphold the integrity and enforceability of arbitral awards, while also ensuring that fundamental legal principles, such as the validity of arbitration agreements and party capacity, are meticulously observed and verified.
+通过这些规定，《纽约公约》旨在维护仲裁裁决的完整性和可执行性，同时确保仲裁协议的有效性和当事人能力等基本法律原则得到严格遵守和核实。
+Excess of Authority 越权
+The New York Convention provides a robust framework for the recognition and enforcement of international arbitral awards. However, it also outlines specific grounds under which recognition and enforcement may be denied. One critical ground is the “Excess of Authority” under Article V(1)(c).
+《纽约公约》为国际仲裁裁决的承认和执行提供了强有力的框架。然而，它也概述了可能被拒绝承认和执行的具体理由。一个关键理由是第五条第（1）款（c）项下的“越权”。
+Excess of Authority (Article V(1)(c)) 越权（第 V(1)(c) 条）：
+Denial of Recognition :Article V(1)(c) allows for the denial of recognition and enforcement of an arbitral award if:
+拒绝承认：第五条第（1）款（c）项允许在以下情况下拒绝承认和执行仲裁裁决：
+The award deals with a dispute not contemplated by or not falling within the terms of the submission to arbitration. 该裁决涉及未考虑或不属于提交仲裁条款的争议。
+It contains decisions on matters that exceed the scope of the arbitration submission. 它包含对超出仲裁提交范围的事项的决定。
+Exceeding Authority : Arbitrators are deemed to have exceeded their authority if they rule on issues or claims not submitted by the parties or grant relief that was not requested. This ensures that the arbitration process adheres to the parties’ initial agreement and scope of issues submitted for resolution.
+超越权限：如果仲裁员对当事人未提交的问题或索赔做出裁决或准予未请求的救济，则被视为超越其权限。这确保仲裁程序遵守双方的初始协议和提交解决的问题范围。
+Deference in Interpretation 尊重解释：Despite these restrictions, arbitrators are afforded a degree of deference in interpreting the parties’ claims. For instance, in the case of Millicom Int’l V NV v. Motorola, Inc. :
+尽管有这些限制，仲裁员在解释当事人的主张时仍得到一定程度的尊重。例如，在 Millicom Int’l V NV 诉 Motorola, Inc.案中：
+The arbitrators were permitted to grant remedies not explicitly provided for in the shareholder agreement. 仲裁员可以授予股东协议中未明确规定的补救措施。
+The court upheld this decision, noting that the arbitration clause did not limit the arbitrators’ authority to fashion appropriate remedies. 法院维持了这一裁决，并指出仲裁条款并未限制仲裁员采取适当补救措施的权力。
+Scope of Article V(1)(c) 第五条（1）（c）的范围：
+Extra Petita / Ultra Petita : Recognition can be denied if the award covers matters beyond the submission (extra petita or ultra petita).
+特小/超小：如果裁决涵盖提交内容之外的事项（extra petita 或 ultra petita），则可能会被拒绝认可。
+Infra Petita :Similarly, an award may be refused recognition if it fails to address all issues within the scope of the submission (infra petita). 同样，如果裁决未能解决提交范围内的所有问题（infra petita），则裁决可能会被拒绝认可。
+Partial Non-Recognition : Under Article V(1)(c), it is possible to recognize parts of an award while denying recognition to others that exceed the tribunal’s jurisdiction. This allows for a nuanced approach where the enforceable parts of the award are preserved, promoting fairness and adherence to the parties’ original agreement.
+部分不认可：根据第五条第（1）款（c）项，可以承认裁决的部分内容，同时拒绝承认超出仲裁庭管辖权的其他部分。这允许采取细致入微的方法，保留裁决的可执行部分，促进公平并遵守双方的原始协议。
+In summary, the grounds for non-recognition under Article V(1)(c) of the New York Convention provide safeguards against arbitral overreach, ensuring awards adhere strictly to the agreed scope of arbitration. This maintains the integrity of the arbitration process and protects the parties’ intentions and submissions.
+总之，《纽约公约》第五条第（1）（c）款规定的不予承认的理由提供了防止仲裁越权的保障措施，确保裁决严格遵守商定的仲裁范围。这维护了仲裁程序的完整性并保护当事人的意图和意见。
+拒绝陈述缔约方案件的机会 Denial of Opportunity to Present Party’s Case
+The New York Convention sets forth specific grounds under which the recognition and enforcement of arbitral awards may be denied. A crucial ground for non-recognition is articulated in Article V(1)(b), which addresses the denial of a party’s opportunity to present its case. This issue pertains to procedural fairness, often termed as a “denial of procedural fairness” by European lawyers and a “denial of due process” by U.S. lawyers.
+《纽约公约》规定了可以拒绝承认和执行仲裁裁决的具体理由。第五条第（1）款（b）项阐述了不予承认的一个重要理由，该条款涉及拒绝当事人陈述案情的机会。这个问题涉及程序公平性，通常被欧洲律师称为“拒绝程序公平”，被美国律师称为“拒绝正当程序”。
+Article V(1)(b) of the New York Convention outlines that recognition may be refused if “the party against whom the award is invoked was not given proper notice of the appointment of the arbitrator or of the arbitration proceedings or was otherwise unable to present his case.” This is reinforced by the pro-enforcement objectives of the Convention, emphasizing the need for timely and efficient enforcement while safeguarding parties’ interests.
+《纽约公约》第五条第（1）（b）款概述了如果“被援引裁决的一方没有收到有关仲裁员的任命或仲裁程序的适当通知，或者因其他原因无法提出他的案子。”《公约》支持执行的目标强化了这一点，强调需要及时有效地执行，同时维护各方利益。
+Rule of Application : The application of Article V(1)(b) aligns with the Convention’s overarching aim to promote the enforcement of arbitration awards. It emphasizes the necessity of balancing procedural autonomy with the arbitral tribunal’s discretion, recognizing attributes such as informality, simplicity, and expedition inherent to the arbitral process.
+适用规则：第五条第（1）款（b）项的适用符合《公约》促进仲裁裁决执行的总体目标。它强调平衡程序自治与仲裁庭自由裁量权的必要性，承认仲裁程序固有的非正式性、简单性和迅速性等属性。
+Relevant legal references include:
+Article 18 of the UNCITRAL Model Law : Mandates equality and ensures each party can fully present its case. 《贸易法委员会示范法》第 18 条：规定平等并确保各方都能充分陈述其案情。
+Article 36(1)(a)(ii) of the UNCITRAL Model Law : Similar protective provisions as in Article V(1)(b) of the New York Convention. 《贸易法委员会示范法》第 36(1)(a)(ii) 条：与《纽约公约》第 V(1)(b) 条类似的保护性规定。
+Swiss Law on Private International Law, Art. 190(2)(d) : Allows annulling awards violating equal treatment or the right to be heard. 瑞士国际私法法，第 1 条。190(2)(d)：允许撤销违反平等待遇或表达意见权的裁决。
+French Code of Civil Procedure (Arts. 1520, 1525) : Denies recognition of awards that don’t respect the right to be heard. 法国民事诉讼法典（第 1520、1525 条）：拒绝承认不尊重表达意见权的裁决。
+Singapore International Arbitration Act, 2012, §24(b) : Allows annulment if natural justice rule breaches occur, prejudicing parties. 新加坡国际仲裁法，2012 年，第 24(b) 条：如果发生违反自然正义规则、损害当事人利益的情况，则允许撤销仲裁。
+The Baravati v. Josephtahl case exemplifies that parties can agree on specific arbitration terms, as long as these terms do not compromise fundamental procedural fairness.
+Baravati 诉 Josephtahl 案表明，当事人可以就具体的仲裁条款达成一致，只要这些条款不损害基本的程序公平性。
+Procedural Fairness Issues : Various procedural fairness matters may result in non-recognition of awards, including failure to notify parties of arbitrator appointments, insufficient preparation time, denial of the right to be heard in proceedings, inability to attend hearings, language barriers, and denial of opportunities to comment on or reply to evidence or arguments. Additionally, decisions based on facts or arguments not discussed with parties and uneven treatment may also constitute grounds for non-recognition.
+程序公平性问题：各种程序公平性问题都可能导致裁决不被承认，包括未能通知当事人仲裁员的任命、准备时间不足、剥夺在诉讼中发表意见的权利、无法参加听证会、语言障碍和拒绝评论或回复证据或论点的机会。此外，基于未与当事人讨论的事实或论点做出的决定以及不公平的待遇也可能构成不予承认的理由。
+Therefore, while the New York Convention promotes enforcement, it concurrently provides a safeguard against violations of procedural fairness, ensuring that the arbitral process remains equitable and just.
+因此，《纽约公约》在促进执行的同时，也为防止违反程序公平性的行为提供了保障，确保仲裁程序的公平公正。
+Irregular Procedural Conduct of Arbitration 仲裁程序不规范：

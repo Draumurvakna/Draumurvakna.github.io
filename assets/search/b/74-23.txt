@@ -1,0 +1,72 @@
+为了营造一个稳定的国际投资环境，制定了两项重要条约：1958 年《纽约公约》，确保承认和执行仲裁裁决；1965 年《解决投资争端国际中心公约》，为解决投资者与国家之间的争端提供了一个框架。
+The ICSID Convention emerged from the efforts of Aron Broches of the World Bank, who conducted global consultations to draft the agreement. By 1966, the ICSID Convention came into effect, offering a solid mechanism for international investment dispute resolution.
+ICSID 公约是世界银行的 Aron Broches 努力的结果，他进行了全球磋商以起草该协议。到 1966 年，ICSID 公约生效，为国际投资争端解决提供了一个坚实的机制。
+纽约公约和 ICSID 公约之间的主要差异
+纽约公约
+ICSID 公约
+适用范围 Scope
+Covers general international arbitration.涵盖一般国际仲裁。
+Dedicated to investor-state arbitration.致力于投资者-国家仲裁。
+Content
+Focuses primarily on the enforcement of arbitral awards post-arbitration.主要侧重于仲裁后仲裁裁决的执行。
+Comprehensive rules covering arbitration procedures and awards.涵盖仲裁程序和裁决的综合规则。
+国家系统依赖程度 National Systems Reliance
+Dependent on national laws and courts.取决于国家法律和法院。
+Minimal reliance on national systems for arbitration processes.仲裁程序对国家系统的依赖最小。
+复审 Review Powers
+Allows limited review of arbitral awards under Article V.允许根据第五条对仲裁裁决进行有限的复审。
+No review powers for national courts.国家法院没有复审权。
+These components collectively illustrate the evolution and current structure of international investment protection, underscoring the balance between state sovereignty and the need to foster a secure environment for foreign investment.
+这些组成部分共同说明了国际投资保护的演变和目前的结构，强调了国家主权与为外国投资创造安全环境的必要性之间的平衡。
+国际投资法的渊源
+Sources of International Investment Law consist of various treaties, customary laws, and judicial precedents that govern the relations and disputes between foreign investors and host states. The main components include:
+国际投资法的渊源包括各种条约、习惯法和管辖外国投资者与东道国之间关系和争端的司法判例。主要组件包括：
+Multilateral Treaties : These are agreements between multiple countries aimed at setting standards and rules for foreign investment. Examples include agreements sponsored by international organizations like the OECD or the World Bank.
+多边条约：这些协议是多个国家之间的协议，旨在为外国投资制定标准和规则。这方面的例子包括经合组织或世界银行等国际组织赞助的协定。
+Bilateral Investment Treaties (BITs) : BITs are agreements between two countries to promote and protect investments made by investors from each country in the other’s territory. These treaties typically include provisions on fair treatment, protection from expropriation, and dispute settlement mechanisms.
+双边投资条约（BITs）：双边投资条约是两国之间的协议，旨在促进和保护来自每个国家的投资者在对方领土上的投资。这些条约通常包括关于公平待遇、防止征用和争端解决机制的规定。
+Customary International Law : This encompasses practices and usages that, through consistent application over time and general acceptance as law, become legally binding. Customary law plays a crucial role in filling gaps between treaties and providing universally applicable standards.
+习惯国际法：这包括通过长期一致适用和普遍接受为法律而具有法律约束力的做法和惯例。习惯法在填补条约之间的空白和提供普遍适用的标准方面发挥着至关重要的作用。
+Awards and Judicial Decisions : Decisions and awards by international arbitration panels and courts provide precedents and interpretations that shape the understanding and application of investment laws.
+裁决和司法判决：国际仲裁小组和法院的裁决和裁决提供了先例和解释，影响了对投资法的理解和适用。
+与《国际法院规约》第 38 条比较
+The components of international investment law are similarly found in Article 38 of the ICJ Statute, which enumerates the sources used by the International Court of Justice (ICJ) for deciding disputes:
+《国际法院规约》第 38 条也列出了国际投资法的组成部分，其中列举了国际法院裁决争端时使用的资料来源：
+International Conventions align with Multilateral Treaties and BITs . 国际公约与多边条约和双边投资条约保持一致。
+International Custom corresponds with Customary International Law . 国际习惯与习惯国际法相对应。
+General Principles of Law Recognized by Civilized Nations overlap with shared principles in foreign investment law. 《文明国家承认的一般法律原则》与外国投资法中的共同原则重叠。
+Judicial Decisions and Teachings of the Most Highly Qualified Publicists relate to the role of Awards and Judicial Decisions in forming legal standards. 最高资格的公关人员的司法裁决和教学涉及到裁决和司法裁决在形成法律的标准中的作用。
+一般国际法：ICSID Convention
+The ICSID Convention (International Centre for Settlement of Investment Disputes) provides a framework for resolving investment disputes through mediation and arbitration but does not set substantive standards for investment protection. Key features include:
+ICSID 公约（国际投资争端解决中心）为通过调解和仲裁解决投资争端提供了一个框架，但没有为投资保护设定实质性标准。主要功能包括：
+Procedural Framework :The ICSID Convention sets out procedures for conciliation and arbitration between host states and foreign investors, ensuring a structured dispute resolution process.
+程序框架：《解决投资争端国际中心公约》规定了东道国与外国投资者之间的调解和仲裁程序，确保有一个结构化的争端解决程序。
+No Substantive Standards :The Convention focuses on procedural rules rather than substantive investment protection standards.
+无实质性标准：《公约》侧重于程序规则，而不是实质性的投资保护标准。
+Non-Consent Clause : merely participating in the ICSID Convention does not imply consent to arbitration; explicit agreement is required.
+非同意条款：仅仅参加 ICSID 公约并不意味着同意仲裁；需要明确的协议。
+ICSID 条例
+Administrative and Financial Regulations : Guide the administration of conciliation and arbitration processes. 行政和财务条例：指导调解和仲裁程序的管理。
+Institutional Rules : Govern the initiation of conciliation and arbitration under ICSID. 机构规则：管辖在解决投资争端中心下启动调解和仲裁。
+Arbitration Rules : Detail the procedures for conducting arbitration, ensuring a fair process. 仲裁规则：详细说明进行仲裁的程序，确保公平的过程。
+Conciliation Rules : Outline the processes and conduct for conciliation efforts. 调解规则：概述调解工作的程序和行为。
+Understanding the sources of international investment law and the procedural framework provided by the ICSID Convention is crucial for navigating and resolving disputes in the international investment landscape. These mechanisms collectively contribute to a structured and fair dispute resolution environment, fostering confidence among international investors and host states.
+了解国际投资法的渊源和 ICSID 公约提供的程序框架对于在国际投资领域中导航和解决争议至关重要。这些机制共同促进了一个结构化和公平的争端解决环境，促进了国际投资者和东道国之间的信心。
+ICSID 仲裁的“自足”制度
+The International Centre for Settlement of Investment Disputes (ICSID) operates a “self-contained” or “delocalized” arbitration system, designed to function independently from local legal systems. This unique framework is a product of specific provisions within the ICSID Convention, ensuring a streamlined and consistent approach to resolving investment disputes.
+国际投资争端解决中心（投资争端解决中心）实行“自足”或“异地”仲裁制度，旨在独立于当地法律的制度运作。这一独特的框架是《解决投资争端国际中心公约》中具体条款的产物，确保以简化和一致的方式解决投资争端。
+第二十六条：
+The exclusivity of ICSID arbitration: When disputing parties consent to ICSID arbitration, it becomes their sole remedy for resolution. This ensures that the arbitration process remains uncontested by alternative legal actions. ICSID 仲裁的排他性：当争议当事人同意 ICSID 仲裁时，它成为解决争议的唯一补救措施。这确保了仲裁过程不会受到其他法律的行动的质疑。
+第二十七条：
+Restriction on diplomatic protection: Member States are prohibited from offering diplomatic protection to their nationals who have agreed to ICSID arbitration. This rule aims to prevent state interference, with exceptions only under specific limited circumstances. 对外交保护的限制：禁止成员国向同意 ICSID 仲裁的国民提供外交保护。这一规则旨在防止国家干预，只有在特定的有限情况下才有例外。
+第二十一条和第二十二条：
+Immunity from legal processes: Participants in ICSID proceedings are granted immunity from legal processes, safeguarding the integrity and impartiality of the arbitration process. 法律的程序豁免：ICSID 程序的参与者享有法律的程序豁免权，以保障仲裁程序的完整性和公正性。
+第四十九至五十二条：
+Limitation of post-award remedies: The ICSID Convention delineates specific post-award remedies, confined to: 裁决后救济的限制：《解决投资争端国际中心公约》规定了具体的裁决后救济，限于：
+Supplementation or Rectification (Article 49): Addressing minor omissions or errors in the award. 补充或更正（第四十九条）：处理裁决书中的微小遗漏或错误。
+Interpretation (Article 50): Clarifying the meaning of the award. 解释（第 50 条）：澄清裁决的含义。
+Revision (Article 51): Based on new and decisive evidence unavailable during the original proceedings. 修订（第 51 条）：根据原诉讼程序中无法获得的新的决定性证据。
+Annulment (Article 52): Limited grounds for annulment, ensuring finality and stability in the arbitration awards. 撤销（第 52 条）：撤销的理由有限，确保仲裁裁决的终局性和稳定性。
+第五十三条：
+Finality and binding nature of awards: ICSID awards are definitive and cannot be annulled or set aside by the courts of any Member State, affirming their conclusiveness and authority. 裁决的终局性和约束性：解决投资争端中心的裁决是终局性的，任何成员国的法院都不能撤销或撤销，从而确认其终局性和权威性。
+第五十四条：

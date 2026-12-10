@@ -1,0 +1,50 @@
+The judgment confirming or recognizing an arbitral award is distinct from the award itself. This separation means that the judgment can be independently recognized or enforced, providing an additional layer of legal validation. 确认或承认仲裁裁决的判决与裁决本身不同。这种分离意味着判决可以被独立承认或执行，从而提供额外的法律效力。
+Summary Proceedings for Local Awards :
+In certain jurisdictions, particularly where the arbitration is seated locally, awards are presumed valid and confirmed through summary proceedings, expediting the enforcement process. 在某些司法管辖区，特别是仲裁地点为当地的司法管辖区，裁决被视为有效并通过简易程序予以确认，从而加快了执行过程。
+Immediate Enforceability in Some Jurisdictions 在某些司法管辖区立即可执行：
+Jurisdictions like the UK and Hong Kong have statutes allowing for the immediate enforceability of awards without the prerequisite of formal confirmation, simplifying and speeding up the enforcement process. 英国和香港等司法管辖区的法规允许裁决立即执行，无需正式确认，从而简化并加快了执行过程。
+UK Arbitration Act 1996 1996 年英国仲裁法：
+The act states that an arbitral award, once the court grants leave, can be enforced similarly to a court judgment or order, ensuring that arbitration agreements hold substantial legal weight. 该法案规定，一旦法院批准，仲裁裁决就可以像法院判决或命令一样得到执行，从而确保仲裁协议具有实质性的法律效力。
+Hong Kong Arbitration Ordinance（Section 84）香港仲裁条例（第 84 条）：
+Under this ordinance, arbitral awards (whether made in Hong Kong or elsewhere) are enforceable like court judgments, pending the court’s leave. It also regulates the process for appeals related to such enforcement decisions. 根据该条例，仲裁裁决（无论是在香港还是其他地方作出）在等待法院许可的情况下，可以像法院判决一样强制执行。它还规范了与此类执行决定相关的上诉程序。
+Singapore International Arbitration Act（Section 19）新加坡国际仲裁法（第 19 条）：
+Similar to the UK and Hong Kong, this act allows arbitral awards to be enforced as judgments or court orders with the High Court’s leave. This stipulation reinforces the binding nature of arbitration agreements and their outcomes. 与英国和香港类似，该法案允许在高等法院许可的情况下将仲裁裁决作为判决或法院命令执行。这一规定强化了仲裁协议及其结果的约束力。
+In conclusion, post-award proceedings are essential in transitioning arbitration results into enforceable legal decisions, ensuring that parties comply with the outcomes achieved through arbitration. The procedural frameworks in various jurisdictions, such as the UK, Hong Kong, and Singapore, offer structured and efficient pathways to enforce arbitration awards, underscoring the robust nature of international arbitration as a dispute resolution mechanism.
+总之，裁决后程序对于将仲裁结果转化为可执行的法律决定至关重要，确保当事人遵守通过仲裁取得的结果。英国、香港和新加坡等不同司法管辖区的程序框架为执行仲裁裁决提供了结构化且高效的途径，凸显了国际仲裁作为争议解决机制的稳健性质。
+Annulment of Arbitral Awards: Legal Effects and Hong Kong Arbitration Ordinance S.81 撤销仲裁裁决：法律效力和香港仲裁条例 S.81
+Annulment of Awards: Legal Effects
+The annulment, also referred to as setting aside or vacating, of an arbitral award fundamentally impacts its validity. Such an action can only be undertaken by a court in the jurisdiction where the arbitration was seated. The local effect of annulment is the nullification of the award, rendering it void. However, the recognition of this annulment outside the original jurisdiction remains a contentious issue, comparable to the vacatur of a lower court’s judgment.
+仲裁裁决的撤销（也称为撤销或撤销）从根本上影响其有效性。此类诉讼只能由仲裁所在地司法管辖区的法院采取。撤销的局部效果是裁决无效，使其无效。然而，在原始管辖范围之外承认这一废止仍然是一个有争议的问题，就像下级法院判决的撤销一样。
+Most national arbitration legislations provide detailed provisions outlining the limited circumstances under which an award may be annulled. Additionally, these legislations often describe the procedures and establish specific time limits within which annulment can be sought.
+大多数国家仲裁立法都提供了详细的规定，概述了可以撤销裁决的有限情况。此外，这些立法通常描述了程序并规定了可以寻求撤销的具体时限。
+香港仲裁条例 S.81 Hong Kong Arbitration Ordinance S.81
+The Hong Kong Arbitration Ordinance Section 81 provides a comprehensive framework for setting aside an arbitral award:
+《香港仲裁条例》第 81 条规定了撤销仲裁裁决的综合框架：
+Recourse to a Court 诉诸法院：
+Parties may only seek to set aside an arbitral award through an application process stipulated in the ordinance. 当事人只能通过该条例规定的申请程序寻求撤销仲裁裁决。
+Grounds for Setting Aside 搁置理由：
+Applications can be based on: 应用程序可以基于：
+Proof of a party’s incapacity or invalid arbitration agreement. 当事人无行为能力或仲裁协议无效的证明。
+Failure to give proper notice or the inability to present a case. 未能发出适当通知或无法陈述案件。
+Arbitration decisions addressing issues beyond the agreed scope. 仲裁决定涉及超出约定范围的问题。
+Non-compliance of the arbitral tribunal’s composition or procedures with the agreement, unless it conflicts with non-derogable provisions of the law. 仲裁庭的组成或程序不符合协议，除非与法律不可减损的规定相冲突。
+The court can also set aside an award if: 如果出现以下情况，法院也可以撤销裁决：
+The subject matter cannot be settled by arbitration under local law. 根据当地法律，标的事项不能通过仲裁解决。
+The award conflicts with public policy. 该裁决与公共政策相冲突。
+Time Limit 时间限制：
+Applications to set aside must be filed within three months of the award’s receipt or the disposal of any requests under Article 33 by the arbitral tribunal. 撤销申请必须在仲裁庭收到裁决或处理根据第 33 条提出的任何请求后三个月内提出。
+Court’s Discretion 法院的自由裁量权：
+The court has the discretion to suspend setting aside proceedings, allowing the arbitral tribunal to resume proceedings or take actions deemed necessary to eliminate the grounds for annulment. 法院有权中止撤销程序，允许仲裁庭恢复程序或采取必要的行动来消除撤销的理由。
+This structured approach ensures that the integrity of the arbitral process is maintained while providing necessary avenues for redress in specific and limited instances where procedural or substantive injustices may have occurred.
+这种结构化方法可确保维护仲裁程序的完整性，同时在可能发生程序或实体不公正的特定和有限情况下提供必要的补救途径。
+Dallah 案
+The Dallah controversy sheds light on the complexities of international arbitration and the enforceability of arbitral awards involving non-signatories. This case centers around a Saudi Arabian company, Dallah, which attempted to enter into a contract to build housing for Pakistani pilgrims with the Awami Hajj Trust, an entity established by the Pakistani Government. When the project failed, Dallah sought to recover damages via arbitration.
+达拉争议揭示了国际仲裁的复杂性以及涉及非签署方的仲裁裁决的可执行性。此案以沙特阿拉伯公司 Dallah 为中心，该公司试图与巴基斯坦政府设立的实体 Awami Hajj Trust 签订一份为巴基斯坦朝圣者建造住房的合同。当项目失败后，达拉寻求通过仲裁追回损失。
+In July 1995, Dallah signed a memorandum of understanding with the Pakistani Government. The following year, Dallah entered into a formal contract with the Awami Hajj Trust to proceed with the housing project. Notably, while the Pakistani Government was not a signatory to this contract, the agreement still included references to the Government, such as providing guarantees and allowing the Trust to assign its obligations to the Government without Dallah’s consent.
+1995 年 7 月，达拉与巴基斯坦政府签署谅解备忘录。次年，达拉与 Awami Hajj Trust 签订了正式合同，以继续实施该住房项目。值得注意的是，虽然巴基斯坦政府不是该合同的签署方，但该协议仍然提到了政府，例如提供担保并允许信托基金在未经达拉同意的情况下将其义务转让给政府。
+The project did not materialize due to a change in government, leading to the dissolution of the Trust. Subsequently, in May 1998, Dallah pursued arbitration under the ICC rules in Paris, claiming damages against the Government. Despite the Government’s non-signatory status, the arbitral tribunal ruled in favor of Dallah, awarding approximately $20 million in damages and legal costs.
+由于政府更迭，该项目未能实现，导致信托基金解散。随后，达拉于 1998 年 5 月根据国际商会规则在巴黎提起仲裁，向政府索赔。尽管政府处于非签署国地位，仲裁庭还是做出了有利于 Dallah 的裁决，判给约 2,000 万美元的损害赔偿金和法律费用。
+英国最高法院的判决
+The UK courts were tasked with deciding whether to enforce the arbitral award. In its November 2010 ruling, the UK Supreme Court focused on whether the Government was a party to the arbitration agreement. According to the New York Convention (Article V(1)(a)), the court could independently review the tribunal’s jurisdiction decision. The Supreme Court concluded that the tribunal’s findings were insufficient to prove that the Government was a party to the arbitration agreement, thus denying enforcement of the award in the UK.
+英国法院的任务是决定是否执行仲裁裁决。在 2010 年 11 月的裁决中，英国最高法院重点关注政府是否是仲裁协议的一方。根据《纽约公约》（第五条第（1）（a）款），法院可以独立审查仲裁庭的管辖权决定。最高法院的结论是，仲裁庭的调查结果不足以证明政府是仲裁协议的一方，因此拒绝在英国执行该裁决。
+Paris Court of Appeal Decision

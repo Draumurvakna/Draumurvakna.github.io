@@ -1,0 +1,67 @@
+If the parties cannot agree on the number of arbitrators, the HKIAC (Hong Kong International Arbitration Centre) has the authority to decide on the number of arbitrators (either 1 or 3) in that case.
+Hard power here refers to the institution (HKIAC) having the authority to step in and decide if the parties cannot agree.
+Section 24 (Article 11 of UNCITRAL Model Law – Appointment of Arbitrators)
+Article 11 gives the parties the freedom to decide how arbitrators will be appointed.
+If the parties cannot agree on the arbitrators, then the HKIAC has the power to appoint the arbitrators, either directly or by helping the parties reach an agreement.
+In situations where the parties or their appointed arbitrators fail to make the appointments within the required timeframes, the HKIAC can step in and make the appointment. This is another example of the institution exercising its hard power.
+This section outlines the procedure for appointments, including the possibility of a court or other authority stepping in if the institution (or the parties) cannot resolve the issue.
+Cap. 609C
+Appointment Advisory Board (AAB): This is a 11-member board established by the Hong Kong International Arbitration Centre (HKIAC), with members nominated by prominent organizations such as the Chief Justice and various professional associations.
+Consultation: HKIAC must consult at least 3 members of the Appointment Advisory Board before appointing an arbitrator or mediator or deciding on the number of arbitrators. However, the advice is not binding.
+Appointment Process: Parties may request the HKIAC to appoint an arbitrator (under section 24 of the Arbitration Ordinance) or mediator (under section 32(1)) by submitting specific forms. The HKIAC will appoint based on factors like the nature of the dispute and availability of qualified persons.
+Fee: The standard fee for the appointment of an arbitrator or mediator is HK$8,000, but this may vary depending on the specifics of the case. The HKIAC also has the authority to waive or vary these fees.
+Decision on Number of Arbitrators: If the parties cannot agree on the number of arbitrators, the HKIAC decides whether there should be 1 or 3 arbitrators, considering factors like the complexity of the case, the amount in dispute, and customs of the relevant industry.
+2. An Institutions’ Soft Power
+Soft power refers to a form of influence or persuasion that does not rely on coercion or force but instead uses attraction, appeal, and subtle influence. In the context of arbitration, an institution’s soft power is its ability to shape the arbitration process and the legal landscape through its authority, rules, and practices, without direct imposition or enforcement.
+… some decisional authority in order to facilitate an arbitration conducted in accordance with a set of arbitration rules
+1
+💡 What do we mean by soft power?
+In the context of institutions, soft power is the ability to influence or guide the development of international arbitration practices through subtle and non-coercive means, such as:
+Influencing Arbitration Rules and Practices: Institutions, such as the ICC, LCIA, or HKIAC, can introduce or amend arbitration rules to reflect evolving global standards, societal values, and fairness principles. This is done without imposing them through state-enforced laws.
+Appointment of Arbitrators: Institutions exercise soft power by playing a role in the appointment of arbitrators, ensuring diverse, qualified, and impartial individuals are selected. This process can shape the diversity of arbitrators and how they interpret and apply arbitration rules. Institutions influence the broader cultural and social dimension of arbitration through such decisions.
+1
+💡 How do institutions influence change?
+Several initiatives and pledges demonstrate how arbitration institutions use their soft power to influence change, such as:
+The Equal Representation in Arbitration Pledge:
+This pledge encourages institutions to promote gender equality and diversity in the appointment of arbitrators. By making this pledge, institutions exert soft power to challenge biases and encourage diversity in the arbitration process.
+Green Arbitration Pledge:
+The Green Arbitration Pledge encourages arbitration participants and institutions to reduce the environmental impact of arbitration proceedings. This includes practices like reducing travel-related emissions and using more sustainable resources. Institutions adopting this pledge influence the arbitration process in an environmentally-conscious direction, leveraging their authority to promote ecological responsibility.
+Mindful Business Charter:
+This is a set of principles for ethical business conduct, and when institutions endorse it, they promote mindfulness, ethical practices, and inclusivity in arbitration proceedings. This soft power helps embed values such as fairness and transparency in arbitration.
+1
+💡 Should there be limits on that influence?
+Yes, some argue that arbitration institutions should focus primarily on ensuring procedural fairness, efficiency, and impartiality in the arbitration process, without being overly involved in social or political issues. The potential risk is that institutions may impose values that some parties might not agree with, potentially influencing the neutrality of the arbitration process.
+However, others argue that these values are part of the evolution of international arbitration and reflect society’s changing expectations. Institutions adopting these soft power strategies may help promote diversity, sustainability, and ethical practices, which are increasingly seen as necessary in modern arbitration.
+1
+💡 Are institutions instruments for social change?
+Arbitration institutions can indeed be seen as instruments for social change. By endorsing various pledges, initiatives, and practices that focus on diversity, sustainability, and ethical conduct, they shape the evolving norms of the arbitration world. This influence extends beyond merely resolving disputes, as institutions help shape the ethical, social, and environmental standards of the arbitration community.
+III. Practising Arbitration in a Globalised World
+A. International Commercial Arbitration
+1. Definition
+International commercial arbitration is a means to resolve business disputes between profit-making enterprises.
+2. What do Companies / Users say about Arbitration?
+The five most preferred seats for arbitration are: London, Singapore, Hong Kong, Paris and Geneva.
+The five most preferred arbitral institutions are: ICC, SIAC, HKIAC, LCIA and CIETAC.
+In a Queen Mary University study on energy arbitration (published Jan 2023), results were similar:
+72% of the respondents gave arbitration a score of 4/5 for suitability as a dispute resolution mechanism ranking much higher than any other form of dispute resolution.
+Neutrality (63%), choice of arbitrators / technical expertise (60%) and enforceability of awards (60%) were seen as main benefits.
+London and Singapore were named as preferred seats.
+3. International Commercial Arbitration vs Cross Border Litigation
+Concerns re Cross Border Litigation
+International Arbitration
+Neutrality of local courts
+Arbitrators with neutral nationalities
+Lack of expertise / familiarity with international commercial practices and/or very technical disputes
+Technical experts / senior commercial arbitrators to be selected as arbitrators
+Costs and delay
+Freedom to adopt specific procedural restraints to limit time / costs
+Lack of convenience
+Flexible venue / broad adoption of online hearings
+Jurisdictional issues / forum selection
+Very limited grounds for local courts to interfere with jurisdiction of arbitral tribunals
+Enforceability of judgments
+Awards broadly enforceable due to New York Convention
+4. Fact of Fiction?
+1
+💡 Is arbitration flexible?
+Arbitration is typically more flexible than litigation. This flexibility is one of its key advantages. Parties can:

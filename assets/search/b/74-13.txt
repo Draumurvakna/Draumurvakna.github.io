@@ -1,0 +1,48 @@
+General Principle 一般原则
+Under the ordinance, any mediation communication is regarded as confidential. This means that, generally, no participant in the mediation process is permitted to disclose any communication that occurs during the mediation.
+根据该条例，任何调解通讯均被视为保密。这意味着，一般来说，调解过程中的任何参与者都不得披露调解期间发生的任何通信。
+Exceptions to Confidentiality
+However, the ordinance does allow for certain exceptions where disclosure is permissible:
+然而，该条例确实允许允许披露的某些例外情况：
+Disclosure with Consent :
+Disclosure is allowed if every party involved in the mediation consents to it. 如果参与调解的各方均同意，则允许披露。
+The mediator(s) involved in the process must also consent. 参与该过程的调解员也必须同意。
+Additionally, if the communication was made by a third party (neither a mediation party nor the mediator), that third party must consent to the disclosure. 此外，如果通信是由第三方（既不是调解方也不是调解员）进行的，则该第三方必须同意披露。
+Public Domain Exception :
+If the information has already been made public (through lawful means), it may be disclosed. However, information that is public solely due to unlawful disclosure cannot be further disclosed under this exception. 如果该信息已经公开（通过合法途径），则可以予以披露。然而，仅因非法披露而公开的信息在此例外情况下不能进一步披露。
+Legal Procedures :
+Disclosure is permitted if the information is otherwise subject to discovery during civil proceedings or other similar legal mandates requiring document disclosure. 如果信息在民事诉讼或其他需要披露文件的类似法律授权期间可能被发现，则允许披露。
+Safety and Well-being :
+Disclosure is allowed if there are reasonable grounds to believe that it is necessary to prevent injury to an individual or to avert serious harm to the well-being of a child. 如果有合理的理由相信有必要防止对个人造成伤害或避免对儿童的福祉造成严重伤害，则允许披露。
+This stringent approach to confidentiality in mediation is designed to create a safe space for parties to communicate openly and honestly, without fear that their statements will be disclosed outside the mediation context. It ensures that mediation remains an effective tool for dispute resolution by maintaining the trust and integrity of the mediation process.
+这种严格的调解保密方法旨在为各方公开、诚实地沟通创造一个安全的空间，而不必担心他们的陈述会在调解范围之外被披露。它通过维护调解过程的信任和诚信，确保调解仍然是解决争议的有效工具。
+调解与仲裁的互动 Interaction between Mediation and Arbitration
+Both Hong Kong and Singapore have established mechanisms to integrate mediation within the framework of arbitration proceedings, providing parties with a combined approach to dispute resolution. This integration aims to take advantage of the benefits of both mediation and arbitration, offering a flexible and efficient process for resolving disputes.
+香港和新加坡均建立了将调解纳入仲裁程序框架的机制，为当事人提供综合解决争议的方法。这种整合旨在充分利用调解和仲裁的优势，为解决争议提供灵活高效的流程。
+Singapore - Arb-Med-Arb Protocol (AMA Protocol)
+In Singapore, the innovative Arb-Med-Arb Protocol is a joint effort by the Singapore International Arbitration Centre (SIAC) and the Singapore International Mediation Centre (SIMC). According to this Protocol, parties who initiate arbitration can decide to pause the arbitration process and attempt mediation through SIMC. If the mediation succeeds, the settlement agreement is then referred back to SIAC, where it is formalized as a consent award, thus giving it the same enforceability as an arbitral award.
+在新加坡，创新的 Arb-Med-Arb 协议是新加坡国际仲裁中心（SIAC）和新加坡国际调解中心（SIMC）的共同努力。根据该协议，发起仲裁的当事人可以决定暂停仲裁程序并尝试通过 SIMC 进行调解。如果调解成功，和解协议将被送回 SIAC，并在那里正式形成同意裁决，从而使其具有与仲裁裁决相同的可执行性。
+Hong Kong - Arbitration Ordinance (AO)
+In Hong Kong, the Arbitration Ordinance provides a similar integration of mediation within arbitration, commonly referred to as Arb-Med-Arb. Under this framework, the same arbitration tribunal can conduct mediation at the request of the parties involved. If the mediation results in a successful settlement, the agreement is documented as a consent award. Conversely, if mediation fails, the tribunal is required to disclose any confidential information shared during the private mediation sessions to all parties involved in the arbitration.
+在香港，《仲裁条例》规定了类似的调解与仲裁的整合，通常称为 Arb-Med-Arb。在此框架下，同一仲裁庭可以应当事人的请求进行调解。如果调解成功解决，该协议将被记录为同意书。相反，如果调解失败，仲裁庭必须向参与仲裁的所有各方披露在私人调解会议期间共享的任何机密信息。
+By allowing arbitration and mediation to work in tandem, both Hong Kong and Singapore enhance the flexibility and effectiveness of their dispute resolution processes, aligning with global trends toward more adaptive and responsive legal frameworks.
+通过允许仲裁和调解同时发挥作用，香港和新加坡都增强了争议解决程序的灵活性和有效性，符合全球趋势，即更具适应性和响应性的法律框架。
+Gao Haiyan & Anr v Keeneye Holdings Limited & Anr
+Gao Haiyan & Anr v Keeneye Holdings Limited & Anr presents a case where international arbitration and its complexities, especially concerning the enforcement of arbitral awards across jurisdictions, were put to the test.
+高海燕诉 Keeneye Holdings Limited & Anr 案提出了一个国际仲裁及其复杂性，尤其是跨司法管辖区执行仲裁裁决的复杂性受到考验的案例。
+By two share transfer agreements (STAs), Gao transferred shares in a Hong Kong company, which owned a coal mine in the PRC, to Keeneye. Governed by PRC law and including an arbitration agreement for the Xian Arbitration Commission (XAC), disputes arose with Keeneye upholding the validity of the STAs while Gao sought their revocation.
+通过两份股权转让协议（STA），高将一家在中国拥有一座煤矿的香港公司的股份转让给 Keeneye。该协议受中国法律管辖，并包括西安仲裁委员会（XAC）的仲裁协议，与 Keenee 维持 STA 的有效性，而高寻求撤销 STA 产生争议。
+During the arbitration involving arbitrators Jiang, Zhou, and Liu, a private mediation session at a Xian hotel raised concerns. With Zhou, Pan (XAC General Secretary), and a Keeneye associate present, a settlement proposal was made but not accepted by Keeneye. Arbitration continued without immediate complaints about the mediation, leading to a ruling favoring Gao.
+在涉及仲裁员蒋、周和刘的仲裁期间，西安一家酒店的私人调解会议引起了关注。在周、潘（西飞集团秘书长）和一位 Keeneye 同事在场的情况下，提出了和解建议，但 Keeneye 没有接受。仲裁继续进行，没有立即对调解提出投诉，最终做出了有利于高的裁决。
+Keeneye’s application to the Xian Intermediate Court claimed bias due to Pan’s mediation role; however, the court found no rule violation, denying the application. Gao’s enforcement move in Hong Kong faced Keeneye’s opposition, arguing bias and public policy breaches.
+Keeneye 向西安中院提出的申请声称，由于潘的调解作用而存在偏见；然而，法院认为没有违反规则，因而驳回了该申请。高在香港的执法行动遭到基尼的反对，认为存在偏见并违反公共政策。
+The Hong Kong Court of Appeal focused on two aspects:
+香港上诉法院主要关注两个方面：
+Waiver : Parties must address arbitration rule non-compliance promptly; Keeneye’s delay precluded the arbitral tribunal from handling the complaint. 弃权：当事人必须立即解决不遵守仲裁规则的问题；基尼的拖延导致仲裁庭无法处理该申诉。
+Appearance of Bias : Recognized the cultural and procedural differences in mediation between PRC and Hong Kong. The Xian Court’s compliance with PRC rules and the need for Hong Kong’s enforcement to adhere to fundamental justice principles led to the decision in favor of Gao, overturning the initial refusal of enforcement. 偏见的出现：认识到中国与香港之间调解的文化和程序差异。西安法院遵守中国的规则，以及香港执行需要遵守基本司法原则，导致了对高胜诉的判决，推翻了最初拒绝执行的决定。
+This case highlights international arbitration’s procedural nuances and the importance of timely objections within the arbitration process. The decision underscores a balance between respecting different legal norms and maintaining fairness in arbitral award enforcement across jurisdictions.
+本案凸显了国际仲裁程序上的细微差别以及在仲裁过程中及时提出异议的重要性。该决定强调了尊重不同法律规范和维护跨司法管辖区仲裁裁决执行公平性之间的平衡。
+商业合同和条约中的调解条款
+Mediation clauses in both commercial contracts and treaties aim to facilitate the resolution of disputes through structured, peaceful means. These clauses stipulate the procedures and guidelines to follow when parties face conflicts, setting the stage for cooperative problem-solving before resorting to more adversarial and costly measures like litigation or arbitration.
+商业合同和条约中的调解条款旨在促进通过结构化、和平的方式解决争端。这些条款规定了当事方面临冲突时应遵循的程序和准则，为在诉诸诉讼或仲裁等更具对抗性和成本更高的措施之前合作解决问题奠定了基础。
+Sample Mediation Clauses in Commercial Contracts

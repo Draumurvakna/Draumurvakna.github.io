@@ -1,0 +1,58 @@
+Applications must be made to:
+The intermediate court at the location of the party against whom the measure is sought, or
+The court where the property to be preserved is located.
+The necessary documentation includes (according to Articles 4 and 5):
+The application for the interim measure,
+The arbitration agreement,
+Identity documents,
+Proof of acceptance of the arbitration case by a recognized arbitral institution.
+Additionally, it is worth noting that PRC courts are generally cautious about granting preservation measures and require detailed supporting evidence.
+H. Interim Measures in Hong Kong Arbitration: A Case Study
+1. Introduction to the Interim Measure
+In October, the Shanghai Maritime Court granted the first interim measure in the context of Hong Kong proceedings under a specific arrangement. This is a significant milestone in the region’s legal framework, marking the beginning of a practical application of this legal tool.
+2. The Application Process: Initial Challenges
+During the early stages of applying for this measure, there was some confusion within the courts regarding the exact procedures. In fact, when I was personally involved in one of these applications, we encountered a lack of familiarity with how the arrangement should function. At the outset, the courts were unsure of the process, as this was a new regime for them.
+3. Strategic Planning in Arbitration
+In our case, timing was crucial. We had already prepared our arbitration notes and were ready to proceed, but we needed to ensure that the counterparty was unaware of our intentions. Prematurely filing for arbitration could lead the other party to move assets or anticipate our legal actions, complicating the case.
+We had already identified the assets and planned to file our application in the PRC. Before proceeding, we had several discussions with the local court. This is a common practice in the PRC—much different from the procedures here in Hong Kong. We reached out to the judge directly to clarify the arrangement, only to find that the local court was unfamiliar with the process. They had to consult provincial authorities for guidance.
+4. Clear Requirements from the Court
+Once the court had a better understanding of the arrangements, they were more confident in proceeding. They provided us with very specific requirements, which was immensely helpful. For example, the court insisted that we submit all documents in a sealed envelope from the HBIC (Hong Kong Business and Investment Center). This was an additional step we hadn’t anticipated, but it was crucial for ensuring the application proceeded smoothly.
+Thankfully, the HBIC was incredibly cooperative. They helped us compile the necessary documents and ensure everything was in order. As a result, we were able to secure an order from the court relatively quickly, though not immediately. Still, the process was much faster than expected, which allowed us to bring the case back to the negotiation table.
+5. Avoiding Arbitration: A Strategic Outcome
+Ultimately, the interim measure meant that we didn’t have to proceed with a full arbitration process. This outcome illustrates the utility of these tools in legal strategy, offering an alternative to lengthy and costly proceedings.
+(1) The Definition of Assets: A Key Difference
+One interesting point to note is the definition of “assets” under the PRC’s regulations. In contrast to Hong Kong’s strict requirements—where you must be specific and provide detailed information about the location of assets (such as account numbers)—the PRC’s approach is slightly more flexible. In the PRC, you can make a more general claim that assets may exist in a particular location or with a specific financial institution. As long as you provide credible evidence to support this belief, the court is generally willing to entertain the application.
+This flexibility makes the PRC’s asset preservation regime a valuable tool in cross-border disputes.
+(2) Cross-Jurisdictional Differences: Hong Kong vs. Other Jurisdictions
+It’s important to keep in mind that different legal systems may have different requirements. While we are accustomed to the common law approach in Hong Kong, the rules in other jurisdictions might be more flexible or different. Understanding these nuances is crucial when dealing with international arbitration.
+6. Conclusion and Next Steps
+As we move forward, we will review the key factors to consider when seeking an interim measure in arbitration. We will also look more closely at a specific type of security application that may arise in these contexts.
+Class 9 - Costs
+Cost is an issue that many people prefer to avoid dealing with, especially when it comes to arbitration or litigation. Typically, it is only at the end of long, protracted proceedings that the true cost concerns arise. However, it is crucial to address cost considerations early on, even when you are just beginning to outline your dispute strategy. At this stage, you should be thinking not only about how to minimize costs but also about how to potentially recover costs.
+While it might seem like an afterthought, understanding and managing costs from the outset is essential. We’ll cover a variety of cost-related issues, so let’s dive right in.
+I. Introduction
+A. Overview of costs
+Difference to substantial claim in arbitration.
+1
+💡 What falls under the broad term of costs?
+When we talk about “costs” in the context of arbitration or litigation, we are referring to everything that is incurred during the process, excluding the claims themselves. This includes all expenses related to the legal proceedings, except for the actual judgment amount awarded in terms of the claims or counterclaims.
+Legal Costs:
+The most straightforward type of cost is legal costs—fees paid to lawyers for their services during the dispute resolution process.
+Tribunal or Court Costs:
+In arbitration, costs also cover the fees associated with the tribunal or arbitral institution. This is a significant difference between arbitration and litigation. In litigation, court costs are typically managed by the court system. However, in arbitration, parties are usually required to pay for the tribunal’s fees directly and often cover other institutional costs as well.
+Other Related Costs:
+Costs in arbitration go beyond just legal fees. They also include a range of other expenses:
+Hearing Costs: Expenses related to organizing the hearing, including logistics, travel, and accommodations for participants.
+Expert Witness Fees: Costs for expert testimony or reports, which can be substantial, especially if experts need to travel for hearings.
+Travel Costs: If the arbitration or litigation involves travel between jurisdictions or to various locations for hearings, these costs are also part of the overall costs.
+1
+💡 Differences Between Arbitration and Court Litigation
+The distinction between arbitration and litigation is especially clear when it comes to managing costs. As we discussed earlier in the course, in arbitration, the parties bear more responsibility for organizing and paying for the proceedings. Specifically:
+Tribunal and Institutional Costs: In arbitration, parties typically pay for the fees of the tribunal and the institutional costs of the arbitration process.
+Hearing Arrangements: Parties must also make arrangements for the hearing itself, including venue, accommodation, and related logistics.
+In contrast, in litigation, many of these costs are handled by the court system. The court will generally provide a venue, manage the scheduling of hearings, and handle many logistical aspects, which simplifies cost management for the parties involved.
+1
+💡 Timing: As counsel, when would you first consider the issue of costs vs when are costs usually calculated and decided?
+1
+💡 What happens normally in terms of costs?
+“Costs follow the event”

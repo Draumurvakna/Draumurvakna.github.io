@@ -1,0 +1,50 @@
+Conversely, the French legal system approached the case under the Dalico doctrine, which applies French “material rules” of international arbitration rather than specific national laws. The Paris Court of Appeal conducted a factual inquiry into the parties’ intentions and concluded that the Government had acted as the primary party throughout the project phases. The court determined that the Trust served merely as a formal façade. As a result, the Paris Court upheld the tribunal’s decision and dismissed the Government’s annulment efforts, also ordering it to cover Dallah’s legal fees.
+相反，法国法律体系根据达利科原则处理此案，该原则适用法国国际仲裁的“实质性规则”，而不是具体的国家法律。巴黎上诉法院对双方的意图进行了事实调查，得出的结论是，政府在整个项目阶段充当了主要一方。法院认定该信托基金只是作为一个正式的外观。结果，巴黎法院维持了法庭的裁决，驳回了政府的撤销努力，并命令政府支付达拉的律师费。
+The Dallah case highlights significant challenges in international arbitration, particularly regarding non-signatories’ involvement and the enforceability of arbitral awards across different jurisdictions. The divergent outcomes in the UK and French courts underscore the complexities and discretionary nature of international arbitration enforcement under the New York Convention.
+达拉案凸显了国际仲裁中的重大挑战，特别是在非签署方的参与以及仲裁裁决在不同司法管辖区的可执行性方面。英国和法国法院的不同结果凸显了《纽约公约》下国际仲裁执行的复杂性和自由裁量权。
+仲裁裁决的执行
+The enforcement of an arbitral award involves distinct legal procedures, initially focusing on the recognition of the award and subsequently moving to its enforcement. This multi-step approach ensures that both international and local awards are given effect efficiently and within the bounds of local legal frameworks.
+仲裁裁决的执行涉及不同的法律程序，最初侧重于裁决的承认，随后转向执行。这种多步骤方法确保国际和当地裁决在当地法律框架范围内有效生效。
+Recognition vs. Enforcement 承认与执行：
+Recognition : This is the judicial process whereby an arbitral award is accepted or confirmed by a local court. Recognition results in the entry of a local court judgment that acknowledges the operative terms of the foreign or domestic arbitral award. It serves as a prerequisite to enforcement, ensuring that the award is integrated into the local judicial system. 承认：这是当地法院接受或确认仲裁裁决的司法程序。承认后，当地法院的判决将承认外国或国内仲裁裁决的执行条款。它是执行的先决条件，确保裁决融入当地司法系统。
+Enforcement : After recognition, enforcement involves coercive measures by the local national courts to implement the award. This can include execution upon assets, attachment, garnishment, and other legal remedies provided under local law. Enforcement ensures that the award has practical effect and that the winning party can collect any monetary damages or other relief granted. 执行：承认后，执行涉及当地国家法院为执行裁决而采取的强制措施。这可以包括资产执行、扣押、扣押以及当地法律规定的其他法律补救措施。执行可确保裁决具有实际效力，并且胜诉方可以收取任何金钱赔偿或其他授予的救济。
+Stages of Enforcement
+According to the ruling in Shandong Hongri Acron Chem. Joint Stock Co. v PetroChina Int’l (HK) Corp. [2011] HKCA 168 , enforcement is a two-stage process: 执行阶段：根据山东红日安康化学有限公司的裁决。Joint Stock Co. v PetroChina Int’l (HK) Corp. [2011] HKCA 168，执行过程分为两个阶段：
+Recognition Stage : The award is converted into a judgment. 认可阶段：裁决转化为判决。
+Execution Stage : The judgment is enforced using local remedies like asset seizure or garnishment. 执行阶段：使用资产扣押或扣押等当地补救措施来执行判决。
+HK Rules of the High Court: Enforcement（Order 45, Rule 1）香港高等法院规则：执行（第 45 号命令第 1 条）
+The HK rules outline specific procedures for enforcing judgments or orders for payment of money: 香港规则概述了执行判决或付款命令的具体程序：
+Not Into Court 不上法庭：
+Writ of fieri facias: Authorizes the seizure of the debtor’s property to satisfy the judgment. Writ of fieri facias：授权扣押债务人的财产以履行判决。
+Garnishee proceedings: Involves third parties who owe money to the debtor. 扣押程序：涉及欠债务人钱款的第三方。
+Charging order: Secures the debt against the debtor’s property. 押记令：以债务人的财产担保债务。
+Appointment of a receiver: An external party is assigned to manage the assets. 指定接管人：指定外部方来管理资产。
+Order of committal: In specific cases, imprisonment can be ordered. 拘押令：在特定情况下，可判处监禁。
+Writ of sequestration: Seizes the debtor’s property to compel compliance. 扣押令：扣押债务人的财产以强制其遵守。
+Order of imprisonment: Under Order 49B, as a coercive measure. 监禁令：根据第 49B 号命令，作为强制措施。
+Into Court 进入法庭：
+Appointment of a receiver. 指定接管人。
+Order of committal for relevant cases. 相关案件的收押令。
+Writ of sequestration. 扣押令状。
+The enforcement process is integral to ensuring that arbitral awards are not merely symbolic but are actionable, reflecting the commitment of legal systems to uphold arbitration as an effective dispute resolution mechanism.
+执行过程对于确保仲裁裁决不仅具有象征意义而且具有可操作性至关重要，反映了法律体系支持仲裁作为有效争议解决机制的承诺。
+Enforcement of Awards in Hong Kong
+In Hong Kong, an award rendered by an arbitral tribunal has the same enforceability as a court-ordered award. However, this enforcement is contingent upon obtaining leave from the Court. More specifically, section 61 of the Arbitration Ordinance (Cap 609) stipulates that if the Court grants leave, it may enter judgment according to the terms of the arbitral award or direction. This process provides a judicial endorsement of the arbitral decision, ensuring its execution while maintaining legal oversight and integrity.
+在香港执行裁决：
+在香港，仲裁庭作出的裁决与法院作出的裁决具有同等的可执行性。然而，这一执行取决于获得法院的许可。更具体而言，《仲裁条例》（第 609 章）第 61 条订明，如果法庭给予许可，则可根据仲裁裁决或指示的条款作出判决。这一过程为仲裁决定提供了司法认可，确保其执行，同时保持法律监督和完整性。
+This mechanism underscores the importance of having a robust legal framework to support the enforceability of international arbitral awards, reflecting Hong Kong’s commitment to being a reliable hub for arbitration.
+这一机制强调了建立健全的法律框架来支持国际仲裁裁决的可执行性的重要性，反映了香港致力于成为可靠的仲裁中心的承诺。
+Preclusive Effects of an Award 裁决的排除效应
+When an arbitration award is rendered, it can have significant legal impacts by precluding further claims or issues related to the dispute. This concept, known as “preclusive effects,” encompasses res judicata (claim preclusion) and issue estoppel (issue preclusion), preventing the same parties from relitigating the same matters. The procedures and requirements for recognizing these effects vary between locally-seated and foreign-seated arbitrations.
+仲裁裁决作出后，可以通过排除与争议相关的进一步索赔或问题而产生重大法律影响。这一概念被称为“排除效应”，包括既判力（主张排除）和禁止反言（问题排除），防止同一当事人就同一事项重新提起诉讼。本地仲裁和外国仲裁的承认这些影响的程序和要求有所不同。
+Res Judicata and Issue Estoppel :Arbitration awards may preclude future legal actions on resolved claims (res judicata) and issues (issue estoppel).
+既判力和禁止反悔问题：仲裁裁决可能会阻止未来对已解决的索赔（既判力）和问题（问题禁止反言）采取法律行动。
+Seated Arbitration (Local) :In most jurisdictions, awards from locally-seated arbitrations automatically have preclusive effects from the moment they are made, without the need for additional confirmation or recognition.
+坐席仲裁（本地）：在大多数司法管辖区，当地仲裁裁决自作出之日起就自动具有排除效力，无需额外确认或认可。
+Foreign-Seated Arbitration : For awards made in foreign-seated arbitrations, most jurisdictions require the award to be recognized first before it can have any preclusive effects in local courts. This recognition process is essential to enforce the award’s preclusive nature.
+外国仲裁地：对于在外国仲裁地作出的裁决，大多数司法管辖区要求裁决首先得到承认，然后才能在当地法院产生任何排除效力。这一认可过程对于加强裁决的排他性至关重要。
+Post-Award Options for an Award-Debtor
+Do Nothing : The award-debtor can choose not to comply with the award, effectively awaiting an enforcement action initiated by the award-creditor. During this enforcement action, the award-debtor can resist recognition of the award. However, this approach has significant drawbacks, including potentially waiving certain defences in recognition proceedings and losing control over the venues where enforcement actions may be initiated.
+什么也不做：裁决债务人可以选择不遵守裁决，实际上是在等待裁决债权人发起的强制执行行动。在执行行动期间，裁决债务人可以拒绝承认裁决。然而，这种方法有很大的缺点，包括可能放弃认可程序中的某些抗辩，以及失去对可能启动执法行动的场所的控制。
+Seek Annulment or Set Aside : Alternatively, the award-debtor may take a proactive approach by seeking to annul or set aside the award at the arbitral seat. This strategy can help address any procedural or substantive issues with the award more directly.
+寻求撤销或撤销：或者，裁决债务人可以采取积极主动的方式，寻求在仲裁地撤销或撤销裁决。这一策略可以帮助更直接地解决与裁决相关的任何程序性或实质性问题。

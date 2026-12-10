@@ -1,0 +1,44 @@
+Switzerland : The Swiss Supreme Court in 2017 upheld a contractual waiver of the right to set aside, dismissing an application to set aside an award made under the UNCITRAL Arbitration Rules. 瑞士：瑞士最高法院于 2017 年维持了对撤销权的合同放弃，驳回了撤销根据《贸易法委员会仲裁规则》作出的裁决的申请。
+While waiving the right to set aside an arbitral award is generally permissible under the freedom to contract principle, it is subject to jurisdictional variations. Understanding these nuances is essential for parties engaged in international arbitration to make informed decisions on dispute resolution clauses in their contracts.
+虽然根据合同自由原则，放弃撤销仲裁裁决的权利通常是允许的，但它可能会受到管辖权变化的影响。了解这些细微差别对于参与国际仲裁的当事人就其合同中的争议解决条款做出明智的决定至关重要。
+拒绝承认国际仲裁裁决的理由
+The recognition and enforcement of international arbitral awards can be refused on several grounds defined under the New York Convention. These provisions are crucial for ensuring that the arbitration process is conducted fairly and in accordance with agreed-upon standards. Below are detailed explanations of these grounds and relevant judicial interpretations.
+可以根据《纽约公约》规定的多种理由拒绝承认和执行国际仲裁裁决。这些规定对于确保仲裁程序公平并按照商定的标准进行至关重要。以下是对这些理由和相关司法解释的详细解释。
+Overview of Key Grounds 主要理由概述
+Lack of a Valid Arbitration Agreement or Excess of Jurisdiction (Article V(1)(a)) : Recognition and enforcement can be refused if there is no valid arbitration agreement, or if the tribunal exceeded its jurisdiction. This includes situations where the arbitration agreement is invalid due to non-compliance with formal requirements, incapacity of parties, or other legal defects. For instance, in IMC Aviation Solutions Pty Ltd v. Altan Khuder LLC , it was emphasized that the award-debtor must prove the arbitration agreement, not just the underlying contract, is invalid.
+缺乏有效仲裁协议或超越管辖权（第五条（1）（a））：如果没有有效的仲裁协议，或者仲裁庭超出其管辖范围，可以拒绝承认和执行。这包括因不符合形式要求、当事人无行为能力或其他法律缺陷而导致仲裁协议无效的情况。例如，在 IMC Aviation Solutions Pty Ltd 诉 Altan Khuder LLC 一案中，强调裁决债务人必须证明仲裁协议无效，而不仅仅是基础合同无效。
+Denial of the Opportunity to Present a Case (Article V(1)(b)) : Parties must be given a fair opportunity to present their case. If a party is denied this opportunity, enforcement of the award can be refused.
+拒绝陈述案件的机会（第 V(1)(b) 条）：必须给予各方公平的机会陈述案情。如果一方被拒绝此机会，则可以拒绝执行裁决。
+Award Outside the Scope of Submission (Article V(1)(c)) : If the arbitral award addresses matters beyond the scope of what was submitted to arbitration, it may not be enforced
+提交范围之外的裁决（第五条（1）（c））：如果仲裁裁决涉及的事项超出了提交仲裁的范围，则不得执行。
+Improper Tribunal Composition or Procedure (Article V(1)(d)) : The arbitration must be conducted according to the procedures agreed upon by the parties. Any deviation from the agreed-upon composition of the tribunal or procedure could be grounds for refusal.
+不当的仲裁庭组成或程序（第 V(1)(d) 条）：仲裁必须按照当事人约定的程序进行。任何偏离商定的仲裁庭组成或程序的情况都可能成为拒绝的理由。
+Non-Binding or Annulled Awards (Article V(1)(e)) : An award that is not yet binding or has been annulled in the jurisdiction where it was made will not be recognized or enforced. This is critical for maintaining the integrity and finality of arbitral awards.
+无约束力或无效的裁决（第 V(1)(e) 条）：尚未具有约束力或已在作出司法管辖区撤销的裁决将不会得到承认或执行。这对于维护仲裁裁决的完整性和最终性至关重要。
+Non-Arbitrable Disputes/Claims (Article V(2)(a)) : Some disputes may not be subject to arbitration under national laws. If a claim falls into this category, the recognition and enforcement of the award can be refused.
+不可仲裁的争议/索赔（第 V(2)(a) 条）：根据国家法律，某些争议可能不需接受仲裁。如果索赔属于此类，可以拒绝承认和执行裁决。
+Violation of Public Policy (Article V(2)(b)) : Enforcement can be refused if the arbitral award violates the public policy of the country where enforcement is sought
+违反公共政策（第五条（2）（b））：如果仲裁裁决违反寻求执行国的公共政策，可以拒绝执行。
+No Valid Arbitration Agreement 无有效仲裁协议
+Article V(1)(a) New York Convention : Recognition and enforcement of an award may be refused if there is proof that the parties were incapacitated or the arbitration agreement is invalid under the applicable law. Similar to the UNCITRAL Model Law Article 36(1)(a)(i), this provision emphasizes the importance of a valid arbitration agreement, which is fundamental to the arbitration process. Usual grounds for invalidity include non-compliance with formal requirements and lack of capacity to conclude the agreement. The principle of separability often applies, meaning the arbitration agreement is considered independent of the underlying contract, thus the award-debtor must demonstrate the invalidity of the arbitration agreement itself. 《纽约公约》第五条（1）（a）：如果有证据证明当事人无行为能力或者仲裁协议根据适用的法律无效，裁决可以被拒绝承认和执行。与《贸易法委员会示范法》第 36(1)(a)(i) 条类似，该条款强调了有效仲裁协议的重要性，这是仲裁程序的基础。无效的常见理由包括不遵守正式要求和缺乏缔结协议的能力。分离性原则通常适用，这意味着仲裁协议被认为独立于基础合同，因此裁决债务人必须证明仲裁协议本身的无效性。
+Judicial Interpretations 司法解释
+Various courts have interpreted Article V(1)(a) to ensure the chosen law by parties or the law of the arbitration seat is applied to determine the validity of arbitration agreements. 各法院对第五条第（1）（a）条进行了解释，以确保适用当事人选择的法律或仲裁地的法律来确定仲裁协议的有效性。
+In Shandong Textiles Imp. & Exp. Corp. v. Da Hua Non-Ferrous Metals Co. , the Hong Kong Court of First Instance applied PRC Mainland Law, the law of the arbitration seat. 山东省纺织品进出口公司& 经验。香港原讼法庭适用中华人民共和国内地法，为仲裁地法律。
+Similarly, in Catz Int’l BV v. Gilan Trading KFT , a Rotterdam court held that the validity of the arbitration agreement should be judged based on the law of the country where the awards were rendered, which was English law in this instance. 同样，在 Catz Int’l BV v. Gilan Trading KFT 一案中，鹿特丹法院认为，仲裁协议的有效性应根据裁决所在国的法律（本案中为英国法）来判断。
+These provisions and interpretations ensure that international arbitration remains a robust, fair, and consistent mechanism for resolving cross-border disputes.
+这些规定和解释确保国际仲裁仍然是解决跨境争议的稳健、公平和一致的机制。
+《纽约公约》不承认的理由
+聚焦于无有效仲裁协议
+The New York Convention provides crucial grounds for the non-recognition of arbitral awards, prominently addressing the issue of a valid arbitration agreement. This becomes particularly relevant under Article V(1)(a), which covers various aspects of invalid arbitration agreements and the lack of jurisdiction of arbitral tribunals.
+《纽约公约》为不承认仲裁裁决提供了重要理由，突出解决了有效仲裁协议的问题。这在第五条第（1）款（a）项下显得尤为重要，该条涵盖无效仲裁协议的各个方面以及仲裁庭缺乏管辖权。
+Preclusive Effect of Jurisdictional Awards 管辖裁决的排除效力
+One critical aspect is whether a jurisdictional award rendered by an arbitral tribunal holds preclusive effect in subsequent recognition proceedings. Most national arbitration laws incorporate the “Competence-Competence doctrine,” empowering arbitrators to decide on their jurisdiction. However, once an award on jurisdiction is issued, different courts may treat this differently during recognition:
+一个关键问题是仲裁庭作出的管辖裁决在随后的承认程序中是否具有排除效力。大多数国家的仲裁法都纳入了“能力-能力原则”，授权仲裁员决定其管辖权。然而，一旦作出管辖权裁决，不同法院在承认时可能会采取不同的处理方式：
+In some jurisdictions, substantial weight is given to the tribunal’s prior jurisdictional ruling. 在一些司法管辖区，仲裁庭先前的管辖权裁决受到很大重视。
+Contrarily, some courts prefer to conduct a de novo review, re-evaluating the tribunal’s jurisdiction independently in recognition proceedings. 相反，一些法院更愿意进行重新审查，在承认程序中独立地重新评估仲裁庭的管辖权。
+Article V(1)(a) - De Novo Consideration 第五条（1）（a） - 重新考虑
+Article V(1)(a) of the New York Convention explicitly allows recognition courts to reassess the validity of the arbitration agreement. This process is known as de novo consideration, where courts can independently determine jurisdictional issues:
+《纽约公约》第五条第（1）款（a）项明确允许承认法院重新评估仲裁协议的有效性。这个过程被称为从头考虑，法院可以独立确定管辖权问题：
+For instance, the US court in China Minmetals Materials Imp. & Exp. Co. v. Chi Mei Corp held that a party opposing the enforcement of an award due to an alleged void arbitration agreement is entitled to present evidence of such invalidity. 例如，美国法院在中国五矿材料进出口公司案中。& 经验。Co. v. Chi Mei Corp 认为，因仲裁协议无效而反对执行裁决的一方有权提供该无效的证据。
+Similarly, the UK Supreme Court in Dallah Real Estate & Tourism Holding Co. v. Ministry of Religious Affairs, Gov’t of Pakistan asserted that courts must independently investigate whether the challenger was a party to the arbitration agreement. 同样，英国最高法院在 Dallah Real Estate & Tourism Holding Co. 诉巴基斯坦政府宗教事务部一案中主张，法院必须独立调查质疑者是否是仲裁协议的一方。
+Lack of Capacity 能力不足

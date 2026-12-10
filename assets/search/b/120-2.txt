@@ -1,0 +1,263 @@
+对内容设定的每个时间限制，至少满足其一：可关闭；可调整（至少为默认值的 10 倍范围）；可延长（超时前警告，给≥20 秒，简单操作，可延长≥10 次）；实时事件例外；本质例外；超过 20 小时例外。
+结账、登录、维修预约、验证码、弹窗
+到期前有提示和延长方式；超时后数据不应无提示丢失。
+https://www.w3.org/TR/WCAG21/#timing-adjustable
+可操作
+2.2.2
+A
+2.2 足够时间
+暂停、停止、隐藏
+For moving/blinking/scrolling info that starts automatically, lasts >5s, and is shown with other content — a mechanism to pause/stop/hide (unless essential); and for auto-updating info shown with other content — a mechanism to pause/stop/hide or control update frequency (unless essential).
+自动开始、持续超过 5 秒且与其他内容并存的移动/闪烁/滚动，提供暂停/停止/隐藏机制（本质者除外）；自动更新内容提供暂停/停止/隐藏或控制更新频率的机制（本质者除外）。
+轮播、动效、倒计时、自动刷新模块
+页面停留后可暂停动态内容，暂停后不影响继续浏览和购买。
+https://www.w3.org/TR/WCAG21/#pause-stop-hide
+可操作
+2.3.1
+A
+2.3 癫痫和身体反应
+三次闪烁或低于阈值
+Web pages do not contain anything that flashes more than three times in any one second period, or the flash is below the general flash and red flash thresholds.
+页面不含任何在任一秒内闪烁超过三次的内容，或闪烁低于通用闪光与红色闪光阈值。
+视频、动效、加载、营销活动页
+用闪烁检测工具或人工审核，确认没有超过每秒三次的高风险闪烁。
+https://www.w3.org/TR/WCAG21/#three-flashes-or-below-threshold
+可操作
+2.4.1
+A
+2.4 可导航
+绕过重复内容
+A mechanism is available to bypass blocks of content that are repeated on multiple web pages.
+提供机制以跳过在多个页面上重复出现的内容区块。
+全站模板、顶部导航、商详页
+页面加载后按 Tab，首批焦点应能跳到主内容；读屏能识别主要区域。
+https://www.w3.org/TR/WCAG21/#bypass-blocks
+可操作
+2.4.2
+A
+2.4 可导航
+页面标题
+Web pages have titles that describe topic or purpose.
+页面具有描述其主题或用途的标题。
+全站页面、SEO 标题、错误页
+浏览器标签和读屏页面标题能准确说明当前页面。
+https://www.w3.org/TR/WCAG21/#page-titled
+可操作
+2.4.3
+A
+2.4 可导航
+焦点顺序
+If a web page can be navigated sequentially and the navigation sequences affect meaning or operation, focusable components receive focus in an order that preserves meaning and operability.
+若页面可顺序导航且顺序影响含义或操作，则可聚焦组件按保留含义与可操作性的顺序获得焦点。
+导航、弹窗、商详页、商品卡
+Tab 顺序从上到下、从主到次；看不见的元素不获得焦点。
+https://www.w3.org/TR/WCAG21/#focus-order
+可操作
+2.4.4
+A
+2.4 可导航
+链接目的（上下文）
+The purpose of each link can be determined from the link text alone or together with its programmatically determined link context, except where the purpose would be ambiguous to users in general.
+每个链接的用途能从链接文字本身、或链接文字加其程序化可识别的上下文确定；除非该链接用途对一般用户本就含糊。
+首页商品卡、商详 CTA、页脚链接
+读屏链接列表中，每个链接目的都能被区分。
+https://www.w3.org/TR/WCAG21/#link-purpose-in-context
+可操作
+2.4.5
+AA
+2.4 可导航
+多种方式
+More than one way is available to locate a web page within a set of web pages, except where the web page is the result of, or a step in, a process.
+在一组页面中提供不止一种定位某页面的方式；除非该页面是某流程的结果或其中一步。
+产品目录、搜索、面包屑、支持入口
+抽样页面至少有两种可发现路径；流程页可按例外处理。
+https://www.w3.org/TR/WCAG21/#multiple-ways
+可操作
+2.4.6
+AA
+2.4 可导航
+标题和标签
+Headings and labels describe topic or purpose.
+标题和标签描述其主题或用途。
+标题层级、表单、FAQ、规格区
+标题大纲可理解；表单标签离开视觉布局后仍能说明字段。
+https://www.w3.org/TR/WCAG21/#headings-and-labels
+可操作
+2.4.7
+AA
+2.4 可导航
+焦点可见
+Any keyboard operable user interface has a mode of operation where the keyboard focus indicator is visible.
+任何可键盘操作的界面都有一种使键盘焦点指示可见的操作模式。
+全站交互组件
+只用键盘操作时，任何时刻都能看见焦点在哪里。
+https://www.w3.org/TR/WCAG21/#focus-visible
+可操作
+2.5.1
+A
+2.5 输入方式
+指针手势
+All functionality that uses multipoint or path-based gestures can be operated with a single pointer without a path-based gesture, unless a multipoint or path-based gesture is essential.
+使用多点或路径手势操作的功能，都能用单指（无路径手势）操作；除非多点或路径手势是本质必需。
+图库、360 展示、轮播、对比模块
+不用拖拽或多指操作，也能完成同一功能。
+https://www.w3.org/TR/WCAG21/#pointer-gestures
+可操作
+2.5.2
+A
+2.5 输入方式
+指针取消
+For single-pointer functionality, at least one is true: No Down-Event; Abort or Undo (completion on up-event, with a mechanism to abort/undo); Up Reversal; Essential.
+对可用单指操作的功能，至少满足其一：不在按下事件触发功能；在抬起事件完成且可中止/撤销；抬起事件可逆转按下结果；按下即完成是本质必需。
+按钮、卡片、购买、弹窗关闭
+按下后拖出控件不触发；关键操作有确认或可撤销。
+https://www.w3.org/TR/WCAG21/#pointer-cancellation
+可操作
+2.5.3
+A
+2.5 输入方式
+标签包含名称
+For user interface components with labels that include text or images of text, the name contains the text that is presented visually.
+对带有含文本（或文本图像）标签的 UI 组件，其无障碍名称包含可见呈现的文字。
+CTA、表单按钮、菜单项、商品卡链接
+语音控制说出可见标签可触发；无障碍名称包含可见文字。
+https://www.w3.org/TR/WCAG21/#label-in-name
+可操作
+2.5.4
+A
+2.5 输入方式
+运动触发
+Functionality operated by device or user motion can also be operated by UI components, and responding to motion can be disabled to prevent accidental actuation, except: Supported Interface; Essential.
+可由设备动作或用户动作操作的功能，也能由界面组件操作，且响应动作可关闭以防误触；例外：通过无障碍支持接口实现的动作；动作为本质必需。
+移动互动、AR/3D/产品演示
+关闭运动传感后，功能仍可通过按钮或键盘完成。
+https://www.w3.org/TR/WCAG21/#motion-actuation
+3.WCAG 2.1 A+AA - 可理解 Understandable
+让用户能够理解内容和交互结果：语言、预测性、表单标签与错误提示是支持/购买流程的重点
+POUR
+编号
+级别
+所属指南
+中文准则名
+原文
+中文释义
+适用页面/组件
+验收方式
+官方链接
+可理解
+3.1.1
+A
+3.1 可读
+页面语言
+The default human language of each web page can be programmatically determined.
+每个页面的默认人类语言能被程序化识别。
+全站模板、多语言站点
+读屏自动使用正确发音；浏览器翻译识别语言正确。
+https://www.w3.org/TR/WCAG21/#language-of-page
+可理解
+3.1.2
+AA
+3.1 可读
+局部语言
+The human language of each passage or phrase can be programmatically determined, except for proper names, technical terms, words of indeterminate language, and words/phrases that have become part of the vernacular of the surrounding text.
+内容中每个段落或短语的语言能被程序化识别；专有名词、技术术语、不定语言的词、以及已融入周围文本日常用语的词或短语除外。
+商详文案、品牌 slogan、规格参数
+读屏朗读混合语言内容时发音合理；语言标记不影响视觉样式。
+https://www.w3.org/TR/WCAG21/#language-of-parts
+可理解
+3.2.1
+A
+3.2 可预测
+获得焦点
+When any user interface component receives focus, it does not initiate a change of context.
+当任何 UI 组件获得焦点时，不会引发语境变化。
+菜单、商品卡、表单、筛选
+仅移动焦点不会改变页面位置、提交表单或启动购买。
+https://www.w3.org/TR/WCAG21/#on-focus
+可理解
+3.2.2
+A
+3.2 可预测
+输入时
+Changing the setting of any user interface component does not automatically cause a change of context unless the user has been advised of the behavior before using the component.
+改变任何 UI 组件的设置不会自动引发语境变化，除非已在使用前告知用户该行为。
+筛选、语言选择、表单、商品配置
+改变值前后行为可预期；不会无提示跳转或丢失输入。
+https://www.w3.org/TR/WCAG21/#on-input
+可理解
+3.2.3
+AA
+3.2 可预测
+一致导航
+Navigational mechanisms repeated on multiple web pages within a set of web pages occur in the same relative order each time, unless a change is initiated by the user.
+在一组页面中重复的导航机制，每次出现时保持相同的相对顺序，除非由用户发起改变。
+顶部导航、页脚、支持导航
+抽样页面对比，重复导航顺序一致且焦点顺序一致。
+https://www.w3.org/TR/WCAG21/#consistent-navigation
+可理解
+3.2.4
+AA
+3.2 可预测
+一致标识
+Components that have the same functionality within a set of web pages are identified consistently.
+在一组页面中具有相同功能的组件，被一致地标识。
+CTA、图标、菜单、表单控件
+同一功能不出现多套混乱命名；读屏名称与视觉标识一致。
+https://www.w3.org/TR/WCAG21/#consistent-identification
+可理解
+3.3.1
+A
+3.3 输入辅助
+错误识别
+If an input error is automatically detected, the item that is in error is identified and the error is described to the user in text.
+若自动检测到输入错误，则标识出错项，并以文字向用户描述该错误。
+表单、结账、维修预约、保修查询
+提交错误表单后，读屏能定位错误字段并读出错误原因。
+https://www.w3.org/TR/WCAG21/#error-identification
+可理解
+3.3.2
+A
+3.3 输入辅助
+标签或说明
+Labels or instructions are provided when content requires user input.
+当内容需要用户输入时，提供标签或说明。
+搜索、联系、登录、维修/保修表单
+字段离开视觉上下文仍能知道要输入什么；必填和格式要求清楚。
+https://www.w3.org/TR/WCAG21/#labels-or-instructions
+可理解
+3.3.3
+AA
+3.3 输入辅助
+错误建议
+If an input error is automatically detected and suggestions for correction are known, then the suggestions are provided to the user, unless it would jeopardize the security or purpose of the content.
+若自动检测到输入错误且已知修正建议，则向用户提供建议；除非这样做会危及内容的安全或目的。
+表单校验、优惠码、保修查询
+错误信息说明如何修正，例如格式示例、缺失项、可选下一步。
+https://www.w3.org/TR/WCAG21/#error-suggestion
+可理解
+3.3.4
+AA
+3.3 输入辅助
+错误预防（法律/金融/数据）
+For web pages causing legal commitments or financial transactions, modifying/deleting user-controllable data, or submitting test responses, at least one is true: Reversible; Checked (data checked for errors with chance to correct); Confirmed (a mechanism to review, confirm, and correct before finalizing).
+对会产生法律承诺或金融交易、修改/删除用户可控数据、或提交测试答案的页面，至少满足其一：提交可撤销；数据经校验且可纠错；提供在最终提交前复核、确认、纠正的机制。
+结账、支付、维修预约、账户/地址管理
+最终提交前能查看并修改关键信息；提交后有明确确认和必要撤销路径。
+https://www.w3.org/TR/WCAG21/#error-prevention-legal-financial-data
+4.WCAG 2.1 A+AA - 健壮 Robust
+POUR
+编号
+级别
+所属指南
+中文准则名
+原文
+中文释义
+适用页面/组件
+验收方式
+官方链接
+健壮
+4.1.1
+A
+4.1 兼容
+解析
+In content implemented using markup languages, elements have complete start and end tags, elements are nested per their specifications, elements do not contain duplicate attributes, and any IDs are unique, except where the specifications allow these features. [Note: per the 2023+ errata, this SC is considered always satisfied for HTML/XML.]

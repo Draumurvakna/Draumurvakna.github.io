@@ -1,0 +1,64 @@
+It is important to distinguish between domestic public policy in English law and considerations of international public policy applied by the English courts so as to disapply foreign law or refuse to enforce an arbitral award, as the case may be.
+The mere fact that the performance of the contract may be illegal in the place of performance, without more, will not render an award on the basis of such a contract unenforceable in England, where the contract is legal by its applicable law and by the lex arbitri
+If it is apparent on the face of the award that the contract was made with the intention of violating the law of a foreign friendly State, then the enforcement of an award rendered on the basis of such a contract may be contrary to English public policy.
+The court has to perform a balancing exercise between the finality that prima facie should exist particularly for those that agree to have their disputes arbitrated, against the policy of ensuring that the enforcement power of the English court is not abused
+⚖️ Deutsche Schachtbau und Tiefbohrgesellschaft mbH v Ras Al Khaimah National Oil Co. [1987] 2 Lloyd’s Re. 246, 254
+Considerations of public policy can never be exhaustively defined, but they should be approached with extreme caution… It has to be shown that there is some element of illegality or that the enforcement of the award would be clearly injurious to the public good or, possibly, that enforcement would be wholly offensive to the ordinary reasonably and fully informed member of the public on whose behalf the powers of the state are exercised.
+⚖️ RBRG Trading (UK) Limited v Sinocore International Co Ltd
+Issuance of forged bills of lading pursuant to a Sale Contract; Court held that the Sale Contract and its performance were not illegal under Chinese or English law, and that this was at most a case of ”attempted fraud”, as payment was not made under the forged bills and no benefit was obtained. Award was enforced.
+⚖️ Honeywell International Middle East Ltd v Meydan Group LLC (formerly Meydan LLC) [2014] EWHC 1344 (TCC)
+High Court refused the application of a party alleging bribery to set aside an order granting permission to enforce a Dubai International Arbitration Centre (DIAC) arbitration award.
+⚖️ Soleimany v Soleimany [1999] QB 785
+Contract for the purchase and illegal export of carpets from Iran. The Court of Appeal held that the award, which purported to enforce an illegal contract, was not enforceable in England and Wales.
+⚖️ ED & F Man (sugar) Ltd v Haryanto (Indonesian Supreme Court)
+Court held that the the agreement for the purchase of sugar was not valid under Indonesian law, as only the Government was authorized to import and export sugar. The agreement was therefore in violation of Indonesian law, and the award was refused enforcement on public policy grounds.
+⚖️ Betamax Ltd v State Trading Corporation (Mauritius) [2021] UKPC 14
+Judicial Committee of the Privy Council (the “Privy Council“) found that the Supreme Court of Mauritius was wrong to set aside an international arbitration award on the basis that the award was contrary to the public policy of Mauritius, in circumstances where the tribunal had found the underlying contract was not illegal and had the jurisdiction to do so.
+⚖️ A v R (2009) 3 HKLRD 389
+Allegations that something in the award renders it invalid should be referred to the court of the seat, it is not for the enforcing court to ”supervise” the supervising court.
+⚖️ G v N [2023] HKCFI 3366
+A recent important case demonstrating evolving approaches to illegality:
+Facts:
+Arbitration administered by HKIAC.
+G wanted money back after a failed share transfer. N said the deal was illegal. The arbitrator made a decision under the old law (Tinsley v Milligan).
+Legal Context:
+Under English law, previously the Tinsley v. Milligan (1993) “reliance test” applied: A party relying on its own illegal act could not recover.
+Patel v. Mirza (2016) changed the test: Courts should consider a range of factors to determine whether enforcement would be contrary to public policy.
+Hong Kong adopted the Patel approach — but five days after the arbitrator had issued the award.
+Challenge:
+N applied to set aside the award, arguing it conflicted with Hong Kong’s new public policy on illegality.
+Court’s Decision:
+No error of law by the arbitrator — the award was made according to the law at the time of decision.
+However, because public policy may have shifted regarding illegality, the court decided to remit the matter to the arbitrator for reconsideration based on the current Hong Kong law.
+Debate:
+Criticism: Some argue the court improperly treated a change in law as a public policy violation, contrary to the high threshold (serious offensiveness) required by Hebei.
+Support: Others argue that illegality is so fundamental to the concept of justice that even a change in approach to illegality justifies reconsideration.
+G initiated arbitration against N for restitution of monies paid in consideration for a share transfer. N contested the arbitration on the basis that the share transfer had been tainted by illegality due to a breach of BVI law.
+Arbitrator issued partial award upholding the illegality defense, applying the test in Tinsley v Milligan, which was, at the time, the leading case on illegality defenses (i.e. that the party must not rely on illegal conduct in order to be granted relief).
+Several days after issuance of award, Hong Kong Court of Appeal issued decision in Monat Investment Ltd v All Person(s) In Occupation of Part of The Remaining Portion of Lot No 591 in Mui Wo DD 4 No 16 Ma Po Tsuen, Mui Wo, Lantau Island [2023] HKCA 479 (“Monat”), changing the position on illegality from that in Tinsley v Milligan to that in Patel v Mirza (i.e., that the court needs to look at a range of factors before applying the illegality defense).
+G applied to set aside the Partial Award on public policy grounds. Court determined that it could review the award and in light of the change in position in Hong Kong law, remanded the award back to the Tribunal for reconsideration.
+4. Illegality and Jurisdiction of the Supervising Court
+In MAXXAD v. India (2009) and other cases, it was clarified that illegality in performance does not automatically invalidate a contract or award.
+Judge Reyes in a Hong Kong case emphasized:
+If a party believes the award involves illegality, the first step should be to apply to the supervising court at the seat of arbitration.
+Enforcement courts should not override the supervisory court without a compelling reason.
+Public policy objections based on illegality should first be raised at the seat.
+However, different courts take different views:
+Some courts recognize that if enforcement would involve illegality under local law, the enforcement court has authority to refuse recognition under Article V(2)(b) of the New York Convention.
+B. Fraud/Corruption
+Fraud and corruption are recognized globally as valid grounds for challenging awards — but the threshold is very high.
+1. Key Principles
+✅ Fraud or corruption can justify refusing enforcement of an award.
+❗ But courts demand strong proof:
+Suspicion is not enough. Courts trust arbitrators’ judgment unless something new and serious appears.
+Fresh, credible evidence is usually needed.
+Courts respect the finality of arbitration — they will not re-investigate unless absolutely necessary.
+2. Important Cases
+Case
+Key Takeaway
+National Iranian Oil Co v Crescent Petroleum (2016, UK)
+Tribunal carefully reviewed corruption claims and rejected them; no fresh evidence → Court enforced the award.
+Karaha Bodas v Pertamina (2009, Hong Kong)
+Fraud alleged based on new documents, but no strong case → Court refused to set aside the award.
+⚖️ National Iranian Oil Company v Crescent Petroleum Company International Ltd & Crescent Gas Corporation Ltd [2016] EWHC 1900 (Comm)
+Respondent alleged that the “award or the way it was procured” was contrary to public policy.

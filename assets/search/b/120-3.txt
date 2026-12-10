@@ -1,0 +1,243 @@
+在标记语言内容中，元素有完整的起止标签、按规范嵌套、不含重复属性、且 ID 唯一；规范允许的情形除外。（注：依 2023 年后勘误，对 HTML/XML 此条视为始终满足。）
+全站模板、组件库、CMS 内容
+构建阶段跑 HTML/DOM 校验；抽查无重复 ID 和无效嵌套。
+https://www.w3.org/TR/WCAG21/#parsing
+健壮
+4.1.2
+A
+4.1 兼容
+名称、角色、值
+For all UI components (including form elements, links, and script-generated components), the name and role can be programmatically determined; states, properties, and values settable by the user can be programmatically set; and notification of changes is available to user agents, including assistive technologies.
+对所有 UI 组件（含表单元素、链接、脚本生成组件等），其名称和角色能被程序化识别；用户可设置的状态、属性和值能被程序化设置；这些项的变化能通知到包括辅助技术在内的用户代理。
+组件库、导航、商详交互、弹窗
+无障碍树中控件名称、角色、状态正确；状态变化读屏可感知。
+https://www.w3.org/TR/WCAG21/#name-role-value
+健壮
+4.1.3
+AA
+4.1 兼容
+状态消息
+In content implemented using markup languages, status messages can be programmatically determined through role or properties such that they can be presented to the user by assistive technologies without receiving focus.
+在标记语言内容中，状态消息能通过角色或属性被程序化识别，从而无需获得焦点即可由辅助技术呈现给用户。
+购物车、搜索、表单、加载、库存/价格更新
+触发状态变化时，读屏能听到反馈；焦点不会被无故抢走。
+https://www.w3.org/TR/WCAG21/#status-messages
+5.WCAG 2.2 A+AA 增量
+POUR
+编号
+级别
+所属指南
+中文准则名
+原文
+中文释义
+适用页面/组件
+验收方式
+官方链接
+可操作
+2.4.11
+AA
+2.4 可导航
+焦点不被遮挡（最低）
+When a user interface component receives keyboard focus, the component is not entirely hidden due to author-created content.
+当某 UI 组件获得键盘焦点时，它不会因作者创建的内容而被完全遮挡。
+固定头部、浮动购买条、cookie、弹窗
+键盘浏览到任一控件时，焦点至少部分可见且可识别。
+https://www.w3.org/TR/WCAG22/#focus-not-obscured-minimum
+可操作
+2.5.7
+AA
+2.5 输入方式
+拖拽动作
+All functionality that uses a dragging movement for operation can be achieved by a single pointer without dragging, unless dragging is essential or the functionality is determined by the user agent and not modified by the author.
+所有使用拖拽动作操作的功能，都能用单指（无需拖拽）完成；除非拖拽是本质必需，或该功能由浏览器决定且未被作者修改。
+360 展示、轮播、对比滑杆、排序
+不用拖拽，仅用点击或键盘也能完成同一任务。
+https://www.w3.org/TR/WCAG22/#dragging-movements
+可操作
+2.5.8
+AA
+2.5 输入方式
+目标尺寸（最低）
+The size of the target for pointer inputs is at least 24 by 24 CSS pixels, except where: Spacing (24px circles centered on undersized targets do not intersect); Equivalent; Inline; User agent control; Essential.
+指针输入目标尺寸至少 24×24 CSS 像素，以下除外：间距足够（24px 直径圆不相交）；同页有等效控件；目标在句中/受行高约束；由浏览器决定；本质或法律要求。
+移动端导航、图标按钮、色块、分页、表单
+触控目标尺寸和间距通过设计标注与前端测量；误触高发控件优先扩大。
+https://www.w3.org/TR/WCAG22/#target-size-minimum
+可理解
+3.2.6
+A
+3.2 可预测
+一致帮助
+If a web page contains any of these help mechanisms repeated across a set of web pages, they occur in the same relative order to other content (unless changed by the user): Human contact details; Human contact mechanism; Self-help option; A fully automated contact mechanism.
+若页面含以下任一帮助机制且在多页重复，则它们相对页面其他内容保持相同顺序（除非用户发起改变）：人工联系方式；人工联系入口；自助选项；全自动联系机制。
+头部/页脚支持入口、客服、FAQ、联系模块
+抽样页面对比，帮助入口出现时顺序一致，读屏链接列表也一致。
+https://www.w3.org/TR/WCAG22/#consistent-help
+可理解
+3.3.7
+A
+3.3 输入辅助
+重复输入
+Information previously entered by or provided to the user that is required again in the same process is either auto-populated or available to select, except when re-entering is essential, required for security, or the previous information is no longer valid.
+同一流程中需再次录入的、先前已由用户输入或提供的信息，应自动带入或可供用户选择。例外：再次录入是本质必需；出于安全要求；先前信息已失效。
+结账、维修/保修、注册、联系表单
+同一流程往返后，已填信息保留；再次需要时可选择或自动带入。
+https://www.w3.org/TR/WCAG22/#redundant-entry
+可理解
+3.3.8
+AA
+3.3 输入辅助
+可访问认证（最低）
+A cognitive function test (such as remembering a password or solving a puzzle) is not required for any step in authentication unless that step provides at least one of: Alternative (a method not relying on a cognitive test); Mechanism (to assist, e.g. password-manager paste); Object Recognition; Personal Content.
+鉴权流程的任何步骤都不要求认知功能测试（如记忆密码或解谜），除非该步骤至少提供其一：不依赖认知测试的替代方法；协助完成测试的机制（如允许密码管理器粘贴）；识别对象；识别用户自己提供的个人内容。
+登录、账号、订单/保修查询、验证码
+密码可粘贴和自动填充；验证码有可访问替代；不要求用户只靠记忆完成。
+https://www.w3.org/TR/WCAG22/#accessible-authentication-minimum
+附录
+附录一 部分欧洲国家落地情况
+北欧三国（瑞典 / 丹麦 / 芬兰）与捷克均已完成转化；挪威 / 冰岛（EEA）尚未纳入；澳大利亚、英国有各自的反歧视法路径，但若产品售卖至欧盟则受 EAA 约束。
+（一）转化状态总表
+市场
+进度
+本地法律 / 适用日
+电商主管机关
+处罚上限
+无障碍声明
+瑞典
+已转化
+Lag（2023:254），2025-06-28 适用
+PTS（邮电管理局）
+1000 万 SEK
+信息义务（强制公开信息，不一定要求独立网页形式）
+丹麦
+已转化
+LOV nr 801/2022，2025-06-28 适用
+Sikkerhedsstyrelsen（安全技术局）
+刑事罚金（无上限）
+信息义务（Annex 4）
+芬兰
+已转化
+306/2019 经 104/2023 修订，2025-06-28 适用
+Traficom
+条件罚金
+强制无障碍声明
+捷克
+已转化
+Zákon č. 424/2023 Sb.，2025-06-28 生效
+ČOI（贸易监督局）
+1000 万 CZK
+须写入条款，可应请求提供音频版
+挪威 / 冰岛
+尚未纳入 EEA
+EEA 审议中，无国内 EAA 法生效
+（挪威 ICT：uutilsynet）
+—
+—（但卖到欧盟仍受 EAA）
+澳大利亚
+不适用 EAA
+DDA 1992（反歧视，投诉制）
+AHRC（人权委员会）→ 联邦法院
+损害赔偿（个案）
+无法定要求（建议自愿）
+英国
+不适用 EAA
+Equality Act 2010（反歧视，投诉制）
+EHRC + 法院
+损害赔偿（个案）
+仅公共部门强制（PSBAR）
+我们意图建设的站点所在的各欧盟国已将 EAA 转化成本国法，但底层要求一致（EN 301 549 / WCAG 2.1 AA）。所以系统的单次升级，可覆盖瑞典 / 丹麦 / 芬兰 / 捷克乃至全欧盟，再外溢到澳 / 英的反歧视合规。各国差异主要在监管机关、罚则形式、声明强制程度，而非技术标准。
+（二）各国情况
+瑞典
+本地法律
+Lag (2023:254) om vissa produkters och tjänsters tillgänglighet（《关于特定产品与服务无障碍的法律》），配套 Förordning（2023:676）。
+状态
+已生效，2023/05/11 颁布，2025/06/28 起施行。
+电商主管机关
+Post- och telestyrelsen（PTS）（瑞典邮电管理局）
+处罚
+行政罚款 sanktionsavgift（39 §），最低 1 万瑞典克朗、最高 1000 万瑞典克朗
+2.丹麦
+本地法律
+Lov om tilgængelighedskrav for produkter og tjenester（LOV nr 801 af 07/06/2022）（《产品与服务无障碍要求法》）。
+状态
+已生效，2022/06/07 通过，实体义务自 2025/06/28 起对此后投放/提供的产品与服务适用。
+电商主管机关
+Sikkerhedsstyrelsen（丹麦安全技术局，§ 45 stk. 2 指定为含电商、银行在内服务的监管机关）。
+处罚
+与瑞典 / 捷克不同，丹麦用刑事罚金（bøde），不设法定上限，由法院按情节裁定（§ 57）。丹麦把无障碍违规放进刑事框架、且不设固定上限，威慑形式不同于行政罚款。实务上仍是先令整改（§§ 46–49），不改再追究。
+3.芬兰
+本地法律
+芬兰把「产品」与「服务」分开立法。与电商最相关的是对《数字服务提供法》（Laki digitaalisten palvelujen tarjoamisesta 306/2019）的修订（修订法 104/2023）；产品另有 102/2023。
+状态
+已生效，2023/02/01 施行，2025/06/28 起适用。
+电商主管机关
+南芬兰区域行政局（Etelä-Suomen aluehallintovirasto / AVI）负责全国数字服务（含网站、App、电商）无障碍监管；Traficom 负责产品与电子通信相关。
+无障碍声明
+明确强制，落入《数字服务提供法》范围的服务必须有无障碍声明（saavutettavuusseloste）。对于电商等服务，声明还须额外说明，使用该服务所需产品的信息及其与辅助技术的配合、以及服务专门附加要求的满足情况。
+处罚
+以行政监管为主，可处条件罚金（uhkasakko）督促整改。
+4.挪威 / 冰岛
+据 EFTA 官方 EEA-Lex，Directive (EU) 2019/882 仍由冰岛、列支敦士登、挪威审议纳入中，因此挪威 / 冰岛目前没有生效的国内 EAA 转化法。
+5.捷克
+本地法律
+Zákon č. 424/2023 Sb., o požadavcích na přístupnost některých výrobků a služeb（《特定产品与服务无障碍要求法》）。
+状态
+已生效，2025/06/28 起施行。
+电商主管机关
+Česká obchodní inspekce（ČOI）（捷克贸易监督局），负责产品及含电商在内的多数服务。
+无障碍声明
+服务商须在通用交易条款（VOP）或同等文件中公布服务如何满足无障碍要求，逐项描述适用要求，并应请求提供音频版，在服务提供全程以可访问格式公开。
+处罚
+分级行政罚款（§ 25 odst. 8），最高分别为 1000 万、500 万、200 万、100 万捷克克朗。监管机关还可责令整改、责令下架、并公开不合规产品 / 服务名单（§ 22、§ 24）。
+6.澳大利亚（非 EAA 体系）
+主要法律/指引
+Disability Discrimination Act 1992（Cth）（《残障歧视法》，DDA）。网站被视为服务，不得歧视。澳人权委员会（AHRC）《数字商品与服务平等获取指引》（2025-04-02）取代旧版《WWW Access 咨询意见》，推荐 WCAG 2.2 AA（或更高）。指引无直接法律效力，但法院 / 委员会在歧视投诉中会参考
+判例
+Maguire v SOCOG（2000）：盲人 Maguire 投诉悉尼奥运会官网无法访问，裁定网站属服务、构成歧视，组委会拒不整改，被判赔 2 万澳元。
+法律责任
+个人向 AHRC 投诉 → 调解 → 调解不成功的可以诉至联邦法院 / 联邦巡回与家事法院，可判赔偿及移除障碍。澳大利亚没有监管预审或合规罚款，责任经投诉 / 诉讼产生。
+7.英国（脱欧后非 EAA 体系）
+主要法律/指引
+Equality Act 2010（第 20 条合理调整、第 29 条服务与公共职能、附表 2）。EHRC 将网站视为服务，须事先消除障碍，不应等残障用户提出。
+法律责任
+个人可向郡法院（英格兰/威尔士）/ Sheriff Court（苏格兰）起诉，可获赔偿（含精神损害）、声明令与移除障碍令，EHRC 亦可战略性执法，属投诉 / 救济制。
+附录二 主要法规与标准清单
+名称
+性质
+链接
+Directive (EU) 2019/882（EAA）
+欧盟指令
+EUR-Lex 官方
+EN 301 549 V3.2.1
+欧盟协调标准
+ETSI PDF
+WCAG 2.1
+W3C 指南
+W3C
+WCAG 2.2
+W3C 指南
+W3C
+瑞典 Lag (2023:254)
+本国转化法
+Riksdagen
+丹麦 LOV nr 801/2022
+本国转化法
+Retsinformation
+芬兰 306/2019（经 104/2023 修订）
+本国转化法
+Finlex
+捷克 Zákon č. 424/2023 Sb.
+本国转化法
+Zákony pro lidi
+澳大利亚 DDA 1992
+反歧视法
+legislation.gov.au
+AHRC 数字平等获取指引（2025）
+指引（荐 WCAG 2.2 AA）
+AHRC
+英国 Equality Act 2010
+反歧视法
+legislation.gov.uk
+英国 PSBAR 2018（公共部门）
+法规
+SI 2018/952

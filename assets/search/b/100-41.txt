@@ -1,0 +1,92 @@
+to the Tribunal (once constituted) for an injunction to restrain another party from bringing or continuing competing proceedings in courts in breach of an arbitration agreement.
+Prevent other parties from commencing or continuing proceedings within the scope of the arbitration agreement in a foreign court.
+Example:
+Waiting five years after arbitration has commenced abroad before seeking an anti-suit injunction is unlikely to succeed, because parties have invested significant time and costs.
+7. Quia Timet Injunction
+Definition: Prevents threatened or imminent harm before it occurs.
+Example:
+If directors plan to convene a meeting in breach of a company’s articles of association, and you have credible evidence (such as a circulated notice), you can seek a quia timet injunction to prevent the meeting from taking place.
+(“Quia timet” comes from Latin and refers to relief sought because of a threat of a wrongful act.)
+⚖️ Relevant legal principles set out in Ever Judger Holding Co Ltd v Kroman Celik Sanayii Anonim Sirketi [2015] 2 HKLRD 866 §§36-45
+The court should ordinarily grant an injunction to restrain the pursuit of foreign proceedings in breach of an agreement for Hong Kong arbitration, at any rate where the injunction has been sought without delay and the foreign proceedings are not too far advanced, unless the defendant can demonstrate strong reason to the contrary.
+Whether a party can show strong reasons, sufficient to displace the other party’s prima facie entitlement to enforce the contractual bargain, will depend on all the facts and circumstances of the particular case.
+See also Donohue v Armco Inc [2002] CLC 440 §24; Compania Sud Americana de Vapores SA v Hin Pro International Logistics Ltd (2016) 19 HKCFAR 586 §57; Dickson Valora Group (Holdings) Co Ltd v Fan Ji Qian [2019] 2 HKLRD 173 §18.
+8. Final vs. Interim (Interlocutory) Injunctions
+Final Injunction:
+Granted after a full trial.
+Plaintiff must establish:
+A cause of action, and
+That legal rights have been infringed.
+A higher threshold must be met compared to interim relief.
+Interim (Interlocutory) Injunction:
+A temporary measure to preserve the status quo before trial.
+Does not involve full determination of the parties’ substantive rights.
+IV. Injunctions in Contractual Disputes Involving Unique Goods
+1. Damages May Be Inadequate Due to Scarcity
+When a contract concerns a scarce commodity, such as a Ming Dynasty vase, damages may not be an adequate remedy for breach.
+If, at trial, I successfully prove that Duncan breached his contract to sell me the Ming Dynasty vase, merely receiving monetary compensation would not allow me to easily purchase another similar item on the open market — because of the rarity of such goods.
+Thus, in these circumstances, a court may be more inclined to grant an injunction to prevent Duncan from selling, disposing of, or otherwise dealing with the vase while the dispute is being resolved.
+2. Balance of Convenience
+The “balance of convenience“ is a discretionary and nebulous concept.
+Courts must weigh up the relative hardships:
+If complying with an injunction would be very difficult or onerous for the respondent, that may weigh against granting the injunction.
+The court will engage in a practical, case-by-case assessment of what is fair and reasonable.
+3. Undertaking as to Damages
+When applying for an injunction, it is almost always expected that the applicant must provide an undertaking to pay damages if it later turns out that the injunction was wrongfully granted.
+Example:
+Suppose I apply for an injunction claiming Duncan breached our contract over the vase.
+The court, without Duncan having had the chance to argue, grants me the injunction — but only after I provide an undertaking to pay damages if it turns out the injunction was wrongly obtained.
+If, after the trial, it is discovered that the contract was forged and Duncan actually suffered significant losses (e.g., he lost a sale opportunity), I would be liable to compensate Duncan under my undertaking.
+The purpose is to ensure fairness: if the injunction turns out to have been improperly granted, the harmed party (here, Duncan) will still be compensated.
+4. Fortification of Undertaking
+In some cases, especially where the applicant is a foreign party without significant local assets, the court may require fortification of the undertaking.
+Fortification means giving the court — and the opposing party — assurance that the undertaking is meaningful.
+This could involve:
+Showing proof of ownership of assets (e.g., shares in listed companies), or
+Paying a sum of money into court as security.
+The goal is to ensure the applicant can genuinely meet any damages award if required.
+V. Practical Issues
+1. Confidentiality in Arbitration-Related Court Proceedings
+xample: Binance Case:
+A confidential investment negotiation under a term sheet.
+Applicant breached confidentiality by not anonymizing the parties when filing for an injunction.
+Result: Public exposure of sensitive information.
+Allegation: Applicant deliberately used the court process to cause economic harm (e.g., media reporting an injunction against Binance immediately after it was granted).
+Lesson:
+When filing court proceedings related to confidential arbitration matters:
+Anonymize party names if necessary.
+Be aware of the risks of strategic misuse of injunctions.
+Provisions below aim to preserve the confidentiality traditionally associated with arbitration.
+Section 16:
+Applications related to arbitration must generally be heard in closed court (i.e., not open to the public).
+Section 17:
+Sets out reporting restrictions during closed court proceedings to maintain confidentiality.
+Section 18:
+Prohibits disclosure of information relating to arbitral proceedings or awards without agreement between the parties.
+Thus, Sections 16–18 provide the administrative and practical mechanisms to ensure the confidential nature of arbitration proceedings is respected even when matters spill over into court.
+2. Court vs Tribunal Applications for Emergency Relief
+Court Applications Advantages:
+Speed: Courts can hear ex parte applications within a day if necessary.
+Enforceability: Breach of a court injunction can lead to contempt of court proceedings (potential criminal sanctions).
+Emergency situations: If harm will occur very quickly (e.g., by tomorrow), court is often faster than tribunal.
+Tribunal Applications:
+Useful if the tribunal is already constituted and familiar with the dispute.
+Some rules (e.g., in arbitration) allow emergency arbitrators to grant relief, but may still be slower than court.
+Consideration of Confidentiality:
+Going to court may breach confidentiality obligations under arbitration agreements unless precautions (like anonymization) are taken.
+3. Technical Pitfalls and Procedural Rigidities
+Example:
+Late service of summons by a few minutes (e.g., 5:33 p.m.) was held insufficient to satisfy the “two clear days” rule.
+Judge treated it as an ex parte on notice application instead of inter partes.
+Practice Tip:
+Strict compliance with procedural rules is critical, especially in injunctions.
+Small mistakes (even by minutes) can derail applications.
+Judicial Discretion:
+Different judges may exercise discretion differently — experience helps to anticipate how strictly a particular judge may enforce procedural rules.
+Class 8 - Interlocutory Proceedings: Part 2
+I. Should relief be sought from the Tribunal or from a court?
+A. International Arbitration Rules
+Nearly all international arbitration rules grant the Tribunal the power to provide interim measures and relief, see:
+HKIAC Administered Arbitration Rules 2018
+23.2 At the request of either party, the arbitral tribunal may order any interim measures it deems necessary or appropriate.
+23.3 An interim measure, whether in the form of an order or award or in another form, is any temporary measure ordered by the arbitral tribunal at any time before it issues the award by which the dispute is finally decided (…)

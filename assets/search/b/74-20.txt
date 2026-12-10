@@ -1,0 +1,42 @@
+UNCITRAL : Arbitration rules provided by the United Nations Commission on International Trade Law. 贸易法委员会：联合国国际贸易法委员会提供的仲裁规则。
+ICC or Other Institutions : Arbitration can also be conducted under the auspices of the International Chamber of Commerce or other recognized arbitration institutions. 国际商会或其他机构：仲裁也可以在国际商会或其他公认的仲裁机构的主持下进行。
+These provisions collectively ensure that investment treaties offer comprehensive protection and a reliable dispute resolution mechanism for international investors, fostering a stable and predictable investment climate.
+这些条款共同确保投资条约为国际投资者提供全面保护和可靠的争端解决机制，促进稳定和可预测的投资环境。
+双边投资条约中的实质性保护概述
+Bilateral Investment Treaties (BITs) are concise agreements, typically around ten pages long, that lay out fundamental rules to protect foreign investments. These treaties are designed to foster mutual confidence and investment between contracting States. Here’s an overview of the key substantive protections found in a typical BIT:
+双边投资条约（Bilateral Investment Treaties，简称 BIT）是一种简明的协议，通常长达 10 页左右，规定了保护外国投资的基本规则。这些条约旨在促进缔约国之间的相互信任和投资。以下是典型双边投资条约中主要实质性保护的概述：
+征用保护 Expropriation Protection
+The BIT ensures that investments made by nationals of one contracting State in the territory of the other are protected from expropriation, nationalization, or other forms of takeover by the host State. Such actions are only permissible if they are carried out for a public purpose, follow due process of law, and involve the payment of prompt and adequate compensation. This extends to both direct and indirect expropriation, securing the investors’ assets against arbitrary state interference. 双边投资条约确保一缔约国国民在另一缔约国领土上的投资受到保护，不被东道国没收、国有化或其他形式的接管。这种行动只有在为公共目的采取、遵循适当法律程序并涉及及时和适当赔偿的情况下才是允许的。这包括直接和间接征收，保护投资者的资产不受国家任意干预。
+国民待遇标准 National Treatment Standard
+Each contracting State commits to treating the investors and their investments from the other contracting State on par with its own nationals and their investments. This “National Treatment” standard ensures a level playing field for foreign investors, preventing any form of discrimination based on nationality. 每一缔约国承诺将来自另一缔约国的投资者及其投资与本国国民及其投资同等对待。这一“国民待遇”标准确保外国投资者有一个公平的竞争环境，防止任何形式的基于国籍的歧视。
+最惠国待遇（MFN）Most Favoured Nation (MFN) Rule
+According to the MFN rule, if the host State grants more favorable treatment to investors from a third country, these same benefits must be extended to the investors from the other contracting State. This clause guarantees that investors benefit from any preferential treatment the host State may provide, ensuring they are not disadvantaged compared to other foreign investors. 根据最惠国待遇规则，如果东道国赠款第三国投资者更优惠的待遇，这些同样的利益也必须给予另一缔约国的投资者。这一条款保证投资者受益于东道国可能提供的任何优惠待遇，确保他们与其他外国投资者相比不会处于不利地位。
+公平和公正待遇（FET）和充分保护和安全（FPS）Fair and Equitable Treatment (FET) and Full Protection and Security (FPS)
+The BIT mandates that each contracting State must provide “Fair and Equitable Treatment” (FET) and “Full Protection and Security” (FPS) to the investments and investors from the other contracting State. These standards safeguard against unjust, arbitrary, or discriminatory measures, ensuring that investments are protected under fair, consistent and secure conditions. 双边投资条约规定，每一缔约国必须向另一缔约国的投资和投资者提供“公平和公正待遇”和“充分保护和安全”。这些标准防止不公正、任意或歧视性措施，确保投资在公平、一致和安全的条件下得到保护。
+投资者-国家争端解决（ISDS）Investor-State Dispute Settlement (ISDS)
+In the event of a dispute between a foreign investor and the host State, the BIT specifies a dispute resolution mechanism, commonly known as Investor-State Dispute Settlement (ISDS). This process typically involves negotiations, and if unresolved, the dispute is submitted to international arbitration based on an agreed set of rules. ISDS provides a neutral and effective means of resolving disputes, maintaining investor confidence, and ensuring that disputes are handled impartially. 如果外国投资者与东道国之间发生争端，双边投资条约规定了一个争端解决机制，通常称为投资者-国家争端解决机制。这一过程通常涉及谈判，如果无法解决，则根据商定的一套规则将争议提交国际仲裁。ISDS 提供了一个中立和有效的解决争端的方法，维护投资者的信心，并确保争端得到公正的处理。
+These substantive protections in BITs build a robust legal framework that encourages foreign investment by ensuring that investors’ rights are safeguarded, promoting international economic cooperation and development.
+双边投资条约中的这些实质性保护建立了一个强有力的法律的框架，通过确保投资者的权利得到保障，鼓励外国投资，促进国际经济合作与发展。
+征收
+Expropriation is a pivotal concept in international investment law, reflecting its historical roots in the great oil nationalizations of the 20th century. Almost every modern investment treaty includes provisions addressing nationalization, expropriation, and other unlawful takings of foreign-owned property. These provisions are designed to protect foreign investors from arbitrary or unjust seizures by host States and to provide a clear legal framework for lawful expropriations.
+征收是国际投资法中的一个关键概念，反映了其在 20 世纪世纪大石油国有化中的历史根源。几乎每一项现代投资条约都包括处理国有化、征用和其他非法获取外国财产的条款。这些规定旨在保护外国投资者免遭东道国任意或不公正的没收，并为合法没收提供明确的法律的框架。
+征用的法律的条件 Legal Conditions for Expropriation
+Investment treaties typically stipulate that for an expropriation to be considered lawful, it must meet four key requirements:
+投资条约通常规定，要将征用视为合法，必须满足四个关键要求：
+Public Purpose : The expropriation must be for a public purpose related to the internal needs of the Host State. 公共目的：征用必须是为了与东道国国内需要有关的公共目的。
+Due Process : The procedures for expropriation must be carried out with due process of law. 正当程序：征用程序必须按照正当法律程序进行。
+Non-Discriminatory : The act of expropriation must not be discriminatory against the foreign investor. 非歧视性：征用行为不得对外国投资者有歧视性。
+Compensation : The expropriation must be accompanied by prompt, adequate, and effective compensation, commonly known as the Hull formula. 补偿：征用必须伴随着迅速、充分和有效的补偿，通常称为船体公式。
+All these requirements are compound, meaning that each must be satisfied for the expropriation to be lawful under international law, mirroring the conditions under customary international law (CIL).
+所有这些要求都是复合性的，这意味着必须满足每一项要求，根据国际法，征用才是合法的，反映了习惯国际法的条件。
+Forms of Expropriation
+International investment law recognizes two main forms of expropriation:
+国际投资法承认两种主要的征用形式：
+Direct Expropriation : This involves the host State openly and deliberately seizing or confiscating foreign-owned property or transferring the title of that property to the State or a State-mandated third party. Nationalization is a classical form of direct expropriation, whereas the revocation of essential concessions (e.g., production permits) by the host State is a more common modern trigger. 直接征用：这涉及东道国公开和故意扣押或没收外国拥有的财产，或将该财产的所有权转让给国家或国家授权的第三方。国有化是直接征用的一种典型形式，而撤销必要的特许权（例如，东道国的生产许可证）是一个更常见的现代触发因素。
+Indirect Expropriation : This occurs when the host State implements measures that do not amount to a direct seizure but substantially deprive the foreign investor of their property rights or the economic benefits derived from them. Adverse regulations are the most frequent modern triggers for indirect expropriation claims. 间接征用：这种情况发生在东道国采取的措施不等于直接没收，但实质上剥夺了外国投资者的财产权或由此产生的经济利益。不利的规章制度是间接征用索赔的最常见的现代触发因素。
+Treaty Provisions
+Most investment treaties differentiate between direct and indirect expropriation, often prohibiting both expropriation and measures “tantamount to” or “having an effect equivalent to” expropriation. For instance, Article 5(1) of the UK-Indonesia BIT explicitly prohibits both types of expropriation.
+大多数投资条约对直接征用和间接征用作了区分，往往既禁止征用，也禁止“相当于”征用或“具有相当于”征用效果的措施。例如，《联合王国-印度尼西亚双边投资条约》第 5 条第（1）款明确禁止这两种征用。
+Treaty Clarifications
+To address the complexities of indirect expropriation, investment treaties increasingly include clarifications and limitations regarding its scope. For example, Annex 2 of the ASEAN Comprehensive Investment Agreement (ACIA) provides specific limitations on what constitutes indirect expropriation, reflecting the ongoing evolution in the field of investor-State arbitration.
+为了解决间接征用的复杂性，投资条约越来越多地包括对其范围的澄清和限制。例如，《东盟全面投资协定》附件 2 对什么构成间接征用规定了具体限制，反映了投资者与国家间仲裁领域的不断演变。

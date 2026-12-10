@@ -1,0 +1,39 @@
+Consequences of Non-cooperation : Non-cooperative behavior, including tactics to undermine the process, can be penalized through cost orders and other remedies. 不合作的后果：不合作行为，包括破坏流程的策略，可以通过成本令和其他补救措施进行惩罚。
+Right to Immunity 豁免权
+Arbitrators enjoy immunity to ensure they can perform their functions without fear of legal repercussions. 仲裁员享有豁免权，以确保他们能够履行职责而不必担心法律后果。
+International Conventions : The ICSID Convention (Articles 21(a) and 22) explicitly provides arbitrators with immunity from legal processes for acts performed in their official capacity. This immunity extends to parties, agents, counsel, advocates, witnesses, and experts involved in the proceedings. 国际公约：《ICSID 公约》（第 21(a) 条和第 22 条）明确规定仲裁员以其官方身份实施的行为享有法律程序豁免权。这种豁免权适用于参与诉讼的当事人、代理人、律师、辩护人、证人和专家。
+Absence in Key Conventions : The New York Convention and European Convention, while foundational to international arbitration enforcement, do not specifically address arbitrator immunity. 缺乏主要公约：《纽约公约》和《欧洲公约》虽然是国际仲裁执行的基础，但并未具体涉及仲裁员豁免权。
+Arbitrator immunity is a critical concept in ensuring the independence and efficacy of the arbitration process. The immunity granted to arbitrators can be understood through the frameworks provided by national arbitration legislation, judicial decisions, and institutional rules.
+仲裁员豁免权是确保仲裁程序独立性和有效性的关键概念。赋予仲裁员的豁免可以通过国家仲裁立法、司法判决和机构规则提供的框架来理解。
+National Arbitration Legislation or Judicial Decisions
+Under national laws, arbitrators are often granted either absolute or qualified immunity to protect them from liability for actions taken in their official capacity. The New Zealand Arbitration Act is a notable example, where §13 clearly states that arbitrators are not liable for negligence. Some jurisdictions, like California, go further by protecting arbitrators from being compelled to testify about their decisions or conduct in prior proceedings, ensuring their decisions remain unchallenged on a personal level.
+根据国家法律，仲裁员通常被授予绝对或有条件的豁免权，以保护他们免受以官方身份采取的行动的责任。新西兰仲裁法就是一个显着的例子，其中第 13 条明确规定仲裁员不对疏忽承担责任。加州等一些司法管辖区更进一步保护仲裁员不被迫就其在先前程序中的决定或行为作证，确保他们的决定在个人层面上不受质疑。
+The UNCITRAL Model Law, although silent on the issue of arbitrator immunity, generally sees judicial recognition of such immunity in the absence of specific legislative provisions. This practice is reflected in case law from both the United States and the United Kingdom, where courts have upheld the principle that arbitrators, much like judges, must operate free from the fear of personal repercussion. For instance, in the 1956 U.S. case Babylon Milk & Cream Co. v. Horvitz , the court recognized the necessity for arbitrators to be protected from litigation by unsuccessful parties. Similarly, in the U.K. case Sutcliffe v. Thackrah (1974), the House of Lords affirmed that those performing judicial roles, including arbitrators, are not liable for negligence. 《贸易法委员会示范法》虽然没有提及仲裁员豁免权问题，但在没有具体立法规定的情况下，普遍认为司法承认这种豁免权。这种做法在美国和英国的判例法中都有体现，这些国家的法院都坚持这样的原则：仲裁员与法官一样，必须在运作时不必担心个人受到影响。例如，在 1956 年美国 Babylon Milk & Cream Co. v. Horvitz 一案中，法院承认有必要保护仲裁员免受败诉方的诉讼。同样，在英国 Sutcliffe 诉 Thackrah 案（1974 年）中，上议院确认，包括仲裁员在内的司法角色不承担过失责任。
+Institutional Rules
+Most arbitration institution rules explicitly provide for the immunity of arbitrators to ensure they can perform their duties without the threat of civil liability. For ad hoc arbitration, parties typically need to agree on the extent of civil liability protection for arbitrators.
+大多数仲裁机构规则都明确规定仲裁员的豁免权，以确保他们能够履行职责而不会受到民事责任的威胁。对于临时仲裁，当事人通常需要就仲裁员的民事责任保护范围达成一致。
+Prominent examples include the 2017 ICC Rules, which offer broad immunity, stating that arbitrators and related personnel are not liable for any act or omission in connection with the arbitration, except where prohibited by applicable law. The German Institution of Arbitration (DIS), 2018 HKIAC Rules, 2010 SCC Rules, and 2013 VIAC Rules all provide similar protections, with specific provisions to ensure acts of gross negligence or willful misconduct are not covered.
+突出的例子包括 2017 年国际商会规则，该规则提供了广泛的豁免权，规定仲裁员和相关人员不对与仲裁有关的任何作为或不作为承担责任，除非适用法律禁止。德国仲裁机构（DIS）、2018 年 HKIAC 规则、2010 年 SCC 规则和 2013 年 VIAC 规则都提供类似的保护，并有具体规定确保重大过失或故意不当行为不包括在内。
+In summary, the immunity of international arbitrators is a well-established principle designed to maintain the integrity and independence of the arbitration process. This immunity allows arbitrators to make unbiased decisions without the fear of personal liability, thereby facilitating fair and efficient dispute resolution on a global scale.
+综上所述，国际仲裁员的豁免权是一项既定的原则，旨在维护仲裁程序的完整性和独立性。这种豁免权使仲裁员能够做出公正的决定，而不必担心个人责任，从而促进全球范围内公平、高效的争议解决。
+These rights collectively ensure that arbitrators can conduct arbitrations efficiently, impartially, and without undue influence, thereby upholding the integrity of the international arbitration process.
+这些权利共同确保仲裁员能够高效、公正且不受不当影响地进行仲裁，从而维护国际仲裁程序的完整性。
+Role of Presiding Arbitrator in Arbitration Proceedings 首席仲裁员在仲裁程序中的作用
+The presiding arbitrator is a key figure in arbitration, tasked with steering the proceedings and ensuring a fair and efficient resolution. Their responsibilities include making critical procedural decisions and leading the drafting of the arbitration award. This positions the presiding arbitrator to significantly influence the outcome and opinions of the co-arbitrators, ensuring that the arbitration process is unbiased and balanced. Furthermore, the presiding arbitrator acts as a steward, neutralizing any predispositions held by party-appointed arbitrators. In certain national laws, such as the English Arbitration Act, 1996 (§20[4]), and the Swiss Law on Private International Law (Art. 189[2]), the presiding arbitrator may even have the final say in case of split opinions among arbitrators.
+首席仲裁员是仲裁的关键人物，其任务是引导仲裁程序并确保公平有效的解决方案。他们的职责包括做出关键的程序决定和领导起草仲裁裁决。这使得首席仲裁员能够显着影响共同仲裁员的结果和意见，确保仲裁过程的公正和平衡。此外，首席仲裁员充当管理者，消除当事人指定仲裁员的任何倾向。在某些国家法律中，例如《1996 年英国仲裁法》（§20[4]）和《瑞士国际私法法》（第 189[2] 条），首席仲裁员甚至可以在下列情况下拥有最终决定权：仲裁员之间意见分歧。
+Choice of Law Governing International Arbitrators’ Obligations, Rights, and Protections 国际仲裁员义务、权利和保护的法律选择
+The selection of the governing law is critical for defining the obligations, rights, and protections of arbitrators. Given the significant differences between legal systems, making the right choice of law is essential. The applicable law governing an arbitrator’s contract can derive from various sources:
+适用法律的选择对于界定仲裁员的义务、权利和保护至关重要。鉴于法律体系之间存在显着差异，做出正确的法律选择至关重要。管辖仲裁员合同的适用法律可以来自多种来源：
+Law Chosen by the Parties : Parties may expressly or impliedly select the governing law. 双方选择的法律：双方可以明示或默示选择管辖法律。
+Law of the Arbitral Seat : The legal framework where the arbitration is physically or legally based can govern the contract. 仲裁地法律：仲裁实际或法律依据的法律框架可以管辖合同。
+Law Governing the Arbitration Agreement : The legal system underpinning the arbitration agreement may serve as the applicable law. 仲裁协议适用的法律：仲裁协议所依据的法律制度可以作为适用的法律。
+Law of the Arbitrator’s Domicile : The personal law of the arbitrator could also be considered. 仲裁员住所法：也可以考虑仲裁员属人法。
+These choices ensure that the arbitrator’s obligations are clear, rights are protected, and the arbitration process is conducted within a legally coherent framework. This results in a transparent and effective arbitration process, reinforcing the credibility and fairness of the arbitration outcome.
+这些选择确保仲裁员的义务明确，权利受到保护，并且仲裁程序在法律一致的框架内进行。这带来了透明、有效的仲裁过程，增强了仲裁结果的可信度和公平性。
+Both the crucial role of the presiding arbitrator and the careful selection of governing law underpin the integrity and effectiveness of the international arbitration process.
+首席仲裁员的关键作用和对管辖法律的精心选择都是国际仲裁程序完整性和有效性的基础。
+第七节 流程和证据
+当事人决定仲裁程序的自主权
+概述
+In the realm of international arbitration, the autonomy granted to parties in determining the arbitral procedure is pivotal. This autonomy is a significant reason why parties choose arbitration over traditional litigation, aiming for processes that are fair, neutral, and adaptable to their specific needs.
+在国际仲裁领域，赋予当事人决定仲裁程序的自主权至关重要。这种自主权是当事人选择仲裁而非传统诉讼的重要原因，旨在寻求公平、中立且适合其具体需求的程序。

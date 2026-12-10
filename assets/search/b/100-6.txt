@@ -1,0 +1,83 @@
+Any document which, it is reasonable to suppose, “contains information which may enable the party (applying for discovery) either to advance his own case or to damage that of his adversary, if it is a document which may fairly lead him to a train of inquiry which may have either of these two consequences” must be disclosed. (Compagnie Financière du Pacifique v. Peruvian Guano Co. (1882) 11 Q.B.D. 55)
+Discovery by exchanging lists of documents within 14 days after close of pleading. (O.24, r.2)
+To ensure completeness, the court can:
+order a party to provide a sworn affirmation verifying its list of documents, i.e. to confirm that the party has disclosed all relevant documents in his possession, custody and control.(O.24, r.3)
+order discovery of a specific document or class of documents.(O.24. r.7)
+Parties need to make the documents available for inspection.(O.24, r.9)
+III. Applicable rules for document disclosure in international arbitration
+A. Key Sources
+1
+💡 Where to find the relevant rules on document production / use of evidence in international arbitration?
+Parties can refer to the rules on evidence / document disclosure in the arbitration agreement. Tribunals can make procedural orders that incorporate / adopt the relevant rules as guidelines for the ongoing arbitration.
+Below is an extract from a procedural order in an arbitration:
+DOCUMENTARY EVIDENCE
+The Parties and the Tribunal may, in all matters pertaining to evidence, be guided but not bound by, the IBA Rules on the Taking of Evidence in International Arbitration.
+The Parties shall identify all relevant documents in their submissions…
+Either Party may request, and the Tribunal may direct, the other Party or Parties to produce any relevant documentary evidence in its or their respective possession, custody or control. Any documents which the Tribunal orders to be produced shall be transmitted to the Tribunal within any time limit directed by the Tribunal…
+All documents submitted by the Parties shall be accepted as being true copies of the originals unless their authenticity is expressly challenged by the other Party.
+B. National Laws
+The relevant local law in Hong Kong is the Arbitration Ordinance (Cap. 609) which, as with local laws in many other countries, adopts / incorporates the UNCITRAL Model Law.
+Section 47 (2)
+If or to the extent that there is no such agreement of the parties, the arbitral tribunal may, subject to the provisions of this Ordinance, conduct the arbitration in the manner that it considers appropriate.
+Section 47 (3)
+When conducting arbitral proceedings, an arbitral tribunal is not bound by the rules of evidence and may receive any evidence that it considers relevant to the arbitral proceedings, but it must give the weight that it considers appropriate to the evidence adduced in the arbitral proceedings.
+Section 56 (1)
+Unless otherwise agreed by the parties, when conducting arbitral proceedings, an arbitral tribunal may make an order […]
+(b) directing the discovery of documents or the delivery of interrogatories;
+(c) directing evidence to be given by affidavit; or
+(d) in relation to any relevant property
+Other relevant local laws are:
+Arbitration Law of the People’s Republic of China
+Article 43 Parties shall provide the evidence in support of their own arguments. The arbitral tribunal may, as it considers necessary, collect evidence on its own.
+Article 45 The evidence shall be presented during the hearings and may be examined by the parties.
+Article 46 Under circumstances where the evidence may be destroyed or lost or difficult to obtain at a later time, a party may apply for preservation of the evidence. If a party applies for preservation of the evidence, the arbitration commission shall submit his application to the basic people’s court in the place where the evidence is located.
+The arbitral tribunal may, as it considers necessary, collect evidence on its own.
+International Arbitration Act (Cap. 143A) (IAA) [Singapore]
+Arbitration Act 1996 [England, Wales, Northern Ireland]
+International Arbitration Act 1974 (IAA) [Australia]
+C. Arbitral Institutions
+Institutional rules deal with document production and feature frequently in international arbitration (as they are usually incorporated in the Parties’ arbitration agreement).
+HKIAC Administered Arbitration Rules (2024)
+ICC Arbitration Rules (2021)
+UNCITRAL Arbitration Rules (2013)
+SIAC, LCIA, various others…
+1. HKIAC Administered Arbitration Rules (2024)
+Scope for document production narrower than for HK court proceedings.
+Art. 22.3
+At any time during the arbitration, the arbitral tribunal may allow or require a party to produce documents, exhibits or other evidence that the arbitral tribunal determines to be relevant to the case and material to its outcome. The arbitral tribunal shall have the power to admit or exclude any documents, exhibits or other evidence.
+Art. 13.1
+[…] the arbitral tribunal shall adopt suitable procedures for the conduct of the arbitration in order to avoid unnecessary delay or expense, having regard to the complexity of the issues, the amount in dispute and the effective use of technology, and provided that such procedures ensure equal treatment of the parties and afford the parties a reasonable opportunity to present their case.
+2. ICC Arbitration Rules
+The tribunal is not expressly empowered to order document disclosure, but authority is implied.
+Article 25(1) (2021 Rules)
+[t]he Arbitral Tribunal shall proceed within as short a time as possible to establish the facts of the case by all appropriate means,
+Article 25(5)
+may summon any party to provide additional evidence.
+D. International Guidelines
+Guidance is also found in guidelines published by international organizations which can be incorporated into arbitral proceedings:
+IBA Rules on the Taking of Evidence in International Arbitration (IBA Rules)
+Inquisitorial Rules on the Taking of Evidence in International Arbitration (The Prague Rules)
+ICC Arbitration Commission Report on Managing E-Document Production
+CIArb Protocol for E-disclosure in Arbitration
+1. IBA Rules
+IBA Rules are widely accepted as internationally applicable standards / best practices on taking evidence (including document production) in international arbitration.
+A balanced approach taken between civil and common law procedures.
+Scope of production: a document request has to be:
+for specific documents or for specific and narrow categories of documents [3(3)(a)(ii)]
+prima facie relevant to the case and material to its outcome [3(3)(b)]
+for documents
+not in the possession, custody or control of the requesting party [3(3)(c)(i)],
+in the possession, custody or control of the requested party (Article 3(3)(c)(ii)
+not unreasonably burdensome to produce [3(3)(c)(i)]
+Article 9 of the IBA Rules
+The Arbitral Tribunal shall determine the admissibility, relevance, materiality and weight of evidence.
+The Arbitral Tribunal shall, at the request of a Party or on its own motion, exclude from evidence or production any Document […] for any of the following reasons:
+lack of sufficient relevance to the case or materiality to its outcome;
+legal impediment or privilege under the legal or ethical rules determined by the Arbitral Tribunal to be applicable…;
+unreasonable burden to produce the requested evidence;
+loss or destruction of the Document that has been shown with reasonable likelihood to have occurred;
+grounds of commercial or technical confidentiality that the Arbitral Tribunal determines to be compelling;
+grounds of special political or institutional sensitivity […]; or
+considerations of procedural economy, proportionality, fairness or equality […].
+The Arbitral Tribunal may, at the request of a Party or on its own motion, exclude evidence obtained illegally.
+2. Competitor to IBA Rules: Prague Rules

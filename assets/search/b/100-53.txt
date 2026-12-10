@@ -1,0 +1,76 @@
+Other services: Technical support, document management, etc.
+Organizing an arbitration hearing can be a significant logistical operation. Throughout this process, it is critical to:
+Document all incurred costs carefully
+Assess whether each cost is reasonable
+Consider early agreements with the other party on shared costs where possible
+(3) Costs Incurred by the Parties
+This typically includes:
+Legal representation fees
+Expert witness fees
+Travel-related expenses (e.g., airfare, accommodation for counsel, witnesses, and experts)
+3. The Importance of Cost Management
+At the end of the arbitration, you will need to present a comprehensive list of all your costs.
+While there is no guarantee that the tribunal will award you full recovery, proper documentation and reasonable justification for each cost will significantly strengthen your position. You must be able to clearly explain why each cost was necessary.
+A. Institutional arbitration
+In arbitration, the issue of costs is an important consideration, particularly after an application has been made and the tribunal decides on its jurisdiction. This process can already involve substantial submissions and hearings, resulting in costs up to that point. These costs may be incurred before any further proceedings, such as enforcement, occur, particularly when there is an amendment to the tribunal or a ruling regarding jurisdiction.
+1. Tribunal and Administrative Costs Overview
+Note that this discussion only covers the legal costs associated with the proceedings. It does not include institutional fees or tribunal fees.
+A quick reference point: The average costs published by HKIAC (Hong Kong International Arbitration Centre) from 2013 and 2023 have not yet been updated to reflect the most recent changes over the past year.
+If you visit the HKIAC website, you can get a clear impression of how much you typically pay for the tribunal and administrative services in an arbitration.
+On average, the cost is around USD 161,000 to 162,000.
+However, it’s important to understand that as the amount in dispute increases, these costs add up significantly. The higher the value of the dispute, the more expensive it becomes to pay for the services of the HKIAC and the tribunal.
+At first glance, USD 160,000 may sound like a relatively high amount.
+But in reality, this figure usually represents only a small fraction of the overall costs involved in running a large, complex arbitration.
+To illustrate:
+A partner at an international law firm often charges around USD 500 per hour.
+A complex arbitration typically requires a team, not just one senior lawyer.
+You might need:
+Two or three partners
+Two counsel
+Five associates
+In addition to lawyer fees, there are expert fees and travel costs to consider.
+When you add all these elements together, it becomes clear that the costs for the tribunal and the HKIAC are relatively minor compared to the total expenses of the arbitration.
+Advance/Deposit on costs
+Why is advance/deposit on costs required?
+Fee/Cost
+Amount
+Description
+HKIAC Registration Fee
+HK$ 8,000
+One-off non-refundable fee paid by the claimant upon commencement of the arbitration. A case will be deemed not to have commenced if this fee is not paid.
+HKIAC’s Administrative Fee
+Unless in exceptional circumstances, calculated based on the sum in dispute
+[Capped at HKD400,000)
+Calculated based on the amount in dispute and in accordance with Schedule 1 of the HKIAC Rules.
+The parties are jointly and severally liable for the Administrative Fees.
+Advance/Deposit required by HKIAC
+HK$100,000 (sole arbitrator)
+HK$200,000 (3 arbitrators)
+HKIAC will ask each side to advance deposits to cover the fees and expenses of the Tribunal.
+It is HKIAC’s current practice to ask each side to make payment for this purpose and to make such a request within 15 days from when the respondent party has received the Notice of Arbitration.
+See Article 41 of HKIAC Rules – Deposits for Costs.
+2. High-Value Disputes: Costs Scale Up but Proportion Remains Small
+For very complex cases, such as those involving hundreds of millions of US dollars, the tribunal and administrative costs will, of course, be higher than USD 160,000.
+Even then, their share remains small compared to the overall cost of conducting the arbitration.
+➡️ Key point:
+Although clients often worry about tribunal and administrative costs, they are usually not the main financial burden in arbitration proceedings.
+B. Europe
+Losing party can be compelled to pay the legal costs of the winning party.
+E.g., English Arbitration Act, 1996 §61(2) Act provides that, absent contrary agreement, “the tribunal shall award costs on the general principle that costs should follow the event except where it appears to the tribunal that in the circumstances this is not appropriate in relation to the whole or part of the costs.”
+UK Arbitration Act 2025 allows tribunals to make a cost order even if they or a court have decided the tribunal has no jurisdiction.
+C. United States
+Principally in the context of domestic arbitrations, a number of U.S. courts have held that arbitrators lack the power in an US-seated arbitration under the U.S. Federal Arbitration Act to award legal fees unless the parties have expressly conferred this authority on the tribunal – the so-called “American Rule” against fee-shifting.
+Recently however, a number of U.S. courts have concluded that arbitrators have implied authority to award attorneys’ fees.
+Moreover, as a practical matter, the “American Rule” should generally have little influence on the standards adopted by international arbitral tribunals seated in the United States.
+D. International commercial arbitration
+Tribunal can assess the legal costs between the two parties as it finds appropriate.
+Most institutional arbitration rules expressly grant arbitral tribunals the power to award the costs of the arbitration (including legal costs).
+Even where applicable institutional rules are silent on costs, the parties’ arbitration agreement should be interpreted to impliedly grant such authority to the tribunal.
+2021 ICC Rules Article 38(4) “The final award shall fix the costs of the arbitration and decide which of the parties shall bear them or in what proportion they shall be borne by the parties.” The “costs of the arbitration” are defined to include “reasonable legal and other costs” (Article 38(1))
+2020 LCIA Rules provide for the arbitral tribunal to “decide the proportions in which the parties shall bear” the costs of the arbitration (as fixed by the LCIA Court) (Article 28.2), as well as to “have the power to decide by an order or award that all or part of the legal or other expenses incurred by a party (the “Legal Costs”) be paid by another party.” (Article 28.3) Absent contrary agreement, “costs should reflect the parties’ relative success and failure in the award or arbitration or under different issues, except where it appears to the Arbitral Tribunal that in the circumstances the application of such a general principle would be inappropriate under the Arbitration Agreement or otherwise.” (Article 28.4)
+2018 HKIAC Rules provide that the arbitral tribunal may apportion all or part of the costs of the arbitration (Article 34.3). The arbitral tribunal shall determine the costs of the arbitration in one or more orders or awards (Article 34.1). “Costs of the arbitration” include legal costs (Article 34.1).
+2025 SIAC Rules Tribunal has the power to order in the award that all or a part of a party’s legal or other costs shall be paid by another party. In exercising its power, the Tribunal shall take into account such circumstances as it considers relevant including the conduct of the parties during the proceedings. (Article 58.1).
+IV. Costs estimation and allocation
+A. Costs Allocation
+1. Principles Governing the Allocation of Costs
+(1) The General Rule: Costs Follow the Event

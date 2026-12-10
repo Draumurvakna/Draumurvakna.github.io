@@ -1,0 +1,98 @@
+There is an increasing movement in arbitration towards being more environmentally friendly. This includes initiatives like the Green Pledge, which encourages parties to:
+Minimize paper usage.
+Avoid unnecessary printing.
+Use electronic submissions whenever possible to reduce the environmental impact.
+H. Document Discovery
+1. Civil law vs Common law in Evidence Gathering
+In civil law countries (like France, Germany, Mainland China):
+➔ The judge is very active.
+➔ The judge gathers evidence, asks questions, and leads the investigation.
+In common law countries (like UK, US, Hong Kong):
+➔ The parties (lawyers) are in charge.
+➔ Each side finds its own evidence through a process called discovery (asking the other side to give documents, answer questions, etc.).
+In international arbitration, we mix these two styles:
+➔ Parties still collect evidence.
+➔ But the arbitral tribunal (the arbitrators) can also manage the process, making sure it is fair and efficient.
+Arbitration is one area where civil law and common law approaches have a unique blend. There’s a mix of both systems: parties may have to gather evidence, but the tribunal often has a role in overseeing the process to ensure fairness and efficiency.
+2. Gold Standard: IBA Rules on Evidence (especially Article 3)
+The International Bar Association (IBA) Rules are considered the gold standard for how evidence should be handled in international arbitration.
+IBA Rules = International Bar Association Rules.
+They are not binding law, but they are the most respected “soft law” guide for how evidence should be handled in international arbitration.
+Article 3 of the IBA Rules is very important:
+It sets general principles for gathering evidence.
+The goal is to make sure:
+Both sides are treated equally.
+The process is fair and transparent.
+Each side gets a proper opportunity to present their case.
+The IBA Rules help arbitrators and parties avoid confusion and set clear standards for what’s acceptable when requesting and handling evidence.
+3. Anticipated Process vs Reality: Discovery in Arbitration
+Discovery = the phase where each party asks the other for documents, evidence, etc.
+Using Redfern Schedules: A Redfern Schedule is a tool to organize discovery requests clearly.
+It usually has a simple table format with these columns:
+Document Requested
+Relevance and Materiality
+Response
+Tribunal Decision
+Each request will say:
+What document is wanted?
+Why is the document important for the case?
+What time period or specific issue is involved?
+✅ Why use Redfern Schedules?
+They make the discovery process structured, clear, and easier to manage.
+They help tribunals quickly see what’s disputed and make rulings.
+4. Timetable for Discovery
+Timetable for submission, response, reply, determination by Tribunal
+A timetable is established for:
+Submission of discovery requests by the requesting party.
+Responses to requests: The other party must provide or object to the documents.
+Replies and determinations by the tribunal: The tribunal will review any disputes and may issue orders regarding the requests.
+Review, reformulating requests, redaction, partial production, half-hearted compliance and adverse inferences
+After the initial discovery requests, parties may review the documents received and may need to reformulate their requests if the evidence isn’t sufficient or relevant. This could lead to:
+Redaction (removing sensitive information from documents).
+Partial production (producing only parts of the requested documents).
+Half-hearted compliance (where parties don’t fully comply with discovery orders).
+If a party fails to comply with discovery requests, the tribunal may draw adverse inferences, meaning they may assume that the withheld evidence would have been harmful to the party’s case.
+e.g. If a party refuses to hand over an important document, the tribunal might assume that document would not support their case.
+Discovery in international arbitration is where civil and common law approaches meet, and it follows guidelines like the IBA Rules on Evidence. The process usually involves using Redfern Schedules for document requests, and the tribunal sets a clear timetable for submissions and responses. There may be issues such as redactions, partial production, or half-hearted compliance. If a party fails to fully comply, the tribunal might make adverse inferences.
+I. Witness Evidence
+1. PO1 and Mandatory Content for Statements
+A Procedural Order (PO1) is typically issued by the tribunal at the start of the arbitration to set the rules and deadlines for the procedure. One of the things it often covers is the content required for witness statements. These statements must contain the following:
+Identity, role, relationship to party and dispute
+The statement must clearly identify the witness (e.g., name, occupation), their role in the case, and their relationship to the parties involved in the dispute.
+Description of education and qualifications
+The witness needs to provide a brief background of their education and qualifications, particularly if they are an expert witness.
+Affirmation of truth of the statement
+The witness must affirm that their statement is true to the best of their knowledge and belief.
+Statements of fact and basis for knowledge belief
+The witness should clearly state what facts they know, how they know them, and the basis of their knowledge or belief. This ensures that the tribunal understands where the information is coming from.
+Supporting documentary evidence
+Any documentary evidence that supports the witness’s statement must be included to provide context or proof of their claims.
+2. Timing of statements
+The timing for submitting witness statements depends on the style of submissions agreed upon by the parties and the tribunal:
+Memorial Style (together with pleadings)
+In this approach, the witness statements are submitted alongside the pleadings. This means that both the legal arguments (pleadings) and witness statements are presented at the same time.
+Pleadings Style (after pleadings discovery but before experts)
+In this approach, witness statements are submitted after the pleadings and discovery phases but before the expert reports are filed. This allows the parties to exchange evidence and arguments before involving experts.
+3. Key Questions for Witness Statements
+1
+💡 To stand as evidence in chief?
+Normally, when a witness testifies, they need to speak directly in the hearing to present their side — this is called giving evidence-in-chief.
+However, in international arbitration:
+Instead of having the witness speak everything out loud, their written witness statement can replace the oral evidence-in-chief.
+This saves time during hearings.
+The written statement becomes their official main testimony (“primary evidence”).
+✅ Practical result:
+During the hearing, the witness does not need to re-read their statement.
+They can go straight to cross-examination by the other party.
+Example: A witness writes a 10-page statement explaining what happened in a contract dispute. In the hearing, they just confirm the statement is true, and then the other party immediately starts questioning them.
+1
+💡 To be available for cross-examination?
+After a witness statement is submitted:
+The opposing party usually has the right to cross-examine the witness.
+Cross-examination means asking tough questions to test whether the witness is credible, truthful, or consistent.
+✅ Why important:
+Without cross-examination, a witness’s story might go unchallenged.
+Cross-examination helps the tribunal assess the reliability of the witness.
+Practical point: If a party submits a witness statement but refuses to produce the witness for cross-examination, the tribunal may give little or no weight to that statement.
+1
+💡 To be in the hearing room before giving evidence?

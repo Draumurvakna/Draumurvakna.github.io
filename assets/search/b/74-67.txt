@@ -1,0 +1,48 @@
+Alternative Definition of “Binding”
+According to Arbitration Agreement : 根据仲裁协议：
+An award is “binding” if the arbitration agreement specifies it as final or binding, regardless of subsequent judicial challenges. 如果仲裁协议指定该裁决为最终裁决或具有约束力，则该裁决具有“约束力”，无论随后的司法质疑如何。
+The parties’ agreement is paramount, as mandated by Article V(1)(e), emphasizing the importance of consent regarding the binding nature of the award. 根据第五条第（1）款（e）项的规定，双方的同意至关重要，强调了就裁决的约束力而言同意的重要性。
+In conclusion, understanding the concept of “binding” awards under the New York Convention is critical for ensuring their international recognition and enforcement. The nuanced definitions and the emphasis on the parties’ agreements play a significant role in this legal framework, simplifying and reinforcing the arbitration process.
+总之，理解《纽约公约》下“有约束力”裁决的概念对于确保其国际承认和执行至关重要。细致入微的定义和对当事人协议的重视在这一法律框架中发挥着重要作用，简化并加强了仲裁程序。
+Annulment or Suspension of Award in Arbitral Seat 仲裁庭裁决的撤销或暂停
+In international arbitration, the annulment or suspension of an award in its arbitral seat raises critical questions about the recognition and enforcement of such awards in foreign jurisdictions. Article V(1)(e) of the New York Convention provides that an award “may” be denied recognition if it “has been set aside or suspended by a competent authority of the country in which, or under the law of which, that award was made.”
+在国际仲裁中，在其仲裁地撤销或中止裁决会引发有关外国司法管辖区承认和执行此类裁决的关键问题。《纽约公约》第五条第（1）款（e）项规定，如果一项裁决“已被所在国或根据该国法律撤销或中止”，则该裁决“可以”被拒绝承认。颁奖了。”
+Consequences of Annulment 撤销的后果
+The annulment of an arbitral award poses significant challenges:
+仲裁裁决的撤销带来了重大挑战：
+Must courts in foreign states recognize either the annulment judgment or the annulled award? 外国法院必须承认撤销判决或撤销裁决吗？
+Can a foreign court recognize either the judgment or the award consistent with its obligations under the New York Convention and national law? 外国法院是否可以承认符合《纽约公约》和国内法义务的判决或裁决？
+Recognition Under the New York Convention《纽约公约》的承认
+There is no explicit guidance within the New York Convention regarding the effects of annulment or non-recognition. The Convention’s use of permissive language (“may deny recognition”) in Article V(1)(e) suggests that recognition of annulled awards is not strictly prohibited. This silence can be interpreted as a deliberate choice to allow room for national courts to decide based on their own legal frameworks.
+《纽约公约》中没有关于废除或不承认的影响的明确指导。《公约》第五条第（1）款（e）项中使用的宽容性语言（“可以拒绝承认”）表明承认被撤销的裁决并未被严格禁止。这种沉默可以解释为一种刻意的选择，为各国法院根据自己的法律框架做出裁决留出空间。
+Recognition Under National Law 国家法律的认可
+Different national courts have varied in their approach to recognizing annulled awards:
+不同国家的法院承认无效裁决的方法有所不同：
+French Courts : Have long recognized annulled awards. 法国法院：长期以来一直承认被撤销的裁决。
+Belgian, Austrian, Dutch, and English Courts : Tend to follow the French approach, recognizing annulled awards. 比利时、奥地利、荷兰和英国法院：倾向于遵循法国的做法，承认被撤销的裁决。
+U.S. Courts : Under certain circumstances, have permitted the recognition of annulled awards. A notable case is Chromalloy Aeroservices v. Arab Republic of Egypt , where a U.S. district court recognized an award made in Egypt despite its annulment by an Egyptian court. The U.S. court interpreted the permissive language of Article V(1) of the New York Convention to mean that the annulment decision permits but does not mandate non-recognition of the award. 美国法院：在某些情况下，允许承认被撤销的裁决。一个著名的案例是 Chromalloy Aeroservices 诉阿拉伯埃及共和国一案，美国地方法院承认在埃及做出的一项裁决，尽管该裁决已被埃及法院废除。美国法院将《纽约公约》第五条第（1）款的许可性语言解释为意味着撤销裁决允许但不强制要求不承认该裁决。
+In conclusion, the flexibilities provided by the New York Convention and the varying interpretations by national courts indicate that annulled arbitral awards can potentially be recognized and enforced in foreign jurisdictions. This adaptability underscores the nuanced balance between respecting national judgments and promoting the enforceability of international arbitral awards.
+总之，《纽约公约》提供的灵活性和各国法院的不同解释表明，被撤销的仲裁裁决有可能在外国司法管辖区得到承认和执行。这种适应性强调了尊重国家判决和促进国际仲裁裁决的可执行性之间的微妙平衡。
+Awards Contrary to Public Policy 违反公共政策的裁决
+Article V(2)(b) of the New York Convention provides a mechanism for refusing the recognition of an arbitral award if that award is contrary to the public policy of the country where enforcement is sought. This clause serves as an “escape device” for contracting states to invoke local law to deny the recognition of awards. The statutory basis for this exception is governed by the law of the enforcement forum, and it is one of the most frequently cited grounds for refusing to recognize an arbitral award.
+《纽约公约》第五条第（2）款（b）项规定了一种机制，如果仲裁裁决违反寻求执行国的公共政策，则可以拒绝承认该裁决。该条款充当了缔约国援引当地法律拒绝承认裁决的“逃避手段”。该例外的法定依据受执行地法律管辖，也是拒绝承认仲裁裁决最常被引用的理由之一。
+Introduction
+Public policy exceptions in international arbitration serve to balance the respect for arbitration with the protection of fundamental legal principles. Article V(2)(b) of the New York Convention underlines this balance by allowing recognition of an arbitral award to be refused if it is contrary to the public policy of the country where enforcement is sought. The term “public policy” can encompass domestic legal standards, but it must also consider international principles to ensure consistency and avoid isolation.
+国际仲裁中的公共政策例外有助于平衡尊重仲裁与保护基本法律原则。《纽约公约》第五条第（2）（b）款强调了这种平衡，如果仲裁裁决违反寻求执行国的公共政策，则允许拒绝承认该裁决。“公共政策”一词可以涵盖国内法律标准，但也必须考虑国际原则，以确保一致性并避免孤立。
+Public Policy in Practice
+National vs. International Standards 国家标准与国际标准：
+Courts often derive public policy from their own legal frameworks (lex fori) but must also align these with internationally accepted norms. 法院通常根据自己的法律框架（法院法）制定公共政策，但也必须将这些政策与国际公认的规范保持一致。
+Examples: German courts emphasizing basic principles of state and economic life, while Hong Kong courts focus on fundamental conceptions of morality and justice. 例子：德国法院强调国家和经济生活的基本原则，而香港法院则侧重于道德和正义的基本概念。
+Judicial Interpretations :
+Important case law from various jurisdictions provides practical interpretations of what constitutes public policy. 来自不同司法管辖区的重要判例法对公共政策的构成提供了实用的解释。
+Courts like the Higher Court of Appeal of Bavaria and Hong Kong Court of Final Appeal have articulated restrictive and internationally aligned definitions of public policy. 巴伐利亚高等上诉法院和香港终审法院等法院已经阐明了公共政策的限制性且国际一致的定义。
+Cases emphasize the need for international coherence, as seen in Colombian and U.S. case law, which warns against excessive national conservatism that could hinder international trade and arbitration. 案例强调了国际一致性的必要性，正如哥伦比亚和美国的判例法所表明的那样，这些案例警告不要出现可能阻碍国际贸易和仲裁的过度国家保守主义。
+Grounds for Non-Recognition 不认可的理由
+Public policy objections typically arise in scenarios involving moral and legal indiscretions such as corruption, unlawful contracts, and excessive punitive measures. 公共政策反对通常出现在涉及道德和法律不当行为的情况下，例如腐败、非法合同和过度惩罚措施。
+Courts are cautious in applying this exception, recognizing its potential to undermine the arbitral process if used excessively. 法院在适用这一例外时持谨慎态度，认识到如果过度使用它可能会破坏仲裁程序。
+International Limits 国际限制
+The New York Convention seeks to prevent contracting states from freely defining public policy in ways that could disrupt the international arbitration framework. 《纽约公约》旨在防止缔约国以可能破坏国际仲裁框架的方式自由定义公共政策。
+Notable decisions like Qinhuangdao Tongda Enter. Dev. Co. and Swiss Federal Tribunal stress the importance of a narrow and restrained approach to invoking public policy. 秦皇岛通达进入等著名决策。开发。公司和瑞士联邦法庭强调以狭隘和克制的方式援引公共政策的重要性。
+In conclusion, the public policy exception under Article V(2)(b) serves as a critical check within the arbitration system, safeguarding essential legal principles without undermining the efficacy and reliability of international arbitration. Courts worldwide are urged to apply this exception judiciously, maintaining a balance between national legal integrity and international arbitration objectives.
+总之，第五条第（2）款（b）项规定的公共政策例外是仲裁制度内的一项关键检查，在不损害国际仲裁有效性和可靠性的情况下维护基本法律原则。敦促世界各地的法院明智地适用这一例外，在国家法律完整性和国际仲裁目标之间保持平衡。
+不可仲裁性：《纽约公约》第五条（2）（a）项下的限制和例外

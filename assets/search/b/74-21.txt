@@ -1,0 +1,45 @@
+In summary, expropriation clauses in investment treaties are crucial for safeguarding foreign investments, ensuring that any state actions resulting in the taking of property are conducted lawfully, with due process, non-discrimination, and appropriate compensation.
+总而言之，投资条约中的征收条款对于保障外国投资、确保任何导致没收财产的国家行动都是合法进行的、经过正当程序、不歧视和适当赔偿至关重要。
+投资条约实践中的公平与公正待遇（FET）
+The Fair & Equitable Treatment (FET) standard plays a crucial role in contemporary investment treaty practice, often standing on par with the rule against unlawful expropriation. FET is designed to protect investors and their investments from unfair and inequitable conduct by host States, encompassing actions that might not necessarily constitute outright expropriation.
+公平和公正待遇标准在当代投资条约实践中发挥着至关重要的作用，通常与反对非法征用的规则相提并论。外国直接投资旨在保护投资者及其投资免受东道国不公平和不公正行为的影响，包括不一定构成直接没收的行为。
+典型的 FET 条款
+A typical FET clause, like the one found in Article 3(2) of the UK-Indonesia Bilateral Investment Treaty (BIT), states: “Investments of nationals or companies of either Contracting Party shall at all times be accorded fair and equitable treatment and shall enjoy full protection and security in the territory of the other Contracting Party.”
+一个典型的外国直接投资条款，如《联合王国-印度尼西亚双边投资条约》第 3 条第 2 款规定：“缔约任何一方的国民或公司的投资在任何时候都应得到公正和公平的待遇，并应在缔约另一方的领土上享有充分的保护和安全。”
+FET 标准组成
+Legitimate Expectations : FET includes protection of the basic expectations that were relied upon by the foreign investor when making the investment, known as “legitimate expectations.” Recent case law trends towards requiring these expectations to be specific rather than general, as seen in cases like Crystallex v Venezuela (2015).
+合理预期：FET 包括保护外国投资者在进行投资时所依赖的基本预期，称为“合理预期”。“最近的判例法趋势是要求这些期望是具体的，而不是一般的，正如在 Crystallex v Venezuela（2015）等案件中所看到的那样。
+Stable Environment : The host State must maintain a transparent, stable, and predictable legal and regulatory environment for the investment, ensuring that investors have a reliable framework within which to operate.
+稳定的环境：东道国必须为投资维持一个透明、稳定和可预测的法律的和管理环境，确保投资者有一个可靠的经营框架。
+Non-Discrimination and Fairness : The host State must refrain from treating investors or their investments in a discriminatory, arbitrary, or unfair manner.
+不歧视和公平：东道国必须避免以歧视、任意或不公平的方式对待投资者或其投资。
+FET 条款的解释
+Due to the broad drafting of FET clauses in most BITs, investor-State tribunals interpret them according to international law. The Vienna Convention on the Law of Treaties (Article 31) mandates that treaty provisions be interpreted in light of the treaty’s object and purpose. Many BITs are designed to promote investment and are therefore intentionally “investor-friendly,” leading to a body of pro-investor FET jurisprudence.
+由于大多数双边投资条约中的 FET 条款措辞宽泛，投资者-国家法庭根据国际法对其进行解释。《维也纳条约法公约》（第 31 条）规定，条约规定应根据条约的目的和宗旨加以解释。许多双边投资条约旨在促进投资，因此有意“对投资者友好”，从而形成了一套有利于投资者的外国直接投资法律体系。
+对 FET 的状态响应
+In response to expansive interpretations favoring investors, States have started to confine the FET standards in their investment treaties. This trend is particularly evident in new multilateral investment treaties. For instance, Article 9.6(2) of the investment chapter of the Trans-Pacific Partnership clarifies that the applicable FET standard for covered investments aligns with the “customary international law minimum standard of treatment of aliens.” This language allows States to argue that the Neer standard applies to FET claims.
+为了应对有利于投资者的广泛解释，各国已开始在其投资条约中限制外国直接投资标准。这一趋势在新的多边投资条约中尤为明显。例如，《跨太平洋伙伴关系协定》投资章节第 9.6（2）条明确规定，适用于所涵盖投资的 FET 标准符合“习惯国际法对外国人的最低待遇标准”。“这一措辞使各国能够辩称，Neer 标准适用于 FET 索赔。
+The Neer Standard
+The Neer v Mexico case (1926) set a high threshold for what constitutes a violation of the treatment standard of aliens under customary international law, requiring conduct amounting to “an outrage, bad faith, willful neglect of duty, or insufficiency of governmental action far short of international standards.” This stringent standard has been applied in some investor-State cases (e.g., Glamis Gold v USA, 2009) but rejected in others (e.g., Mondev International v USA, 2002).
+Neer 诉墨西哥案（1926 年）为构成违反习惯国际法规定的外国人待遇标准的行为设定了很高的门槛，要求行为达到“暴行、恶意、故意玩忽职守或政府行动远远低于国际标准。“这一严格的标准已适用于某些投资者与国家之间的案件（例如，Glamis Gold 诉美国，2009 年），但在其他案件中被驳回（例如，Mondev International 诉美国，2002 年）。
+In summary, the FET standard is a multifaceted protection mechanism in investment treaties, balancing the interests of investors and host States. It requires careful and context-specific interpretation to ensure fair treatment while respecting the sovereignty of host States.
+总之，外国直接投资标准是投资条约中的一种多方面保护机制，平衡了投资者和东道国的利益。这需要根据具体情况进行认真的解释，以确保公平对待，同时尊重东道国的主权。
+投资条约中的最惠国条款
+Most Favoured Nation (MFN) clauses play a critical role in offering substantive protections to investors under international investment treaties. These clauses ensure that each Contracting State extends to investors from the other Contracting State any greater benefit or more favorable treatment that it accords to investors from third countries. The practical significance of MFN clauses can be observed in several key areas:
+最惠国条款在根据国际投资条约向投资者提供实质性保护方面发挥着关键作用。这些条款确保每一缔约国给予另一缔约国的投资者以其给予第三国投资者的任何更大的利益或更优惠的待遇。最惠国条款的实际意义可从几个关键领域看出：
+Importing Substantive Protections : MFN clauses can be utilized to import substantive protections and standards that might not be expressly included in the applicable Investment Treaty. This allows investors to benefit from more robust protections available in treaties with other countries.
+实质性保护：最惠国条款可用于引入可能未明确列入适用的《投资条约》的实质性保护和标准。这使投资者能够从与其他国家签订的条约中获得更强有力的保护。
+Improving Existing Protections : Investors can leverage MFN clauses to enhance the substantive protections and standards already contained in the applicable Investment Treaty. This improvement ensures more comprehensive and effective protection of their investments.
+加强现有保护：投资者可以利用最惠国条款来加强适用的投资条约中已经包含的实质性保护和标准。这一改进确保更全面和有效地保护他们的投资。
+Avoiding Unfavorable Carve-Outs : MFN clauses can help investors avoid unfavorable carve-outs or specific exceptions within the Investment Treaty. By invoking MFN provisions, investors can ensure they are not subject to less favorable terms compared to those granted to others.避免不利的分拆：最惠国条款可以帮助投资者避免投资条约中的不利例外或具体例外。通过援引最惠国条款，投资者可以确保他们不会受到比给予其他人的条件更优惠的条件。
+However, the effectiveness of MFN clauses is conditional upon the treaty program of the host State. The host State must have provided a “better deal” to investors from other countries for the MFN clause to have substantial value.
+然而，最惠国条款的效力取决于东道国的条约方案。东道国必须向其他国家的投资者提供“更好的交易”，使最惠国条款具有实质价值。
+管辖权条款
+It is important to note that jurisdictional provisions of an investment treaty, such as its arbitration clauses, are generally not covered by MFN treatment. Most arbitrators do not permit MFN clauses to be used to import a more advantageous arbitration agreement. Despite this prevailing view, there remain arguments within the arbitration community that justify attempts to use MFN clauses to secure better jurisdictional terms.
+值得注意的是，投资条约的管辖权条款，例如其仲裁条款，通常不属于最惠国待遇的范围。大多数仲裁员不允许使用最惠国条款来引入更有利的仲裁协议。尽管有这种普遍看法，但仲裁界仍有一些论点认为，试图利用最惠国条款来确保更好的管辖权条件是有道理的。
+In summary, MFN clauses in investment treaties offer significant strategic advantages for investors by enhancing protections, avoiding disadvantages, and ensuring that they are treated no less favorably than investors from third countries. Their application, however, depends on the specific treaty landscape of the host State.
+总之，投资条约中的最惠国条款通过加强保护、避免不利条件并确保投资者得到不低于第三国投资者的待遇，为投资者提供了重要的战略优势。然而，这些原则的适用取决于东道国的具体条约情况。
+国民待遇概述
+National Treatment is a pivotal concept in both trade and investment law, aimed at ensuring non-discriminatory conditions for foreign investors and imported products relative to their domestic counterparts. This standard fosters a level playing field and promotes fair competition within host markets.
+国民待遇是贸易和投资法中的一个关键概念，旨在确保外国投资者和进口产品相对于国内同行的非歧视性条件。这一标准促进了公平竞争，并促进了东道国市场内的公平竞争。
+贸易法

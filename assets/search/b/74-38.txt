@@ -1,0 +1,46 @@
+Diligence in conducting arbitration is critical, as parties expect efficient resolution of disputes. Institutional rules, like those of the ICC, often set time limits for rendering awards to ensure prompt resolution. Arbitrators must manage their availability to balance other commitments and avoid delays in proceedings.
+勤勉地进行仲裁至关重要，因为当事人期望有效解决争议。机构规则（例如国际刑事法院的规则）通常会设定裁决的时间限制，以确保及时解决。仲裁员必须管理其可用性，以平衡其他承诺并避免诉讼程序延误。
+Obligation to Apply Law
+The primary role of an arbitrator is to provide legally binding decisions by applying the appropriate legal principles. The duty to adjudicate means adhering strictly to the law unless the parties have agreed to resolve disputes based on principles like ex aequo et bono or as amiable compositeurs. Arbitrators must remain within their mandate without overstepping into investigative roles.
+仲裁员的主要作用是通过应用适当的法律原则提供具有法律约束力的裁决。裁决义务意味着严格遵守法律，除非双方同意根据公平等原则或友好调解者等原则解决争端。仲裁员必须恪尽职守，不得超越调查职责。
+The obligations and responsibilities of international arbitrators are designed to maintain the high standards expected in international arbitration. Ensuring disclosure of potential conflicts, exercising due care and skill, conducting proceedings diligently, and applying the law appropriately are fundamental to the credibility and effectiveness of the arbitration process. These responsibilities safeguard the interests of the parties involved and uphold the integrity of the international arbitration framework.
+国际仲裁员的义务和责任旨在维持国际仲裁的高标准。确保披露潜在冲突、运用应有的谨慎和技巧、勤勉地进行诉讼程序以及适当地适用法律，是仲裁程序可信性和有效性的基础。这些责任维护了当事人的利益并维护了国际仲裁框架的完整性。
+仲裁员不委托职责的义务
+The core duties of an arbitrator include attending hearings, deliberations, and analyzing submissions and evidence. These responsibilities are non-delegable, meaning arbitrators must personally perform them to maintain the process’s integrity. However, arbitrators can seek assistance for non-decisional tasks such as clerical work or from junior lawyers without infringing on their evaluative functions.
+仲裁员的核心职责包括参加听证会、审议以及分析意见和证据。这些职责是不可委托的，这意味着仲裁员必须亲自履行这些职责以保持流程的完整性。然而，仲裁员可以就文书工作等非决策性任务或初级律师寻求帮助，而不会侵犯其评估职能。
+Use of Administrative Secretaries
+The involvement of administrative secretaries is common, but their role must be strictly administrative. According to the ICC Secretariat Note Concerning the Appointment of Administrative Secretaries by Arbitral Tribunals, 6(2) ICC Ct. Bull. 77, 78 (1995) , secretaries must not influence the tribunal’s decisions or participate in the decision-making process. Similarly, the HKIAC Guidelines on the Use of a Secretary to the Arbitral Tribunal provide clear boundaries for secretaries’ involvement. The Yukos Arbitration case illuminates the potential issues with overstepping secretaries’ mandates, reminding tribunals to exercise caution.
+行政秘书的参与很常见，但他们的角色必须严格是行政性的。根据国际商会秘书处关于仲裁庭任命行政秘书的说明，6(2) ICC Ct.公牛。77, 78（1995），秘书不得影响仲裁庭的决定或参与决策过程。同样，《香港国际仲裁中心仲裁庭秘书使用指南》为秘书的参与规定了明确的界限。尤科斯仲裁案揭示了超越秘书职权的潜在问题，提醒仲裁庭谨慎行事。
+按照当事人仲裁协议进行仲裁的义务
+Arbitrators must conduct the arbitration in line with the parties’ agreement. This includes procedural matters such as disclosures, hearings, and timetables. However, arbitrators must ensure that adherence to such agreements does not result in a breach of mandatory laws. In instances where the agreed procedures are unrealistic or inappropriate, arbitrators are obligated to consult the parties to rectify any violations of applicable mandatory laws.
+仲裁员必须按照当事人的约定进行仲裁。这包括披露、听证会和时间表等程序事项。然而，仲裁员必须确保遵守此类协议不会导致违反强制性法律。如果商定的程序不切实际或不适当，仲裁员有义务与当事人协商纠正任何违反适用强制性法律的行为。
+When institutional arbitration rules are chosen by the parties, these rules grant arbitrators the power to determine procedural matters. Institutional rules provide a structured framework, ensuring that procedural determinations are consistent and fair while respecting the parties’ autonomy.
+当当事人选择机构仲裁规则时，这些规则赋予仲裁员决定程序事项的权力。制度规则提供了一个结构化的框架，确保程序决定的一致性和公平性，同时尊重当事人的自主权。
+In conclusion, understanding the arbitrator’s non-delegation obligations and adhering to parties’ agreements are foundational to the arbitration process. These obligations ensure that arbitrators maintain their responsibility, integrity, and impartiality, upholding the arbitration’s role as an effective dispute resolution mechanism.
+总之，了解仲裁员的非委托义务并遵守当事人的协议是仲裁程序的基础。这些义务确保仲裁员保持责任、诚信和公正，维护仲裁作为有效争议解决机制的作用。
+保密义务
+仲裁程序中的保密义务是基本义务并得到广泛认可。尽管某些框架缺乏明确的保密规定，但仲裁的准司法性质本质上要求保密。道德准则进一步强化了这一要求，确保所有各方遵守诚信和谨慎的标准。
+A landmark example underscoring the significance of confidentiality is the case Himpurna Cal. Energy Ltd v. Republic of Indonesia . The tribunal emphasized that probing the secrecy of deliberations is improper and that maintaining confidentiality is essential to protect arbitrators’ independent judgment. 强调保密重要性的一个具有里程碑意义的例子是 Himpurna Cal 的案例。能源有限公司诉印度尼西亚共和国。仲裁庭强调，探究审议的保密性是不适当的，保密对于保护仲裁员的独立判断至关重要。
+Institutional Rules Imposing Confidentiality
+ICDR Rules (Art. 37) : Confidentiality of disclosed information is mandatory unless required by law or mutually agreed otherwise by the parties. ICDR 规则（第 37 条）：除非法律要求或双方另有约定，否则披露信息的保密性是强制性的。
+LCIA Rules (Art. 30(2)) : Tribunal deliberations are confidential, except under specific arbitration articles. LCIA 规则（第 30(2) 条）：除特定仲裁条款外，仲裁庭的审议是保密的。
+2012 Swiss Rules (Art. 44) : Confidentiality of awards, orders, and arbitration materials is mandatory unless legal obligations necessitate disclosure. 2012 年瑞士规则（第 44 条）：除非法律义务需要披露，否则裁决、命令和仲裁材料的保密性是强制性的。
+2013 HKIAC Rules (Art. 42) : Disclosure of arbitration-related information is prohibited unless agreed otherwise by the parties. 2013 HKIAC 规则（第 42 条）：除非当事人另有约定，否则禁止披露仲裁相关信息。
+2010 SCC Rules (Art. 46) : SCC and the Arbitral Tribunal are obligated to maintain confidentiality. 2010 年 SCC 规则（第 46 条）：SCC 和仲裁庭有保密义务。
+2013 SIAC Rules (Art. 35(1)) : All arbitration proceedings and related matters are confidential. 2013 SIAC 规则（第 35(1) 条）：所有仲裁程序及相关事项均保密。
+Obligation to Propose Settlement
+The role of arbitrators in proposing settlements varies significantly across different legal systems. There is no universal consensus on whether arbitrators should take an active role in proposing settlements.
+仲裁员在提出和解方案中的作用在不同的法律体系中存在很大差异。对于仲裁员是否应在提出和解方案中发挥积极作用，目前尚未达成普遍共识。
+Civil Law Jurisdictions
+In some civil law jurisdictions, arbitrators are empowered and sometimes required to facilitate settlements. For instance:
+在一些大陆法系司法管辖区，仲裁员被授权，有时甚至被要求促进和解。例如：
+Netherlands Code of Civil Procedure (Art. 1043) : Arbitrators may order parties to appear for settlement discussions at any stage. 荷兰民事诉讼法典（第 1043 条）：仲裁员可以命令当事人在任何阶段出席和解讨论。
+Japanese Arbitration Law (Art. 38(4)) : Arbitrators can attempt settlements if the parties consent, integrating collaborative dispute resolution into the arbitration process. 日本仲裁法（第 38(4) 条）：如果当事人同意，仲裁员可以尝试和解，将协作争议解决纳入仲裁程序。
+Common Law Jurisdictions
+Conversely, in common law jurisdictions, it is uncommon for arbitrators to propose settlements actively. However, arbitrators who also serve as mediators or conciliators may engage in such practices, bridging the gap between different dispute resolution methods.
+相反，在普通法法域，仲裁员主动提出和解方案的情况并不常见。然而，兼任调解员或调解员的仲裁员也可能会采取此类做法，以弥合不同争议解决方法之间的差距。
+Research on Settlement Proposals
+Academic research, such as S. Ali’s Resolving Disputes in the Asia Pacific Region , highlights the diverse approaches to settlement proposals in arbitration across different legal traditions. S. Ali 的《亚太地区争议解决》等学术研究强调了不同法律传统下仲裁中解决建议的不同方法。
+International arbitrators play a crucial role in ensuring confidentiality and, where appropriate, facilitating settlements. These obligations are vital for maintaining the integrity, efficiency, and impartiality of the arbitration process, accommodating the diverse needs and expectations of parties involved in international disputes. Understanding these obligations enables arbitrators and parties to navigate arbitration proceedings with confidence and ethical adherence.
+国际仲裁员在确保保密并酌情促进和解方面发挥着至关重要的作用。这些义务对于维护仲裁程序的完整性、效率和公正性、满足国际争议当事人的不同需求和期望至关重要。了解这些义务使仲裁员和当事人能够充满信心并遵守道德规范地进行仲裁程序。
+完成其任务的义务

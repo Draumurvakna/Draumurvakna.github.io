@@ -1,0 +1,69 @@
+Without enquiring into the tribunal’s reasoning, the Court found that the tribunal had made a very careful analysis of the facts and concluded that the Contract was not an illegal contract, that it was not procured by corruption and that any misconduct was of no material consequence to the Contract subsequently entered into.
+The Court placed particular importance on the lack of any “fresh evidence which might have been some justification for refusing to enforce the award” and concluded, in the circumstances, it was not prepared to interfere with the tribunal’s award.
+⚖️ Karaha Bodas Co. LLC v. Perusahaan Pertambangan Minyak Dan Gas Bumi Negara (2009) 12 HKCFAR 84
+Court of Final Appeal held that “an award which has been obtained by fraud plainly comes within this category”. Applicant alleged, inter alia, fraud and lack of good faith due to recently discovered documents. Court was not satisfied that applicant had “established a prima facie case of fraud, bad faith or lack of good faith which had a reasonable prospect of success.”
+C. Bias
+Bias (whether real or perceived) can also be a reason to challenge an award, falling under the broader public policy concern about due process.
+1. Why Bias Matters
+✅ Arbitrators must be independent and impartial under:
+Institutional rules (e.g., ICC, HKIAC).
+National laws (e.g., UNCITRAL Model Law jurisdictions).
+✅ Disclosure:
+Arbitrators must disclose any circumstances giving rise to justifiable doubts about impartiality.
+If disclosed and accepted, parties waive later objections.
+If not disclosed and later discovered → possible challenge on public policy grounds.
+Public Policy Link: After an award is issued, if a serious bias issue is uncovered, it can justify setting aside the award.
+2. Important Cases
+Case
+Key Takeaway
+Gao Haiyan v Keeneye (2011, Hong Kong)
+Meeting at a hotel between an arbitrator and a party’s rep caused concern, but: (1) bias must be assessed by fair-minded observer test, (2) arb-med is accepted if no objection during arbitration → no refusal to enforce.
+Paloma v Capxon (2018, Hong Kong)
+Alleged bias against a Japanese tribunal. Court found no evidence of real bias — stressed that refusal must be based on conduct that is fundamentally offensive to morality or justice.
+⚖️ Gao Haiyan and Another v Keeneye Holdings Ltd and Another
+CFI [2011] HKEC 514
+Keeneye applied to set aside the court’s order enforcing the Award complaining that the Tribunal was biased in granting the Award since the Secretary General of the Arbitration Commission and one of the arbitrators in the Tribunal (the arbitrator nominated by Gao) had a dinner in the Xian Shangri-La Hotel with one of Keeneye’s representative three months before the Award was issued.
+The Court focused on assessing whether the award was made in circumstances which would cause a fair-minded observer to apprehend a real possibility of bias on the part of the Tribunal
+The Court also considered two competing public policy considerations at play in this case, namely (1) where the parties have opted for arbitration, they should be held to their choice and the resultant award should normally be enforced by the court and (2) it would be wrong to uphold an award tainted by an appearance of bias.
+CACV 79/2011
+Arbitrators can act as mediators during the course of the arbitration (“arb-med“)
+Keeneye had failed to raise any objection to the “arb-med” procedure during the arbitration itself, and had therefore waived its right to do so in the enforcement proceedings
+The “arb-med” procedure adopted in this case did not disclose apprehended bias giving rise to an issue of public policy
+⚖️ Paloma Co. Ltd. v. Capxon Electronic Industrial Co. Ltd. [2018] HKCFI 1147
+Court rejected a public policy challenge to an award rendered by a tribunal in Japan. The Respondent applied to set aside leave to enforce the Award, alleging that the tribunal’s conduct was biased.
+Court found that there was no evidence of bias on the part of the tribunal, nor any error or matter which would warrant setting aside the award. Court focused on basic concepts of morality, justice and public policy.
+In order to refuse a Convention award on public policy or actual bias grounds, it must be so fundamentally offensive to the jurisdiction’s notions of morality and justice that it could not reasonably be overlooked.
+3. Short Key Ideas
+Fair-minded observer test: Would a reasonable person suspect bias?
+Waiver: If a party knows but doesn’t object during the arbitration, it loses the right to complain later.
+High threshold: Only serious bias — fundamentally offensive to justice — justifies setting aside or refusal.
+D. Due Process
+Due process is one of the most fundamental principles courts protect when reviewing awards.
+1. Introduction
+What constitutes a due process violation?
+A party was not given a fair chance to present its case.
+A party did not receive proper notice.
+A tribunal decided an issue without even explaining the reasoning or without considering arguments properly.
+A tribunal issues a decision without applying the legal principles or evidence that parties submitted.
+A tribunal ignores key issues that the parties raised.
+Important Nuance:
+Some arbitral institutions (e.g., ICDR, AAA) allow parties to agree to awards without detailed reasoning.
+However, courts still require minimum fairness — parties must understand the basis of the tribunal’s decision.
+Short reasons are acceptable, but there must be enough to explain how and why the tribunal reached its conclusions.
+2. Important Cases
+Case
+Key Takeaway
+Z v Y (2018, Hong Kong)
+Court set aside enforcement because the tribunal failed to adequately explain dismissal of serious illegality claims. Short reasons are fine — but must address material issues clearly.
+U v A (2017, Hong Kong)
+Procedural mistakes (e.g., rejecting evidence) must be fundamentally unfair to breach public policy. Mere errors in law or evidence decisions are not enough.
+JVL Agro v Agritrade (2016, Singapore)
+Tribunal raised and decided an issue not properly argued by the parties → breach of fair hearing → award set aside. Tribunal must stick to the parties’ pleaded cases.
+BZV v BZW (2021, Singapore)
+Tribunal breached natural justice by using reasoning not connected to the parties’ arguments and failing to consider key issues. Court affirmed need for tribunals to stay within the case.
+⚖️ Z v Y (2018) HKCFI 2342
+it was unclear whether the tribunal had thoroughly considered the issues of illegality raised by the Respondent”, and the Court had “serious reservations as to the reasons given by the tribunal as to why the Respondent’s claims were dismissed.
+In the case of R v F [2012] 5 HKLRD 278 the Hong Kong court set out the necessary scope of such reasoning. The Court found that the reasons given “need not be elaborate or lengthy, provided they could be understood in its proper context”.
+The reasons may be short, so long as the factual and legal basis is explained and the reasoning is expressed to enable the parties to understand how, and why, a finding is made on a material issue, and how a conclusion is reached by the tribunal”.
+The Court therefore set aside the Order under section 95(3)(b) of the AO.
+As a procedural matter, an award should show sufficient reasoning.

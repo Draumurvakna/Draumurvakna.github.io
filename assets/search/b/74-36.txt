@@ -1,0 +1,48 @@
+ICC Rules on Termination and Replacement : The 2017 ICC Rules, Art. 15(1), specify that an arbitrator shall be replaced upon death, upon acceptance by the Court of the arbitrator’s resignation, upon acceptance by the Court of a challenge, or upon the Court’s acceptance of a request jointly made by all parties. These provisions outline clear conditions under which an arbitrator’s contract can be terminated and ensure a structured approach to replacing arbitrators. 2017 年国际商会规则，第 1 条第 15(1) 条规定，仲裁员在死亡、法院接受仲裁员辞职、法院接受质疑或法院接受各方共同提出的请求后，应予以替换。这些条款概述了终止仲裁员合同的明确条件，并确保采用结构化方法更换仲裁员。
+Voluntary Resignation and National Regulations : Arbitrators are entitled to resign from their mandate under certain circumstances, which consequently terminates their contract. National jurisdictions may impose specific conditions for such terminations. For instance, the French Code of Civil Procedure, Art. 1457(1), requires that an arbitrator must continue their mission until it is completed unless they can demonstrate incapability or a legitimate reason for abstention or resignation. This regulation prevents arbitrary resignation and maintains consistency in arbitration proceedings.
+自愿辞职和国家规定：在某些情况下，仲裁员有权辞去职务，从而终止其合同。国家司法管辖区可能会对此类终止施加特定条件。例如，法国《民事诉讼法典》第 1 条。第 1457(1) 条要求仲裁员必须继续其任务直至任务完成，除非他们能够证明自己无能力或有正当理由弃权或辞职。该规定防止任意辞职并保持仲裁程序的一致性。
+The termination of an international arbitrator’s contract and resignation rules serve to uphold the arbitration process’s fairness, integrity, and efficiency. From naturally concluding the mandate with the final award to early termination under specified circumstances, these rules balance the needs for flexibility and consistency. Understanding these rules is essential for all parties to an arbitration, ensuring they can navigate the process effectively and maintain the arbitration’s credibility.
+国际仲裁员合同终止和辞职规则有利于维护仲裁程序的公平、诚信和效率。从最终裁决的自然结束到特定情况下的提前终止，这些规则平衡了灵活性和一致性的需求。了解这些规则对于仲裁各方都至关重要，以确保他们能够有效地驾驭整个流程并维护仲裁的可信度。
+与仲裁机构签订的合同
+In the realm of international arbitration, parties often opt to resolve disputes through institutional arbitration, where a designated arbitral institution oversees the process. This choice brings with it a set of institutional rules that become incorporated into the arbitrator’s contract, detailing various aspects of the arbitration process.
+在国际仲裁领域，当事人通常选择通过机构仲裁解决争议，由指定的仲裁机构监督整个过程。这种选择带来了一套制度规则，这些规则被纳入仲裁员合同中，详细说明了仲裁过程的各个方面。
+纳入机构规则 Incorporation of Institutional Rules
+When parties agree to institutional arbitration, they implicitly accept the institution’s rules as part of their arbitration agreement. These rules cover the procedures and frameworks that will govern the arbitration, providing a structured path for dispute resolution.
+当事人同意机构仲裁时，他们默认接受该机构的规则作为其仲裁协议的一部分。这些规则涵盖了仲裁的程序和框架，为争议解决提供了结构化的路径。
+Governance of Arbitrators’ Rights
+The institutional rules define key elements of the arbitrator’s role, including:
+机构规则定义了仲裁员角色的关键要素，包括：
+Remuneration : The fees and payments due to the arbitrator for their services. 报酬：仲裁员因提供服务而应支付的费用和付款。
+Challenges to Appointment : Procedures for disputing an arbitrator’s appointment if impartiality or independence is questioned. 对任命的质疑：如果公正性或独立性受到质疑，则对仲裁员的任命提出争议的程序。
+Form of the Award : Specifications for the award, including institutions like the International Chamber of Commerce (ICC) requiring awards to undergo scrutiny to ensure they meet the standards and requirements. 奖项形式：奖项规范，包括国际商会（ICC）等机构要求奖项经过审查以确保其符合标准和要求。
+Arbitrators’ Imperative Role
+While the contractual relationship with the arbitral institution provides a framework, it does not overshadow the core responsibility of arbitrators—to conduct the arbitration proceedings impartially and independently. Arbitrators are bound by their duty to the parties, ensuring fair and unbiased adjudication of the dispute.
+虽然与仲裁机构的合同关系提供了一个框架，但它并没有掩盖仲裁员的核心职责——公正、独立地进行仲裁程序。仲裁员对当事人负有义务，确保对争议进行公平和公正的裁决。
+仲裁协议至上 Arbitration Agreement Supremacy
+The primary contractual obligation in arbitration remains the arbitration agreement between the disputing parties. The contract between the arbitral institution and the arbitrators is ancillary and does not supersede or displace the terms agreed upon by the parties. Instead, it serves to facilitate the procedural aspects of arbitration while preserving the integrity of the parties’ initial agreement.
+仲裁中的主要合同义务仍然是争议双方之间的仲裁协议。仲裁机构与仲裁员之间的合同是辅助性的，不能取代或取代当事人约定的条款。相反，它有助于促进仲裁的程序方面，同时保持双方最初协议的完整性。
+Contracts with arbitral institutions play a crucial role in defining the procedural framework and ensuring the effective administration of arbitration. They incorporate essential institutional rules that govern the arbitrators’ rights and obligations while maintaining the primacy of the arbitration agreement between the parties. This structure ensures a balanced approach that upholds the principles of impartiality and independence in the arbitration process.
+与仲裁机构签订的合同在确定程序框架和确保仲裁的有效管理方面发挥着至关重要的作用。它们纳入了管理仲裁员权利和义务的基本制度规则，同时保持双方之间仲裁协议的首要地位。这种结构确保了平衡的做法，维护仲裁过程中的公正性和独立性原则。
+国际仲裁员的义务
+以裁决方式解决争议
+Arbitrators play a crucial role in resolving disputes in an adjudicatory manner, ensuring that the process is fair, efficient, and impartial. Various national laws and international rules outline the obligations and standards arbitrators must adhere to during arbitration proceedings.
+仲裁员在以裁决方式解决争议方面发挥着至关重要的作用，确保程序公平、高效和公正。各种国家法律和国际规则概述了仲裁员在仲裁程序中必须遵守的义务和标准。
+仲裁员的核心裁决职责 Core Adjudicatory Duty of Arbitrators
+Arbitrators are required to resolve disputes through an adjudicative process, emphasizing a fair and impartial approach. The core duty involves providing both parties with an equal opportunity to present their cases, thus fostering an environment of equity and justice.
+仲裁员必须通过裁决程序解决争议，强调公平、公正。核心职责是为双方提供平等的陈述机会，从而营造公平正义的环境。
+Domestic Statutes
+English Arbitration Act, 1996 (Section 33) : The English Arbitration Act mandates that the arbitral tribunal act fairly and impartially between parties. This includes giving each party a reasonable opportunity to present their case and adopt procedures appropriate to the case’s circumstances to avoid unnecessary delays and expenses. 1996 年英国仲裁法（第 33 条）：英国仲裁法规定仲裁庭在当事人之间公平、公正地行事。这包括为各方提供合理的机会陈述案件并采取适合案件情况的程序，以避免不必要的延误和费用。
+International Legislative Frameworks
+UNCITRAL Model Law (Article 18) : This law underscores the principle of treating parties with equality and ensuring a full opportunity for each party to present their case, forming a cornerstone of international arbitration practices.
+贸易法委员会示范法（第 18 条）：该法强调了平等对待当事人的原则，确保各方都有充分的机会陈述案情，构成了国际仲裁实践的基石。
+Swiss Law on Private International Law (Article 182(3)) : Swiss law requires that the chosen procedure, whether determined by the parties or the tribunal, ensures equal treatment and the right to be heard in an adversarial manner.
+瑞士国际私法法（第 182(3) 条）：瑞士法律要求所选择的程序，无论是由当事人还是法庭决定，都要确保平等待遇和以对抗性方式听取意见的权利。
+Swedish Arbitration Act (§24(1)) : Swedish law mandates that arbitrators give parties the opportunity to present their cases, either in writing or orally, as necessary.
+瑞典仲裁法 (§24(1))：瑞典法律规定，仲裁员应在必要时给予当事人以书面或口头形式陈述案情的机会。
+Brazilian Arbitration Law (Article 13(6)) : Brazilian law specifies that arbitrators must conduct themselves impartially, independently, competently, diligently, and discreetly.
+巴西仲裁法（第 13(6) 条）：巴西法律规定仲裁员必须公正、独立、称职、勤勉和谨慎地行事。
+Institutional Rules
+2010 UNCITRAL Rules (Article 17(1)) : These rules provide the tribunal with discretion in conducting arbitration, mandating that parties be treated equally and given a reasonable opportunity to present their case. The tribunal must also avoid unnecessary delays and expenses.
+2010 年贸易法委员会规则（第 17(1) 条）：这些规则赋予仲裁庭进行仲裁的自由裁量权，要求各方受到平等对待，并给予合理的机会陈述案情。仲裁庭还必须避免不必要的延误和费用。
+2017 ICC Rules (Article 22(4)) : The ICC rules require the arbitral tribunal to act fairly and impartially, ensuring that each party has a reasonable opportunity to present their case
+2017 年国际商会规则（第 22(4) 条）：国际商会规则要求仲裁庭公平、公正地行事，确保各方都有合理的机会陈述案情。

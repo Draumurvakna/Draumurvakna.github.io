@@ -1,0 +1,55 @@
+Every relevant passage in the supporting documents must be highlighted to facilitate easy reference.支持文件中的每一个相关段落都必须突出显示，以便于参考。
+Post-Hearing Submissions 听证会后提交的意见
+The possibility of post-hearing submissions will be determined by the Arbitrator in consultation with the Parties, unless the Parties agree otherwise.听证会后提交意见的可能性将由仲裁员与双方协商确定，除非双方另有约定。
+Case Management Conference 案例管理会议
+A Case Management Conference will be scheduled by the Arbitrator, conducted via video-conference or in person, as agreed upon with the Parties.仲裁员将按照与双方商定的方式安排案件管理会议，通过视频会议或亲自进行。
+Expert Evidence：专家证据
+Expert Conference 专家会议：
+By a set date, the experts from both Parties must confer to identify areas of agreement and disagreement, and provide reasons for any disagreements.在规定日期之前，双方专家必须进行协商，以确定一致和分歧的领域，并提供任何分歧的理由。
+Memorandum or Separate Reports 备忘录或单独报告：
+By the same deadline, a joint memorandum should be prepared by the experts. If a joint document is not feasible, the experts must produce a statement of agreed views and separate reports detailing their differences.在同一截止日期前，专家们应编写一份联合备忘录。如果联合文件不可行，专家们必须提出一致意见的声明和详细说明分歧的单独报告。
+Application to Vacate Procedural Steps 申请腾出程序步骤：
+Provision is made for either party, or both jointly, to apply to the Arbitrator to vacate any procedural steps in the interest of efficiency.为了提高效率，任何一方或双方共同向仲裁员申请撤销任何程序步骤。
+These regulations are designed to streamline the arbitration process, ensuring that it progresses efficiently and transparently while providing opportunities for expert input and maintaining flexibility to adapt to the needs of the parties involved.这些法规旨在简化仲裁程序，确保仲裁程序高效、透明地进行，同时提供专家意见的机会并保持灵活性以适应相关各方的需求。
+Civil law, common law, and other procedures
+In arbitration, procedural conduct is influenced by various intangible factors, including the dynamics between opposing counsel and the preferences of the arbitrators. These elements significantly affect how arbitration is conducted and the methods used to resolve disputes.在仲裁中，程序行为受到各种无形因素的影响，包括对方律师之间的动态和仲裁员的偏好。这些要素极大地影响仲裁的进行方式以及解决争议的方法。
+Intangible Factors Affecting Tribunal’s Discretion :The tribunal’s decisions are often shaped by the cooperation and preferences of the opposing counsel. When counsel works together effectively, it can streamline the arbitration process. Additionally, the personal characteristics of arbitrators—including their age, temperament, intelligence, time commitments, background, and interests—play a crucial role in shaping procedural preferences.
+影响仲裁庭自由裁量权的无形因素：仲裁庭的裁决通常取决于对方律师的合作和偏好。当律师有效合作时，可以简化仲裁流程。此外，仲裁员的个人特征——包括年龄、气质、智力、时间承诺、背景和兴趣——在形成程序偏好方面发挥着至关重要的作用。
+Impact of Arbitrator’s Legal Background :A notable factor influencing procedural decisions is the arbitrator’s legal background. Arbitrators trained in different legal systems, such as Common Law, Civil Law, Islamic Law, or others, bring their distinct procedural approaches to the arbitration process.
+仲裁员法律背景的影响：影响程序决定的一个显着因素是仲裁员的法律背景。接受过普通法、民法、伊斯兰法等不同法律体系培训的仲裁员将其独特的程序方法运用到仲裁过程中。
+Civil Law Procedures
+Civil law follows an inquisitorial process , where the tribunal is primarily responsible for identifying and addressing legal issues. The tribunal actively seeks evidence and probes the factual record. As a result, there is typically less document disclosure and fewer opportunities for cross-examination compared to common law systems.民法程序：民法遵循调查程序，法庭主要负责确定和解决法律问题。仲裁庭积极寻找证据并调查事实记录。因此，与普通法系相比，文件披露和交叉询问的机会通常较少。
+Common Law Procedures
+In contrast, common law systems employ an adversarial process , allowing each party significant freedom to develop and present their arguments. This system involves extensive document disclosure and thorough cross-examinations to uncover the truth.普通法程序：相比之下，普通法体系采用对抗性程序，允许各方有很大的自由来发展和提出自己的论点。该系统涉及广泛的文件披露和彻底的盘问以揭露真相。
+Professor Tercier’s Observations
+Professor Tercier highlights the cultural roots of discovery in legal systems:
+Common Law : Discovery is considered fundamental to the adversarial system, compensating for the tribunal’s lack of inquisitorial powers. It is valued for its role in uncovering the truth to achieve justice between parties.
+普通法：证据开示被认为是对抗制的基础，弥补了法庭调查权力的缺乏。它因其在揭露真相以实现各方之间正义方面的作用而受到重视。
+Civil Law : On the continent, civil procedures aim to establish a “relative truth,” reflecting the perspectives presented by the parties rather than an absolute truth. Here, evidence management lies with the parties’ counsel, who have discretion over the extent of disclosure.
+民法：在大陆法系，民事程序旨在建立“相对真相”，反映当事人提出的观点，而不是绝对真相。在这里，证据管理由当事人的律师负责，他们对披露的程度拥有酌处权。
+In summary, arbitration procedures are deeply influenced by the legal traditions and cultural practices of the arbitrators and the legal systems they represent. Understanding these differences is crucial for navigating the complexities of international arbitration effectively.
+综上所述，仲裁程序深受仲裁员及其所代表的法律体系的法律传统和文化习俗的影响。了解这些差异对于有效应对国际仲裁的复杂性至关重要。
+In the realm of international arbitration, procedural conduct is of paramount importance. The development of internationally accepted procedural guidelines or rules ensures consistency, fairness, and efficiency in arbitration proceedings across different jurisdictions. Key guidelines provided by the International Bar Association (IBA) include the IBA Rules on the Taking of Evidence, IBA Guidelines on the Conflict of Interest, and IBA Guidelines on Party Representation. These guidelines play a crucial role in addressing what is termed “legislitis”—the tendency towards excessive legalism in arbitration.
+在国际仲裁领域，程序行为至关重要。制定国际公认的程序指南或规则可确保不同司法管辖区仲裁程序的一致性、公平性和效率。国际律师协会（IBA）提供的主要指南包括《IBA 取证规则》、《IBA 利益冲突指南》和《IBA 当事人代表指南》。这些指南在解决所谓的“立法主义”（仲裁中过度法律主义的倾向）方面发挥着至关重要的作用。
+Procedural Conduct: Internationalised Approach 程序行为：国际化方法
+Development of Guidelines :The internationalisation of arbitration necessitates the creation of procedural guidelines that are universally acknowledged. These guidelines facilitate a harmonised approach to managing arbitration processes, ensuring that irrespective of the parties’ backgrounds, the conduct of arbitration remains standardized and fair.
+制定指南：仲裁的国际化需要制定普遍认可的程序指南。这些准则有助于采用统一的方法来管理仲裁程序，确保无论当事人的背景如何，仲裁的进行都保持标准化和公平。
+Key Guidelines 主要指导方针：
+IBA Rules on the Taking of Evidence : This set of rules provides a framework for handling evidence in arbitration, ensuring that the process is efficient, economical, and fair.
+IBA 取证规则：这套规则提供了仲裁中处理证据的框架，确保仲裁过程高效、经济和公平。
+IBA Guidelines on the Conflict of Interest : These guidelines help in identifying and addressing potential conflicts of interest in arbitration, thus preserving the integrity of the process.
+IBA 利益冲突指南：这些指南有助于识别和解决仲裁中潜在的利益冲突，从而保持程序的完整性。
+IBA Guidelines on Party Representation : These guidelines offer a structured approach to party representation, promoting ethical practices and fairness.
+IBA 政党代表准则：这些准则提供了政党代表的结构化方法，促进道德实践和公平。
+Need for Guidelines :The existence of such guidelines is critical for several reasons:
+此类指南的存在至关重要，原因如下：
+Consistency and Fairness : Ensures that arbitration proceedings are conducted uniformly and justly across different jurisdictions.一致性和公平性：确保仲裁程序在不同司法管辖区统一、公正地进行。
+Addressing Legislitis : Mitigates the risk of excessive legalism in arbitration, keeping the process streamlined and accessible.解决法律问题：降低仲裁中过度法律主义的风险，保持流程精简且易于使用。
+IBA Rules on the Taking of Evidence: Article 2 - Consultation on Evidentiary IssuesIBA 取证规则：第 2 条 - 证据问题磋商
+Early Consultation :Article 2 mandates the Arbitral Tribunal to consult with the parties at the earliest appropriate time. This early consultation aims to agree on an evidence-taking process that is efficient, economical, and fair.
+早期咨询：第 2 条授权仲裁庭尽早与当事人协商。此次早期磋商旨在就高效、经济且公平的取证流程达成一致。
+Scope of Consultation
+Witness Statements and Expert Reports : Preparation and submission details.证人陈述和专家报告：准备和提交详细信息。
+Oral Testimony : Procedures for taking testimony at hearings.口头证词：在听证会上作证的程序。
+Document Production : Format and requirements for producing documents.文件制作：制作文件的格式和要求。
+Confidentiality : Appropriate confidentiality levels for arbitration evidence.保密性：仲裁证据的适当保密级别。

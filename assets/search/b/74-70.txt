@@ -1,0 +1,53 @@
+In conclusion, while the interpretation of arbitral awards is less prominently featured in international arbitration conventions, it plays a vital role in the clarity and enforceability of arbitral decisions. The framework provided by the UNCITRAL Model Law, supplemented by national legislation and judicial recognition, underscores the importance of maintaining consistency and limitations in the interpretative process. This ensures that arbitration remains an effective and reliable mechanism for dispute resolution.
+总之，虽然仲裁裁决的解释在国际仲裁公约中的地位不那么突出，但它对于仲裁裁决的明确性和可执行性起着至关重要的作用。《贸易法委员会示范法》提供的框架，辅之以国家立法和司法承认，强调了在解释过程中保持一致性和限制的重要性。这确保仲裁仍然是有效且可靠的争议解决机制。
+仲裁裁决的补充
+In the realm of international arbitration, it is crucial to address all claims presented in the proceedings to ensure the completeness and enforceability of arbitral awards. The supplementation of awards allows arbitral tribunals to render additional awards for claims that were presented but omitted in the original award, thereby preventing challenges based on infra petita grounds under annulment proceedings.
+在国际仲裁领域，解决诉讼程序中提出的所有索赔以确保仲裁裁决的完整性和可执行性至关重要。裁决的补充允许仲裁庭对原裁决中提出但遗漏的索赔作出额外裁决，从而防止在撤销程序下基于以下理由提出质疑。
+UNCITRAL Model Law - Article 33(3)
+Article 33(3) of the UNCITRAL Model Law permits an arbitral tribunal to make an additional award as to any claims that were presented during the arbitral proceedings but omitted from the final award. This supplementation must be carried out within a 30-day limit unless the parties have expressly agreed otherwise.
+《贸易法委员会示范法》第 33 条第（3）款允许仲裁庭对仲裁程序期间提出但最终裁决中遗漏的任何索赔作出附加裁决。除非双方另有明确约定，该补充必须在 30 天内进行。
+The mechanism under Article 33(3) serves to prevent infra petita challenges during annulment proceedings under Article V(1)(C) of the New York Convention. Such challenges arise when an award fails to address claims that were presented, leading to potential grounds for partial annulment or refusal of enforcement. It is noteworthy that tribunals are not required to expressly address every part of a claim, as implied rejection or acceptance is permissible.
+第 33 条第（3）款规定的机制旨在防止《纽约公约》第五条第（1）（C）款规定的废止程序中出现以下质疑。当裁决未能解决所提出的索赔时，就会出现此类挑战，从而导致部分废止或拒绝执行的潜在理由。值得注意的是，仲裁庭不需要明确处理索赔的每个部分，因为暗示拒绝或接受是允许的。
+Institutional Rules Allowing Additional Awards
+Numerous institutional arbitration rules also recognize the provision for supplementary awards:
+许多机构仲裁规则也承认补充裁决的规定：
+SIAC Rules 2016 : Rule 33(3) explicitly allows the making of additional awards. SIAC 规则 2016：第 33(3) 条明确允许作出额外裁决。
+HKIAC Rules 2013 : Article 39 authorizes supplementary awards for omitted claims. HKIAC 规则 2013：第 39 条授权对遗漏索赔进行补充裁决。
+VIAC Arbitration Rules 2013 : Article 39 provides for the same. VIAC 仲裁规则 2013：第 39 条有相同规定。
+CEPANI Rules 2013 : Article 1715 §3 covers the procedure for additional awards. 2013 年 CEPANI 规则：第 1715 条第 3 条涵盖了额外奖励的程序。
+ICC Rules 2012 : Although silent on the matter, supplemental awards are permitted if authorized under the Lex Arbitri (the law of the country where the arbitration is seated). 2012 年国际商会规则：虽然没有提及此事，但如果根据仲裁法（仲裁所在地国家的法律）授权，则允许补充裁决。
+By integrating these mechanisms and rules, arbitration frameworks ensure that all presented claims are adjudicated, maintaining the award’s integrity and enforceability. This underscores the tribunals’ adaptability and focus on delivering comprehensive justice within the arbitration process.
+通过整合这些机制和规则，仲裁框架可确保所有提出的索赔都得到裁决，从而保持裁决的完整性和可执行性。这凸显了仲裁庭的适应性以及对在仲裁过程中实现全面正义的关注。
+Post-Award Relief in International Arbitration 国际仲裁中的裁决后救济
+Post-award relief in international arbitration encompasses various mechanisms parties can use to address concerns with the arbitral award. These mechanisms ensure fairness and integrity in the arbitration process and provide parties with options to challenge, revise, or even revoke awards under certain conditions.
+国际仲裁中的裁决后救济包括当事人可以用来解决对仲裁裁决的担忧的各种机制。这些机制确保了仲裁过程的公平性和完整性，并为当事人提供了在某些条件下质疑、修改甚至撤销裁决的选择。
+Remission of an Award to the Arbitral Tribunal 向仲裁庭免除裁决
+One significant post-award relief mechanism is the remission of an award to the arbitral tribunal. When an application to annul an award is filed, there may be a possibility to remit the award back to the tribunal for reconsideration. This can address procedural or substantive issues identified during the annulment process, providing a pathway for rectification.
+一项重要的裁决后救济机制是将裁决免除给仲裁庭。当提出撤销裁决的申请时，可能有可能将裁决退回仲裁庭重新审议。这可以解决撤销过程中发现的程序性或实质性问题，提供纠正途径。
+Revocation or Revision of Fraudulently Obtained Awards 撤销或修改以欺骗手段获得的裁决
+In instances where an award is obtained through fraudulent means or comparable actions, parties can seek to have the award revoked or revised. This ensures that the arbitration process remains equitable and that awards reflect true and fair resolutions of the disputes.
+如果通过欺诈手段或类似行为获得裁决，当事人可以寻求撤销或修改裁决。这确保了仲裁过程保持公平，并且裁决反映了争议的真实和公平的解决方案。
+Institutional Appeals from International Arbitral Awards 国际仲裁裁决的机构上诉
+While most institutional arbitration rules do not offer grounds for internal challenges within the arbitral procedure, leaving parties to pursue setting aside awards through judicial avenues, there are notable exceptions:
+虽然大多数机构仲裁规则没有为仲裁程序中的内部质疑提供理由，使当事人可以通过司法途径寻求撤销裁决，但也有一些值得注意的例外：
+ICSID Convention : ICSID 公约：
+Article 52(1) provides for the annulment of awards by an Ad Hoc Committee, offering a structured method for challenging awards within the ICSID framework. 第 52(1) 条规定由特设委员会撤销裁决，为在 ICSID 框架内质疑裁决提供了结构化方法。
+GAFTA Rules : 大亚自由贸易区规则：
+Article 10(1) allows for appeals to a standing board of appeal, providing another layer of review within the arbitral institution. 第 10(1) 条允许向常设上诉委员会提出上诉，从而在仲裁机构内提供另一层审查。
+These provisions highlight how specific institutional rules have created avenues for post-award relief, ensuring that arbitral decisions can be revisited in exceptional cases.
+这些条款强调了具体的制度规则如何为裁决后救济创造途径，确保在特殊情况下可以重新审视仲裁决定。
+Post-award relief mechanisms such as remission, revocation, and institutional appeals serve critical roles in maintaining the legitimacy and reliability of international arbitration. While the general trend is towards limiting internal challenges within arbitration institutions, specific frameworks like the ICSID Convention and GAFTA Rules offer structured processes for addressing grievances post-award. These mechanisms ensure that arbitration remains a robust, fair, and trustworthy method of dispute resolution on an international scale.
+减免、撤销和机构上诉等裁决后救济机制在维护国际仲裁的合法性和可靠性方面发挥着关键作用。虽然总体趋势是限制仲裁机构内部的挑战，但《ICSID 公约》和《GAFTA 规则》等具体框架提供了解决裁决后申诉的结构化流程。这些机制确保仲裁在国际范围内仍然是一种稳健、公平和值得信赖的争议解决方法。
+撤销仲裁裁决
+The annulment of arbitral awards is a critical facet of international arbitration, emphasizing the need for efficiency and the preservation of the finality inherent in arbitration. It is widely recognized that the review and potential annulment of arbitration awards should be limited and only possible under exceptional circumstances, as highlighted by the European Court of Justice.
+撤销仲裁裁决是国际仲裁的一个关键方面，强调了效率和维护仲裁固有的终局性的需要。正如欧洲法院所强调的那样，人们普遍认为，仲裁裁决的审查和可能的撤销应该受到限制，并且只有在特殊情况下才可能进行。
+管辖范围和纽约公约 Jurisdictional Limits and the New York Convention
+The New York Convention significantly influences where annulment actions can be brought, primarily restricting them to:
+《纽约公约》极大地影响了可以提起无效诉讼的地点，主要将其限制为：
+The jurisdiction where the award was made. 作出裁决的司法管辖区。
+The jurisdiction under whose law the award was made. 裁决所依据的司法管辖区的法律。
+Article V(1)(e) of the New York Convention implies these limitations, which facilitate the Convention’s objectives by preventing the circumvention of its narrow grounds for non-recognition. This avoids the dilution of the Convention’s effectiveness by constraining annulment to jurisdictions closely linked to the arbitration.
+《纽约公约》第五条第（1）款（e）项隐含了这些限制，通过防止规避其狭隘的不承认理由，促进了《公约》的目标的实现。这避免了因将废除限制在与仲裁密切相关的司法管辖区而削弱公约的效力。
+国家法规和领土方法 National Statutes and Territorial Approach
+Most national laws reflect a territorial approach, limiting annulment actions to awards made within their jurisdiction. For instance:
+大多数国家法律都体现了地域性做法，将撤销诉讼限制在其管辖范围内作出的裁决。例如：

@@ -1,0 +1,64 @@
+UNCITRAL Model Law : Local courts cannot annul awards made outside the national territory. 贸易法委员会示范法：地方法院不能撤销在国家领土之外作出的裁决。
+English Arbitration Act : Annulment is only possible if the arbitration seat is in England, unless parties agree otherwise. 英国仲裁法：只有当仲裁地位于英格兰时才可能撤销，除非双方另有约定。
+U.S. Federal Arbitration Act : Annulment is limited to awards made within the United States. 美国联邦仲裁法：撤销仅限于在美国境内作出的裁决。
+撤销的理由 Grounds for Annulment
+Several grounds for annulment are recognized under both the UNCITRAL Model Law and the New York Convention, including:
+《贸易法委员会示范法》和《纽约公约》均承认撤销的若干理由，包括：
+Lack of Valid Arbitration Agreement : Ensuring the parties’ consent. 缺乏有效的仲裁协议：确保当事人同意。
+Excess of Authority : Arbitrators exceeding their mandate. 越权：仲裁员超越其职权范围。
+Denial of Opportunity to Present the Case : Fundamental procedural fairness. 拒绝陈述案件的机会：基本的程序公平。
+Awards Contrary to Public Policy : Protecting essential national norms. 违反公共政策的裁决：保护基本国家规范。
+Disputes Not Capable of Settlement by Arbitration : Reflecting core legal principles. 无法通过仲裁解决的争议：反映核心法律原则。
+Bias and Arbitrator Misconduct : Ensuring arbitrator impartiality and integrity. 偏见和仲裁员不当行为：确保仲裁员的公正性和诚信。
+Failure to Comply with Agreed Procedures : Adhering to procedural fairness. 不遵守商定程序：坚持程序公正。
+Failure to Comply with Lex Arbitri : Compliance with the governing arbitration law. 不遵守仲裁法：遵守适用的仲裁法。
+实质性审查和形式缺陷 Substantive Review and Formal Defects
+While the trend is away from judicial review of the merits, some jurisdictions still allow it, including England, Ireland, China, and others. 尽管这种趋势已经不再对案情进行司法审查，但一些司法管辖区仍然允许这样做，包括英格兰、爱尔兰、中国等。
+Formal defects such as internally contradictory awards and failure to comply with formal requirements can also be grounds for annulment as seen in the Belgian Judicial Code and the English Arbitration Act. 正如《比利时司法法典》和《英国仲裁法》中所见，形式上的缺陷，例如裁决内部矛盾和不遵守形式要求，也可以成为撤销裁决的理由。
+The framework set by international conventions and national statutes strives to balance between respecting the finality of arbitral awards and safeguarding essential legal principles, thereby ensuring arbitration remains an effective and reliable means of dispute resolution.
+国际公约和国家法规制定的框架力求在尊重仲裁裁决的终局性和维护基本法律原则之间取得平衡，从而确保仲裁仍然是有效、可靠的争议解决方式。
+Agreements Waiving the Right to Seek Annulment of International Awards 放弃寻求撤销国际裁决权利的协议
+In the realm of international arbitration, the finality of an arbitral award is a crucial advantage. However, parties sometimes seek to further cement this finality by agreeing to waive their right to seek annulment of the award. These agreements and their validity vary significantly across different jurisdictions and legal traditions.
+在国际仲裁领域，仲裁裁决的终局性是一个至关重要的优势。然而，当事人有时会同意放弃寻求撤销裁决的权利，以进一步巩固这一最终结果。这些协议及其有效性在不同的司法管辖区和法律传统中存在很大差异。
+National Legislation Permitting Waiver Agreements 国家立法允许豁免协议
+In some countries, national arbitration legislations specifically allow for agreements that exclude or limit applications for annulment under certain circumstances. For instance:
+在一些国家，国家仲裁立法明确允许在某些情况下排除或限制撤销申请的协议。例如：
+England : Section 69 of the English Arbitration Act permits parties to exclude court review of arbitral awards, provided they explicitly agree. 英国：《英国仲裁法》第 69 条允许当事人在明确同意的情况下排除法院对仲裁裁决的审查。
+Belgium : Article 1717(4) of the Belgian Judicial Code allows the exclusion of annulment applications. 比利时：比利时司法法典第 1717(4) 条允许排除撤销申请。
+Switzerland : Articles 190 and 192 of the Swiss Law on Private International Law support such waivers, enhancing the autonomy of the parties involved. 瑞士：《瑞士国际私法》第 190 条和第 192 条支持此类豁免，增强了有关各方的自主权。
+Invalidation of Waiver Agreements 豁免协议无效
+Conversely, other jurisdictions do not uphold these agreements, emphasizing the importance of judicial oversight over arbitral awards to ensure fairness and justice:
+相反，其他司法管辖区并不支持这些协议，强调司法监督仲裁裁决以确保公平和公正的重要性：
+France : The French Court d’Appel, in its decision on November 14, 2004 (2005 Rev.arb. 751), invalidated such waivers. 法国：法国上诉法院在 2004 年 11 月 14 日的裁决中（2005 Rev.arb. 751）宣布此类豁免无效。
+United States : The US Supreme Court, in Hall Street v. Mattel, ruled against agreements that exclude judicial review of arbitral awards. 美国：美国最高法院在霍尔街诉美泰案中驳回了排除对仲裁裁决进行司法审查的协议。
+Heightened Judicial Review 加强司法审查
+Parties may also agree to subject arbitral awards to heightened judicial review, beyond the typically limited scope:
+当事人还可以同意对仲裁裁决进行强化司法审查，超出通常有限的范围：
+Not Upheld : 不予支持：
+The U.S. 9th Circuit Court of Appeals, in Kyocera Corp. v. Prudential Bache Trade Serv. , and Aerojet-Gen. Corp v. Am. Arbitration Ass’n , did not uphold such agreements. 美国第九巡回上诉法院，京瓷公司诉 Prudential Bache Trade Serv 案。和 Aerojet-Gen。公司诉 Am。仲裁协会不支持此类协议。
+Upheld : 维持：
+The U.S. 5th Circuit Court of Appeals, in Gateway Tech v. MCI Telecom , upheld the agreement for heightened judicial review. 美国第五巡回上诉法院在 Gateway Tech 诉 MCI Telecom 案中维持了加强司法审查的协议。
+Consequences of Annulling International Arbitral Awards 撤销国际仲裁裁决的后果
+The consequences of annulling an arbitral award as opposed to refusing recognition have significant implications:
+与拒绝承认相比，撤销仲裁裁决的后果具有重大影响：
+Non-Recognition of the Award : 不承认该裁决：
+The award remains legally binding within its issuing jurisdiction but loses its enforceability internationally. 该裁决在其裁决管辖范围内仍然具有法律约束力，但失去了国际可执行性。
+Annulment of the Award : 撤销裁决：
+The award ceases to exist legally, meaning there is no longer any award to be recognized or enforced. 该裁决不再合法存在，这意味着不再有任何裁决可供承认或执行。
+Annulment completely nullifies the legal standing of an award, removing it from the realm of enforceable decisions. This dramatically differs from non-recognition, where the award remains binding in its issuing jurisdiction but cannot be enforced elsewhere.
+撤销裁决的法律地位完全无效，将其从可执行决定的范围中删除。这与不承认有很大不同，在不承认的情况下，裁决在其颁发管辖范围内仍然具有约束力，但不能在其他地方执行。
+In summary, the global arbitration landscape reveals a mixed approach to agreements waiving the right to seek annulment. Jurisdictions vary from permitting to invalidating such agreements, influencing the finality of arbitral awards and shaping international arbitration practices.
+总之，全球仲裁格局揭示了放弃寻求撤销权的协议的混合方法。司法管辖区从允许此类协议到无效此类协议各不相同，影响仲裁裁决的终局性并影响国际仲裁实践。
+法院在投资者与国家仲裁中的作用
+In investor-state arbitration, the role of national courts varies significantly between non-ICSID cases and those governed by the ICSID Convention. Understanding these differences is crucial when drafting arbitration agreements and selecting dispute resolution forums under investment treaties.
+在投资者与国家仲裁中，国家法院的作用在非 ICSID 案件和受 ICSID 公约管辖的案件之间存在显着差异。在起草仲裁协议和选择投资条约下的争议解决论坛时，了解这些差异至关重要。
+Comparison: ICSID Convention vs. New York Convention 比较：ICSID 公约与纽约公约：
+Scope 范围：
+The ICSID Convention is designed exclusively for disputes between investors and states, while the New York Convention applies broadly to international arbitration. ICSID 公约专门针对投资者与国家之间的争端，而纽约公约则广泛适用于国际仲裁。
+Focus 重点：
+The ICSID Convention offers a comprehensive legal framework (lex arbitri) that governs the entire arbitration process and the resultant award. In contrast, the New York Convention is predominantly concerned with the post-arbitral process, focusing on the recognition and enforcement of arbitral awards. ICSID 公约提供了一个全面的法律框架（lex arbitri）来管理整个仲裁过程和由此产生的裁决。相比之下，《纽约公约》主要关注仲裁后程序，重点关注仲裁裁决的承认和执行。
+Dependence on National Courts 对国家法院的依赖：
+The ICSID Convention minimizes national court involvement, relying on them only as last-resort enforcers of awards. The New York Convention necessitates national courts to enforce both arbitration agreements and awards, thereby relying on national laws. ICSID 公约最大限度地减少了国家法院的参与，仅依靠它们作为裁决的最后执行者。《纽约公约》要求国家法院执行仲裁协议和裁决，从而依赖国家法律。
+Review Powers 审查权力：
+Under the ICSID Convention , national courts cannot review ICSID awards. However, the New York Convention permits national courts to refuse the enforcement of awards under specific conditions outlined in Article V. 根据 ICSID 公约，国家法院不能审查 ICSID 裁决。然而，《纽约公约》允许国家法院在第五条规定的特定条件下拒绝执行裁决。
+Provisions of the Trans-Pacific Partnership（TPP）跨太平洋伙伴关系协定（TPP）的规定

@@ -6,7 +6,7 @@
   <link href="https://draumurvakna.github.io/atom.xml" rel="self"/>
   
   <link href="https://draumurvakna.github.io/"/>
-  <updated>2026-12-04T09:03:19.211Z</updated>
+  <updated>2026-12-10T08:40:58.626Z</updated>
   <id>https://draumurvakna.github.io/</id>
   
   <author>
@@ -21,7 +21,7 @@
     <link href="https://draumurvakna.github.io/%E6%B0%A7%E5%8C%96%E4%BA%9A%E6%B0%AE%EF%BC%88N%E2%82%82O%EF%BC%89%E6%AC%A7%E7%9B%9F%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95/"/>
     <id>https://draumurvakna.github.io/%E6%B0%A7%E5%8C%96%E4%BA%9A%E6%B0%AE%EF%BC%88N%E2%82%82O%EF%BC%89%E6%AC%A7%E7%9B%9F%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95/</id>
     <published>2026-11-09T00:00:00.000Z</published>
-    <updated>2026-12-04T09:03:19.211Z</updated>
+    <updated>2026-12-10T08:40:58.626Z</updated>
     
     
     <summary type="html">2027 年 2 月 1 日起，N₂O 在欧盟被列为生殖毒性物质，原则上不得再向公众供应。</summary>
@@ -31,13 +31,13 @@
     <category term="LAW" scheme="https://draumurvakna.github.io/categories/LAW/"/>
     
     
-    <category term="监管" scheme="https://draumurvakna.github.io/tags/%E7%9B%91%E7%AE%A1/"/>
-    
     <category term="欧盟" scheme="https://draumurvakna.github.io/tags/%E6%AC%A7%E7%9B%9F/"/>
     
-    <category term="全球合规" scheme="https://draumurvakna.github.io/tags/%E5%85%A8%E7%90%83%E5%90%88%E8%A7%84/"/>
-    
     <category term="产品合规" scheme="https://draumurvakna.github.io/tags/%E4%BA%A7%E5%93%81%E5%90%88%E8%A7%84/"/>
+    
+    <category term="监管" scheme="https://draumurvakna.github.io/tags/%E7%9B%91%E7%AE%A1/"/>
+    
+    <category term="全球合规" scheme="https://draumurvakna.github.io/tags/%E5%85%A8%E7%90%83%E5%90%88%E8%A7%84/"/>
     
   </entry>
   
@@ -104,11 +104,11 @@
     
     <category term="电商" scheme="https://draumurvakna.github.io/tags/%E7%94%B5%E5%95%86/"/>
     
-    <category term="广告" scheme="https://draumurvakna.github.io/tags/%E5%B9%BF%E5%91%8A/"/>
-    
     <category term="合规" scheme="https://draumurvakna.github.io/tags/%E5%90%88%E8%A7%84/"/>
     
     <category term="消费者保护" scheme="https://draumurvakna.github.io/tags/%E6%B6%88%E8%B4%B9%E8%80%85%E4%BF%9D%E6%8A%A4/"/>
+    
+    <category term="广告" scheme="https://draumurvakna.github.io/tags/%E5%B9%BF%E5%91%8A/"/>
     
   </entry>
   
@@ -156,9 +156,9 @@
     
     <category term="涉外" scheme="https://draumurvakna.github.io/tags/%E6%B6%89%E5%A4%96/"/>
     
-    <category term="AI" scheme="https://draumurvakna.github.io/tags/AI/"/>
-    
     <category term="欧盟" scheme="https://draumurvakna.github.io/tags/%E6%AC%A7%E7%9B%9F/"/>
+    
+    <category term="AI" scheme="https://draumurvakna.github.io/tags/AI/"/>
     
   </entry>
   
@@ -177,9 +177,9 @@
     <category term="LAW" scheme="https://draumurvakna.github.io/categories/LAW/"/>
     
     
-    <category term="大陆" scheme="https://draumurvakna.github.io/tags/%E5%A4%A7%E9%99%86/"/>
-    
     <category term="合规" scheme="https://draumurvakna.github.io/tags/%E5%90%88%E8%A7%84/"/>
+    
+    <category term="大陆" scheme="https://draumurvakna.github.io/tags/%E5%A4%A7%E9%99%86/"/>
     
     <category term="行政事务" scheme="https://draumurvakna.github.io/tags/%E8%A1%8C%E6%94%BF%E4%BA%8B%E5%8A%A1/"/>
     
@@ -202,9 +202,9 @@
     <category term="LAW" scheme="https://draumurvakna.github.io/categories/LAW/"/>
     
     
-    <category term="营销" scheme="https://draumurvakna.github.io/tags/%E8%90%A5%E9%94%80/"/>
-    
     <category term="广告" scheme="https://draumurvakna.github.io/tags/%E5%B9%BF%E5%91%8A/"/>
+    
+    <category term="营销" scheme="https://draumurvakna.github.io/tags/%E8%90%A5%E9%94%80/"/>
     
     <category term="合规" scheme="https://draumurvakna.github.io/tags/%E5%90%88%E8%A7%84/"/>
     
@@ -225,9 +225,9 @@
     <category term="READING" scheme="https://draumurvakna.github.io/categories/READING/"/>
     
     
-    <category term="LITERATURE" scheme="https://draumurvakna.github.io/tags/LITERATURE/"/>
-    
     <category term="读书" scheme="https://draumurvakna.github.io/tags/%E8%AF%BB%E4%B9%A6/"/>
+    
+    <category term="LITERATURE" scheme="https://draumurvakna.github.io/tags/LITERATURE/"/>
     
     <category term="哲学" scheme="https://draumurvakna.github.io/tags/%E5%93%B2%E5%AD%A6/"/>
     
@@ -294,11 +294,11 @@
     <category term="NOTES" scheme="https://draumurvakna.github.io/categories/NOTES/"/>
     
     
-    <category term="技术" scheme="https://draumurvakna.github.io/tags/%E6%8A%80%E6%9C%AF/"/>
-    
     <category term="AI" scheme="https://draumurvakna.github.io/tags/AI/"/>
     
     <category term="大模型" scheme="https://draumurvakna.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
+    
+    <category term="技术" scheme="https://draumurvakna.github.io/tags/%E6%8A%80%E6%9C%AF/"/>
     
   </entry>
   
@@ -338,11 +338,11 @@
     <category term="LAW" scheme="https://draumurvakna.github.io/categories/LAW/"/>
     
     
-    <category term="涉外" scheme="https://draumurvakna.github.io/tags/%E6%B6%89%E5%A4%96/"/>
+    <category term="台湾" scheme="https://draumurvakna.github.io/tags/%E5%8F%B0%E6%B9%BE/"/>
     
     <category term="刑事" scheme="https://draumurvakna.github.io/tags/%E5%88%91%E4%BA%8B/"/>
     
-    <category term="台湾" scheme="https://draumurvakna.github.io/tags/%E5%8F%B0%E6%B9%BE/"/>
+    <category term="涉外" scheme="https://draumurvakna.github.io/tags/%E6%B6%89%E5%A4%96/"/>
     
   </entry>
   
@@ -361,11 +361,11 @@
     <category term="LAW" scheme="https://draumurvakna.github.io/categories/LAW/"/>
     
     
+    <category term="韩国" scheme="https://draumurvakna.github.io/tags/%E9%9F%A9%E5%9B%BD/"/>
+    
     <category term="电商" scheme="https://draumurvakna.github.io/tags/%E7%94%B5%E5%95%86/"/>
     
     <category term="合规" scheme="https://draumurvakna.github.io/tags/%E5%90%88%E8%A7%84/"/>
-    
-    <category term="韩国" scheme="https://draumurvakna.github.io/tags/%E9%9F%A9%E5%9B%BD/"/>
     
   </entry>
   
@@ -384,13 +384,13 @@
     <category term="LAW" scheme="https://draumurvakna.github.io/categories/LAW/"/>
     
     
-    <category term="涉外" scheme="https://draumurvakna.github.io/tags/%E6%B6%89%E5%A4%96/"/>
-    
     <category term="美国" scheme="https://draumurvakna.github.io/tags/%E7%BE%8E%E5%9B%BD/"/>
     
     <category term="DATA" scheme="https://draumurvakna.github.io/tags/DATA/"/>
     
     <category term="隐私" scheme="https://draumurvakna.github.io/tags/%E9%9A%90%E7%A7%81/"/>
+    
+    <category term="涉外" scheme="https://draumurvakna.github.io/tags/%E6%B6%89%E5%A4%96/"/>
     
   </entry>
   
@@ -409,11 +409,11 @@
     <category term="LAW" scheme="https://draumurvakna.github.io/categories/LAW/"/>
     
     
+    <category term="欧盟" scheme="https://draumurvakna.github.io/tags/%E6%AC%A7%E7%9B%9F/"/>
+    
     <category term="反垄断" scheme="https://draumurvakna.github.io/tags/%E5%8F%8D%E5%9E%84%E6%96%AD/"/>
     
     <category term="诉讼" scheme="https://draumurvakna.github.io/tags/%E8%AF%89%E8%AE%BC/"/>
-    
-    <category term="欧盟" scheme="https://draumurvakna.github.io/tags/%E6%AC%A7%E7%9B%9F/"/>
     
   </entry>
   

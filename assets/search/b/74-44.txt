@@ -1,0 +1,65 @@
+Neil Kaplan’s Perspective
+Neil Kaplan, a prominent figure in the field of arbitration, illustrates the dichotomy between an ideal and realistic approach to judicial non-interference in arbitration:
+仲裁领域的杰出人物尼尔·卡普兰（Neil Kaplan）阐述了司法不干预仲裁的理想与现实方法之间的二分法：
+Ideal Scenario :
+In a perfect world, arbitration agreements would be flawlessly honored. 在一个完美的世界中，仲裁协议将得到完美的履行。
+Arbitrators would be appointed smoothly as per the agreement with no challenges. 仲裁员将按照协议顺利任命，不会遇到任何挑战。
+Disputes over document production would be non-existent. 关于文件制作的争议将不存在。
+Parties would comply with arbitral awards voluntarily. 当事人自愿遵守仲裁裁决。
+This utopian vision would eliminate the need for any interaction between courts and the arbitral process, a scenario that would significantly reduce the legal workload for many professionals in the field.
+这种乌托邦式的愿景将消除法院和仲裁程序之间任何互动的需要，这种情况将大大减少该领域许多专业人士的法律工作量。
+Real-World Scenario 真实场景：
+Despite the ideal scenario, the reality is vastly different. Disputes arise concerning the appointment of arbitrators, document production, and compliance with awards. 尽管这是理想的情况，但现实却有很大不同。争议的产生涉及仲裁员的任命、文件的制作以及裁决的遵守。
+Therefore, judicial interaction becomes crucial to aid the arbitration process, ensuring that it remains fair and aligned with the parties’ agreement. 因此，司法互动对于协助仲裁程序、确保仲裁保持公平并符合当事人的协议变得至关重要。
+Courts may need to step in to resolve challenges to arbitrators, enforce agreements, and ensure compliance with awards. 法院可能需要介入解决对仲裁员的质疑、执行协议并确保裁决得到遵守。
+Importance of Judicial Non-Interference
+This principle is fundamentally important to the efficacy of the international arbitral process. 这一原则对于国际仲裁程序的有效性至关重要。
+It ensures that arbitration can proceed based on the agreement of the parties or under the direction of the tribunal, without the delays and second-guessing associated with judicial review of procedural decisions. 它确保仲裁可以根据当事人的协议或仲裁庭的指示进行，而不会出现与程序决定的司法审查相关的延误和事后猜测。
+Judicial involvement should be limited to essential interventions that support and not hinder the arbitral process. 司法参与应仅限于支持而不是阻碍仲裁程序的必要干预。
+Mimicking the ideal, efforts are made to keep judicial interference as minimal as possible, fostering an environment where arbitration can achieve its goals of efficiency, confidentiality, and finality. This delicate balance ensures arbitration remains a viable and attractive alternative to litigation, benefiting international business relations and dispute resolution.
+效仿这一理想，努力将司法干预降到最低，营造一个仲裁环境，使仲裁能够实现其效率、保密性和终局性的目标。这种微妙的平衡确保仲裁仍然是诉讼的可行且有吸引力的替代方案，有利于国际商业关系和争议解决。
+法律框架
+Judicial non-interference is a fundamental principle in international arbitration, ensuring that arbitration remains a preferred method for dispute resolution by minimizing court involvement. This principle is enshrined in several key international treaties and national legislations, notably the New York Convention (NYC) and the UNCITRAL Model Law.
+司法不干涉是国际仲裁的一项基本原则，通过最大限度地减少法院的参与，确保仲裁仍然是解决争议的首选方法。这一原则被载入多项重要国际条约和国家立法，特别是《纽约公约》（NYC）和《贸易法委员会示范法》。
+Judicial Non-Interference Under the New York Convention (NYC)
+The NYC does not explicitly prevent courts from entertaining interlocutory applications related to ongoing arbitration procedures, such as disputes over procedural timetables, disclosure orders, or evidentiary rulings. However, the NYC’s structure inherently supports judicial non-interference:
+纽约公约并未明确阻止法院受理与正在进行的仲裁程序相关的中间申请，例如有关程序时间表、披露令或证据裁决的争议。然而，纽约公约的结构本质上支持司法不干涉：
+Article II(3) mandates that courts refer parties to arbitration when a valid arbitration agreement exists, reinforcing arbitration as the primary forum for dispute resolution. 第二条第（3）款规定，当存在有效仲裁协议时，法院将当事人提交仲裁，从而强化了仲裁作为争议解决的主要场所的地位。
+Articles III, IV, and V outline the conditions under which courts may intervene, primarily concerning the recognition and enforcement of arbitral awards, thus implicitly limiting court intervention during the arbitration process. 第三条、第四条和第五条概述了法院可以干预的条件，主要涉及仲裁裁决的承认和执行，从而隐含地限制了法院在仲裁过程中的干预。
+国家立法规定的司法不干涉
+UNCITRAL Model Law 贸易法委员会示范法：
+Article 5 explicitly states that courts shall not intervene in arbitration matters except where the law provides, supporting the autonomy and efficiency of the arbitration process. 第五条明确规定，除法律规定外，法院不得干预仲裁事务，支持仲裁程序的自主性和效率。
+Hong Kong Arbitration Ordinance（Cap 609）香港仲裁条例（第 609 章）：
+Section 12 reinforces the principle of limited court intervention, aligning with Article 5 of the UNCITRAL Model Law. 第 12 条强化了有限法院干预的原则，与《贸易法委员会示范法》第 5 条保持一致。
+Further Articles : 更多条款：
+Article 6 (Section 13) : Designates national courts for specific arbitration-related functions. 第 6 条（第 13 节）：指定国家法院履行与仲裁相关的具体职能。
+Article 11 (Section 24) : Concerns the appointment of arbitrators by the courts when parties cannot agree. 第 11 条（第 24 条）：涉及当事人无法达成一致时法院指定仲裁员的问题。
+Article 13 (Section 26) : Allows for the challenge of arbitrators through judicial processes. 第 13 条（第 26 条）：允许通过司法程序对仲裁员提出质疑。
+Article 14 (Section 27) : Addresses the replacement of arbitrators. 第 14 条（第 27 条）：涉及仲裁员的更换。
+Article 16 (Section 34) : Permits courts to review jurisdictional decisions made by arbitral tribunals. 第 16 条（第 34 条）：允许法院审查仲裁庭做出的管辖权决定。
+Article 34 (Section 81) : Provides recourse against arbitral awards, specifying limited grounds for court intervention. 第 34 条（第 81 条）：规定了对仲裁裁决的追索权，明确了法院干预的有限理由。
+These frameworks collectively ensure that courts only intervene in arbitration where absolutely necessary, preserving the integrity, efficiency, and appeal of arbitration as a means of resolving international disputes.
+这些框架共同确保法院仅在绝对必要时介入仲裁，从而维护仲裁作为解决国际争端的手段的完整性、效率和上诉性。
+比较分析：《纽约公约》与《ICSID 公约》中的司法不干涉
+The New York Convention and the ICSID Convention are pivotal frameworks supporting the investor-State arbitration system, yet they are distinct in their scope, focus, and interaction with national judicial systems.
+《纽约公约》和《ICSID 公约》是支持投资者与国家仲裁制度的关键框架，但它们在范围、重点以及与国家司法系统的互动方面却截然不同。
+New York Convention
+Broad Applicability 广泛的适用性：
+The New York Convention applies to a wide spectrum of international arbitration, not restricted to investor-State disputes. 《纽约公约》适用于广泛的国际仲裁，不仅限于投资者与国家之间的争端。
+It is a foundational treaty for recognizing and enforcing international arbitral awards across different jurisdictions. 它是在不同司法管辖区承认和执行国际仲裁裁决的基础条约。
+Product-Oriented Focus 以结果为导向的重点：
+The convention is predominantly concerned with the post-arbitration phase, specifically the recognition and enforcement of arbitral awards. 该公约主要关注仲裁后阶段，特别是仲裁裁决的承认和执行。
+It establishes a framework for national courts to enforce arbitration agreements and the awards resulting from those agreements. 它为国家法院执行仲裁协议和这些协议所产生的裁决建立了一个框架。
+Dependence on National Systems 对国家系统的依赖：
+The New York Convention operates through national laws, which provide the necessary legal framework (lex arbitri) for arbitration. 《纽约公约》通过国家法律运作，为仲裁提供了必要的法律框架（任意法）。
+National courts play a critical role in both enforcing arbitration agreements and awards, with the power to review under specific conditions outlined in Article V. 国家法院在执行仲裁协议和裁决方面发挥着关键作用，有权在第五条规定的特定条件下进行审查。
+National Court Review Powers 国家法院审查权：
+Article V of the New York Convention outlines grounds on which national courts can refuse recognition and enforcement of awards, providing limited but significant review powers. 《纽约公约》第五条概述了国家法院可以拒绝承认和执行裁决的理由，提供有限但重要的审查权力。
+ICSID Convention
+Exclusive to Investor-State Disputes 投资者与国家争端专有：
+The ICSID Convention is narrowly focused on arbitration between investors and sovereign States, providing a specialized legal framework for such disputes. 《ICSID 公约》主要关注投资者与主权国家之间的仲裁，为此类争议提供专门的法律框架。
+Comprehensive Lex Arbitri 综合任意法：
+Unlike the New York Convention, the ICSID Convention offers a complete set of rules for both the arbitration process and the resulting awards. 与《纽约公约》不同，ICSID 公约为仲裁程序和裁决结果提供了一整套规则。
+It functions as an all-encompassing legal framework, reducing the need for external rules. 它作为一个包罗万象的法律框架发挥作用，减少了对外部规则的需求。
+Supra-National Arbitration System 超国家仲裁系统：
+The ICSID Convention envisions an arbitration system that largely operates independently of national judicial systems. 《ICSID 公约》设想建立一个基本上独立于国家司法系统运作的仲裁系统。
