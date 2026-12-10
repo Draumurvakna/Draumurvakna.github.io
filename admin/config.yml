@@ -1,0 +1,93 @@
+# 博客的网页后台（Sveltia CMS），网址 https://draumurvakna.github.io/admin/
+#
+# - 用 GitHub 令牌登录：fine-grained 令牌，只给 Draumurvakna/hexo-web 一个仓库的 Contents 读写权限。
+# - 只能修改已有文章：不能新建，也不能删除；加密文章不在列表里，改加密文章请交给鱼妃。
+# - 正文按原始 Markdown 编辑，保存时不重排正文格式。
+# - 每次保存就是源码仓库的一次提交，随后 GitHub Actions 自动构建并发布（.github/workflows/deploy.yml）。
+
+backend:
+  name: github
+  repo: Draumurvakna/hexo-web
+  branch: main
+  auth_methods: [token]
+  commit_messages:
+    create: '网页后台新建：{{slug}}'
+    update: '网页后台修改：{{slug}}'
+    delete: '网页后台删除：{{slug}}'
+    uploadMedia: '网页后台上传图片：{{path}}'
+    deleteMedia: '网页后台删除图片：{{path}}'
+
+app_title: 博客后台
+site_url: https://draumurvakna.github.io/
+display_url: https://draumurvakna.github.io/
+
+media_folder: source/images
+public_folder: /images
+
+output:
+  omit_empty_optional_fields: true
+
+collections:
+  - name: posts
+    label: 文章
+    label_singular: 文章
+    folder: source/_posts
+    extension: md
+    format: frontmatter
+    create: false
+    delete: false
+    filter:
+      field: password
+      value: null
+    identifier_field: title
+    summary: '{{title}}'
+    sortable_fields:
+      fields: [date, title]
+      default:
+        field: date
+        direction: descending
+    preview_path: '{{slug}}/'
+    # 字段按多数旧文章 front matter 的顺序排列：保存时按这个顺序写出，旧文章的改动最少。
+    fields:
+      # 以下三项不在编辑页显示。password 只用来把加密文章排除在列表之外（见上面的 filter）。
+      - name: create_time
+        widget: hidden
+      - name: edit_time
+        widget: hidden
+      - name: password
+        widget: hidden
+      - name: title
+        label: 标题
+        widget: string
+      - name: date
+        label: 日期
+        widget: string
+        hint: 写成 2026-12-10 这样。改日期会改变文章在首页和归档里的位置。
+      - name: description
+        label: 简介
+        widget: text
+        required: false
+      - name: categories
+        label: 分类（列表写法，少数旧文章用）
+        widget: list
+        required: false
+      - name: tags
+        label: 标签
+        widget: list
+        required: false
+      - name: category
+        label: 分类
+        widget: string
+        required: false
+      - name: photos
+        label: 封面图
+        widget: list
+        required: false
+      - name: redirect_from
+        label: 旧网址
+        widget: list
+        required: false
+      - name: body
+        label: 正文
+        widget: markdown
+        modes: [raw]
