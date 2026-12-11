@@ -10,6 +10,7 @@
     网页后台：Sveltia CMS 5.7.0（MIT 许可，见同目录 LICENSE.txt）。设置在 config.yml。
     程序、中文界面（locales/）和字体（fonts/，SIL OFL 1.1）都放在本目录。
     sveltia-cms.js 里原本指向 unpkg.com、cdn.jsdelivr.net 的 5 个网址已改成 /admin/ 下的路径，这两个 CDN 在国内常连不上。
+    另外关掉了正文编辑框的语法上色（isActive:()=>!1）：上色层盖在透明输入框上，手机上跟不上输入，会改错位置。
     Hexo 按 _config.yml 的 skip_render 原样复制本目录，不经模板渲染。
   -->
 </head>
