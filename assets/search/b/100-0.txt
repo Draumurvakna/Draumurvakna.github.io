@@ -1,228 +1,111 @@
-Table of Contents
-Class 1 - Introduction & Overview of the Practice of Arbitration
-I. Dispute Resolution and the Role of Arbitration
-A. Different forms of Dispute Resolution
-B. Different ways of dispute resolution and how they compare
-II. Arbitral Institutions: Drivers of Change?
-A. Basic Questions
-B. The role of Arbitral Institutions
-C. The Rise of the Arbitral Institution
-D. Institution’s Power
-III. Practising Arbitration in a Globalised World
-A. International Commercial Arbitration
-B. Strategy in Cross Border Disputes
-C. Case Study
-Class 2 - Discovery and Disclosure of Documents in International Arbitration
-I. Introduction
-II. Discovery in Hong Kong Litigation
-III. Applicable rules for document disclosure in international arbitration
-A. Key Sources
-B. National Laws
-C. Arbitral Institutions
-D. International Guidelines
-IV. Comparison of litigation and arbitration
-V. Practical application in international arbitration
-A. Guidelines for Legal Representatives Regarding Document Production
-B. Disclosure and Inspection of Documents in Arbitration Proceedings
-C. Reasons for Objecting to Document Requests
-D. Redfern Schedule
-F. HKIAC 2024 Administered Arbitration Rules
-G. Other considerations for document production
-VI. Specific issues
-A. Privilege
-B. Third Party Production
-VII. Sanctions
-Class 3 - Challenges to Jurisdiction and Tribunals
-I. Challenges to Arbitrators
-A. Introduction
-B. Entitlement to Challenge Arbitrators
-C. Avoiding Entitlements to Challenge
-D. Timeline to Challenge Arbitrators
-E. The Respondent to the Challenge
-F. Practicality of Arbitrator Challenges
-II. Objections to the Tribunal’s Jurisdiction
-A. Challenges to Jurisdiction
-B. Prima Facie Assessment of Jurisdiction
-C. Raising a Jurisdictional Challenge
-D. Practicalities of Jurisdictional Challenges
-III. Restrictions on Challenges
-A. Waiver
-B. Res judicata or issue estoppel
-C. Additional Challenges
-Class 4 - Nuts and Bolts of Awards
-I. Arbitrator’s Role
-A. Introduction
-B. Arbitrator’s Decisions
-II. Validity of Award / Formalities
-A. What is an arbitral award?
-B. Requirements
-C. Contents
-D. Formal Requirements & Substantive Reasoning Standards for Arbitral Awards
-III. Types of Awards
-A. Interim Award
-B. Partial Award
-C. Consent Award
-D. Draft Award
-E. “Default” Award
-F. Draft Award
-G. Additional Award
-IV. Post - Award Processes
-A. The Complexities of Award Interpretation
-B. Time Frames for Award Delivery
-C. Transformative Changes in HKIAC Rules
-V. Remedies
-A. Interim measures
-B. Relief Granted in Award
-C. Is all relief granted in an arbitration proceeding recognisable and enforceable?
-D. Decision Making Process
-E. Is all relief granted in an arbitration proceeding recognisable and enforceable?
-VI. Finality
-A. Appeals Mechanism?
-B. The Possibility of Setting Aside an Award
-C. Correction/Clarification of award?
-D. Opting Into Additional Grounds for Challenge
-Class 5 - Preliminary Meeting
-I. Purpose of the Preliminary Meeting
-A. Upholding Equality, Fairness & Efficiency in Arbitration
-B. Establishing a Clear Roadmap
-C. Practicalities
-D. Practical Problems
-II. Agenda for the Preliminary Meeting
-A. Arbitration Agreement
-B. Jurisdiction of the Tribunal
-C. Interim Measures
-D. Arbitrator’s Terms of Appointment
-E. Mode of Service
-F. Arbitral Rules
-G. Written Submissions
-H. Document Discovery
-I. Witness Evidence
-J. Expert Evidence
-K. The Hearing
-III. Practical Issues
-A. The Role of Memorials and the Issue of Length
-B. Technological Challenges and Human Limitations
-C. Client Expectations and Managing Submissions
-D. Jurisdictional Challenges: Timing and Strategy
-E. Last-Minute Participation
-Class 6 - Challenges to Awards and Public Policy Considerations
-I. Introduction
-A. Overview
-B. Distinguishing Challenges from Appeals
-II. Public Policy – A Ground to Annul or Refuse Enforcement
-A. Ground for Annulment
-B. Catch-All Provision — But Narrowly Interpreted
-C. Refuse Enforcement
-II. How is Public Policy Defined?
-A. Open Discussion: How Should It Be Defined?
-B. The Unreasonableness Test
-C. Restrictive Approach
-D. Public Policy ≠ National Policy
-C. ILA Report on Public Policy (2002)
-III. What Constitutes Public Policy?
-A. Illegality
-B. Fraud/Corruption
-C. Bias
-D. Due Process
-E. Novel Situations
-F. Arbitration (Amendment) Ordinance 2017
-IV. Other Practical Considerations
-A. Ex Officio Review
-B. Burden of Proof
-C. Standard of Proof
-Class 7 - Interlocutory Proceedings: Part 1
-I. Introduction
-A. What are Interlocutory Proceedings?
-B. Different Types of Interlocutory Proceedings
-C. Surprising Facts
-D. Examples of procedural matters to be dealt with by way of Interlocutory Proceedings
-E. Tactical Applications in Litigation: Discovery and Interim Measures
-II. What are Interim Measures?
-A. Interim measures
-B. Different Types of Interim Measures
-III. Injunctions
-A. Introduction
-B. Requirements for Granting an Injunction
-C. Legal Test for Court-Granted Injunctions
-D. Statutory Framework: Arbitration Ordinance
-E. Types of Injunctions
-IV. Injunctions in Contractual Disputes Involving Unique Goods
-V. Practical Issues
-Class 8 - Interlocutory Proceedings: Part 2
-I. Should relief be sought from the Tribunal or from a court?
-A. International Arbitration Rules
-B. Are national laws relevant?
-C. Relief from the Tribunal or a Court?
-D. Do arbitral rules permit applications to Court?
-E. Beware of limiting conditions in Tribunal rules
-F. Should Relief Be Sought from the Court?
-G. Why Choose Court Relief Over Tribunal Relief?
-II. If a court, which court?
-A. Hong Kong
-B. Overseas arbitrations
-C. Jurisdiction by jurisdiction approach required
-III. Considerations for Choosing Court vs. Tribunal Relief
-A. Key Considerations for Seeking Relief in Court
-B. Tribunal Relief: A Different Approach
-IV. Interim Measures of Protection
-A. Interim Measures of Protection
-B. Tribunal Powers in Arbitration: Preservation of Property
-C. Measures to Preserve Evidence
-V. Security for Costs
-A. What is Security for costs?
-B. Questions for the arbitrator to ask:
-C. Do I have the power?
-D. How can I exercise such power?
-E. Thought Process
-F. How to determine the quantum of costs?
-G. In what form should security be given?
-H. What are the consequences for non-compliance?
-I. Timing of Security for Costs Application
-J. Practical Issues
-VI. HK/PRC Arrangement for Interim Relief in Support of Arbitration
-A. Overview of the Arrangement
-B. Practical Operation of the Arrangement
-C. Understanding the Types of Preservation
-D. Preservation Measures in Hong Kong
-E. Requirements Under the Arrangement
-F. Practical Insights: Usage and Impact
-G. Practicalities for Applicants
-H. Interim Measures in Hong Kong Arbitration: A Case Study
-Class 9 - Costs
-I. Introduction
-A. Overview of costs
-B. Types and Categories of costs
-C. Common Costs Orders
-D. Concerns in Legal Practice: Cost Considerations
-E. Early Strategic Thinking
-II. Controlling Costs
-A. HKIAC Costs and Duration of Arbitration Data
-B. Controlling Costs
-III. Costs in Arbitration
-Intro: Understanding and Managing Arbitration Costs
-A. Institutional arbitration
-B. Europe
-C. United States
-D. International commercial arbitration
-IV. Costs estimation and allocation
-A. Costs Allocation
-B. Judicial Discretion to Depart from the General Rule
-C. Factors Affecting the Award of Costs
-D. Costs allocation case example
-E. Proof of Costs
-F. Environmental Impact Considerations
-V. Security for Costs
-A. Section 56(1)(a) and 56(3) of the Arbitration Ordinance.
-B. Third party funding’s implication on security for costs
-VI. Cost Deduction and Reduction in Court and Arbitration
-A. General Approach to Cost in Court
-B. Security for Costs in Arbitration
-C. Security for Costs – Forms and Approaches
-D. Indemnity Costs in Arbitration
-VII. Outcome related fee structures
-VIII. Strategic and Procedural Considerations in Arbitration
-A. Initial Procedural Flaws
-B. Cost Implications and Tribunal’s Approach
-C. Jurisdictional Objections and Strategic Considerations
-D. The Importance of Full Disclosure in Enforcement Applications
-E. Key Takeaways
+引言
+《比山更高》是去年出版的新书，成绩斐然，反响热烈。
+2024 年 12 月，《比山更高》入选 2024 年度读书榜单第三名。今年 1 月 15 日，收获文学榜揭晓，《比山更高》获长篇非虚构榜第二位，加印 5 次，销量可观。
+读完《比山更高》感慨万千，为攀登者的生命意志所折服，也惊叹于写作本书所需的工作量。
+宋明蔚作出了“非虚构”的承诺，“全部真实”是图书发行推广后的最大卖点之一。
+绝对真实无从实现，但严谨、考究的写作是可以做到的。讲好一个故事难，确保自己讲的故事不仅精彩，而且真实，考验的则是非虚构写作者的毅力、定力。
+书的最末附有超过一千条注释，篇幅达到 50 页。大部分读者不会阅读书后的注释，以量取胜即可。我原本也没有细看的打算，但读完书后随手检索的时候，搜到了书中的当事人马一桦针对本书真实性的质疑。
+一、“独行马”重出江湖
+马一桦何许人也？
+他是中国民间登山界的传奇人物，以高强的技术实力和严谨细致的作风著称，是国内最早推动登山大众化的先锋人物之一。
+马一桦不仅参与并完成了众多未登峰的开发，如雀儿山、半脊峰、大黄峰等，还成为第一位成功登顶四姑娘山幺妹峰的中国人，为中国民间登山事业留下了不可磨灭的足迹。他曾两度荣获中国金犀牛奖“最佳攀登成就奖”，并通过了国家高山向导的考核。他凭借多年独立旅行和登山经验创建了深具影响力的商业登山公司——刃脊探险，开创了职业化登山的新模式，也用科学的方法论培养了一批登山人才。经历党结真拉山难之后没多久，他移民加拿大，急流勇退，但“独行马”的名字，时至今日仍是登山界的精神符号。
+一言以蔽之，马一桦有两个特殊之处：第一，他是当之无愧的登山界老前辈。第二，他活着。
+书中写的很多当事人都已经不在人世，这是高海拔攀登的危险所在，但也让其中的一些细节更不可能遭到反对——作者付出了艰苦卓绝的努力，将故事的面铺得很开，即使是亲朋，也很难确定自己了解个中的关窍，遑论提出质疑。
+也许作者不会想到，一个眼睛看纸质书已经很困难的老人，会用手机一页页将他的书拍成照片，阅读他所写的所有内容——包括注释。也许作者不会想到，那个已经在论坛活跃度大大降低的马一桦，会为了这本书一遍遍操作难用的编辑器，用长文、多图回复，前后发了三次，一次比一次内容详实、证据充分。也许作者不会想到，一个已经移民加拿大的人，会这么较真。
+具体的细节后面挑几个讲讲，让我生气的是作者在马一桦的帖子下面做的几次回复。
+第一次回复，态度端正：
+到了第二次，便有几分虚与委蛇：
+和马一桦凌乱、重点不突出、絮絮叨叨的说明相比，宋明蔚的回复“文气十足”，行文讲究。说直白点，技巧大于诚意。
+例如，将马一桦先前以及之后所可能提出的问题统统定义为“细节错误”；傲慢地“感谢”马一桦，称他的努力能够让这本书趋于“完美”；撰写的回复中人称不统一——先使用第二人称“您”与马一桦直接对话，再转向“读者朋友”，摆出了作家派头。
+第三次回复，态度逐渐傲慢。
+最明显的，便是在阅读马一桦的质疑之前声东击西，体现自己作为作者掌握更多信息的优越（“可能由于您没有看过原始采访素材，并且对这些人物不够全面了解，或是理解文本的视角不同”）。
+其实，这样的说法是明显有问题的。
+马一桦除了是当事人，更是一名普通读者。如果他从非虚构作者经过处理、加工的文本中读出了疑虑，那么他自然有权提出问题。非虚构作者保证的真实性并不停留在原始素材中，而要延伸到创作过程和最终成果。
+而且，尽管作家不必履行侦探的义务，但多方交叉印证是非虚构写作的基本素养。从这一角度而言，轻飘飘地搬出书中其他人的故事，不能作为忽略马一桦的问题的理由。
+更过分的是，宋明蔚直接将马一桦写的说明定义为“观后感”。
+什么是观后感？
+观后感，是读者看完作家创作的作品之后，写出的自己的感受，存在于“作家-读者”的场域内。看观后感的作家，在这个场域中，天然地居于上位。宋明蔚开头的时候不把马一桦当读者，这会儿又把他写的东西说成是“观后感”，不可谓不阴阳。
+那么，马一桦写的“观后感”是什么？
+是用 8264 论坛那个极其难用的编辑器打出来的大约 4 万字、配有多张图片的长文。
+马一桦按照页码，将他认为有问题的所有细节一一写出。先是编辑到一半，图片莫名清空。然后又因为海外 IP 或其他未知原因，内容只能显示一半，图片也不正常，分了多次发出。
+宋明蔚看了这篇“观后感”之后的回复是什么样的呢？
+他编辑了自己先前发布的回复，称最终的回复在 15 层，一共涉及三点：
+到了这里为止，宋明蔚宣称的“尊重”“认同”已经难觅其踪。讨论的既然是事实问题，光明正大回复事实问题即可。如果全文都没有杜撰，双方将自己的证据放上来对质一番，真真假假自然水落石出。
+马一桦的三次说明，我也是一个个字读的。宋明蔚形容马一桦为“敏感”，这部分是事实。不过，非虚构作家最起码的素养是，得认识到自己的作品建立在指名道姓的基础上，面对着的是活生生的当事人。纸本书籍的修改很困难，引用优先级也很高。宋明蔚以“真实”为卖点的同时，就得承担起相应的文责。
+宋明蔚的回复令我失望，这不是一个非虚构作家应该有的态度。
+与此同时，也对《比山更高》的真实性、准确性，打上了一个大大的问号。
+二、他们在争论什么？
+前文提过，马一桦的说明写作水平相当不佳，明显很久没有接触过严肃写作了。
+相较之下，宋明蔚本就是吃文字这碗饭的，用词规整，结构清晰。
+于是，一个很关键的问题出现了：他们到底在争论什么？
+我会基于马一桦第二次回复中的逐页说明，梳理部分值得讨论的内容。由于内容实在太多，只梳理了马一桦提出的前 256 页的异议。异议没有全部摘录，所舍弃的要么是看不懂（只有只言片语），要么是因为比较主观无需讨论。
+不过，需要补充的是，主观在这里并不是一种“罪过”。作为开创者、拼搏者、登山家、山难亲历者，作为一个老年人，马一桦的主观值得被理解。
+对应页码
+马一桦观点
+我的看法
+28
+书中使用了“围攻幺妹峰”一词来描述登顶幺妹峰的过程，似乎暗示这是一场组织庞杂、资源集中、动用群体力量的行动。实际上，这次登顶仅由几位技术能力较强的核心登山者完成，完全不同于在登山术语中传统含义的“围攻”（如喜马拉雅式登顶）。“围攻”一词在登山领域有特定含义，将其使用于幺妹峰首登的描述中明显不当，无法体现这一攀登成就的意义，反而容易让人联想到不必要的负面评价。
+虽是细节，但 马一桦言之有理。
+64-65
+书中将王冰和徐老幺完成牛心山（4942 米）的首登定义为“阿尔卑斯式首登”，并强调其简单轻便的方式，包括无宿营、骑摩托一天完成。这种描述模糊了阿尔卑斯式攀登的严格定义，让人误解了此种方式的技术含量和复杂性。在此案例中，牛心山虽海拔较高，但主要特征是纯岩壁类型，技术攀岩的难度未被详细分析，且掺杂了教学体验成分（如徐老幺的初学保护技术）。将这种登山方式归为阿式领域的首登，夸大了事件影响力，同时不够准确。
+作者在书中使用了“完成了这座小型岩石山峰的首登”等表述，虽然并未将这次行动直接定性为阿式攀登风格，但 既然是以严谨著称的书籍，对于“首登”的使用应当谨慎。在这本书的语境中，首登指的就是阿式首登。
+66
+书中提到“刃脊探险公司年轻向导李红学带着几十人大队伍来到老幺一家”，并称两人因此熟络起来。然而，这种叙述与实际情况不符。根据实际经历，刃脊探险公司在双桥沟的长期驻地为王家，团队进入双桥沟地区时会优先选择王家住宿，而非徐老幺的客栈。
+值得考证，以确定是否有必要修改。
+70
+书中明确指出马一桦“点评”过三支队伍攀登幺妹峰南壁的事情，并引用了对某路线创造性和难度的分析。然而，这则点评内容来自于一篇由《山野》杂志约稿的文章，马一桦被邀请基于当时提供的信息对 2008 年各支队伍的计划作出分析。作者在叙述中没有明确发言背景，例如信息来源、平台、具体时间等，而是抽取了马一桦的分析内容，模糊了时间线和对事件的介入方式。这种处理方式会让不知情的读者误以为马一桦当时较频繁地对国内登山活动发表意见，甚至主动参与舆论热点讨论。
+马一桦的分析是基于 2004 年登山经验和 2008 年提供的信息作出的，而 2009 年幺妹峰最终登顶出现了新的变化，已经超出了约稿时的分析框架。因此，作者直接移花接木，用于对整件事的点评，是不准确的。
+另外，书中所引用的点评内容未体现这是编辑提问式的回答，更像是马一桦在公开讨论中的主动评论。这种处理方式可能会让读者认为马一桦在以一种“个人评论员”或者“登山权威”的姿态发表见解。
+从我的角度而言，马一桦所担心的“给人造成主动点评国内登山动态的错误印象”似乎无足轻重。但是，作者模糊时间线的行为（如有），需要纠正。点评的时间很重要，何况马一桦所说的是“泼冷水”的内容。将这段话放在这里，的确在情节上能营造出一种“前辈们不看好，偏偏他们争气”的转折感，但 这是不恰当的。
+84
+书中描写李红学在他父亲家楼顶设计一处包含攀岩墙、冬季人工冰壁的攀登设施，并生动描述了四季使用场景（夏季攀岩，冬季攀冰）。然而，在绵阳气候条件根本无法满足天然或人工冰壁的需求，因为冬季气温远不足以形成可用于攀登的冰壁，即便人工浇筑也难以维持冰层稳定。其次，人工冰壁的运维成本较高，尤其是在暖热气候地区造冰条件（持续低温环境与专门设施）严重不足。书中忽略了关键的现实性考量，用意虽是强化情景抒情，却未能确保叙述的逻辑性。
+这部分和马一桦完全无关，是李红学曾经的愿望，且施工并未开始（或许部分原因就是马一桦所说的气候条件、成本问题等）。无需修改。
+106
+书中提到“严冬冬刚从老布那里学来的‘无视关门时间’理念”，并将这一说法加进严冬冬和周鹏攀登经历的叙述中。然而，这种表达对“无视关门时间”的阿尔卑斯风格攀登理念进行了过度简化，可能引发读者不准确的理解。“无视关门时间”本身并不是鼓励漫无计划或任性地无视安全边界，而是阿尔卑斯式攀登的一种应对机制：登山者可以根据实际情况，在时间较晚或情况复杂时灵活选择临时宿营，而不是强制返回营地。这一理念强调攀登中的机动性和适应力，而非对攀登安全的忽视。然而，书中的表述脱离了这一理念的实际内涵，将其暗示为一种“不顾时间限制”的冒险态度。
+作者在这一部分的叙述中 未能准确还原阿尔卑斯式攀登理念的专业意义，而是通过简化的语言将其描述为一种“不受规则约束”的行为，这种表达忽略了阿尔卑斯式攀登高度依赖经验积累、计划灵活性和判断力的特征，应当修改。
+106
+严冬冬在希夏邦马峰之后的攀登经历中，花费了大量时间与阿尔卑斯式攀登权威老布合作，深入学习技术和理念，而这种学习是严肃和系统化的，远不止于几句“无视关门时间”的简单传授。而老布作为国际顶级阿尔卑斯风格攀登者，能够到中国传播这种方式，本身象征着中国民间登山逐渐向国际先进模式靠拢，是一个推动国内登山风格革新的关键契机。将这一过程弱化为一段轻松的情节描述，未能展现其深远的意义。
+老布的影响力可以在书中其他部分展现，不必放在此处强调，无需修改。不过，针对“无视关门时间”的理念有必要修正。
+109
+登山成功与否是多种因素（如技术经验、团队合作、资源支持、天气条件等）的综合结果，而并非简单的“回应”某些前人的分析。用“打脸”这样情感化的表述，将一个显然是阶段性发展的技术积累成果描写成某种对个人言论的胜利，似乎将事件重心从客观攀登成就转移到人与人之间的对抗，削弱了攀登本身的价值。
+无伤大雅，特别是在可以确定 2008 年马一桦的确说过该等评价的情况下。
+109
+书中提到“网络上沉寂多年的马一桦”，但这一表述与前文中提到的马一桦发言通过“断言”中国登山者当时尚无能力完成幺妹峰南壁中央路线的内容存在直接矛盾。如果“沉寂多年”，那一年前如何“断言”？作者为了塑造观点和情节，随意调整马一桦的网络活动与发言频率，导致事实模糊化。
+可以不修改。一方面，前文中提及的“点评”并未指明是在网络上进行的。另一方面，马一桦 2008 年基于当时的技术水平以及攀登条件认为，国内没有攀岩者能完成幺妹峰南壁中央路线，这本身没有什么问题，也不会有损于人物形象。特别地，马一桦恭喜后辈的情节对于人物形象的弧光是有益的，读者本就不会因此对马一桦产生误解。
+121
+原文对严冬冬一行人在勒多曼因峰攀登中经历的强降雪和危急情况（如流雪冲刷人体、黑夜复杂条件下强行下撤、滑坠事件）采用了某种“歌颂式”笔调，偏向于强调攀登众人的专业性与毅力。而在 2004 年幺妹峰攀登中，类似的风险行为却被书中描绘为“玩命式”的无谓冒险。这不仅降低了对幺妹峰攀登的严肃性评价，也使读者感受到明显的偏向性，掩盖了 2004 年攀登中实际存在的技术与努力。
+普通读者的联系能力没有那么强，是否会降低对幺妹峰攀登的评价也值得商榷，可改可不改。
+120
+书中关于严冬冬和陈家慧的描写刻意强化了一条“潜在的感情线”，通过“如果不是她已有男友”和“如果不是他的五年独身主义”两种假设，将两人之间的关系强行套入一种未被证实的倾慕与暧昧。这种处理方式忽视了两人可能存在的真实关系基础（如友谊、共同兴趣、职业合作等），单方面塑造了一种模棱两可的感情氛围。更重要的是，这种描写没有任何直接依据。严冬冬和陈家慧都已去世。作者仅凭他人（如孟春或陈春石）的言语片段，便在描写中大力渲染情感因素，削弱了叙述的真实性和专业性，同时也可能对已故者的形象和真实故事造成误导。
+感情线不尊重逝者是事实，特别是在陈家慧有男朋友的情况下。另外，将陈家慧符合“严冬冬心目中山中女人的标准”作为两人关系的核心描写逻辑，不仅 加剧了性别刻板印象，也严重削弱了陈家慧作为独立攀登者的形象。
+127
+书中描述了严冬冬团队在雪洞中的困境，强调他们在没有睡袋，仅靠一件羽绒服的情况下挖洞露宿，以及三人艰难度过寒夜的场景。这种描写试图传递一种极端困苦与勇气的氛围，然而问题在于对装备缺乏的情况进行了某种程度的浪漫化叙述，好像没有睡袋、挤在雪洞中便是一种勇敢的象征。实际上，在极端高山环境下，没有基本保暖装备（如睡袋）的情况下露宿，不仅直接危及生命，也可能对肢体造成严重的冻伤。这就引出一个问题：为什么严冬冬团队在如此严峻的条件下被描写成冒险和勇气，而在书中指责十年前使用帐篷、睡袋攀登的马一桦团队“准备要牺牲手指脚趾”？
+从书中描写来看，作者没有宣扬严冬冬等人的勇气，而是叙述了困境。若有必要，可以加上对于登山安全的强调，但是不修改也可以。
+155
+书中提到“远没‘他们’说的那么夸张”，却未明确“他们”指代的是谁，给人一种早期攀登者有意渲染难度的印象。而实际上，幺妹峰首次攀登后，团队通过图片和等高线图等方式公开了山峰地形的实际情况，其中并未对攀登难度做出大幅的情感化夸张，甚至分析它并不那么难。对于首次登山队员来说，总结更多是基于路线难点和可行性的技术分析，而所谓的“夸张感”更多来自外部受众看到这些图片后的直观体验，而非登山者自发渲染。
+无伤大雅，此处的叙述主要是严冬冬侧，表达了年轻人达成目标、突破原本不敢想的难度的兴奋，幺妹峰的难度不是关键。
+189
+去图片社是为了“冲洗照片”而非“打印照片”。1996 年，照片的处理仍以化学方式为主，即采用底片通过洗印工艺来在感光纸上形成照片，而非现今采用电子文件通过打印机输出的方式。当时，照片“打印”的概念尚未形成，主要原因包括：1）数码摄影技术尚未普及，绝大多数人仍使用胶片相机。2）打印技术（若有）还处于较低水平，像素和输出质量很难达到照片级光效，因此即便存在“打印”设备，也极少用于处理高质量照片。
+事实性错误，应当修改。
+211
+书中描述哈尔滨攀冰比赛的冰壁为“70 度坡度”，并指出赛事方从松花江里切割巨大冰块，并堆砌成 20 米高的冰壁。通常情况下，正式的攀冰比赛中冰壁设计会严格遵循国际攀冰比赛标准，而 70 度的坡度更接近中等斜坡，不符合攀冰比赛的技术要求。
+事实性错误，应当修改。
+211-212
+原文声称马一桦“把冰镐的镐尖磨得锋利无比，当时基本上只有我这么做”，试图强调这一行为的独特性。然而，攀冰领域内的修整行为早已是行业标准，这一操作并不独特。将基础性常识塑造成独特性，不仅削弱了文本的专业性，也误导了读者对攀冰技术的认识。
+另外，书中提到马一桦“向风雨雪户外公司的老板借了一对先进的技术型短冰镐”，但实际上这对冰镐是在比赛前几年便已购入，并在至少两个冬季使用过。
+书中强调“锋利的镐尖突然断裂”，并刻意将此断裂与修整操作联系起来，暗示马一桦因修整镐尖而“自作聪明被聪明误”。然而，断裂部位与镐尖修整部位之间有 3 厘米以上的距离，两者毫无关联。并且，在采访中，马一桦也明确提到，冰镐曾有过断裂记录，因此有备用镐尖。原文不仅忽略了这些细节，并且基于偏见任意关联修整与断裂，形成一种错误指向，试图塑造个人技术判断失误的叙事张力。
+如果属实，这段是明显的春秋笔法，需要修改。
+212
+书中提到女子冠军张清“以比男子冠军快一倍的速度爬到 19 米”，但男、女子赛道实际是不同的冰壁，直接比较两组之间的攀登高度与用时并无意义
+比赛所用的冰壁不同，就不能随意下“与男子选手相比，身段轻盈的女子选手明显高出一个段位”的结论，需要修改。事实上，此处的修改也非常简单，哪怕是加几个字改成“另一块冰壁上的女子选手则显得身姿轻盈许多”，也比原先严谨许多。
+214
+书中提到马一桦加入风雨雪户外任副总经理，并明确指出其老板李映洙为“韩国人”。然而，实际上李映洙并非韩国人，而是中国的朝鲜族人。
+如果属实，应当修改。
+215
+书中将“心中有数才出发”讲座与《垂直极限》（Vertical Limit）电影首映，以及登山技术顾问帕特（Pat Dcavoll）的相关活动叙述为同一时间段内的连续事件。然而，《垂直极限》电影首映是在 2 月份，而“心中有数才出发”系列讲座是在同年的 8 月份，两者相隔数月。此外，讲座的重点实际上是风雨雪与戈尔公司联合组织，邀请了新西兰的两位专家，目的是向中国登山者推荐新西兰的登山培训资源，而非单纯与电影相关联。
+“心中有数才出发”讲座的组织与电影的事件毫无直接关联，作者混淆了时间点和不同事件的背景。建议作者重新梳理时间线，明确《垂直极限》首映事件与“心中有数才出发”讲座的独立性，并剔除不实际的拼接描述。
+216
+书中描述了“马一桦和风雨雪俱乐部横插一脚”，“让登山技术不再高居庙堂，在民间开枝散叶”，并提及中登协对风雨雪俱乐部比赛“设置阻碍”，但未提供任何具体细节，直接归因于所谓的“政治”因素。此事件实际涉及中登协的赛事注册规则、风雨雪俱乐部的赛会组织规划，以及双方在商业利益上的分歧。例如，中登协限制非注册运动员参与，提出过高赞助费用要求，并试图成为赛事主办方的利益争夺行为。这一切都受实际经济利益驱动。
+当时的风雨雪俱乐部只是一个专注于户外活动与商品经销的公司，并非像奥索卡这类具备强大资金与资源支撑的品牌生产型公司。风雨雪俱乐部举办赛事的预算仅为不到十万元，远低于中登协提出的赞助条件，在资源实力和赛事影响力上尚难以对中登协形成实质性冲击。
+将风雨雪描述为挑战中登协威权的“民间力量”显得过于戏剧化，需要用更加客观的角度来定位其在当时国内登山推广中的角色与作用。
+218

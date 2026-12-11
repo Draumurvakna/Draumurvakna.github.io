@@ -1,0 +1,228 @@
+Table of Contents
+Class 1 - Introduction & Overview of the Practice of Arbitration
+I. Dispute Resolution and the Role of Arbitration
+A. Different forms of Dispute Resolution
+B. Different ways of dispute resolution and how they compare
+II. Arbitral Institutions: Drivers of Change?
+A. Basic Questions
+B. The role of Arbitral Institutions
+C. The Rise of the Arbitral Institution
+D. Institution’s Power
+III. Practising Arbitration in a Globalised World
+A. International Commercial Arbitration
+B. Strategy in Cross Border Disputes
+C. Case Study
+Class 2 - Discovery and Disclosure of Documents in International Arbitration
+I. Introduction
+II. Discovery in Hong Kong Litigation
+III. Applicable rules for document disclosure in international arbitration
+A. Key Sources
+B. National Laws
+C. Arbitral Institutions
+D. International Guidelines
+IV. Comparison of litigation and arbitration
+V. Practical application in international arbitration
+A. Guidelines for Legal Representatives Regarding Document Production
+B. Disclosure and Inspection of Documents in Arbitration Proceedings
+C. Reasons for Objecting to Document Requests
+D. Redfern Schedule
+F. HKIAC 2024 Administered Arbitration Rules
+G. Other considerations for document production
+VI. Specific issues
+A. Privilege
+B. Third Party Production
+VII. Sanctions
+Class 3 - Challenges to Jurisdiction and Tribunals
+I. Challenges to Arbitrators
+A. Introduction
+B. Entitlement to Challenge Arbitrators
+C. Avoiding Entitlements to Challenge
+D. Timeline to Challenge Arbitrators
+E. The Respondent to the Challenge
+F. Practicality of Arbitrator Challenges
+II. Objections to the Tribunal’s Jurisdiction
+A. Challenges to Jurisdiction
+B. Prima Facie Assessment of Jurisdiction
+C. Raising a Jurisdictional Challenge
+D. Practicalities of Jurisdictional Challenges
+III. Restrictions on Challenges
+A. Waiver
+B. Res judicata or issue estoppel
+C. Additional Challenges
+Class 4 - Nuts and Bolts of Awards
+I. Arbitrator’s Role
+A. Introduction
+B. Arbitrator’s Decisions
+II. Validity of Award / Formalities
+A. What is an arbitral award?
+B. Requirements
+C. Contents
+D. Formal Requirements & Substantive Reasoning Standards for Arbitral Awards
+III. Types of Awards
+A. Interim Award
+B. Partial Award
+C. Consent Award
+D. Draft Award
+E. “Default” Award
+F. Draft Award
+G. Additional Award
+IV. Post - Award Processes
+A. The Complexities of Award Interpretation
+B. Time Frames for Award Delivery
+C. Transformative Changes in HKIAC Rules
+V. Remedies
+A. Interim measures
+B. Relief Granted in Award
+C. Is all relief granted in an arbitration proceeding recognisable and enforceable?
+D. Decision Making Process
+E. Is all relief granted in an arbitration proceeding recognisable and enforceable?
+VI. Finality
+A. Appeals Mechanism?
+B. The Possibility of Setting Aside an Award
+C. Correction/Clarification of award?
+D. Opting Into Additional Grounds for Challenge
+Class 5 - Preliminary Meeting
+I. Purpose of the Preliminary Meeting
+A. Upholding Equality, Fairness & Efficiency in Arbitration
+B. Establishing a Clear Roadmap
+C. Practicalities
+D. Practical Problems
+II. Agenda for the Preliminary Meeting
+A. Arbitration Agreement
+B. Jurisdiction of the Tribunal
+C. Interim Measures
+D. Arbitrator’s Terms of Appointment
+E. Mode of Service
+F. Arbitral Rules
+G. Written Submissions
+H. Document Discovery
+I. Witness Evidence
+J. Expert Evidence
+K. The Hearing
+III. Practical Issues
+A. The Role of Memorials and the Issue of Length
+B. Technological Challenges and Human Limitations
+C. Client Expectations and Managing Submissions
+D. Jurisdictional Challenges: Timing and Strategy
+E. Last-Minute Participation
+Class 6 - Challenges to Awards and Public Policy Considerations
+I. Introduction
+A. Overview
+B. Distinguishing Challenges from Appeals
+II. Public Policy – A Ground to Annul or Refuse Enforcement
+A. Ground for Annulment
+B. Catch-All Provision — But Narrowly Interpreted
+C. Refuse Enforcement
+II. How is Public Policy Defined?
+A. Open Discussion: How Should It Be Defined?
+B. The Unreasonableness Test
+C. Restrictive Approach
+D. Public Policy ≠ National Policy
+C. ILA Report on Public Policy (2002)
+III. What Constitutes Public Policy?
+A. Illegality
+B. Fraud/Corruption
+C. Bias
+D. Due Process
+E. Novel Situations
+F. Arbitration (Amendment) Ordinance 2017
+IV. Other Practical Considerations
+A. Ex Officio Review
+B. Burden of Proof
+C. Standard of Proof
+Class 7 - Interlocutory Proceedings: Part 1
+I. Introduction
+A. What are Interlocutory Proceedings?
+B. Different Types of Interlocutory Proceedings
+C. Surprising Facts
+D. Examples of procedural matters to be dealt with by way of Interlocutory Proceedings
+E. Tactical Applications in Litigation: Discovery and Interim Measures
+II. What are Interim Measures?
+A. Interim measures
+B. Different Types of Interim Measures
+III. Injunctions
+A. Introduction
+B. Requirements for Granting an Injunction
+C. Legal Test for Court-Granted Injunctions
+D. Statutory Framework: Arbitration Ordinance
+E. Types of Injunctions
+IV. Injunctions in Contractual Disputes Involving Unique Goods
+V. Practical Issues
+Class 8 - Interlocutory Proceedings: Part 2
+I. Should relief be sought from the Tribunal or from a court?
+A. International Arbitration Rules
+B. Are national laws relevant?
+C. Relief from the Tribunal or a Court?
+D. Do arbitral rules permit applications to Court?
+E. Beware of limiting conditions in Tribunal rules
+F. Should Relief Be Sought from the Court?
+G. Why Choose Court Relief Over Tribunal Relief?
+II. If a court, which court?
+A. Hong Kong
+B. Overseas arbitrations
+C. Jurisdiction by jurisdiction approach required
+III. Considerations for Choosing Court vs. Tribunal Relief
+A. Key Considerations for Seeking Relief in Court
+B. Tribunal Relief: A Different Approach
+IV. Interim Measures of Protection
+A. Interim Measures of Protection
+B. Tribunal Powers in Arbitration: Preservation of Property
+C. Measures to Preserve Evidence
+V. Security for Costs
+A. What is Security for costs?
+B. Questions for the arbitrator to ask:
+C. Do I have the power?
+D. How can I exercise such power?
+E. Thought Process
+F. How to determine the quantum of costs?
+G. In what form should security be given?
+H. What are the consequences for non-compliance?
+I. Timing of Security for Costs Application
+J. Practical Issues
+VI. HK/PRC Arrangement for Interim Relief in Support of Arbitration
+A. Overview of the Arrangement
+B. Practical Operation of the Arrangement
+C. Understanding the Types of Preservation
+D. Preservation Measures in Hong Kong
+E. Requirements Under the Arrangement
+F. Practical Insights: Usage and Impact
+G. Practicalities for Applicants
+H. Interim Measures in Hong Kong Arbitration: A Case Study
+Class 9 - Costs
+I. Introduction
+A. Overview of costs
+B. Types and Categories of costs
+C. Common Costs Orders
+D. Concerns in Legal Practice: Cost Considerations
+E. Early Strategic Thinking
+II. Controlling Costs
+A. HKIAC Costs and Duration of Arbitration Data
+B. Controlling Costs
+III. Costs in Arbitration
+Intro: Understanding and Managing Arbitration Costs
+A. Institutional arbitration
+B. Europe
+C. United States
+D. International commercial arbitration
+IV. Costs estimation and allocation
+A. Costs Allocation
+B. Judicial Discretion to Depart from the General Rule
+C. Factors Affecting the Award of Costs
+D. Costs allocation case example
+E. Proof of Costs
+F. Environmental Impact Considerations
+V. Security for Costs
+A. Section 56(1)(a) and 56(3) of the Arbitration Ordinance.
+B. Third party funding’s implication on security for costs
+VI. Cost Deduction and Reduction in Court and Arbitration
+A. General Approach to Cost in Court
+B. Security for Costs in Arbitration
+C. Security for Costs – Forms and Approaches
+D. Indemnity Costs in Arbitration
+VII. Outcome related fee structures
+VIII. Strategic and Procedural Considerations in Arbitration
+A. Initial Procedural Flaws
+B. Cost Implications and Tribunal’s Approach
+C. Jurisdictional Objections and Strategic Considerations
+D. The Importance of Full Disclosure in Enforcement Applications
+E. Key Takeaways

@@ -1,0 +1,48 @@
+In conclusion, understanding the preclusive effects of an arbitration award and the post-award options available to an award-debtor is crucial for parties involved in arbitration. These mechanisms play a pivotal role in determining the finality of the award and the strategic decisions parties must make following its issuance.
+总之，了解仲裁裁决的排除效力以及裁决债务人可用的裁决后选择对于仲裁当事人至关重要。这些机制在确定裁决的最终结果以及裁决发布后各方必须做出的战略决策方面发挥着关键作用。
+国际仲裁裁决的法律框架
+International arbitral awards are recognized and enforced through a comprehensive legal framework comprising both international treaties and national legislation. This framework ensures that arbitration, as a method of dispute resolution, is effective, dependable, and globally consistent.
+国际仲裁裁决通过由国际条约和国家立法组成的综合法律框架得到承认和执行。该框架确保仲裁作为一种争议解决方法有效、可靠且全球一致。
+International Level
+New York Convention 1958 : The New York Convention, officially known as the “Convention on the Recognition and Enforcement of Foreign Arbitral Awards,” is a cornerstone of international arbitration. It obligates its signatories to recognize and enforce arbitral awards made in other contracting states, provided certain conditions are met. This widespread acceptance and implementation of the convention facilitate the global enforcement of arbitral awards, making arbitration a practical choice for international dispute resolution. 1958 年纽约公约：《纽约公约》，正式名称为《承认及执行外国仲裁裁决公约》，是国际仲裁的基石。它要求其签署国在满足某些条件的情况下承认和执行在其他缔约国作出的仲裁裁决。该公约的广泛接受和实施促进了仲裁裁决的全球执行，使仲裁成为国际争议解决的实际选择。
+National Level :
+UNCITRAL Model Law : Developed by the United Nations Commission on International Trade Law (UNCITRAL), the Model Law serves as a template for countries to develop their arbitration laws. Its purpose is to harmonize and modernize the arbitration process globally, ensuring consistency and predictability. 贸易法委员会示范法：《示范法》由联合国国际贸易法委员会（UNCITRAL）制定，可作为各国制定仲裁法的模板。其目的是协调全球仲裁程序并使之现代化，确保一致性和可预测性。
+National Arbitration Legislation Based on UNCITRAL Model Law : Various countries have enacted national legislation incorporating or inspired by the UNCITRAL Model Law: 基于《贸易法委员会示范法》的国家仲裁立法：各国已颁布了纳入《贸易法委员会示范法》或受《贸易法委员会示范法》启发的国家立法：
+Swiss Law on Private International Law : Switzerland’s legislation integrates the principles of the Model Law, providing a robust framework for international arbitration. 瑞士国际私法：瑞士的立法整合了《示范法》的原则，为国际仲裁提供了强有力的框架。
+French Code of Civil Procedure : France’s arbitration law aligns with international standards, ensuring that arbitration proceedings are conducted fairly and awards are enforceable. 法国民事诉讼法典：法国的仲裁法与国际标准接轨，确保仲裁程序公平进行和裁决可执行。
+U.S. Federal Arbitration Act : This act enforces arbitration agreements and awards within the United States, supporting both domestic and international arbitration with provisions consistent with the Model Law. 美国联邦仲裁法：该法案在美国境内执行仲裁协议和裁决，支持国内和国际仲裁，其条款符合《示范法》。
+German Code of Civil Procedure : Germany’s legislation on arbitration integrates the UNCITRAL Model Law principles, facilitating international arbitration. 德国民事诉讼法典：德国的仲裁立法融入了《联合国国际贸易法委员会示范法》的原则，为国际仲裁提供了便利。
+Arbitration Ordinance (s. 4 of Cap 609) : Hong Kong’s arbitration ordinance, based on the Model Law, provides a comprehensive legal framework ensuring consistency with global standards. 仲裁条例（第 609 章第 4 条）：香港的仲裁条例以《示范法》为基础，提供了一个全面的法律框架，确保与全球标准保持一致。
+This multifaceted legal framework enables the effective operation and enforcement of international arbitral awards, promoting arbitration as a reliable and efficient method for resolving international disputes.
+这种多层面的法律框架使国际仲裁裁决能够有效运作和执行，促进仲裁成为解决国际争端的可靠和有效的方法。
+国际
+《纽约公约》概述及其特点
+The New York Convention, formally titled the “Convention on the Recognition and Enforcement of Foreign Arbitral Awards,” was established in New York in 1958. It plays a critical role in international arbitration by ensuring that arbitral awards made in one contracting state are enforceable in other contracting states. Initially, 24 countries signed the convention, and today, it has 156 parties.
+《纽约公约》，正式名称为《承认及执行外国仲裁裁决公约》，于 1958 年在纽约签订。它确保在一个缔约国作出的仲裁裁决在其他国家可以得到执行，在国际仲裁中发挥着至关重要的作用。最初有 24 个国家签署了该公约，如今已有 156 个缔约方。
+The main objective of the Convention is to create a unified framework that simplifies the enforcement process of arbitral awards internationally. It imposes a general obligation on the contracting states to recognize and enforce such awards, thus enhancing the efficiency of international dispute resolution.
+该公约的主要目标是建立一个统一的框架，简化国际仲裁裁决的执行过程。它对缔约国施加了承认和执行此类裁决的一般义务，从而提高了国际争端解决的效率。
+Key Points on Non-Recognition
+The Convention stipulates limited and exclusive grounds for non-recognition of awards. These grounds, outlined in Article V, are narrowly defined and exhaustive, placing the burden of proof on the party contesting the award (award-debtor). This ensures that non-recognition remains an exception rather than the rule. 该公约规定了不承认裁决的有限和排他性理由。第五条中概述的这些理由定义狭义且详尽，将举证责任置于对裁决提出异议的一方（裁决债务人）身上。这确保了不承认仍然是例外而不是规则。
+Additionally, the Convention limits the forums where annulment actions can be initiated, preventing multiple, overlapping annulment efforts. 此外，该公约还限制了可以发起撤销行动的论坛，从而防止了多重、重叠的撤销行动。
+Features of the New York Convention
+Elimination of “Double Exequatur”消除“双重执行”：
+The Convention simplifies enforcement by eliminating the requirement for double exequatur, where an award must be confirmed in its country of origin before being enforced elsewhere. 该公约取消了双重执行书的要求，简化了执行，即裁决必须在其原籍国得到确认，然后才能在其他地方执行。
+Presumptive Recognition and Enforcement 推定承认和执行：
+Contracting states are required to recognize and enforce arbitral awards by default, provided there are no valid grounds for refusal under Article V. 如果没有第五条规定的有效拒绝理由，缔约国必须默认承认和执行仲裁裁决。
+Exclusive Non-Recognition Grounds 独家不承认理由：
+Article V outlines exclusive grounds under which recognition and enforcement of an award can be refused: 第五条概述了拒绝承认和执行裁决的专有理由：
+(a) Parties’ Incapacity or Invalid Agreement : If the parties were under some incapacity or the agreement is invalid under applicable law. （a）双方无行为能力或协议无效：如果双方无行为能力或协议根据适用法律无效。
+(b) Improper Notice : If the award-debtor was not given proper notice of the arbitrator’s appointment or arbitration proceedings. （b）不当通知：如果未向裁决债务人发出有关仲裁员的任命或仲裁程序的适当通知。
+(c) Beyond Submission Scope : If the award deals with issues beyond what was submitted for arbitration. （c）超出提交范围：如果裁决涉及的问题超出了提交仲裁的范围。
+(d) Non-Compliant Procedure : If the arbitration procedure was not in accordance with party agreements or applicable law. （d）程序不合规：如果仲裁程序不符合当事人协议或适用法律。
+(e) Non-Binding or Set Aside : If the award has not become binding or has been set aside or suspended by a competent authority. （e）不具约束力或撤销：如果裁决尚未具有约束力或已被主管当局撤销或暂停。
+Additional Grounds by Competent Authority 主管当局提出的其他理由：
+(a) The subject matter is not arbitrable under the law of the country where enforcement is sought. （a）根据寻求执行的国家的法律，标的事项不可仲裁。
+(b) Enforcement would contravene the public policy of the country. （b）执行将违反国家的公共政策。
+Annulment and Enforcement 废除和执行：
+The Convention includes provisions to restrict annulment actions to specific forums, ensuring that annulments cannot be easily pursued in multiple jurisdictions. 该公约包括将撤销行动限制在特定论坛的条款，确保不能轻易在多个司法管辖区寻求撤销。
+Optional and Permissive Non-Recognition 可选的和允许的不承认：
+States have the option to include permissive non-recognition clauses, provided they comply with the overarching principles of the Convention. 各国可以选择纳入允许的不承认条款，前提是它们符合《公约》的总体原则。
+In conclusion, the New York Convention is a cornerstone of international arbitration, facilitating the efficient and reliable enforcement of arbitral awards globally. Its carefully constructed framework of presumption in favor of recognition, along with clearly defined grounds for non-recognition, helps maintain consistency and trust in the international arbitration process.
+总之，《纽约公约》是国际仲裁的基石，有助于在全球范围内高效、可靠地执行仲裁裁决。其精心构建的有利于承认的推定框架以及明确界定的不承认理由，有助于保持国际仲裁程序的一致性和信任。
+国内

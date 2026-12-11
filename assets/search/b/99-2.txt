@@ -1,0 +1,122 @@
+(d) reach an agreement regarding the resolution of the whole, or part, of the dispute.
+(2) Advantages
+Flexibility: Parties choose their mediator and decide how the mediation is conducted.
+Time / Cost saving: Mediation is usually shorter and cheaper than litigation or arbitration.
+Private: Mediation and any settlement reached are confidential to the Parties.
+Relationship: Mediation delivers mutually acceptable outcomes.
+4. Adjudication
+(1) Elements
+(2) Advantages
+Time / Cost saving: Adjudication is usually much shorter and therefore cheaper than litigation / arbitration & the other side may not be able to claim its costs.
+Cash Flow: Quick decisions allow parties to get paid now to fund their business.
+Mandatory: If imposed by statute, no agreement needed and no ability to contract out.
+Early Communication: Avoids stalling behaviour or ignoring entitlements.
+Confidentiality: Decisions are not published and hearings are not open to the public.
+Impartiality: Wide range of competent adjudicators available with different qualifications (including foreign nationals and industry professionals).
+(3) HK’s Construction Adjudication Scheme: Construction Industry Security of Payment Bill
+Enacted 18 Dec 2024
+Payment Scheme
+Payment Claim by the contractor (s. 18)
+Payment Response in 30 days (s. 20)
+Adjudication starts within 28 days (s. 24)
+Determination within 55 days (unless extended by agreement) (s. 42(5))
+Determinations
+Cover payment claim and costs of adjudication (not representation costs) (s. 42(1))
+Be in writing and contain reasons (s. 42 (6))
+Given by adjudicator to ANB and by ANB on the parties (s. 42(5) & (7))
+Binding unless set aside by the Court, settlement or court / arbitration decision (s. 44)
+B. Different ways of dispute resolution and how they compare
+Litigation
+Arbitration
+Mediation
+Adjudication
+Jurisdiction
+Local law & civil procedure / Conflicts of Law Rules
+Party Agreement
+Party Agreement
+(HK: Court-mandated mediation)
+Contract and/or statutory procedure
+Governing Procedure / Rules of Evidence
+Local civil procedure laws
+Flexible
+Flexible
+Prescribed by contract / statutory procedure
+Governing Law
+Default: Local law
+(foreign law based on expert evidence)
+Flexible
+Flexible (decision making not necessarily based on legal principles)
+Flexible
+Confidentiality
+No
+Yes
+Yes
+Yes
+Appeal
+Yes
+No
+(Court setting aside procedure if irregularity)
+No
+Maybe
+Enforceability
+Yes
+(but potential difficulties enforcing abroad)
+Yes
+(NY Convention)
+Yes
+(as a binding contract / Singapore Convention)
+Maybe
+Interim Relief
+Yes
+[But limits for interim relief in support of proceedings abroad]
+Yes
+[HK / PRC advantage of Arrangement for interim relief]
+No
+No
+II. Arbitral Institutions: Drivers of Change?
+A. Basic Questions
+1. Institutional Arbitration v. ad hoc Arbitration
+Institutional Arbitration: Proceedings conducted under administration of an arbitral institution with its pre-formulated arbitration rules.
+Ad Hoc Arbitration: Proceedings of which the parties select the arbitrator(s), the rules and procedures, and organize the process.
+2. What is an arbitral institution?
+…a permanent organization to which parties to a dispute reserve some decisional authority in order to facilitate an arbitration conducted in accordance with a set of arbitration rules. —— The Functions of Arbitral Institutions, Rémy Gerbay (2016)
+B. The role of Arbitral Institutions
+Arbitral institutions play an important role in organizing and overseeing arbitration proceedings. They provide a set of rules and administrative support to ensure the process runs smoothly. Here’s a brief breakdown:
+Administering Arbitrations: Arbitral institutions help by managing the logistical aspects of the arbitration process, including appointing arbitrators, coordinating hearings, and managing documentation.
+Providing Rules and Procedures: Institutions offer standardized rules (like the ICC Rules or SIAC Rules) that guide the arbitration process, helping parties to understand the procedure and expectations from the outset.
+Offering Expertise: They can provide a pool of experienced arbitrators who are experts in specific fields, which is crucial for complex disputes.
+Ensuring Neutrality and Fairness: The institution’s role is to ensure the process is fair and neutral, especially in cross-border disputes where there might be concerns over bias or lack of familiarity with the local legal system.
+C. The Rise of the Arbitral Institution
+Arbitral institutions began forming in the late 19(th) Century as a means of facilitating and administering arbitral proceedings.
+Alphabet soup: ICC, SIAC, HKIAC, CIETAC, MCIA, KCAB, LCIA, SCC, ICSID, PCA etc. These institutions are known collectively as the “alphabet soup” of arbitration because of their wide range of acronyms.
+Initially, arbitration was primarily used for resolving commercial disputes between businesses. However, over time, it expanded to include investor-State and State-to-State arbitration, especially with the rise of international trade and investment.
+Growth and rise of institutions: As international trade and investment increased, the need for reliable and neutral dispute resolution mechanisms led to the rise of arbitral institutions. The institutions have become increasingly important in the global legal landscape.
+1
+💡 Are all institutions the same? Are they all independent and neutral?
+No, they are not identical.
+Different Rules: Each institution has its own set of arbitration rules, timing, and costs.
+Different Services: Some provide more intensive case-management support; others are more “hands-off.”
+Costs Vary: Filing fees and arbitrator hourly rates differ from one institution to another.
+Independence and Neutrality
+Designed to Be Neutral: Institutions are meant to be impartial administrators, not favoring either party.
+Institutional Governance: Most have independent councils or boards made up of arbitrators and lawyers from many countries.
+Potential Concerns:
+An institution based in one country may have more local users, leading some to worry about “home-court bias.”
+Funding sources (e.g. member contributions or government ties) can raise questions about true independence.
+Practical Neutrality: In practice, parties pick the institution whose rules, seat, and reputation they trust most. If they doubt neutrality, they can choose a different institution or an ad hoc procedure.
+D. Institution’s Power
+1. An Institution’s Hard Power
+Hard power refers to an institution’s decisive authority in arbitration. This means that the institution has the formal power to make decisions that directly impact the arbitration process. These decisions are typically outlined in the arbitration rules or statutes.
+… some decisional authority in order to facilitate an arbitration conducted in accordance with a set of arbitration rules
+1
+💡 What decisional authority?
+Appointment of Arbitrators: The institution can decide who will act as the arbitrators, either based on the rules or laws (statutory).
+Procedural Decisions: The institution may make decisions on certain procedural matters like whether a claim is valid (prima facie), whether parties can join a case together (joinder), or whether cases can be consolidated (consolidation).
+Scrutiny of Awards: Some institutions review or scrutinize the arbitral awards to ensure they meet certain standards.
+Time and Cost Controls: The institution can set procedures to make the arbitration process faster (expedited procedures), or impose caps on the arbitrators’ fees, making the process more efficient and cost-effective.
+1
+💡 What about statutory authority?
+Statutory authority refers to the legal power granted by statutes. For example, in Hong Kong:
+Cap. 609, Sections 23 and 24
+Section 23 (Article 10 of UNCITRAL Model Law – Number of Arbitrators)
+This section allows the parties to determine the number of arbitrators (usually 1 or 3).

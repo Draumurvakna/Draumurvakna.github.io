@@ -1,102 +1,126 @@
-IX. Cost Recovery
-A. Case Example: Minimal Success and Cost Allocation
-B. Importance of Detailed Cost Evidence
-C. Contesting Costs: The Risks of Insufficient Detail
-D. The Risk of Inadequate Cost Documentation
-Key Takeaways
-Class 10 - Interest
-I. Overview
-A. What is interest?
-B. Arbitration Ordinance Cap 609
-C. Judgment Rate
-II. National Housing Trust v YP Seaton & Associates Co Ltd ([2015] UKPC 43)
-A. Summary
-B. Background
-C. The Arbitration
-D. Takeaway from this case
-III. Interest vs. Penalty Clause
-A. Law Ting Pong Secondary School v Cheng Wai Wah [2021] HKCA 873
-B. Interest / penalty clause
-C. Takeaway
-Class 1 - Introduction & Overview of the Practice of Arbitration
-I. Dispute Resolution and the Role of Arbitration
-A. Different forms of Dispute Resolution
-1. Arbitration
-(1) Definition
-International commercial arbitration is a means by which international business disputes can be definitively resolved, pursuant to the parties’ agreement, by independent, non-governmental decision-makers, selected by or for the parties, applying neutral adjudicative procedures that provide the parties an opportunity to be heard. ——G. Born, §1.02 International Commercial Arbitration (3(rd) Edition, 2021)
-(2) Essential elements of arbitration
-① Consensual
-Arbitration is based on party agreement.
-UNCITRAL Model Law Art 7(1) (Hong Kong Arbitration Ordinance sec. 19)
-“Arbitration agreement” is an agreement by the parties to submit to arbitration all or certain disputes […] in respect of a defined legal relationship, whether contractual or not.
-New York Convention Art II(1)
-Applies to an “agreement […] under which the parties undertake to submit to arbitration”
-② Resolves a dispute
-Arbitration is a process to resolve a dispute, not a process for the formation of a contract, etc.
-Compare HKIAC model clause for arbitration under the HKIAC Administered Arbitration Rules:
-“Any dispute, controversy, difference or claimarising out of or relating to this contract, including the existence, validity, interpretation, performance, breach or termination thereof or any dispute regarding non- contractual obligations arising out of or relating to it shall be referred to and finally resolved by arbitration administered by the Hong Kong International Arbitration Centre (HKIAC) under the HKIAC Administered Arbitration Rules in force when the Notice of Arbitration is submitted.”
-③ Non-governmental decision-maker
-Arbitrators are non-governmental decision maker who preside over an arbitration.
-They are selected by the parties. In their capacity as arbitrators they do not discharge a function or office of government or the national courts. If parties cannot agree on the arbitrators, they are appointed by arbitral institutions selected by the parties or national courts. However, duties, role and powers of an arbitrator are often regulated by national laws and courts.
-④ Final and Binding
-Arbitration results in a final and binding decision (award) by the decision-maker. This final and binding decision can be enforced against the unsuccessful party and its assets
-Arbitration Ordinance, section 73
-(1)Unless otherwise agreed by the parties, an award made by an arbitral tribunal pursuant to an arbitration agreement is final and binding both on—
-the parties; and
-any person claiming through or under any of the parties.
-⑤ Use of Adjudicatory Procedures
-Arbitration is an impartial adjudicatory process which affords each party the opportunity to present its case. The arbitrator’s decision is not administrative but based on the submissions and evidence presented by the parties.
-Art. 18 of UNCITRAL Model Law (Arbitration Ordinance, sec. 46)
-(2) The parties must be treated with equality.
-(3) When conducting arbitral proceedings or exercising any of the powers conferred on an arbitral tribunal by this Ordinance or by the parties to any of those arbitral proceedings, the arbitral tribunal is required—
-to be independent;
-to act fairly and impartially as between the parties, giving them a reasonable opportunity to present their cases and to deal with the cases of their opponents; and
-to use procedures that are appropriate to the particular case, avoiding unnecessary delay or expense, so as to provide a fair means for resolving the dispute to which the arbitral proceedings relate.
-(3) Advantages
-Flexibility: Arbitration is based on party agreement and can be flexible as to procedure, language, presiding arbitrators, etc.
-Confidentiality: Arbitral awards are not published and hearings are not open to the public.
-Impartiality: Wide range of competent arbitrators available with different qualifications (including foreign nationals).
-Enforceability: Arbitral awards are generally enforceable worldwide (pursuant to New York Convention – 168 member states).
-Availability of Interim Remedies: Since October 2019, parties of certain HK-seated arbitrations can apply for PRC interim relief.
-2. Litigation
-(1) Elements
-① Compulsory Jurisdiction
-Courts exercise the jurisdiction they are given by statute, convention, history or practice. Individuals cannot ‘opt-out’ of the Court’s jurisdiction.
-High Courts Ordinance (Cap 4)
-Jurisdiction of Court of First Instance
-(1)The Court of First Instance shall be a superior court of record.
-(2)The civil jurisdiction of the Court of First Instance shall consist of—
-(a)original jurisdiction and authority of a like nature and extent as that held and exercised by the Chancery, Family and Queen’s Bench Divisions of the High Court of Justice in England; and
-(b)any other jurisdiction, whether original or appellate jurisdiction, conferred on it by any law.
-② Legal disputes
-Courts resolve legal disputes (not social disputes or moral / ethical disputes). Courts resolve disputes according to and by applying the law.
-Not _ex aequo et bono_meaning “according to the right and good” or “from equity and conscience.”
-③ State Appointed Decision Makers
-Governments appoint and pay decision makers (Judges). A decision maker is assigned without input from the Parties.
-High Courts Ordinance (Cap 4)
-4.Constitution of Court of First Instance
-(1)The Court of First Instance shall consist of—
-(a)the Chief Judge of the High Court; (Amended 79 of 1995 s. 50)
-(b)such judges as the Governor may appoint; (Amended 80 of 1994 s. 3)
-(ba)such recorders as the Governor may appoint; and (Added 80 of 1994 s. 3)
-(c)such deputy judges as the Chief Justice may appoint. (Added 52 of 1987 s. 4)
-④ Subject to further review
-Courts usually have a system for appeals. Appeals can exist as a matter of discretion or as a matter of right
-High Courts Ordinance (Cap 4)
-Appeals in civil matters
-(1)Subject to subsection (3) and section 14AA, an appeal shall lie as of right to the Court of Appeal from every judgment or order of the Court of First Instance in any civil cause or matter. (Amended 25 of 1998 s. 2; 3 of 2008 s. 24)
-(2) Advantages
-Enforceability: Parties can use the coercive power of the State to enforce judgments in their favour as a matter of right.
-Interim Relief: Courts use their coercive power to order interim relief against Parties and non-Parties.
-Public: Judicial proceedings are done in the open and subject to public observation and criticism.
-Certainty: The litigation process is understood and applied by qualified experts (judges and lawyers).
-Review: Judges who make mistakes can be corrected on appeal.
-(3) Litigation & Arbitration: Statistics and Context
-In 2023, arbitration institutions in China handled a total of 607,000 arbitration cases but there were 45.3m court cases.
-3. Mediation
-(1) Definition
-Mediation Ordinance (Cap 620)
-4.Meaning of mediation
-(1) For the purposes of this Ordinance, mediation is a structured process comprising one or more sessions in which one or more impartial individuals, without adjudicating a dispute or any aspect of it, assist the parties to the dispute to do any or all of the following—
-(a) identify the issues in dispute;
-(b) explore and generate options;
+书中的描述情节明确提到马一桦在北京日坛公园的岩壁训练中，因发现装备箱中少了手套，与老板娘发生了冲突。根据实际情况，当时缺失手套的问题是在白河基地活动时发现的，而非日坛岩场。日坛岩场距离仓库仅有大约 100 米，即使在现场发现装备缺失，也可以快速返回仓库取回备用装备，情况并不至于引发严重争执。
+建议将事件修正到其真实发生地。不过，马一桦在此处质问作者：“不符合逻辑的结论是想表达什么？”也是不合理的，大概率是无心之失。
+221
+原文描述“马一桦独自一人来到阿坝州黑水县芦花镇的德石窝村”，从字面上让人感觉整个进山考察的过程是完全孤身完成的。实际上，马一桦的行程并非孤立进行，而是得到了奥索卡西南分公司经理的支持，通过该团队的协助与地方政府、村民进行了前期沟通和安排行程。
+“独自一人”的表述造成事实性误导，淡化了团队作为探索与支持的重要组成部分，建议 明确补充奥索卡团队的角色，包括与当地政府官员的协调、具体协作安排等。
+222
+书中描述北京来的登山者亲自教授普通话、绳结技巧，给人一种培训工作完全由个人独立完成的印象。实际上，当地县政府充分参与了基地建设与培训项目，相关知识的讲授（如语言、急救包扎）是通过当地找来的具有资质的教师完成。
+马一桦在说明中提及“我在老文件中找到了当时的计划及实施方案，word 文件就没必要帖出来了”，说明是可以查证的。如果查证属实，应当修改。
+225
+书中将 2003 年初注册公司时的过程写得很随意：工商局工作人员不理解公司经营范围，马一桦随口提议写“户外运动公司”，并现场决定公司名字。然而，当时涉及登山业务的公司注册需要四川登山协会的支持和证明，不能单纯依赖工商局自行填报经营范围，公司名字也是经过企业家自身的深思熟虑和前期准备的，不太可能在工商注册现场才临时决定。
+无伤大雅，原文说的是：“公司名叫'刃脊探险'”，并没有体现名字是现场取的。而且，作者原本的写法还平添了几分洒脱。
+249
+当时四川登协的《蜀山行》小册子中标注的大峰、二峰、三峰、幺峰的海拔分别为 5355 米、5454 米、5664 米、6250 米，而所谓的大峰（理论上的三峰）经多年考证和实际攀登发现是标注错误的，真正海拔 5355 米的是另一个完全不同的位置。建议补充当时四川登协资料中对于大峰、二峰、三峰标注的海拔错误及随后的纠正过程，并指出这一问题在攀登社区中引发的事实辨识争议。这将能更真实地反映早期民间登山面临的困境。
+这算是个背景事件，可以加也可以不加。
+250
+书中提到曾山和马一桦“爬到了幺妹峰的山脊处”并在冰洞露宿一晚。然而，现实情况是，他们侦察并尝试攀登时，翻越的是幺妹峰南壁下的冰川，后来到达的是冰川对面的山脊，并非幺妹峰本体的“山脊处”。书中的表述模糊了实际攀登路线的位置，容易让读者误以为他们当时已经深入到幺妹峰主峰的山脊区域，而实际上只是到达了山脊与三峰之间的冰川地带。
+作者在叙述登山事件时，对地理细节的描述可能不够准确，如果属实，应该修正。
+250
+书中提到，“马一桦一心想找一座技术型的山峰，并以此为招牌，把它开发成刃脊探险的登山基地”，并直接断言“看来幺妹峰并不合适”。这种叙述将“个人攀登”与“开发基地”的目标混为一谈，没有区分技术性突破与商业开发的不同动机。实际上，刃脊从未计划将幺妹峰作为登山基地，也没有在当时考虑过以幺妹峰作为长期商业开发的核心。这种混淆误导了读者，让人误以为团队的技术型攀登目标与商业化策略之间有某种直接联系，而实际上两者是分开的。
+单纯从情节推进、人物形象的打造来看，影响不大。
+251
+书中提到马一桦在路过北京时去了怀柔登山基地看望他的恩师朱发荣。然而，朱发荣老师在原文描述所涉及的时间段里，已经去世半年时间，不可能发生所谓的“看望”事件及相关情节。这一错误不仅在时间逻辑上无法成立，还对事实的真实性与叙述的可信度造成了严重损害。
+伪造或忽视基本事实的错误，无论是疏忽还是故意，都严重影响了非虚构作品的可信性。朱发荣老师的去世是一个明确的时间节点，作者理应充分了解他的生平及去世时间。如果希望突显马一桦与朱老师的师生情谊，完全可以集中挖掘其生前的真实互动和情感，而不是通过不负责任的杜撰“看望情节”来填充内容。
+251
+书中提到奥索卡在马一桦离开黑水县后仍在继续推进登山基地的建设，甚至进行了多次考察。但是，奥索卡在马一桦离开后便实际上对该项目失去了兴趣，基本放弃了推进，仅因协议所限未能立刻正式退出。非典疫情的爆发为项目撤出提供了一个契机，使奥索卡得以明确终止合作。作者在书中却将非典叙述为从“几乎无法考察”到“最终撤出”的直接原因，而忽略了马一桦离开后项目已经进入停滞状态的客观背景。
+这一部分在注释中没有引证来源，值得查证，如果有错误，理应修改表述，因为 现在的表述是具有归因性质的。有归因，就要尽量准确一些。
+252
+书中提到马一桦的左脸受伤，称其“脑袋上打了绷带”，并提到他用自己与王平两个人的赔偿款，做了“医美”。然而，“医美”以及“绷带”情节是作者自添加的虚构性描写，且从未在和作者的访谈中被提到。马一桦在医院做的只是普通的缝针，只花了几十元钱，且 2000 年出头的时候，医美也没有普及。
+书中提到王平因受伤获得一万多元赔款，暗示马一桦个人分配赔款行为存在不公平，称“王平一直想要这笔赔款，马一桦只给了他一少部分，大部分都支付了住院费和医疗费”。这一叙述隐含着某种不正当行为的指控，对于事件事实的陈述有偏向性。事件发生时医疗费用已占用大部分赔款，这才是客观的实际情况。作者的文字表面暗示马一桦挤压了王平的权益，同时通过情感化语言（例如“伤疤也留在了王平的心里”）进一步强化这种偏向，对王平的受害状态进行了放大和情感化。
+这个情节很关键。
+从一个普通读者的角度来看，我阅读的时候实打实地划出了这整个情节，在“王平的身上却留下了伤疤，这伤疤或许也留在了王平的心里”一句的旁边，写上了批注：“那不然呢？”“登山者也有自己的性格缺失”。
+所以，这里的表述对于马一桦的人物形象是有严重影响的！
+医美项目和普通的治疗区别很大，马一桦和王平等人得到的赔偿款，被用于治疗还是做外观修复，差别非常大。
+这个情节的不严谨，是不可原谅的。
+253
+书中对马一桦领导的雀儿山登山活动的失败原因描述较粗略，重点放在“暴雪”和最终未能冲顶的结果上，同时暗示队伍强行推进可能实力不足。然而，这次活动并非由于准备不足或盲目攀登，而是一支由经验丰富成员（如高如星等老队员）组成的队伍，在面对不可预见的严重天气状况时做出的谨慎决策。队伍甚至推高了高营地至 5700 多米，以优化冲顶条件，但由于持续一天的恶劣天气最终选择下撤。
+关于失败的原因，作者交待的主因是大雪，没有读出暗示队伍实力不足，无需修改。
+253
+书中描绘了谢红的家庭悲剧后马一桦因为“忙于创业”而未陪伴家人，以及由此造成夫妻感情的裂痕。这一段通过细节渲染，将马一桦塑造成一个缺乏家庭观念、忽略妻子情感支持的形象。然而，马一桦很希望探望谢红的父母，只是谢红的父亲一直对婚事不满（马一桦比妻子大了八岁），妻子需要先回家做通父母的工作。作者将夫妻感情裂痕的原因简单归咎于“马一桦忙于公司”，弱化了实际中因双方家庭关系紧张所面临的复杂性。这种叙述选择模糊了事实，导致人物形象的失真。
+建议作者基于采访材料，对夫妻关系问题和谢红父母的态度给出更准确的背景描述。毕竟，这与人物形象是有关联的。
+253
+书中提到王平在宣传时提到自己“师从美国登山者曾山”，但未提及另一导师（意指马一桦），并称马一桦对此心存不满，曾建议曾山公开否认和王平的师徒关系。这段内容遗漏了核心背景，王平与曾山接触时间极短，在只是得到了非常初步的点拨的情况下，就用这一点过度宣传，来作为商业卖点。马一桦之所以建议曾山发声明，并不是对王平怀恨在心，而是担心王平技术不过关，带队登山可能有安全隐患，反过来影响曾山的名誉。
+作者的原文写的是：“为了给这支协作队背书，王平在网上宣传时提到师从美国登山者曾山，却闭口不提另一位老师。马一桦看到后，便跟曾山说，如果万一出了什么事，还是撇清比较好。”隐含了因果关系，马一桦的劝告原因虽然看起来仍然是出于安全因素考虑，但连起来之后，却像是怀恨在心、刻意打压。
+当事人行为的动机，是无法考证的。马一桦所说的不能不信，也不能全信。作为非虚构的作者，既然承诺了绝不杜撰，又是何苦将自己卷入无法考证的情节中去？这种描写，除非是当事人亲口陈述，否则都应该慎之又慎。
+255
+书中将马一桦的早期技术训练描述为仅承袭“苏联式技术体系”，并指出这一体系“前齿使用较少，没有太多技术性”，甚至将其总结为“技术断代”。同时，作者强调马一桦在高山向导培训班中才学到了“踢冰、打镐、结组”等基本技术，此前的登山实践主要依赖“简单启蒙”和“后天摸索”。这忽视了马一桦早期实际攀登经历的专业性背景以及作为优秀攀登者参加攀冰比赛并取得历史成绩所需的高水准技术，这些成就需要远超“苏联式砍台阶”的登山技巧。一个未掌握高山攀登“踢冰”等基本技能的人，难以在竞争性强的攀冰比赛中脱颖而出。
+技术问题是非常严肃的。
+早期攀冰比赛本身是对攀登技术要求极高的竞技形式，需要参赛者熟练运用现代攀冰工具和技巧（如冰爪前齿技术）。
+建议作者基于实际历史记录和技术逻辑对马一桦的专业能力作出更加全面的分析，承认他在高山向导培训班前就已掌握先进攀登技术的可能性。
+256
+作者在书中通过孙斌的评论，试图将“马一桦没拿到高山向导证书”的原因写成“体能不过关”。这一叙述存在极大的误导性，第一期高山向导班是分成三部分进行，包括 2003 年田海子培训、2004 年阿妣山协作证书相关实践，以及 2006 年博格达的最终考核。作者强行将这些不同阶段割裂为独立的三次活动，且用孙斌的评论模糊具体情况，导致读者误以为马一桦没能拿到证书。
+另外，第一期高山向导班以“所有学员未能达到标准”为由不授予证书并非因单纯个人能力问题，而是当时高山向导理念尚未成熟且国家审批过程复杂，使得学员被整体否定。尤其是在 2003 年田海子阶段，并没有实际授予证书，而到了 2006 年的博格达考核，虽然有几位学员最终获得证书，整个过程背后仍有行政性限制及其他非能力因素，这一点作者完全未提及。
+马一桦提到或提供的是中登协官方申请高山向导证书的名单，以及实实在在的高山向导证书编号。这些材料的可信度远超作者搬出来的“权威期刊”文章。应当修改。
+马一桦写的很多东西不好读，但即使是我这样的从未有登山经历的人，耐着性子也能弄明白他想表达的是什么。上面这张表，不乏捕风捉影的东西，但也有不少是实实在在值得考证的内容——时间线的错误、虚构的情节、错误的归因、遗漏的政府部门支持……没有人要求非虚构作者追求百分之百的真实，但当可能更准确的表述放在眼前的时候，没有不查证、不改的理由。
+针对这些争议，宋明蔚是如何回应的呢？
+他首先指责马一桦态度傲慢、逻辑混乱。
+其次，他避开了所有具体的细节，重新回到了一个早已达成一致的问题——就这个问题，马一桦甚至向他道过歉。
+借着《刃脊 7 年》的误会，他 顺理成章地将马一桦的质疑说成了“百般抹黑”。
+马一桦的表述中的确有不少强烈的个人倾向，比如“反正全都是马一桦的错”。然而，这些情感化表达背后，是言之有物，有值得考证的东西的。非虚构写作的第一课是真实，第二课就是访谈与加工。采访过的都知道，采访对象往往语无伦次、囿于自己的视角，比马一桦有过之而无不及。从中抽出真信息、修订自己的文本，这才是一个合格的非虚构作者应该做到的。
+宋明蔚如果对自己的作品有追求，看到马一桦的长篇大论，应该高兴而非愤怒，因为这些东西都是当事人亲笔，是真正能让他的作品更生动、更详实的好材料。
+何况，马一桦自始至终都对纸质书的发行表现出了无奈的态度。他选用网络论坛发布说明的原因就是知道纸质书很难改正，这是不打算砸作者饭碗的姿态。试问，又有多少读者在读完《比山更高》之后，会看到马一桦这篇帖子？
+紧接着，他要求马一桦道歉。
+是的，你没有看错，宋明蔚要求前辈马一桦向他道歉。
+我相信宋明蔚所说的自己通过多个途径道过歉是真的，但重点不在这里。
+道歉，是因为有一方做错了某件事。道歉有时是手段，有时则是权力上下位的体现。马一桦提出的这么多争议都没有被考证完、核对完的情况下，宋明蔚提出让他道歉，本质上是自顾自地爬上了“正确”的高台，宣布自己是正义的一方。
+退一万步说，即使马一桦所说的都是错的，是因为他记错了、混淆了、自尊心受到伤害了，是因为他是个“偏激”“傲慢”“狭隘”的人，他作为被写的人物，凭什么不能提出自己的看法——即使有失偏颇？
+而且，这些异议本就不该是书目发布之后才出现的。
+非虚构写作并不强制要求作者在出版之前给采访对象审查全部内容，否则可能有碍写作的独立性。但是，宋明蔚是亲口提出：“所有素材经过几重验证，文字也给主要采访对象确认过。”
+如果这是真的，为什么 2021 年采访马一桦之后，没有给他确认采访底稿或者写作文本？如果事先没有确认过，难道马一桦不能提出自己的质疑？
+再强调一遍，这是非虚构写作，指名道姓的。逝者没法再看到自己的故事，但是活着的人可以，而且一定会看。这就是非虚构写作要承担的文责。
+宋明蔚有没有承担对应文责的气度暂且不提，回到他的最后一次回复。
+这是一招以退为进。
+表面上承认了三处事实错误，挑出来的却都是无足轻重、对情节发展没有影响的。行文之间，马一桦被塑造成无理取闹的跳梁小丑，而宋明蔚是无可奈何的真君子。
+对于其他争议，全部都一笔带过：
+宋明蔚骄傲地说，《比山更高》是一部“所有人看来都堪称严谨、客观甚至善意的作品”。
+这段话的潜在逻辑是，因为所有人都说这本书是客观、善意的，所以读出恶意的马一桦是“异常”，有原罪和性格缺陷的。
+事实上，宋明蔚也是这么继续写下去的：
+再次借悠悠众口强调完马一桦的“脆弱敏感”“自我”“自大”，将马一桦的说明动机说成人格问题之后，宋明蔚做了那个“关门的人”，以高冷决绝的姿态拒绝了沟通：
+《域外调解的艺术》里面写过，在纷争中率先摔门而出的人，本质上是想要争夺掌控权。从双方的说明以及回复来看，宋明蔚和马一桦私下另外进行了大量沟通。也许宋明蔚已经不堪其扰，或者早已解释过很多次，实在不想继续耗费时间，又或者我所说的都是对他的过度解读，他无意于此。
+但是，一个以严谨、客观著称的作者，写出来的这些回复，我私心认为还是不够服人。如果是我疏忽大意、小人之心，也希望宋明蔚老师接受我的道歉。
+我是一名普通得不能再普通的读者，为这本书花了三份钱——自己买了一本、送人两本。
+我不想被愚弄。
+我不希望存在被欺骗的可能。
+三、书末注释扎实吗？
+我不愿意过多地指摘宋明蔚，因为写作一本 700 多页的书绝对是含辛茹苦的。《比山更高》给我带来了诸多感动，这些也是真实的。
+但是，我是一个不喜欢被糊弄的人。既然做出了承诺，那么就要经得起考证。
+从宋明蔚在各大场合的发言来看，他对自己的注释极为看重，也十分引以为傲。
+一千多条注释，占了 50 页的版面，我没法一一查证，只能覆盖前 162 条，截止到第一部的中间部分。
+第一部讲的是严冬冬的故事。在这本书中的众多人物中，宋明蔚与严冬冬的渊源最深厚——他们来自同一个高中。
+从我的观感而言，严冬冬以及“自由之魂”的故事，是全书写得比较好的。用词考究，人物形象立体，情节完整。后面也有好故事，比如伍鹏的。不过，相较而言，严冬冬的作为开篇之作，无疑地位更高一些。
+更重要的是，严冬冬是少有地拥有自己的个人网站的人物，作者的不少写作材料来自于友人们写的追忆文章。2012 年的时候，宋明蔚自己也给这位学长写过一篇，名为《魂归天国，自由长存》，在列表的最下面。
+所以，在 162 条经过查证的注释中，一部分被标为“二手/三手材料”的，是友人们笔下的严冬冬；“一手材料”则是严冬冬自己发布的文章，或者作者亲自进行的采访。
+1
+2
+3
+4
+书中周鹏视角的在场叙述、对话及心理活动，若无特别说明，均源于本书作者于2019年、2021年、2022年与2023年的采访。
+据鞍山一中2008级学生朱姗姗回忆，严冬冬当年的事迹被高中老师不断讲述、流传了许多几届。本书作者采访朱姗姗，2023年。
+“严冬冬用高中时玩的一款电脑游戏里的角色··注册了个账户ID，‘Vstarloss'。”本书作者采访马伟伟，2021年。
+……
+我将严冬冬自己发布的文章作为一手素材的原因是，它们直接反映了他的思想、经历或观点，提供了直接的、未经中间人加工的信息。这和前文所涉及的《刃脊 7 年》不同，严冬冬的文章发布在自己的博客上，不需要经过任何人的审核，而《刃脊 7 年》发布在杂志上，经过了编辑的加工。
+比较特殊的是一份录音：
+1
+“我们自己搞几座山····不用向导。”书中严冬冬视角的对话与心理活动，若无特别说明，均源于2011年1月，北师大珠海分校心理学院院长林绚晖教授与严冬冬在四姑娘山双桥沟的访谈录音。本书作者已征得林绚晖授权使用。
+毕竟不是全覆盖，也没有进行抽样，若是对于这 162 条注释做一些数据分析、进而定性全书，是不合适的。因此，我只说一些具体的情况。
+先说总结论：我对《比山更高》的引证程度总体是满意的。
+采访录音虽不能公开，一些纸质材料也很难溯源，但至少来源清楚。数字媒体时代的参考来源，我全部一条条搜来看过，基本都引用准确。而且，宋明蔚对于引号内内容的引用非常严格，查证的几处都能做到一字不差，例如：
+对应章节
+注释原文
+说明
+第一部
+“如果只是我自己···不能够承受这样的风险。”严冬冬：《2005 念青登山日记》，2005 年，http:/vstarloss.org/article/298.
+原文中的引号内容在日记中存在，引用完全准确。
+第一部
+“照片中裂缝密布····也许有我苦苦追寻的东西。”孙斌：《登山十年》，8264 论坛，2012 年 4 月 19 日，https:/bbs.8264.com/thread-1220185-1-1.html。
+引号内都是准确引用，一字不差。
+作者对四姑娘山的历史、地理考证十分扎实。他在 Adventure Papers 发布的《四姑娘山历史渊源考：从斯古拉到幺妹峰的千年秘史》论据详实，行文流畅，很值得一读。
+但是，的确如马一桦所指出的那样，宋明蔚的书在不少细节上有疏忽或不实。有些是注释引用的原文根本没提到的，却被说成有准确的出处；有些是与原始材料的说法不符。
+对应章节
+注释原文
+说明
+第一部
+“严冬冬小时候的玩伴们还记得，爸爸妈妈以前时常念叨着，老严头家那孩子真是块材料。”灰太狼：《未谋面的严冬冬》，2012 年 7 月 13 日，http:/vstarloss.org/article/312。
+作者的表述在精准性上存在问题。材料中明确说：“我和严冬冬没有交集，第一次听到他的名字还是几年前过年回家家人提到的，我的家人跟严爸爸是同事……”灰太狼自述并不是严冬冬的玩伴，甚至表示自己初听严冬冬的名字是在长大后与家人交谈时，同时描述的信息都是从家人处得知而非自己直接感受到的。
+第一部
+“他先是接了翻译电脑系统说明书的小活儿，熬了一个礼拜，赚了 8000 块钱，”严冬冬：《自 2004 年以来翻译的书籍》，2009 年 3 月 4 日，http:/vstarloss.org/article/151

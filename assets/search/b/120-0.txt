@@ -39,7 +39,7 @@ EAA 适用于向欧盟市场投放相关产品，或向欧盟消费者提供相�
 EAA Art. 3(30)
 (30)’e-commerce services’ means services provided at a distance, through websites and mobile device-based services by electronic means and at the individual request of a consumer with a view to concluding a consumer contract:
 “电商服务”指通过网站及基于移动设备的服务、以电子方式、应消费者个别请求、远程提供的，以订立消费者合同为目的的服务。
-据此，电商网站或移动端商城中的“浏览 -> 下单 -> 支付”路径属于典型电商服务。移动端 App、H5 页面等同样需要纳入无障碍配置，因为定义明确包含“基于移动设备的服务”。
+据此，电商网站或移动端商城中的“浏览 → 下单 → 支付”路径属于典型电商服务。移动端 App、H5 页面等同样需要纳入无障碍配置，因为定义明确包含“基于移动设备的服务”。
 在监管实践中，部分国家主管机关可能认为受规制的是网站中属于电商服务的部分，即与选购、签约、支付相关的功能与信息。品牌宣传页、纯内容页是否适用，可能仍有讨论空间。但从稳妥合规角度，建议按照整站无障碍标准建设：一方面，购物动线通常贯穿商品介绍、营销页面、筛选搜索和支付链路；另一方面，成员国监管尺度并不完全一致。
 （二）核心义务：产品和服务须无障碍
 经济经营者只能投放 / 提供符合附件一（Annex I）无障碍要求的产品和服务。对服务而言，须满足 Annex I 第三节（通用）与第四节（专门）。
@@ -55,7 +55,7 @@ EAA Annex I, Section IV(g) E-Commerce services
 (ii)ensuring the accessibility of the functionality for identification, security and payment when delivered as part of a service instead of a product by making it perceivable. operable. understandable and robust:
 (iii)providing identification methods, electronic signatures, and payment services which are perceivable, operable,understandable and robust.
 （电商服务还须）（i）当由负责的经营者提供时，提供所售产品与服务的无障碍信息；（ii）当身份识别、安全与支付功能是作为服务而非产品交付时，确保这些功能无障碍，做到可感知、可操作、可理解、健壮；（iii）提供可感知、可操作、可理解、健壮的身份识别方式、电子签名与支付服务。
-欧盟 EAA 的立法理由中提到，每个残障消费者都应能在线完成签约，并理解流程步骤、合同权利义务、以及身份识别 / 安全 / 支付如何运作。因此最难也最关键的便是结账与支付环节，从登录 / 注册、收货地址表单、优惠码、配送 / 支付方式选择、3DS 验证，到订单确认页，每一步都要能借助开发者提供的工具顺利完成。
+欧盟 EAA 的立法理由中提到，每个残障消费者都应能在线完成签约，并理解流程步骤、合同权利义务、以及身份识别 / 安全 / 支付如何运作。因此最难也最关键的便是结账与支付环节，从登录 / 注册、收货地址表单、优惠码、配送 / 支付方式选择、3DS 验证，到订单确认页，每一步都要能借助辅助技术顺利完成。
 典型反面例子：视障用户能浏览却无法独立完成付款；验证码无法让视障用户阅读；不能被读屏朗读的报错；仅凭颜色突出显示……
 此处的（iii）与消费者银行服务要求（第四节（e））措辞一致。这意味着，若支付页接入银行 / 第三方支付，该界面也要满足同样标准，需在与支付服务商的安排中考虑无障碍责任。
 （四）服务提供者义务与无障碍信息/声明
@@ -124,7 +124,7 @@ U 可理解 Understandable
 R 健壮 Robust
 与读屏等辅助技术兼容，语义和 ARIA 正确
 自定义下拉、步骤条、Toast 能被读屏正确识别与朗读
-（三）什么是 A、AA 和 AAA
+（三）A、AA 和 AAA 三个等级
 WCAG 将成功准则分为 A、AA、AAA 三个等级：
 等级
 含义
