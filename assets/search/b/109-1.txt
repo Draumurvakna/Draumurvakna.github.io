@@ -1,32 +1,20 @@
-即使股权本体被冻结，H 仍可能从其股权中获得收益，如股息红利、转让收益等。法院对股权本体的冻结不必然涵盖所有未来收益，A 公司应提前确认自己的债权人身份，及时申请对 H 名下的股东分红收益进行保全或追加冻结，若未来该股权被转让或执行变现，申请优先分配转让价款用于清偿公司债权。再次强调一下，这一系列操作的前提是债权关系的确立。因此，公司应尽早完成债权确认。
-在一些实务案例中，当冻结股权的原股东确无履行能力时，法院可能推动债权人之间达成“以债抵债”“股权折抵债务”等方案。在 A 公司的案例中，若 A 公司已确认 H 对公司负有具体债务，法院可裁定 H 部分股权由 A 公司临时接收，免去了后续的折价拍卖给 A 公司带来的不确定性。当然，也可以走传统的司法拍卖，将 H 持股变现后优先偿付 A 公司的债权。这类操作虽依赖法院主导，但若 A 公司提前准备材料、主动关注流程，是有机会得到先机的。
-另外，如果股权的查封已经到了下一阶段，即法院裁定将 H 所持股权进行拍卖、变卖，A 公司可以考虑做两件事。第一，协助法院厘清股权状况。实践中法院往往缺乏对非上市公司股权价值的了解，外部的评估机构在进行估值时不一定能做出准确判断。进入这个阶段之后，A 公司至少要防止因评估失实造成的股权贱卖。
-第二，A 公司还需要对拍卖的进程以及自身的权益加以关注，相关规定如下：
-规定
-内容
-《公司法》第 85 条
-人民法院依照法律规定的强制执行程序转让股东的股权时，应当通知公司及全体股东，其他股东在同等条件下有优先购买权。其他股东自人民法院通知之日起满二十日不行使优先购买权的，视为放弃优先购买权。
-《最高人民法院关于人民法院执行工作若干问题的规定（试行）》第 54 条
-对被执行人在有限责任公司中被冻结的投资权益或股权，人民法院可以依据《中华人民共和国公司法》第三十五条、第三十六条的规定，征得全体股东过半数同意后，予以拍卖、变卖或以其他方式转让。不同意转让的股东，应当购买该转让的投资权益或股权，不购买的，视为同意转让，不影响执行。
-《关于人民法院民事执行中拍卖、变卖财产的规定》第 14 条
-人民法院应当在拍卖五日前以书面或者其他能够确认收悉的适当方式，通知当事人和已知的担保物权人、优先购买权人或者其他优先权人于拍卖日到场。优先购买权人经通知未到场的，视为放弃优先购买权。
-《关于人民法院民事执行中拍卖、变卖财产的规定》第 16 条
-拍卖过程中，有最高应价时，优先购买权人可以表示以该最高价买受，如无更高应价，则拍归优先购买权人；如有更高应价，而优先购买权人不作表示的，则拍归该应价最高的竞买人。
-四、A 公司具体操作
-第一步肯定是梳理事实，确认细节，例如：
-用公司的资金垫付究竟是谁主导的？原股东还是协商一致？实际操作是否是原股东利用职权之便完成？老股东 J 在整个过程中扮演的角色是事后才知情、容忍，还是积极参与？
-是否有书面的约定或者沟通记录留痕？其中有无明确的利息约定或担保？H 是否口头或者实际操作中有明确的还款计划（e.g.在很长一段时间内坚持每个月固定完成还款）？
-收集 H 的还款凭证、催款记录、股东沟通记录等。
-公司是否有相应的决策流程？借款行为是否符合公司章程和内部决策程序？
-如果有材料缺失（e.g.借款协议没有通过书面协议固定/决议没有留档），能否补齐补正？
-第二步是财务合规补正。
-若公司垫付资金源于盈余公积等合规性存疑的科目，建议找财务记账公司先完成财务合规的补正（e.g. 补提公积金等）。财务科目调整属于事后弥补，但是实务中税务局一般不会深究小公司的过程合规性。
-第三步是债权关系重构。
-为切断历史瑕疵关联，可尝试重构债权关系：
-补签借款协议：推动 A 公司与 H 补签《借款协议》，明确 2016 年垫付行为为“公司出借给 H 的款项”，约定还款期限、利息（若原无约定，可协商补充），以新协议覆盖旧交易瑕疵；若老股东 J 参与垫付决策，建议其作为担保人或共同债务人加入协议，强化还款责任。
-三方债权转让：可设计 A 公司 → 股东 J（或实际控制人）的债权转让，签订一个三方的《债权转让协议》。操作逻辑是：A 公司将对 H 的债权转移给内部主体，减少公司直接涉诉风险；同时，新债权人（J 或实际控制人）可基于债权向 H 主张还款，或与股权冻结、执行程序衔接。
-第四步，和 H 谈判收回股权。
-债务核算与股权估值：梳理 H 欠付金额（含本金、利息、违约金等），委托第三方评估 A 公司股权当前价值（如结合公司净资产、盈利情况测算）。从 A 公司的经营来看，大概率股权价值 > 债务金额，可与 H 协商“以股抵债”，即 H 以持有的 A 公司股权抵偿债务，冲抵后若有差额，可约定由 H 补足或 A 公司放弃；
-推动冻结解除：要求 H 向执行法院 提供担保（如第三方财产担保、保函），申请解除股权冻结。若 H 无法自行解决，可协商由 A 公司或股东 J 协助提供担保（需评估担保风险），解冻后再办理股权工商变更登记；
-执行程序参与：若 H 涉其他执行案件，A 公司可凭生效债权文书（如补签的借款协议、法院判决书），向 H 股权的执行法院 申请参与分配，主张以股权拍卖款优先清偿对 A 公司的债务。
-这套方案可行性最高，对 A 公司也最有利，由 H 以股权抵债也更容易被 ta 接受。其中与 H 的谈判、协议补签、工商变更最为重要，也最具挑战。
+(iv) Each device, or its packaging, imported under this exception must prominently display a visible temporary removable label stating: “This device cannot be delivered to end users, displayed, or operated until the device receives certification from the FCC. Under penalty of law, this label must not be removed prior to receiving an FCC certification grant.”
+(v) Notwithstanding § 2.926, radiofrequency devices imported pursuant to paragraph (a)(11) of this section may include the expected FCC ID if obscured by the temporary label described in paragraph (a)(11)(iv) this section or, in the case of electronic labeling, if it cannot be viewed prior to authorization.
+(vi) The radiofrequency devices must remain under legal ownership of the device manufacturer, developer, importer or ultimate consignee, or their designated customs broker, and only transferring physical possession of the devices for pre-sale activity as defined in paragraph (a)(11) of this section is permitted prior to Grant of Certification under § 2.907. The device manufacturer, developer, importer or ultimate consignee, or their designated customs broker must have processes in place to retrieve the equipment in the event that the equipment is not successfully certified and must complete such retrieval immediately after a determination is made that certification cannot be successfully completed.
+(vii) The device manufacturer, developer, importer or ultimate consignee, or their designated customs broker must maintain, for a period of sixty (60) months, records identifying the recipient of devices imported for pre-sale activities. Such records must identify the device name and product identifier, the quantity shipped, the date on which the device authorization was sought, the expected FCC ID number, and the identity of the recipient, including contact information. The device manufacturer, developer, importer or ultimate consignee, or their designated customs broker must provide records maintained under this provision upon the request of Commission personnel.
+二、各环节合规操作要点
+风险环节
+风险敞口
+合规要点
+物流与清关
+海关扣货、强制退运、罚款
+援引§2.1204(a)(11) 条款，向海关提交完整证明文件（测试报告、TCB 申请回执等），并确保货物贴有合规临时标签。
+销售与市场
+被认定为非法营销，遭遇平台下架、罚款
+在所有消费者接触点（网页、合同）明确披露“交付条件”，避免任何可能被误解为现货销售的行为。
+商业与运营
+记录不全导致在稽查中无法自证，加重处罚
+建立从进口、仓储到分发的全链路追踪系统，确保每台设备可追溯，记录保存 60 个月。
+用户交付
+罚款、强制召回、集体诉讼
+确保 FCC 认证完毕之前不发货
