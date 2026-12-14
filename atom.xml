@@ -6,7 +6,7 @@
   <link href="https://draumurvakna.github.io/atom.xml" rel="self"/>
   
   <link href="https://draumurvakna.github.io/"/>
-  <updated>2026-12-11T06:39:56.000Z</updated>
+  <updated>2026-12-14T06:40:20.000Z</updated>
   <id>https://draumurvakna.github.io/</id>
   
   <author>
@@ -15,6 +15,31 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>手机商详匿名对比全球速查</title>
+    <link href="https://draumurvakna.github.io/LAW-90-%E6%89%8B%E6%9C%BA%E5%95%86%E8%AF%A6%E5%8C%BF%E5%90%8D%E5%AF%B9%E6%AF%94%E5%85%A8%E7%90%83%E9%80%9F%E6%9F%A5/"/>
+    <id>https://draumurvakna.github.io/LAW-90-%E6%89%8B%E6%9C%BA%E5%95%86%E8%AF%A6%E5%8C%BF%E5%90%8D%E5%AF%B9%E6%AF%94%E5%85%A8%E7%90%83%E9%80%9F%E6%9F%A5/</id>
+    <published>2026-12-11T20:00:00.000Z</published>
+    <updated>2026-12-14T06:40:20.000Z</updated>
+    
+    
+    <summary type="html">手机商详页里不点名竞品的参数对比表，在 46 个市场能不能发布、须满足哪些条件。</summary>
+    
+    
+    
+    <category term="LAW" scheme="https://draumurvakna.github.io/categories/LAW/"/>
+    
+    
+    <category term="广告" scheme="https://draumurvakna.github.io/tags/%E5%B9%BF%E5%91%8A/"/>
+    
+    <category term="反不正当竞争" scheme="https://draumurvakna.github.io/tags/%E5%8F%8D%E4%B8%8D%E6%AD%A3%E5%BD%93%E7%AB%9E%E4%BA%89/"/>
+    
+    <category term="电商" scheme="https://draumurvakna.github.io/tags/%E7%94%B5%E5%95%86/"/>
+    
+    <category term="全球合规" scheme="https://draumurvakna.github.io/tags/%E5%85%A8%E7%90%83%E5%90%88%E8%A7%84/"/>
+    
+  </entry>
   
   <entry>
     <title>氧化亚氮（N₂O）欧盟合规指引</title>
@@ -460,27 +485,6 @@
     <category term="合规" scheme="https://draumurvakna.github.io/tags/%E5%90%88%E8%A7%84/"/>
     
     <category term="法律法规" scheme="https://draumurvakna.github.io/tags/%E6%B3%95%E5%BE%8B%E6%B3%95%E8%A7%84/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>AI 辅助开发的账单管理工具</title>
-    <link href="https://draumurvakna.github.io/NOTES-6-AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91%E7%9A%84%E8%B4%A6%E5%8D%95%E7%AE%A1%E7%90%86%E5%B7%A5%E5%85%B7/"/>
-    <id>https://draumurvakna.github.io/NOTES-6-AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91%E7%9A%84%E8%B4%A6%E5%8D%95%E7%AE%A1%E7%90%86%E5%B7%A5%E5%85%B7/</id>
-    <published>2025-11-10T00:00:00.000Z</published>
-    <updated>2026-12-11T06:39:56.000Z</updated>
-    
-    
-    <summary type="html">使用 AI 辅助开发账单管理工具的实践记录</summary>
-    
-    
-    
-    <category term="NOTES" scheme="https://draumurvakna.github.io/categories/NOTES/"/>
-    
-    
-    <category term="AI" scheme="https://draumurvakna.github.io/tags/AI/"/>
-    
-    <category term="开发" scheme="https://draumurvakna.github.io/tags/%E5%BC%80%E5%8F%91/"/>
     
   </entry>
   
