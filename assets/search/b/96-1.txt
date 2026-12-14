@@ -1,0 +1,102 @@
+IX. Cost Recovery
+A. Case Example: Minimal Success and Cost Allocation
+B. Importance of Detailed Cost Evidence
+C. Contesting Costs: The Risks of Insufficient Detail
+D. The Risk of Inadequate Cost Documentation
+Key Takeaways
+Class 10 - Interest
+I. Overview
+A. What is interest?
+B. Arbitration Ordinance Cap 609
+C. Judgment Rate
+II. National Housing Trust v YP Seaton & Associates Co Ltd ([2015] UKPC 43)
+A. Summary
+B. Background
+C. The Arbitration
+D. Takeaway from this case
+III. Interest vs. Penalty Clause
+A. Law Ting Pong Secondary School v Cheng Wai Wah [2021] HKCA 873
+B. Interest / penalty clause
+C. Takeaway
+Class 1 - Introduction & Overview of the Practice of Arbitration
+I. Dispute Resolution and the Role of Arbitration
+A. Different forms of Dispute Resolution
+1. Arbitration
+(1) Definition
+International commercial arbitration is a means by which international business disputes can be definitively resolved, pursuant to the parties’ agreement, by independent, non-governmental decision-makers, selected by or for the parties, applying neutral adjudicative procedures that provide the parties an opportunity to be heard. ——G. Born, §1.02 International Commercial Arbitration (3(rd) Edition, 2021)
+(2) Essential elements of arbitration
+① Consensual
+Arbitration is based on party agreement.
+UNCITRAL Model Law Art 7(1) (Hong Kong Arbitration Ordinance sec. 19)
+“Arbitration agreement” is an agreement by the parties to submit to arbitration all or certain disputes […] in respect of a defined legal relationship, whether contractual or not.
+New York Convention Art II(1)
+Applies to an “agreement […] under which the parties undertake to submit to arbitration”
+② Resolves a dispute
+Arbitration is a process to resolve a dispute, not a process for the formation of a contract, etc.
+Compare HKIAC model clause for arbitration under the HKIAC Administered Arbitration Rules:
+“Any dispute, controversy, difference or claimarising out of or relating to this contract, including the existence, validity, interpretation, performance, breach or termination thereof or any dispute regarding non- contractual obligations arising out of or relating to it shall be referred to and finally resolved by arbitration administered by the Hong Kong International Arbitration Centre (HKIAC) under the HKIAC Administered Arbitration Rules in force when the Notice of Arbitration is submitted.”
+③ Non-governmental decision-maker
+Arbitrators are non-governmental decision maker who preside over an arbitration.
+They are selected by the parties. In their capacity as arbitrators they do not discharge a function or office of government or the national courts. If parties cannot agree on the arbitrators, they are appointed by arbitral institutions selected by the parties or national courts. However, duties, role and powers of an arbitrator are often regulated by national laws and courts.
+④ Final and Binding
+Arbitration results in a final and binding decision (award) by the decision-maker. This final and binding decision can be enforced against the unsuccessful party and its assets
+Arbitration Ordinance, section 73
+(1)Unless otherwise agreed by the parties, an award made by an arbitral tribunal pursuant to an arbitration agreement is final and binding both on—
+the parties; and
+any person claiming through or under any of the parties.
+⑤ Use of Adjudicatory Procedures
+Arbitration is an impartial adjudicatory process which affords each party the opportunity to present its case. The arbitrator’s decision is not administrative but based on the submissions and evidence presented by the parties.
+Art. 18 of UNCITRAL Model Law (Arbitration Ordinance, sec. 46)
+(2) The parties must be treated with equality.
+(3) When conducting arbitral proceedings or exercising any of the powers conferred on an arbitral tribunal by this Ordinance or by the parties to any of those arbitral proceedings, the arbitral tribunal is required—
+to be independent;
+to act fairly and impartially as between the parties, giving them a reasonable opportunity to present their cases and to deal with the cases of their opponents; and
+to use procedures that are appropriate to the particular case, avoiding unnecessary delay or expense, so as to provide a fair means for resolving the dispute to which the arbitral proceedings relate.
+(3) Advantages
+Flexibility: Arbitration is based on party agreement and can be flexible as to procedure, language, presiding arbitrators, etc.
+Confidentiality: Arbitral awards are not published and hearings are not open to the public.
+Impartiality: Wide range of competent arbitrators available with different qualifications (including foreign nationals).
+Enforceability: Arbitral awards are generally enforceable worldwide (pursuant to New York Convention – 168 member states).
+Availability of Interim Remedies: Since October 2019, parties of certain HK-seated arbitrations can apply for PRC interim relief.
+2. Litigation
+(1) Elements
+① Compulsory Jurisdiction
+Courts exercise the jurisdiction they are given by statute, convention, history or practice. Individuals cannot ‘opt-out’ of the Court’s jurisdiction.
+High Courts Ordinance (Cap 4)
+Jurisdiction of Court of First Instance
+(1)The Court of First Instance shall be a superior court of record.
+(2)The civil jurisdiction of the Court of First Instance shall consist of—
+(a)original jurisdiction and authority of a like nature and extent as that held and exercised by the Chancery, Family and Queen’s Bench Divisions of the High Court of Justice in England; and
+(b)any other jurisdiction, whether original or appellate jurisdiction, conferred on it by any law.
+② Legal disputes
+Courts resolve legal disputes (not social disputes or moral / ethical disputes). Courts resolve disputes according to and by applying the law.
+Not _ex aequo et bono_meaning “according to the right and good” or “from equity and conscience.”
+③ State Appointed Decision Makers
+Governments appoint and pay decision makers (Judges). A decision maker is assigned without input from the Parties.
+High Courts Ordinance (Cap 4)
+4.Constitution of Court of First Instance
+(1)The Court of First Instance shall consist of—
+(a)the Chief Judge of the High Court; (Amended 79 of 1995 s. 50)
+(b)such judges as the Governor may appoint; (Amended 80 of 1994 s. 3)
+(ba)such recorders as the Governor may appoint; and (Added 80 of 1994 s. 3)
+(c)such deputy judges as the Chief Justice may appoint. (Added 52 of 1987 s. 4)
+④ Subject to further review
+Courts usually have a system for appeals. Appeals can exist as a matter of discretion or as a matter of right
+High Courts Ordinance (Cap 4)
+Appeals in civil matters
+(1)Subject to subsection (3) and section 14AA, an appeal shall lie as of right to the Court of Appeal from every judgment or order of the Court of First Instance in any civil cause or matter. (Amended 25 of 1998 s. 2; 3 of 2008 s. 24)
+(2) Advantages
+Enforceability: Parties can use the coercive power of the State to enforce judgments in their favour as a matter of right.
+Interim Relief: Courts use their coercive power to order interim relief against Parties and non-Parties.
+Public: Judicial proceedings are done in the open and subject to public observation and criticism.
+Certainty: The litigation process is understood and applied by qualified experts (judges and lawyers).
+Review: Judges who make mistakes can be corrected on appeal.
+(3) Litigation & Arbitration: Statistics and Context
+In 2023, arbitration institutions in China handled a total of 607,000 arbitration cases but there were 45.3m court cases.
+3. Mediation
+(1) Definition
+Mediation Ordinance (Cap 620)
+4.Meaning of mediation
+(1) For the purposes of this Ordinance, mediation is a structured process comprising one or more sessions in which one or more impartial individuals, without adjudicating a dispute or any aspect of it, assist the parties to the dispute to do any or all of the following—
+(a) identify the issues in dispute;
+(b) explore and generate options;
