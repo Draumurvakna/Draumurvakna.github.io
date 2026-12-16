@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN" data-theme="light" data-hero="margin" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>自定义APP之生词高亮 · Migao&#39;s Blog</title>
+
+<meta name="description" content="给文石阅读器写的一个安卓小工具，在微信读书里自动标出查过的英文单词">
+<meta property="og:type" content="article">
+<meta property="og:title" content="自定义APP之生词高亮">
+<meta property="og:url" content="https://draumurvakna.github.io/NOTES-vibe-vocab/index.html">
+<meta property="og:site_name" content="Migao&#39;s Blog">
+<meta property="og:description" content="给文石阅读器写的一个安卓小工具，在微信读书里自动标出查过的英文单词">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://draumurvakna.github.io/images/%E7%94%9F%E8%AF%8D%E9%AB%98%E4%BA%AE/cover.jpg">
+<meta property="article:published_time" content="2026-12-08T00:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-16T11:04:27.000Z">
+<meta property="article:author" content="林雪糕">
+<meta property="article:tag" content="AI">
+<meta property="article:tag" content="开发">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://draumurvakna.github.io/images/%E7%94%9F%E8%AF%8D%E9%AB%98%E4%BA%AE/cover.jpg">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/icecream.icon.ico">
+<link rel="alternate" type="application/atom+xml" title="Migao&#39;s Blog" href="/atom.xml">
+<script>(function(){var r=document.documentElement,s=null,q=null;try{s=window.localStorage}catch(e){}try{q=new URLSearchParams(location.search)}catch(e){}var t=(q&&q.get('theme'))||(s&&s.getItem('aw-theme'))||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');r.setAttribute('data-theme',t==='dark'?'dark':'light');if(q&&q.has('static'))r.setAttribute('data-static','');r.classList.add('js')})();</script>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/zhuque.woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/style.css">
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+
+<header class="nav" id="top">
+  <div class="nav-in wrap">
+    <a class="brand" href="/"><em>Migao's</em> Blog</a>
+    <nav class="nav-links" aria-label="主导航"><a href="/">首页</a><a href="/archives/">归档</a><a href="/search/">搜索</a><a href="/about/">关于</a></nav>
+    <div class="nav-tools">
+      <a class="round-btn rss-btn" href="/atom.xml" title="RSS 订阅"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.5" cy="17.5" r="1.8" fill="currentColor"/><path d="M5 11a8 8 0 0 1 8 8M5 5.5A13.5 13.5 0 0 1 18.5 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="sr-only">RSS 订阅</span></a>
+      <button class="round-btn theme-btn" type="button" data-theme-toggle aria-label="切换日间或夜间"><span class="t-day">夜</span><span class="t-night">昼</span></button>
+      <button class="round-btn menu-btn" type="button" data-menu aria-label="打开菜单"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="nav-sheet" role="dialog" aria-label="菜单">
+  <button class="round-btn sheet-close" type="button" data-menu aria-label="关闭菜单"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <a href="/">首页<span>Home</span></a><a href="/archives/">归档<span>Archive</span></a><a href="/search/">搜索<span>Search</span></a><a href="/about/">关于<span>About</span></a><a href="/atom.xml">RSS<span>Feed</span></a>
+</div>
+
+
+<main>
+<header class="post-head wrap grid12">
+  <div class="ph-main">
+    <p class="lbl-top"><span class="lbl-no">No. 130</span><a class="lbl-cat" href="/categories/NOTES/">笔记<i>NOTES</i></a></p>
+    <h1 class="post-title">自定义APP之生词高亮</h1>
+    <p class="post-lede">给文石阅读器写的一个安卓小工具，在微信读书里自动标出查过的英文单词</p>
+  </div>
+  <aside class="ph-label">
+    <div class="museum-label"><dl>
+      <dt>发布</dt><dd class="num">2026.12.08</dd>
+      <dt>字数</dt><dd>约 700 字</dd>
+      <dt>阅读</dt><dd>约 2 分钟</dd>
+      <dt>标签</dt><dd>AI / 开发</dd>
+    </dl></div>
+  </aside>
+</header>
+
+<figure class="post-cover wrap"><div class="plate"><img src="/assets/covers/images/%E7%94%9F%E8%AF%8D%E9%AB%98%E4%BA%AE/cover.jpg.1600.webp" srcset="/thumbs/images/%E7%94%9F%E8%AF%8D%E9%AB%98%E4%BA%AE/cover.jpg.webp 924w, /assets/covers/images/%E7%94%9F%E8%AF%8D%E9%AB%98%E4%BA%AE/cover.jpg.1600.webp 1600w" sizes="(max-width: 1300px) 100vw, 1240px" alt="《自定义APP之生词高亮》封面" fetchpriority="high" decoding="async"></div></figure>
+
+<div class="post-layout wrap grid12">
+  <p class="running-head" aria-hidden="true"><b>自定义APP之生词高亮</b><span id="running-sec"></span></p>
+  <article class="prose" data-toc>
+<p>起源于两点：</p>
+<ol>
+<li><p>我认为，在语境里反复遇到一个词，才更容易理解并记住它。但是困难的是，常常无法意识到这个词是查过的。所以，最好查过的生词能够持续高亮。这个产品思路来自 @英链反应ChainEnglish。</p>
+</li>
+<li><p>今年开始，我习惯于使用微信读书，希望尽量把阅读集中在这一个 App 里。</p>
+</li>
+</ol>
+<p>原本有个堪称完美的方案：在 KOReader 里通过插件使用微信读书，再配上自定义的生词高亮插件。既方便，也不会增加墨水屏的刷新。奈何近日遇到第三方插件被封的问题，这条路走不通了。</p>
+<p>另想的办法：借助 AI 做了一个安卓小 App，叫“生词高亮”。它会在微信读书翻页后截取屏幕，在本机识别英文，再给生词本里的词叠加标记，直到手动点选“掌握了”。这个办法不涉及对微信读书的修改，也不通过第三方接口登录账号或获取书籍内容。</p>
+<p>目前做的功能有：</p>
+<ol>
+<li><p>离线查词。点击悬浮的“词”按钮，再点选单词，查看音标和释义，同时加入生词本。词典使用 ECDICT。</p>
+<figure class="fig"><div class="fig-plate"><img loading="lazy" decoding="async" src="/images/%E7%94%9F%E8%AF%8D%E9%AB%98%E4%BA%AE/lookup.jpg" alt="点选 limp 后显示的词典弹窗"></div><figcaption><b>图 1</b><span>查词效果示意。第 7 页查了 limp，自动加入生词本。</span></figcaption></figure>
+</li>
+<li><p>识别词形变化。比如记录 run，也能匹配 ran、running。行尾因换行拆开的单词，会尝试拼接。词形判断有误时，可以手动修改。</p>
+<figure class="fig"><div class="fig-plate"><img loading="lazy" decoding="async" src="/images/%E7%94%9F%E8%AF%8D%E9%AB%98%E4%BA%AE/later.jpg" alt="第 31 页 limping 下方出现下划线"></div><figcaption><b>图 2</b><span>高亮效果示意。第 31 页遇到的是 limping，也会标出来。</span></figcaption></figure>
+</li>
+<li><p>自定义标记。实线、虚线、灰底三种样式，可以调整粗细，按墨水屏的显示效果选择。</p>
+</li>
+<li><p>导入旧生词。之前在 KOReader 里积累的生词可以导入，不必重新记录。</p>
+</li>
+<li><p>选择生效的 App。除微信读书外，也可以勾选文石阅读器、RSS 网页阅读等。</p>
+</li>
+</ol>
+<p>后来又加了两个功能：</p>
+<ol>
+<li><p>英文摘抄。还是点击“词”按钮，点选一个单词是查词，划过一段话就是摘抄。摘抄的内容可以修改、复制，保存在本机，不同步到微信读书。</p>
+</li>
+<li><p>生词屏保。从生词本里随机选一个还没掌握的词，连同音标、释义做成文石的休眠屏保。一屏一个词，全部轮过一遍再重新开始。</p>
+<figure class="fig"><div class="fig-plate"><img loading="lazy" decoding="async" src="/images/%E7%94%9F%E8%AF%8D%E9%AB%98%E4%BA%AE/sleep.png" alt="文石休眠时的生词屏保效果预览"></div><figcaption><b>图 3</b><span>生词屏保预览。</span></figcaption></figure>
+</li>
+</ol>
+<p>以上文字识别和查词都在本机完成。App 没有联网权限，截图识别后释放，不保存成图片文件，也不上传。</p>
+<p>可惜还是不如插件方便，毕竟识别和叠加标记需要时间，会增加局部刷新（不过不明显）。</p>
+
+  </article>
+  
+</div>
+<section class="post-end wrap" aria-label="文章信息与相邻文章">
+  <div class="end-grid">
+    <div class="museum-label end-label">
+      <h2>文章信息<i>Details</i></h2>
+      <dl>
+        <dt>编号</dt><dd class="num">No. 130</dd>
+        <dt>分类</dt><dd>笔记 NOTES</dd>
+        <dt>发布</dt><dd class="num">2026.12.08</dd>
+        <dt>标签</dt><dd><ul class="chips"><li><a href="/tags/AI/">AI</a></li><li><a href="/tags/%E5%BC%80%E5%8F%91/">开发</a></li></ul></dd>
+        <dt>链接</dt><dd class="permalink">draumurvakna.github.io/NOTES-vibe-vocab/</dd>
+      </dl>
+    </div>
+    <nav class="adjacent" aria-label="相邻文章">
+      
+      <a class="adj work" href="/%E6%B0%A7%E5%8C%96%E4%BA%9A%E6%B0%AE%EF%BC%88N%E2%82%82O%EF%BC%89%E6%AC%A7%E7%9B%9F%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95/">
+        <span class="plate"><img loading="lazy" decoding="async" src="/assets/covers/images/fengmian/n2o-eu-compliance-guide-2027.jpg.1600.webp" srcset="/thumbs/images/fengmian/n2o-eu-compliance-guide-2027.jpg.webp 1000w, /assets/covers/images/fengmian/n2o-eu-compliance-guide-2027.jpg.1600.webp 1543w" sizes="(max-width: 760px) 100vw, 30vw" alt=""><span class="plate-no">No. 129</span></span>
+
+        <span class="lbl-top"><span class="lbl-no">No. 129</span><span>上一篇 · 法律</span></span>
+        <span class="lbl-title">氧化亚氮（N₂O）欧盟合规指引</span>
+      </a>
+      
+      <a class="adj work" href="/LAW-90-%E6%89%8B%E6%9C%BA%E5%95%86%E8%AF%A6%E5%8C%BF%E5%90%8D%E5%AF%B9%E6%AF%94%E5%85%A8%E7%90%83%E9%80%9F%E6%9F%A5/">
+        <span class="plate"><img loading="lazy" decoding="async" src="/assets/covers/images/fengmian/phone-commerce-comparison-cover.jpg.1600.webp" srcset="/thumbs/images/fengmian/phone-commerce-comparison-cover.jpg.webp 853w, /assets/covers/images/fengmian/phone-commerce-comparison-cover.jpg.1600.webp 1600w" sizes="(max-width: 760px) 100vw, 30vw" alt=""><span class="plate-no">No. 131</span></span>
+
+        <span class="lbl-top"><span class="lbl-no">No. 131</span><span>下一篇 · 法律</span></span>
+        <span class="lbl-title">手机商详匿名对比全球速查</span>
+      </a>
+      
+    </nav>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <nav class="foot-links" aria-label="外部链接"><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk0MTEyODUyMA==&amp;action=getalbum&amp;album_id=2537255885711048705#wechat_redirect" target="_blank" rel="noopener">公众号</a><a href="https://www.instagram.com/migaosama0211/" target="_blank" rel="noopener">Instagram</a><a href="https://weibo.com/u/6409598688" target="_blank" rel="noopener">微博</a><a href="/atom.xml">RSS</a></nav>
+    <a class="foot-top" href="#top">回到顶部 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</footer>
+
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

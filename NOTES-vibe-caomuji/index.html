@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN" data-theme="light" data-hero="margin" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>自定义APP之草木集 · Migao&#39;s Blog</title>
+
+<meta name="description" content="用手机拍下身边的植物，做成图鉴卡片">
+<meta property="og:type" content="article">
+<meta property="og:title" content="自定义APP之草木集">
+<meta property="og:url" content="https://draumurvakna.github.io/NOTES-vibe-caomuji/index.html">
+<meta property="og:site_name" content="Migao&#39;s Blog">
+<meta property="og:description" content="用手机拍下身边的植物，做成图鉴卡片">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://draumurvakna.github.io/images/%E8%8D%89%E6%9C%A8%E9%9B%86/cover.jpg">
+<meta property="article:published_time" content="2026-10-28T00:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-16T11:04:27.000Z">
+<meta property="article:author" content="林雪糕">
+<meta property="article:tag" content="AI">
+<meta property="article:tag" content="开发">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://draumurvakna.github.io/images/%E8%8D%89%E6%9C%A8%E9%9B%86/cover.jpg">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/icecream.icon.ico">
+<link rel="alternate" type="application/atom+xml" title="Migao&#39;s Blog" href="/atom.xml">
+<script>(function(){var r=document.documentElement,s=null,q=null;try{s=window.localStorage}catch(e){}try{q=new URLSearchParams(location.search)}catch(e){}var t=(q&&q.get('theme'))||(s&&s.getItem('aw-theme'))||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');r.setAttribute('data-theme',t==='dark'?'dark':'light');if(q&&q.has('static'))r.setAttribute('data-static','');r.classList.add('js')})();</script>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/zhuque.woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/style.css">
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+
+<header class="nav" id="top">
+  <div class="nav-in wrap">
+    <a class="brand" href="/"><em>Migao's</em> Blog</a>
+    <nav class="nav-links" aria-label="主导航"><a href="/">首页</a><a href="/archives/">归档</a><a href="/search/">搜索</a><a href="/about/">关于</a></nav>
+    <div class="nav-tools">
+      <a class="round-btn rss-btn" href="/atom.xml" title="RSS 订阅"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.5" cy="17.5" r="1.8" fill="currentColor"/><path d="M5 11a8 8 0 0 1 8 8M5 5.5A13.5 13.5 0 0 1 18.5 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="sr-only">RSS 订阅</span></a>
+      <button class="round-btn theme-btn" type="button" data-theme-toggle aria-label="切换日间或夜间"><span class="t-day">夜</span><span class="t-night">昼</span></button>
+      <button class="round-btn menu-btn" type="button" data-menu aria-label="打开菜单"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="nav-sheet" role="dialog" aria-label="菜单">
+  <button class="round-btn sheet-close" type="button" data-menu aria-label="关闭菜单"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <a href="/">首页<span>Home</span></a><a href="/archives/">归档<span>Archive</span></a><a href="/search/">搜索<span>Search</span></a><a href="/about/">关于<span>About</span></a><a href="/atom.xml">RSS<span>Feed</span></a>
+</div>
+
+
+<main>
+<header class="post-head wrap grid12">
+  <div class="ph-main">
+    <p class="lbl-top"><span class="lbl-no">No. 127</span><a class="lbl-cat" href="/categories/NOTES/">笔记<i>NOTES</i></a></p>
+    <h1 class="post-title">自定义APP之草木集</h1>
+    <p class="post-lede">用手机拍下身边的植物，做成图鉴卡片</p>
+  </div>
+  <aside class="ph-label">
+    <div class="museum-label"><dl>
+      <dt>发布</dt><dd class="num">2026.10.28</dd>
+      <dt>字数</dt><dd>约 900 字</dd>
+      <dt>阅读</dt><dd>约 2 分钟</dd>
+      <dt>标签</dt><dd>AI / 开发</dd>
+    </dl></div>
+  </aside>
+</header>
+
+<figure class="post-cover wrap"><div class="plate"><img src="/assets/covers/images/%E8%8D%89%E6%9C%A8%E9%9B%86/cover.jpg.1600.webp" srcset="/thumbs/images/%E8%8D%89%E6%9C%A8%E9%9B%86/cover.jpg.webp 924w, /assets/covers/images/%E8%8D%89%E6%9C%A8%E9%9B%86/cover.jpg.1600.webp 1600w" sizes="(max-width: 1300px) 100vw, 1240px" alt="《自定义APP之草木集》封面" fetchpriority="high" decoding="async"></div></figure>
+
+<div class="post-layout wrap grid12">
+  <p class="running-head" aria-hidden="true"><b>自定义APP之草木集</b><span id="running-sec"></span></p>
+  <article class="prose" data-toc>
+<p>最近用 AI 的时间越来越多，觉得自己和自然的联结在减弱，想花更多心思了解周围的植物。</p>
+<p>于是，借助 AI 做了个安卓小 App，叫“草木集”。走在路上遇到感兴趣的植物，可以拍照识别，然后生成一张手绘的植物卡片。分门别类地收集起来之后，就变成了一本自己的植物图鉴。</p>
+<figure class="fig"><div class="fig-plate"><img loading="lazy" decoding="async" src="/images/%E8%8D%89%E6%9C%A8%E9%9B%86/desk.jpg" alt="草木集的书桌首页和植物图鉴"></div><figcaption><b>图 1</b><span>首页是一张书桌，点击桌上绿色的本子就可以翻看图鉴。</span></figcaption></figure>
+<p>一开始实现的功能有：</p>
+<ol>
+<li><p>拍照识别。可以点击相机拍照或上传图片，调用专业的植物识别模型。识别结果会列出几种可能的植物和各自的判断依据。</p>
+</li>
+<li><p>生成植物卡片。由 AI 参照照片画一张彩铅画，标注植物的主要特征，附上中文名、学名、科属、拍摄时间和地点等。</p>
+<figure class="fig"><div class="fig-plate"><img loading="lazy" decoding="async" src="/images/%E8%8D%89%E6%9C%A8%E9%9B%86/card.jpg" alt="金英的植物卡片"></div><figcaption><b>图 2</b><span>金英的植物卡片。</span></figcaption></figure>
+</li>
+<li><p>分类查看。可以按科查看，也可以按时间查看。</p>
+</li>
+</ol>
+<p>实现了上述基础功能之后，我又在 App 里面给自己加了一个笔友。原因是，拍照识别以后，虽然能知道植物的名字和科属，但是对于我这种没什么植物学基础的人，看完可能很快也就忘记了，没法组织起自己的知识结构。</p>
+<p>我安排的这位笔友叫温芸，称呼为温奶奶，设定是退休的植物学家，原先在植物所的标本馆工作，家里养了一只叫陈皮的橘猫。</p>
+<p>做好植物卡片后，可以选择“寄给温奶奶”。我把收信时间设在了早上 9 点。同一天寄出的卡片，会在第二天早上一起收到回复。</p>
+<figure class="fig"><div class="fig-plate"><img loading="lazy" decoding="async" src="/images/%E8%8D%89%E6%9C%A8%E9%9B%86/envelope.png" alt="温奶奶寄来的信，右上角贴着金英邮票"></div><figcaption><b>图 3</b><span>温奶奶寄来的信，右上角贴着金英邮票。</span></figcaption></figure>
+<p>当然，回信也是 AI 写的。我对回信有两点要求：</p>
+<ol>
+<li><p>温奶奶会像一个真正的笔友一样回信，关心我的生活和近况。</p>
+</li>
+<li><p>考虑到资料的权威性，信里涉及的植物知识都应当来自维基百科，并在信末附上出处。</p>
+</li>
+</ol>
+<figure class="fig"><div class="fig-plate"><img loading="lazy" decoding="async" src="/images/%E8%8D%89%E6%9C%A8%E9%9B%86/letter.jpg" alt="温奶奶在信中介绍互生、对生和轮生"></div><figcaption><b>图 4</b><span>温奶奶在信中介绍互生、对生和轮生。</span></figcaption></figure>
+<p>最后简单介绍一下技术架构。</p>
+<p>草木集的界面是用 HTML、CSS 和 JavaScript 写的，通过 Capacitor 打包成安卓 App。植物卡片和往来的信件都保存在手机本地的 IndexedDB 里。</p>
+<p>因为有需要联网的部分，所以借助阿里云的函数计算做了一个中转。</p>
+<ol>
+<li><p>识别植物。先把照片发给 Pl@ntNet，得到几个可能的物种及相应的置信度，再把照片和这几个候选结果一起交给豆包，结合照片里花、叶等部位的特征，说明判断依据。</p>
+</li>
+<li><p>画图。确定是哪种植物之后，把照片、植物名称和主要特征一起发给 Seedream 画图。模型只负责画植物，图旁的文字、右下角的标本签等，由 App 用 Canvas 排版。这样一来，如果想改一下卡片上的文字，就可以不必重新画图。</p>
+</li>
+<li><p>写信。以金英为例，除了查金英本身的资料，还要查“叶序”，才能讲清楚什么是互生、对生和轮生。程序会先检索中英文维基百科，让 AI 从相关条目里挑选适合写进信里的知识点。然后做交叉复核，再把筛选过的资料和我写在卡片上的话一起交给 AI 写回信。信会提前写好存在手机里，到了约定的时间再投递。</p>
+</li>
+</ol>
+
+  </article>
+  
+</div>
+<section class="post-end wrap" aria-label="文章信息与相邻文章">
+  <div class="end-grid">
+    <div class="museum-label end-label">
+      <h2>文章信息<i>Details</i></h2>
+      <dl>
+        <dt>编号</dt><dd class="num">No. 127</dd>
+        <dt>分类</dt><dd>笔记 NOTES</dd>
+        <dt>发布</dt><dd class="num">2026.10.28</dd>
+        <dt>标签</dt><dd><ul class="chips"><li><a href="/tags/AI/">AI</a></li><li><a href="/tags/%E5%BC%80%E5%8F%91/">开发</a></li></ul></dd>
+        <dt>链接</dt><dd class="permalink">draumurvakna.github.io/NOTES-vibe-caomuji/</dd>
+      </dl>
+    </div>
+    <nav class="adjacent" aria-label="相邻文章">
+      
+      <a class="adj work" href="/LAW-89-%E5%85%A8%E7%90%83%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E4%BF%9D%E6%8A%A4%E5%90%88%E8%A7%84%E6%8C%87%E5%BC%95/">
+        <span class="plate"><img loading="lazy" decoding="async" src="/assets/covers/images/fengmian/global-minor-protection-guide-v2.png.1600.webp" srcset="/thumbs/images/fengmian/global-minor-protection-guide-v2.png.webp 853w, /assets/covers/images/fengmian/global-minor-protection-guide-v2.png.1600.webp 1600w" sizes="(max-width: 760px) 100vw, 30vw" alt=""><span class="plate-no">No. 126</span></span>
+
+        <span class="lbl-top"><span class="lbl-no">No. 126</span><span>上一篇 · 法律</span></span>
+        <span class="lbl-title">全球未成年人保护合规指引：监管范式、六大模块与落地框架</span>
+      </a>
+      
+      <a class="adj work" href="/NOTES-8-%E6%B7%B1%E7%A9%BA%E5%BD%93%E9%93%BA%E7%AC%94%E8%AE%B0/">
+        <span class="plate"><img loading="lazy" decoding="async" src="/assets/covers/images/fengmian/probably-stolen-notes-cover.jpg.1600.webp" srcset="/thumbs/images/fengmian/probably-stolen-notes-cover.jpg.webp 853w, /assets/covers/images/fengmian/probably-stolen-notes-cover.jpg.1600.webp 1600w" sizes="(max-width: 760px) 100vw, 30vw" alt=""><span class="plate-no">No. 128</span></span>
+
+        <span class="lbl-top"><span class="lbl-no">No. 128</span><span>下一篇 · 笔记</span></span>
+        <span class="lbl-title">《深空当铺：可能是偷的》笔记</span>
+      </a>
+      
+    </nav>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <nav class="foot-links" aria-label="外部链接"><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk0MTEyODUyMA==&amp;action=getalbum&amp;album_id=2537255885711048705#wechat_redirect" target="_blank" rel="noopener">公众号</a><a href="https://www.instagram.com/migaosama0211/" target="_blank" rel="noopener">Instagram</a><a href="https://weibo.com/u/6409598688" target="_blank" rel="noopener">微博</a><a href="/atom.xml">RSS</a></nav>
+    <a class="foot-top" href="#top">回到顶部 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</footer>
+
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
