@@ -1,4 +1,4 @@
-/* 雨窗小展（amayado）主题脚本：日夜切换、导航、进场、页面过渡、搜索、文章目录与阅读进度、加密文章。扉页雨滴在 rain.js。 */
+/* 雨窗小展（amayado）主题脚本：日夜切换、导航、进场、页面过渡、搜索、文章目录与阅读进度、加密文章、浏览量、友链头像。扉页雨滴在 rain.js。 */
 (function () {
   'use strict';
   var root = document.documentElement;
@@ -524,5 +524,60 @@
     if (again) again.textContent = '重新加密';
     buildToc();
     track();
+  });
+
+  /* ---- 浏览量：Vercount 公共计数，只把这一页的网址（不带 ? 和 # 后面的部分，末尾的 index.html 也去掉）发过去，
+     不记 Cookie，所以不统计访客数。只在正式网址上计数，本机预览和自动化浏览器不计。
+     没取到数字时页脚不显示，展签上保留「—」。 */
+  var vApi = root.getAttribute('data-views-api');
+  var vHost = root.getAttribute('data-views-host');
+  var vShow = function (d) {
+    // 数字齐了才显示，缺一个就都不显示
+    var outs = $$('[data-views-out]');
+    var nums = outs.map(function (el) { return d ? Number(d[el.getAttribute('data-views-out')]) : NaN; });
+    if (!outs.length || !nums.every(function (n) { return isFinite(n) && n >= 0; })) return;
+    outs.forEach(function (el, i) {
+      el.textContent = nums[i].toLocaleString('en-US');
+      el.classList.add('is-on');
+    });
+    $$('[data-views-show]').forEach(function (el) { el.hidden = false; });
+  };
+  if (vApi && vHost && location.host === vHost && !navigator.webdriver && window.fetch) {
+    var vCtl = window.AbortController ? new AbortController() : null;
+    var vTimer = setTimeout(function () { if (vCtl) vCtl.abort(); }, 6000);
+    fetch(vApi, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ url: location.origin + location.pathname.replace(/\/index\.html$/, '/'), isNewUv: false }),
+      credentials: 'omit',
+      signal: vCtl ? vCtl.signal : undefined
+    }).then(function (r) {
+      return r.ok ? r.json() : null;
+    }).then(function (j) {
+      vShow(j && j.status === 'success' && j.data);
+    }).catch(function () {}).then(function () { clearTimeout(vTimer); });
+  }
+
+  /* ---- 友链：头像取对方网站上的图片。加载不了时显示站名的第一个字；
+     很小的图标（多是像素画）按整数倍放大，保持清晰 ---- */
+  $$('.fr-face img').forEach(function (img) {
+    var face = img.parentNode;
+    var done = function () {
+      var w = img.naturalWidth;
+      if (!w) { face.classList.add('is-broken'); return; }
+      if (w <= 48) {
+        var dpr = window.devicePixelRatio || 1;
+        var k = Math.max(1, Math.round(face.clientWidth * 0.6 * dpr / w));
+        img.style.width = (w * k / dpr) + 'px';
+        img.style.height = (img.naturalHeight * k / dpr) + 'px';
+        face.classList.add('is-tiny');
+      }
+      face.classList.add('is-ready');
+    };
+    if (img.complete) done();
+    else {
+      img.addEventListener('load', done);
+      img.addEventListener('error', done);
+    }
   });
 })();
