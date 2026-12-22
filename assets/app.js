@@ -311,9 +311,7 @@
       list.innerHTML = page.map(function (x) { return item(x, terms); }).join('') +
         (hits.length > page.length ? '<li class="res-more"><button type="button">再看 ' + Math.min(PAGE, hits.length - page.length) + ' 篇</button></li>' : '');
       if (!hits.length) {
-        var longCn = terms.some(function (t) { return /[\u3400-\u9fff]{4,}/.test(t); });
-        list.innerHTML = '<li class="res-empty">没有找到包含「' + esc(shows.join('」「')) + '」的文章。' +
-          (longCn ? '中文按原文逐字查找，词比较长时，可以用空格分成几个词再试。' : '换个说法，或者用空格分成几个词再试。') + '</li>';
+        list.innerHTML = '<li class="res-empty">暂时没有' + (shows.length > 1 ? '同时' : '') + '包含「' + esc(shows.join('」「')) + '」的文章，可以更换一个搜索词再试试哦</li>';
       }
     };
     var run = function () {
