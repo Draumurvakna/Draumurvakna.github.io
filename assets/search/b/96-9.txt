@@ -1,68 +1,36 @@
-Without prejudice / settlement negotiation privilege Art. 9(4)(b).
-The exact scope of legal advice privilege is defined by national laws and deciding which law applies is a choice of law issue.
-Art. 9(4)(c) IBA Rules specifies that the ‘expectations of the Parties and their advisors at the time the legal impediment or privilege is said to have arisen’ should be taken into consideration. This could potentially disadvantage one party where its home jurisdiction does not have laws protecting privilege equivalent to the rules available under common law - Art. 9(4)(e) IBA Rules provide that arbitral tribunals should respect the fairness and equality of the parties when deciding on privilege.
-B. Third Party Production
-Generally, orders of the tribunal can only bind parties to the arbitration, therefore, third party discovery cannot be ordered by the tribunal.
-Under Art. 3(9) of the IBA Rules, the tribunal can take the necessary steps for third party production if it determines that the documents would be relevant and material.
-The Arbitration Ordinance provides for third party production:
-Section 55(1) [Article 27 of the UNCITRAL Model Law]
-The arbitral tribunal or a party with the approval of the arbitral tribunal may request from a competent court of this State assistance in taking evidence. The court may execute the request within its competence and according to its rules on taking evidence.
-Section 55(2)
-The Court may order a person to attend proceedings before an arbitral tribunal to give evidence or to produce documents or other evidence.
-VII. Sanctions
-In Hong Kong, under the Arbitration Ordinance (AO), tribunals have the power to make interim decisions to preserve evidence and protect relevant property during the arbitration process.
-1. Types of Interim Measures Available
-Preservation, custody, or sale of relevant property
-The tribunal can order that relevant property (e.g., documents, goods) involved in the arbitration be preserved, stored, or even sold if necessary.
-(Sections: 56(1)(d)(i), 56(6), 60(1)(a), 60(2))
-Inspection, photographing, preservation, or detention of relevant property
-The tribunal can order that property be inspected, photographed, or kept in custody to prevent tampering.
-(Sections: 56(1)(d)(i), 56(6), 60(1)(a), 60(2))
-Sampling, observation, or experiments on relevant property
-The tribunal can order that samples be taken from property, or that experiments or observations be conducted to preserve evidence.
-(Sections: 56(1)(d)(ii), 56(6), 60(1)(b), 60(2))
-Interim injunctions or other interim measures of protection
-The tribunal can issue temporary orders (like injunctions) to protect the parties’ interests until the arbitration is finished.
-(Sections: 35, 45)
-2. Power of the Tribunal and Courts
-The tribunal has the primary power to make these interim orders.
-However, some interim measures can also be ordered by the courts (e.g., Section 45, 60(1), 60(3), 60(4)).
-Enforcement: Any interim measure made by the tribunal can be enforced by the courts. (Section: 60 AO)
-3. Preservation of Evidence under PRC-HK Interim Measures Arrangement
-In addition to the AO, the PRC-HK Interim Measures Arrangement also allows for the preservation of evidence in Hong Kong and mainland China, ensuring cooperation between the two jurisdictions.
-4. Sanctions for Non-Compliance
-The tribunal cannot directly fine or impose coercive sanctions (like contempt) for failure to comply with evidence production orders.
-If a party refuses to comply with an order to produce evidence, the tribunal may ask the courts to enforce the order or may draw an adverse inference (negative assumption) about that party’s case.
-Example: In the case of Active Media Services Inc v Burmester (2021), the English court drew an adverse inference against the claimant because they deliberately deleted emails just before trial and failed to call important witnesses.
-Class 3 - Challenges to Jurisdiction and Tribunals
-I. Challenges to Arbitrators
-A. Introduction
-The focus of arbitration lies in the decision-making process, which is primarily shaped by the arbitrator’s role in guiding various procedural and substantive phases. This class’s discussion explores how decisions are made, the role of arbitrators, the types of awards issued, and other procedural considerations. The objective is to understand how these elements come together to contribute to the arbitration process and build a foundation for effective outcomes.
-1. Basic Definition of Arbitration
-International commercial arbitration is a means by which international business disputes can be definitively resolved, pursuant to the parties’ agreement, by independent, non-governmental decision-makers, selected by or for the parties, applying neutral adjudicative procedures that provide the parties an opportunity to be heard. —— G. Born, §1.02 International Commercial Arbitration (3rd Edition, 2021)
-Non-governmental decision-maker
-Chosen by or for the parties
-To render a final and binding decision
-Using adjudicatory procedures
-2. Independence v Impartiality
-In Hong Kong, both independence and impartiality are required. The independence ensures that an arbitrator’s decision is not influenced by any relationship with one of the parties, while impartiality ensures that the arbitrator has no bias towards one party’s case over the other.
-Independence: the existence of a relationship between the arbitrators and one of the parties. Usually capable of objective quantification.
-e.g. arbitrator is 30% shareholder in one of the parties
-Impartiality: the arbitrator’s state of mind which is more difficult to assess / subjective
-e.g. arbitrator actively prefers one party over the other
-Not every jurisdiction requires both:
-England: Only impartiality is emphasized under the Arbitration Act 1996 (s. 24(1)(a)), meaning the law focuses on ensuring that an arbitrator does not favor one party over the other.
-USA: Impartiality is the core standard under the Federal Arbitration Act (s. 10(a)(2)), which aims to prevent situations where arbitrators have a personal or financial interest in the outcome of the case.
-1
-💡 Is impartiality sufficient?
-In jurisdictions that only require impartiality (e.g., England, the USA), impartiality might be seen as sufficient because the assumption is that as long as an arbitrator does not consciously favor one party, fairness is ensured.
-In jurisdictions like Hong Kong, both independence and impartiality are required because an arbitrator could still act impartially, but any financial or personal relationships could undermine the perceived fairness and integrity of the process.
-B. Entitlement to Challenge Arbitrators
-1. Legal Basis
-① s. 25 Arbitration Ordinance giving effect to Art 12 Model Law
-Article 12. Grounds for challenge
-When a person is approached in connection with his possible appointment as an arbitrator, he shall disclose any circumstances likely to give rise to justifiable doubts as to his impartiality or independence. An arbitrator, from the time of his appointment and throughout the arbitral proceedings, shall without delay disclose any such circumstances to the parties unless they have already been informed of them by him.
-An arbitrator may be challenged only if circumstances exist that give rise to justifiable doubts as to his impartiality or independence, or if he does not possess qualifications agreed to by the parties. A party may challenge an arbitrator appointed by him, or in whose appointment he has participated, only for reasons of which he becomes aware after the appointment has been made.
-② s. 26 Arbitration Ordinance giving effect to Art 13 Model Law
-Article 13. Challenge procedure
-1)The parties are free to agree on a procedure for challenging an arbitrator, subject to the provisions of paragraph (3) of this article.
+A connected Guarantee Agreement might require arbitration under SIAC Rules with the seat in Singapore and proceedings in Chinese. 关联担保协议可能需要根据新加坡国际仲裁中心规则进行仲裁，仲裁地位于新加坡，并以中文进行程序。
+Such discrepancies can complicate multi-party disputes and require careful consideration and possibly preemptive measures to ensure that arbitration clauses across related contracts align.
+这种差异可能会使多方争议复杂化，需要仔细考虑并可能采取先发制人的措施，以确保相关合同中的仲裁条款保持一致。
+In conclusion, understanding the roles and applicability of arbitration agreements to parties, along with managing multi-party and multi-contract arbitrations efficiently, is crucial. These principles help in creating a streamlined, fair, and manageable dispute resolution process in the complex landscape of international arbitration.
+总之，了解仲裁协议对当事人的作用和适用性，以及有效管理多方和多合同仲裁至关重要。这些原则有助于在复杂的国际仲裁环境中创建精简、公平且易于管理的争议解决流程。
+第三节 和其他机制的比较
+仲裁和谈判
+Negotiation and arbitration are two distinct but related processes used in dispute resolution. Negotiation is defined as an interactive communication process involving two or more parties aiming to coordinate behavior or allocate resources in a mutually beneficial manner. As Russell Korobkin states in Negotiation Theory and Practice , negotiation occurs when parties lacking identical interests attempt to make themselves better off through cooperation rather than acting alone. 谈判和仲裁是争议解决中使用的两个不同但相关的程序。谈判被定义为涉及两方或多方的交互式沟通过程，旨在以互惠互利的方式协调行为或分配资源。正如拉塞尔·科罗布金（Russell Korobkin）在《谈判理论与实践》中所说，当缺乏相同利益的各方试图通过合作而不是单独行动来使自己变得更好时，谈判就会发生。
+Negotiation is characterized by the high degree of control that parties maintain over both the process and the outcome. It is a non-binding alternative to litigation, where parties actively attempt to resolve disagreements before engaging in more formal dispute resolution mechanisms like mediation or arbitration.
+谈判的特点是各方对过程和结果保持高度控制。它是诉讼的一种不具约束力的替代方案，各方在参与调解或仲裁等更正式的争议解决机制之前，积极尝试解决分歧。
+In contrast, arbitration involves a formal process where arbitrators hear the parties’ arguments and impose a final, binding decision. Here, the parties relinquish control over the outcome while still retaining some control over the process by selecting the arbitrators and procedural rules.
+相比之下，仲裁涉及正式程序，仲裁员听取双方的论点并做出最终的、具有约束力的决定。在这里，双方放弃对结果的控制，同时仍然通过选择仲裁员和程序规则保留对过程的部分控制。
+One of the main differences between negotiation and arbitration lies in the degree of control over the process and outcome. In negotiation, parties have full control and autonomy, allowing them to craft agreements tailored to their specific needs. However, when third-party intervention is introduced, such as in mediation or arbitration, parties sacrifice some level of control. In mediation, they surrender control over the process but retain control over the outcome. In arbitration, they relinquish control over the outcome itself, which becomes binding based on the arbitrator’s decision.
+谈判与仲裁的主要区别之一在于对过程和结果的控制程度。在谈判中，各方拥有完全的控制权和自主权，使他们能够根据自己的具体需求制定协议。然而，当引入第三方干预时，例如在调解或仲裁中，当事人会牺牲一定程度的控制权。在调解中，他们放弃对过程的控制，但保留对结果的控制。在仲裁中，他们放弃对结果本身的控制，结果根据仲裁员的决定而具有约束力。
+The negotiation process typically follows several stages:
+谈判过程通常分为几个阶段：
+Preparation
+Preparation is fundamental to successful negotiation. It involves both internal and external aspects. Internally, negotiators must clearly understand their own situation and interests. This means identifying their desired outcomes, the relative importance of these outcomes, the minimum acceptable agreement, and the ideal negotiation results. Externally, attention must be given to the likely desires, requirements, and alternatives of the opposing negotiator. This holistic understanding allows for a strategy that synthesizes competing interests and aids in finding common ground during negotiations.
+准备工作是成功谈判的基础。它涉及内部和外部两个方面。对内，谈判者必须清楚地了解自己的处境和利益。这意味着确定他们期望的结果、这些结果的相对重要性、可接受的最低协议以及理想的谈判结果。从外部来看，必须关注对方谈判者可能的愿望、要求和替代方案。这种整体理解允许制定综合竞争利益的战略，并有助于在谈判过程中找到共同点。
+Exchange of Information
+Once negotiations begin, the parties engage in the exchange of information. This involves both acquiring and disclosing information. Acquiring information means seeking direct insights into the counterpart’s goals, alternatives, and potential best and worst-case scenarios. Indirect sources can also provide valuable insights into the counterpart’s strengths, weaknesses, and positions on key issues. Disclosing information, on the other hand, requires strategic decision-making. Negotiators must choose what to reveal and how to frame it to persuade the opposing side without undermining their position.
+一旦谈判开始，双方就会交换信息。这涉及获取和披露信息。获取信息意味着直接了解对方的目标、替代方案以及潜在的最佳和最坏情况。间接来源还可以提供有关对方的优势、劣势以及在关键问题上的立场的宝贵见解。另一方面，披露信息需要战略决策。谈判者必须选择透露什么内容以及如何表达以说服对方而不损害他们的立场。
+Agreement Proposals
+With the gathered information, parties move on to making agreement proposals. This phase typically starts with an initial offer, setting the stage for subsequent bargaining. The initial offer is critical as it reveals what might be acceptable to the proposing party and can shape the overall negotiation dynamic. An overly aggressive or too weak first offer can either dissuade the counterpart or disadvantage the proposer. Following the initial offer, counteroffers are made, further refining the parties’ positions and working towards a mutually acceptable outcome. Cultural considerations are particularly vital in international negotiations, as they can influence the acceptance and interpretation of offers.
+根据收集到的信息，各方继续制定协议提案。此阶段通常从初步报价开始，为后续讨价还价奠定基础。最初的报价至关重要，因为它揭示了提议方可能接受的内容，并可以塑造整体谈判动态。过于激进或太弱的首次报价可能会劝阻对方或使提议者处于不利地位。初步报价后，双方会提出还价，进一步完善双方的立场并努力达成双方都能接受的结果。文化因素在国际谈判中尤为重要，因为它们会影响报价的接受和解释。
+Resolution and Agreement
+Negotiations inevitably conclude with either an agreement or an impasse. If an agreement is reached, it is formally documented through a settlement agreement or an amendment to existing contracts. If no agreement is realized, known as an impasse, parties typically turn to other dispute resolution mechanisms such as mediation, conciliation, arbitration, or even litigation. An impasse can result from several factors, like the unavailability of mutually beneficial terms, high costs of agreement relative to benefits, time constraints, or rigid positions that parties are unwilling to compromise on.
+谈判不可避免地会以达成协议或陷入僵局而告终。如果达成协议，将通过和解协议或现有合同修正案正式记录在案。如果达不成协议，即陷入僵局，各方通常会诉诸其他争议解决机制，如调解、和解、仲裁，甚至诉讼。僵局可能由多种因素造成，例如无法达成互惠互利的条款、相对于利益的高协议成本、时间限制或各方不愿妥协的僵化立场。
+Understanding these stages of negotiation helps in managing the process effectively, aiming to reach optimal outcomes while being prepared for any eventualities like impasses. This structured approach ensures that negotiators remain focused and strategic, leveraging information and communication to resolve disputes practically and efficiently.
+了解谈判的这些阶段有助于有效管理流程，旨在达到最佳结果，同时为任何可能发生的情况（如僵局）做好准备。这种结构化方法可确保谈判者保持专注和战略性，利用信息和沟通切实有效地解决争端。
+Arbitration is chosen for its binding nature and finality, offering a clear resolution even if it means parties must accept an externally imposed decision, a stark contrast to the autonomy preserved in negotiation.
+选择仲裁是因为其具有约束力和终局性，即使这意味着当事人必须接受外部强加的决定，也能提供明确的解决方案，这与谈判中保留的自主权形成鲜明对比。
+In summary, while negotiation is a flexible and autonomous process allowing parties to control both method and outcome, arbitration provides a structured and binding resolution mechanism when negotiations fail, emphasizing the trade-off between control and finality in dispute resolution.
+综上所述，谈判是一个灵活、自主的过程，允许当事人控制方法和结果，而仲裁在谈判失败时提供了一种结构化的、有约束力的解决机制，强调争议解决的控制权和最终性之间的权衡。
+谈判技巧
+Negotiation is a critical skill in both personal and professional settings, involving an interactive communication process where two or more parties aim to reach a mutually beneficial agreement. As Russell Korobkin outlines in Negotiation Theory and Practice , negotiation is driven by parties’ attempts to coordinate behavior or allocate resources to improve their positions compared to acting alone. 谈判是个人和专业环境中的一项关键技能，涉及互动沟通过程，其中两方或多方旨在达成互惠互利的协议。正如拉塞尔·科罗布金（Russell Korobkin）在《谈判理论与实践》中概述的那样，与单独行动相比，谈判是由各方尝试协调行为或分配资源以改善其地位所驱动的。

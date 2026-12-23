@@ -1,0 +1,98 @@
+Evidence presented by the parties during the course of the arbitration
+The law applicable to the merits and to the procedure
+The parties’ correspondence with the arbitral tribunal during the course of the arbitration
+Terms of Reference / Procedural Orders
+List(s) of Issues
+When making decisions, arbitrators rely heavily on:
+Evidence Submitted by the Parties: This could include documentary evidence, witness statements, and other factual submissions provided by the parties.
+Legal Principles and Rules: Arbitrators apply the governing law and procedural rules agreed upon by the parties during the arbitration.
+Terms of Reference and Procedural Orders: These documents (especially in ICC arbitrations) set the procedural framework and reference points for decision-making.
+Additionally, the arbitrator considers contractual provisions, the overall purpose of the contract, any registration details, and applicable legal principles. Special attention is paid to the submissions regarding procedural matters and any defenses raised by the parties.
+Arbitrators critically evaluate these materials, balancing both parties’ submissions, to reach a fair and impartial decision. Parties thus play a pivotal role by providing the “ingredients” that enable the tribunal to form its determinations.
+4. Procedural Fairness and Single-Party Engagement
+The tribunal’s decision-making process involves balancing the evidence and arguments provided by both sides.
+A significant challenge arbitrators encounter arises when one party (typically the respondent) fails to engage with the arbitration process. In these situations, the tribunal only has access to the claimant’s evidence and arguments. This absence complicates the tribunal’s ability to fairly scrutinize the claimant’s submissions because it lacks the respondent’s counterarguments.
+In such cases, arbitrators often take a more inquisitive approach, asking probing questions and demanding additional supporting evidence from the present party (typically the claimant). This ensures that the tribunal reaches a reasoned decision, even in the absence of the other party. For example, the tribunal may ask claimants to consider potential defenses a respondent might raise, as well as the weaknesses in their own claims. This proactive scrutiny helps fill information gaps caused by single-party participation.
+Regardless of whether both parties participate, arbitrators must adhere to fundamental principles of procedural fairness. These include:
+Providing all parties with a reasonable opportunity to present their case.
+Setting down procedural frameworks (such as aligned timetables) that offer parity to both sides.
+Ensuring decisions comply with the procedural rules and legal framework governing the arbitration.
+Arbitrators must avoid any appearance of bias or unfairness, even in situations where one party fails to participate.
+5. Temporal Management Framework
+Arbitral tribunals typically implement a standard four-week submission period to ensure procedural fairness, while retaining flexibility for customized timetables. Effective case management involves three operational phases:
+Evidence Consolidation Phase: Guaranteeing parties’ substantive rights to present critical materials
+Procedural Coordination Phase: Conducting interim conferences to align procedural milestones
+Adjudication Finalization Phase: Establishing binding timelines for dispute resolution
+This dynamic framework empowers tribunals to exercise procedural activism, particularly when adjudicating time-sensitive matters such as extension requests (e.g., documentary submissions) through strict application of party-agreed arbitration rules.
+B. Arbitrator’s Decisions
+1. Statutory Requirements – Hong Kong
+Section 46 AO
+Treat parties with equality
+To be independent, act impartially
+Give parties reasonable opportunity to present their cases and deal with opponent’s case
+Use appropriate procedures to provide a “fair means for resolving the dispute”
+Section 64 AO (Article 28 of the Model Law)
+Decide the dispute “in accordance with such rules of law as are chosen by the parties”
+Failing any designation, law determined by the conflict of laws rules applicable
+No ex aequo et bono unless agreed by the parties
+In all cases,we shall decide in accordance with the terms of the contract, taking into account applicable usages of trade
+2. Types of Decisions: Orders vs. Awards
+Procedural orders should be distinguished from arbitral awards.
+1
+💡 How do they differ?
+Procedural Orders
+Arbitral Awards
+Small decisions about how the arbitration will be handled (e.g., deadlines, hearings, evidence procedures)
+Final decisions that settle the parties’ rights and obligations (e.g., who wins and who loses, who pays)
+No majority vote needed – arbitrators can handle it flexibly
+Majority vote needed – if there is a panel, they must agree according to the rules
+About procedure and administration (like giving directions, or dealing with urgent requests)
+About the main issues (like deciding on compensation or enforcing rights)
+Not checked or approved by the arbitration institution (like HKIAC, ICC, etc.)
+Awards often need review/approval depending on the institution rules
+No strict formalities needed (e.g., detailed reasons, formal structure)
+Strict formal and substantive requirements (must be reasoned, signed, date-stamped, etc.)
+Procedural orders are about how the arbitration is run day-to-day, while arbitral awards are about who wins or loses the actual dispute.
+Procedural orders don’t need a majority vote, are not reviewed by institutions, and don’t follow strict formalities like awards must.
+For most part, procedural orders are not subject to be set aside, recognized or enforced.
+Section 61 AO
+order/decision, whether made in or outside Hong Kong, is enforceable in the same manner as an order or direction of the Court, but only with leave of the Court. If leave is granted, Court may enter judgment in terms of the order or direction.
+Mainland China Context
+Hong Kong SAR Framework
+Procedural orders require conversion into arbitral awards for enforcement
+Direct enforcement of tribunal-issued orders under Arbitration Ordinance (Cap. 609) Section 61
+Strict adherence to PRC Arbitration Law Article 58 requirements
+Hybrid mechanism allowing court-assisted execution of interim measures
+This jurisdictional dichotomy necessitates early-stage strategic planning regarding seat designation and enforcement route mapping.
+Decision Type
+Interim Relief Orders
+Preliminary Rulings
+Legal Nature
+Procedural safeguards
+Quasi-final determinations
+Typical Applications
+Asset preservation & Evidence freezing
+Jurisdictional challenges & Choice-of-law disputes
+Enforcement Basis
+Domestic civil procedure codes
+New York Convention Art. III(1)
+Review Mechanism
+Immediate reconsideration requests
+Limited to annulment proceedings
+Notably, interim measures like share freezing injunctions maintain provisional status without prejudging case merits, whereas jurisdictional rulings generally attain finality under most institutional rules (e.g., ICC Article 6(5)).
+II. Validity of Award / Formalities
+A. What is an arbitral award?
+An arbitral award is the final, binding decision made by arbitrators about the parties’ dispute — and it can be enforced like a court judgment.
+Key Concept
+Simple Explanation
+Final and conclusive determination
+It is a final decision — it settles the issue completely.
+Binding on the parties
+The parties must follow and obey the decision.
+Can be challenged or enforced
+If a party disagrees, they can try to challenge (set aside) the award. If a party refuses to comply, the other can enforce it through the courts.
+Res judicata
+This means the matter is closed forever — the same issue cannot be brought again in another case.
+Usually relates to substantive merits and jurisdiction
+Awards typically decide who wins and who loses and whether the tribunal has authority to decide the case.
+Can include interim measures or procedural directions

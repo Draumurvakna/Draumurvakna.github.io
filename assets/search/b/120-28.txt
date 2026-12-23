@@ -1,0 +1,56 @@
+From a lawyer’s perspective, there is often pressure to address every potential issue, as clients may want to ensure all possible angles are covered. However, it is crucial to recognize that tribunals typically prefer short, succinct submissions that get to the point. Tribunals are not interested in reading long, repetitive arguments that don’t advance the case significantly.
+The key is to balance thoroughness with brevity, addressing only the most crucial issues that will influence the outcome of the arbitration. As one example, a former firm policy emphasized the importance of brevity and clarity: if a tribunal cannot read your witness statements and memorials within the time allotted (including travel time between hearings), the submission is too lengthy.
+Typically, submissions should range around 100 pages or less, although larger cases with multiple complex issues may result in longer documents. Submissions exceeding 100 pages are generally seen as excessive, and tribunals may question their relevance.
+However, there are instances where a client’s input may demand longer submissions, even if the case could be addressed more concisely. One example involved a straightforward case that could have been resolved with a brief 6-page submission, but the client’s nervousness led them to demand additional arguments, resulting in a much longer document.
+B. Technological Challenges and Human Limitations
+Arbitrators, lawyers, and clients often face technological and logistical challenges in today’s arbitration process. For instance, early cases were conducted with less reliable technology, such as poor Wi-Fi, which sometimes led to delays or issues with delivering submissions. Today, virtual hearings are common, which, although convenient, come with their own set of challenges.
+Additionally, there are human limitations to consider when reading extensive memorials. A lawyer shared an experience where they had to read a 15-page submission and then face the challenge of remembering details as they moved through the document. In cases with hundreds of pages, it becomes difficult for anyone, regardless of experience, to process all the information without forgetting key points, especially if the document is not properly organized.
+C. Client Expectations and Managing Submissions
+Managing client expectations is also a significant part of the process. In some cases, clients may want to include all potential arguments in the submission, even if they are less relevant to the case. This can be due to the client’s inexperience in arbitration or their desire to be thorough, but it often leads to unnecessarily long documents.
+During reply rounds, the situation can become even more complex. While the initial submission might address the core issues, reply submissions can end up reiterating points already made. As a result, tribunals are left to sift through the same arguments over and over without gaining new insights.
+D. Jurisdictional Challenges: Timing and Strategy
+Jurisdictional challenges are often raised at the start of the arbitration to avoid unnecessary proceedings. However, raising a jurisdictional challenge late in the process can complicate matters. While some tribunals might not entertain objections raised after a certain point, tribunal flexibility exists, especially if a party was not fully involved or did not participate in earlier stages.
+In some rare instances, tribunals may still consider late jurisdictional challenges to ensure that the fairness of the process is upheld, particularly when there is a concern that procedural issues could lead to the award being set aside at a later stage. The jurisdictional challenge in this case was predicated on the necessity of reviewing the claimant’s statement of claim before formulating a solid challenge. The claimant’s page was not yet available, so the respondent requested additional time to assess the statement of claim. The opposing party did not object to this approach. As a result, the timeline was structured to allow the respondent to:
+Review the statement of claim after it was submitted.
+Take several weeks to decide whether to proceed with a jurisdictional challenge.
+This approach was a strategic decision to ensure the respondent had ample time to properly analyze the claimant’s position before deciding on further legal actions. The extra time also allowed the respondent to adjust the timeline if necessary, without unduly delaying the proceedings. The situation was less extreme than the example of Eric’s scenario, but it demonstrates how respondents sometimes need time to assess claims before moving forward.
+E. Last-Minute Participation
+In one particular case, the responding party had initially refrained from participating. However, two days before the jurisdictional hearing, the respondent engaged legal counsel. This last-minute involvement raised concerns, as the full case had already been framed and the timetable had been established. The institutional pressures to keep the arbitration on track and avoid delays were evident, as both the claimant and the institution were keen to proceed without further disruptions.
+It’s not uncommon for parties to engage in strategic delay tactics to gain an advantage. These tactics, such as delaying participation or objecting to procedural issues, are often used to undermine the arbitration process or to gain a strategic edge. These challenges are part of the procedural landscape and can result in increased complexity in managing the arbitration timeline.
+Class 6 - Challenges to Awards and Public Policy Considerations
+I. Introduction
+A. Overview
+Imagine you have spent years working on an international arbitration: constituting the tribunal, preparing submissions, attending hearings. Now, after all that effort, you hold a lengthy award — fifty to sixty pages or more — and it is not in your favor.
+At this point, critical questions arise:
+What can you do if you believe the award is flawed?
+Are there errors in the application of law?
+Was the tribunal improperly constituted?
+Were there procedural irregularities?
+Understanding the challenge process is essential at this juncture.
+This session focuses on the mechanisms available to challenge an arbitral award, with a specific emphasis on the public policy exception.
+We will cover:
+How awards can be challenged based on public policy
+How public policy is defined in Hong Kong law and international arbitration
+Examples of how public policy has been applied in actual cases
+B. Distinguishing Challenges from Appeals
+Important: challenging an international arbitral award is not the same as appealing a court judgment.
+For example, in Hong Kong, you cannot simply file an appeal because you believe the tribunal made an error of law.
+This is due to:
+The New York Convention, which governs international arbitration
+Article V of the Convention, which limits the grounds for refusing recognition and enforcement of an award
+Thus, recourse against an arbitral award is highly restricted compared to domestic court appeals.
+II. Public Policy – A Ground to Annul or Refuse Enforcement
+A. Ground for Annulment
+This lecture zeroes in on a particular ground for challenge: the public policy exception, found in:
+Article V(2)(b) of the New York Convention
+Under the New York Convention, courts may refuse recognition or enforcement of an arbitral award if doing so would violate the public policy of the enforcing country.
+Set aside proceedings (annulment) require a party’s application.
+Refusal of enforcement can be initiated by the court itself, even if no party requests it.
+Article 34(2)(b)(ii) of the UNCITRAL Model Law
+Article 34(2)(b)(ii)
+An arbitral award may be set aside by the court… only if:
+(b) the court finds that:
+…
+(ii) the award is in conflict with the public policy of this State.
+Under the Model Law, an arbitral award may be set aside if it is in conflict with the public policy of the state.
+Section 81 of the Hong Kong Arbitration Ordinance

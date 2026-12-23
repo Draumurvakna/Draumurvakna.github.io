@@ -1,0 +1,90 @@
+“Contrary to the fundamental conceptions of morality and justice of the law of the forum”.
+Specifically, for setting aside an arbitral award under Article 34 of the Model Law, the court will only consider the public policy objection in terms of the structural integrity of the arbitration proceedings and not the substantive merits of the dispute or the correctness of the award.
+By choosing arbitration, parties should be aware that arbitral awards are binding and final. The public policy’s bias towards enforcement cannot be counterbalanced by the mere fact that there was an error by an arbitrator.
+Also noted that under the Model Law, Courts have a residual discretion to enforce awards despite the proven existence of a valid public policy ground.
+⚖️ (2018) Yue 03 Min Te No. 719 or（2018）粤 03 民特 719 号（Shenzhen Intermediate People’s Court）
+Dispute: Cryptocurrency wealth management agreement.
+Tribunal awarded damages for breach of contract (failure to deliver Bitcoin).
+Held:
+Bitcoin does not have legal tender status under PRC law.
+Award ordering Bitcoin-related compensation contravened PRC policy and violated public interest.
+Court set aside the arbitral award on public policy grounds.
+Dispute arose from agreement for cryptocurrency wealth management. Award rendered for breach of contract for failure to deliver cryptocurrency as agreed by parties, Tribunal awarded damages for breach.
+Court found that Bitcoin does not have the same legal status as fiat currency, and cannot and should not be circulated in the market. Chinese law essentially prohibits redemption, trading and circulation of Bitcoin in PRC.
+Court held that Tribunal’s order for compensation equated to redemption, which contravenes the spirit of PRC policies and violates the public interest. It therefore set aside the arbitral award.
+F. Arbitration (Amendment) Ordinance 2017
+Key Update:
+Passed on 14 June 2017, effective from 1 January 2018.
+Purpose:
+To confirm that disputes involving Intellectual Property (IP) rights are arbitrable in Hong Kong.
+To clarify that enforcing arbitral awards concerning IP rights is not contrary to Hong Kong public policy.
+Before the amendment, there was uncertainty over whether IP disputes — especially involving issues like validity — could be settled by arbitration.
+This change reinforces Hong Kong’s position as an arbitration-friendly jurisdiction, especially for technology and innovation sectors where IP is crucial.
+IV. Other Practical Considerations
+A. Ex Officio Review
+Article V(1) vs Article V(2) of the New York Convention:
+Art V(1): Defenses must be raised by the party resisting enforcement.
+Art V(2): Court can refuse enforcement on its own initiative (ex officio) if enforcement would violate public policy.
+English Court View:
+Public policy defense has no express burden of proof under Art V(2).
+Court can raise public policy concerns even if the parties do not.
+The defence that enforcement would be contrary to public policy is stated without an express burden of proof […]. This is no doubt because it must always be open to the court to take a point of public policy of its own motion.
+B. Burden of Proof
+Burden of proof is on the party seeking to set aside the award.
+Mere allegations are not enough — the challenging party must provide substantial and specific evidence.
+C. Standard of Proof
+Courts are highly reluctant to interfere with arbitral awards unless due process violations are clear and substantial.
+Intervention only if due process violations are:
+Clear
+Substantial
+Fundamentally unfair
+Heightened standard of proof:
+Cases like Gao Haiyan and Hebei Import & Export emphasize the need for actual bias (not just an appearance).
+Fraud allegations require “clear and convincing” evidence — suspicions or weak evidence are insufficient.
+Class 7 - Interlocutory Proceedings: Part 1
+I. Introduction
+A. What are Interlocutory Proceedings?
+Interlocutory Proceedings are applications at any stage, prior to trial, of existing (or contemplated) proceedings for an order or ruling of the arbitral panel (or the court) on a particular issue.
+Interlocutory Proceedings can be made after the cause of action has been commenced but before its termination (but can also occur at a stage where the underlying substantive proceedings have not yet commenced).
+While usually “interim” measures (sometimes, temporary or provisional in nature), certain types of interlocutory orders can effectively determine a case.
+In summary, interlocutory proceedings are an important procedural tool in a litigant’s armoury. When used strategically, they can also create tactical advantages for a litigant.
+1
+💡 Examples of a litigation advantage / strategy?
+💬 Imagine you get a court order freezing your opponent’s bank account. Now, even before winning the case, your opponent is under huge pressure because they cannot use their money freely!
+B. Different Types of Interlocutory Proceedings
+1. Purpose
+When considering interlocutory applications, they generally fall into two broad categories:
+Procedural Applications: Requests to the tribunal intended to move the case forward, such as time extensions or requests for additional evidence.
+Tactical Applications: Strategic moves aimed at securing an advantage for your client, such as injunctions that could significantly impact the opponent’s position.
+Yesss, applications can be used strategically:
+To gain an advantage, such as tying up an opponent’s resources.
+To protect your own position, ensuring no harm occurs before the case is resolved.
+If you are sitting as an arbitrator, it is crucial to assess what exactly is being sought through the interlocutory application and how it fits into the broader journey from the start to the end of the case.
+2. Content
+(1) Interim Measures
+Goal: Protect the situation before the final decision.
+Applications for orders that aim to preserve the party’s rights pending final resolution (e.g. interim injunction).
+Purpose: Preserve the status quo and protect rights pending the final decision.
+Example: Interim injunctions preventing a party from moving assets or taking harmful action.
+(2) Jurisdictional Challenges
+Applications raising judicial issues (e.g. application to challenge the arbitrator’s jurisdiction on various grounds).
+Goal: Argue that the tribunal (or court) has no right to handle the case.
+Example: Where a party sues in court despite an arbitration clause, you may seek an anti-suit injunction to stop the improper court proceedings and compel arbitration.
+Impact: Success in such an application often terminates the court case entirely, though arbitration may still proceed separately.
+(3) Procedural Applications
+Applications for an order or direction to progress the case towards the hearing.
+Goal: Keep the case running smoothly.
+These are practical applications needed to keep the case on track, including:
+Time Extensions:
+Commonly needed when clients delay giving instructions or unforeseen events (like illness) disrupt the original schedule.
+Applications to Introduce Additional Witness or Expert Evidence:
+Usually, arbitration sets clear timelines for presenting evidence. However, in exceptional cases—such as a key witness being temporarily incapacitated—late submissions might be allowed in the interest of justice.
+Applications to Change an Expert Witness:
+Changing an expert can raise suspicions about the reasons behind the change.
+Example: An expert moves employment and becomes unavailable, necessitating replacement.
+Caution: Opposing counsel will likely probe the reasons for the change to uncover any strategic weaknesses.
+Applications for Discovery of Specific Documents:
+Even with standard discovery procedures, parties often believe that crucial documents are being withheld.
+Applications for targeted discovery are very common, particularly when there’s suspicion that the opposing side either failed to search properly or intentionally withheld documents.
+C. Surprising Facts
+1. Applications Before the Case Officially Begins

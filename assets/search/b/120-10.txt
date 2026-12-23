@@ -1,0 +1,45 @@
+(2)Failing such agreement, a party who intends to challenge an arbitrator shall, within fifteen days after becoming aware of the constitution of the arbitral tribunal or after becoming aware of any circumstance referred to in article 12(2), send a written statement of the reasons for the challenge to the arbitral tribunal. Unless the challenged arbitrator withdraws from his office or the other party agrees to the challenge, the arbitral tribunal shall decide on the challenge.
+If a challenge under any procedure agreed upon by the parties or under the procedure of paragraph (2) of this article is not successful, the challenging party may request, within thirty days after having received notice of the decision rejecting the challenge, the court or other authority specified in article 6 to decide on the challenge, which decision shall be subject to no appeal; while such a request is pending, the arbitral tribunal, including the challenged arbitrator, may continue the arbitral proceedings and make an award.
+2. Practical Considerations
+1
+💡 Do the parties have unlimited choice to agree with the challenge procedure? Can they resolve challenges by flipping a coin?
+No, parties do not have unlimited choice when it comes to agreeing on a challenge procedure. While parties have some flexibility in setting procedures within their arbitration agreement, the challenge procedure must be consistent with fundamental principles of fairness and due process.
+Challenge Procedure Constraints: Many arbitration rules (e.g., those of the HKIAC, ICC, SIAC, etc.) and national laws impose certain standards for challenging arbitrators. For instance, the challenge procedure typically requires that:
+Grounds for challenge are reasonable and based on specific criteria (e.g., lack of impartiality, independence, or other conflicts of interest).
+Challenge mechanisms are conducted through proper, predefined channels (such as involving an external body, like an arbitral institution, or a court).
+Flipping a coin: Resolving a challenge through a method like flipping a coin is not generally acceptable, as it would fail to ensure fairness and transparency in resolving such a serious issue. Arbitration institutions and rules have clear guidelines that require arbitrator challenges to be resolved based on substantive reasoning (for example, whether the arbitrator’s independence or impartiality is compromised) and procedural fairness (such as through an independent decision by the remaining members of the tribunal or by an external challenge body).
+Thus, while the parties may agree to certain procedures, they cannot make arbitrary or capricious decisions regarding challenges—such as flipping a coin—because this would undermine the integrity of the arbitration process.
+1
+💡 What degree of knowledge is required before you have ‘become aware of circumstances’ justifying a challenge?
+Generally, a party needs to have actual knowledge of the facts or circumstances that could justify a challenge. This means that the party must have a clear and substantiated basis for their belief that an arbitrator is biased or has a conflict of interest. It is not sufficient for a party to merely suspect bias or conflicts—they must be able to point to concrete facts or evidence.
+In most cases, the challenge must be made within a reasonable time frame after becoming aware of the circumstances. The challenge may be rejected if the party waits too long to raise the issue, especially if they knew (or should have known) about the potential issue but failed to act promptly.
+The standard for “awareness” generally involves a reasonable person test: would a reasonable person in the party’s position have known or recognized the circumstances giving rise to the challenge? If so, the party is expected to challenge the arbitrator promptly.
+1
+💡 What does it mean for the “arbitral tribunal” to determine the challenge? What is the scope and role of the challenged arbitrator in such a challenge vis-à-vis his fellow tribunal members and how do parties manage this?
+When the arbitral tribunal is tasked with determining a challenge to one of its members, the situation is complex. It involves both procedural considerations and potential conflicts of interest.
+Tribunal’s Role: In most arbitration systems, the remaining members of the tribunal (if the challenge is not brought against the entire tribunal) will decide whether the challenged arbitrator should be removed. This process often involves:
+A vote or decision by the other arbitrators on whether the challenge is justified, based on the grounds presented by the challenging party.
+The remaining members are expected to act impartially, but there can be a potential bias in these situations (e.g., if the challenge is against one arbitrator, the others might not want to remove a colleague).
+Challenged Arbitrator’s Role: The challenged arbitrator generally has the right to present their defense and explain why they believe they should remain on the tribunal. However, they may have limited influence in the final decision, especially if the challenge is related to impartiality or conflicts of interest, which call into question their objectivity.
+Conflict of Interest: If the challenge is based on impartiality or independence, the challenged arbitrator may find it difficult to make an objective defense since it directly involves their own credibility.
+How the Parties Manage This:
+Neutral Forum for Decision: In most cases, if the tribunal cannot resolve the challenge internally, the parties may refer the matter to an external body (e.g., the arbitral institution or a national court) for a decision.
+Transparency: The parties need to ensure clear communication throughout the challenge process, especially if the dispute is particularly contentious. If the challenge is against one arbitrator, the parties may need to carefully manage the process, especially if the remaining arbitrators are involved in deciding the challenge.
+Practical Considerations: Often, the parties will agree on an expedited process for handling challenges to avoid unnecessary delays, particularly in cases where the integrity of the tribunal is in question.
+In summary, the tribunal’s determination of a challenge is a procedural matter that balances the need for fairness with the practicalities of maintaining the tribunal’s integrity. The challenged arbitrator can defend themselves, but their role is constrained by the need to avoid any appearance of bias, while the remaining arbitrators and parties must carefully manage the process to ensure fairness and procedural efficiency.
+3. Institutional Role
+HKIAC Rules Art 11
+11.9 Unless the arbitrator being challenged resigns or the non- challenging party agrees to the challenge within 15 days from receiving the notice of challenge, HKIAC shall decide on the challenge. Pending the determination of the challenge, the arbitral tribunal (including the challenged arbitrator) may continue the arbitration.
+Notice of Challenge + Answer to Notice of Challenge
+Panel appointed by HKIAC Proceedings Committee
+Recommendation from Panel to Proceedings Committee
+Determination of Proceedings Committee
+Reasons usually given
+No provision as to costs of determination
+No automatic provisions as to timetable in the arbitration
+Protection
+C. Avoiding Entitlements to Challenge
+HKIAC Administered Rules 2024
+13.8 After the arbitral tribunal is constituted, any proposed change or addition by a party to its legal representatives shall be communicated promptly to all other parties, the arbitral tribunal and HKIAC.
+13.9 The arbitral tribunal may, after consulting with the parties, take any measure necessary to avoid a conflict of interest arising from a change in party representation, including by excluding the proposed new party representatives from participating in the arbitral proceedings.”
+D. Timeline to Challenge Arbitrators

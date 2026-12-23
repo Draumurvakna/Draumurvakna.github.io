@@ -1,0 +1,51 @@
+The HKIAC Rules provide that “35.4 An award shall state the reasons upon which it is based unless the parties have agreed that no reasons are to be given.”
+The failure to include reasons may lead to the challenge or setting aside of the award, as demonstrated in the case of A v. B and Others [2024] HKCFI 751.
+2. Unanimity or Majority or Neither?
+According to HKIAC rules (Article 33) and ICC rules (Article 321), if there is more than one arbitrator, the award must be made by majority. For a sole arbitrator, there is no issue of majority or unanimity.
+HKIAC Rules: Art 33
+33.1 When there is more than one arbitrator, any award or other decision of the arbitral tribunal shall be made by a majority of the arbitrators. If there is no majority, the award shall be made by the presiding arbitrator alone.
+For cases with three arbitrators:
+The decision must be made by the majority, not the minority, and there cannot be a tie.
+Two-member arbitrator panels have emerged in some cases, where each arbitrator is aligned with one of the two parties. This creates a situation where there is a split decision, and the third arbitrator may be required to cast the deciding vote.
+ICC Rules
+Under Article 32(1) : Making of the Award
+When the arbitral tribunal is composed of more than one arbitrator, an award is made by a majority decision. If there is no majority, the award shall be made by the president of the arbitral tribunal alone.
+Most arbitration laws provide that the parties can agree otherwise.
+3. What happens when the majority cannot be reached?
+(1) Dissenting opinions
+In certain cases, an arbitrator may disagree with the majority’s opinion and still wish to publish their view. In such cases, the arbitrator can issue a dissenting opinion. This allows for the inclusion of alternative views and provides a complete record of the decision-making process.
+Most arbitration legislation does not address dissenting opinions. However, in some countries like the UAE, dissenting opinions must be attached to the final award for it to be valid.
+Dissenting opinions are commonly seen when arbitrators disagree with the majority view, providing transparency and an opportunity for further analysis.
+There was an unusual case under ICC rules where the arbitration agreement called for seven arbitrators. In this case:
+The parties nominated seven arbitrators.
+However, the question arose: what happens when the panel cannot reach a majority decision, or when an even number of arbitrators creates a tie?
+This can lead to difficult procedural questions, particularly about how to proceed with a split decision.
+(2) Truncated tribunals
+When an arbitrator is no longer able to participate, the tribunal might become truncated, meaning it is reduced to fewer members. This could occur if an arbitrator passes away or for other reasons such as resignation.
+In cases where a majority decision cannot be reached, or when an arbitrator must be replaced, the procedures for how to proceed can vary by jurisdiction. For example:
+If the majority decision cannot be achieved, there is a need to decide how to resolve the situation. In some cases, an additional arbitrator might be appointed.
+In situations where an arbitrator must be replaced mid-proceeding, the procedure varies depending on the arbitration rules and the stage of the proceedings.
+Article 15(4) of the ICC Rules allows for the continuation of proceedings with a truncated tribunal. This provision allows a tribunal to issue an award without the third arbitrator if all parties agree, as long as there is a majority decision from the remaining arbitrators.
+ICC Rules Article 15(4)
+When an arbitrator is to be replaced, the Court has discretion to decide whether or not to follow the original nominating process. Once reconstituted, and after having invited the parties to comment, the arbitral tribunal shall determine if and to what extent prior proceedings shall be repeated before the reconstituted arbitral tribunal.
+A noteworthy example occurred under the ICC rules:
+The tribunal had three arbitrators: two Supreme Court justices from India and one President from Switzerland. As the proceedings were closing and the tribunal was deliberating, one of the Indian justices tragically passed away. The remaining two arbitrators agreed that the deceased arbitrator had already expressed an opinion on how the award should be decided.
+Because of the stage of the arbitration, the parties agreed that the ICC would not appoint a replacement for the third arbitrator. The remaining two arbitrators issued a majority award as a truncated tribunal. However, the opinion of the deceased arbitrator was not reflected in the final award, and the parties never knew what that arbitrator’s position had been.
+4. How and where should arbitrators deliberate?
+One of the unique aspects of international arbitration is the flexibility in where arbitrators can deliberate:
+The place of arbitration does not necessarily determine where the deliberations must take place.
+Arbitration proceedings can take place anywhere in the world, so the tribunal can choose different locations for hearings and deliberations.
+This flexibility has made arbitration a globally convenient method of dispute resolution, as it allows parties and arbitrators to avoid being tied to a single location, instead choosing a neutral venue that suits both sides.
+Article 18(3) of the ICC Rules: “The arbitral tribunal may deliberate at any location it considers appropriate.”
+Failure to participate in the deliberations can in some cases lead to removal of an arbitrator.
+Before the onset of COVID-19, many tribunals took advantage of the flexibility offered by the place of arbitration. The place of arbitration didn’t necessarily need to be where the tribunal members were located, and it was quite common for tribunals to travel to the designated place of arbitration for hearings and deliberations. However, the rules themselves allow the tribunal to deliberate anywhere they deem appropriate. This means the tribunal has the discretion to deliberate in any location, regardless of the designated arbitration venue.
+With the pandemic changing the way we work, virtual deliberations have become a regular practice. For example, in a recent case, a tribunal deliberated online using Zoom. One arbitrator was based in Hong Kong, another in Ethiopia, and the third in Europe, meaning no one had to travel for the deliberations. This is a direct consequence of the pandemic, making remote arbitration not just possible but increasingly common.
+5. How long may the arbitral tribunal deliberate?
+Article 31.1 of the ICC Rules – Time Limit for Rendering Final Awards (6 months from TOR)
+Article 31.2 of the HKIAC Rules – Time Limit for Rendering Final Award (3 months from closing of proceedings)
+In the context of ICC rules, the tribunal generally has a six-month time limit to issue an award, starting from when the terms of reference are signed. However, the ICC court has the discretion to grant extensions to this time limit in exceptional circumstances.
+The process for issuing an award in ICC arbitration works as follows:
+The tribunal submits a draft award well in advance of the time limit.
+The ICC court reviews the draft award, provides comments, and then decides whether to approve it.
+This review process can take anywhere from a single day to several months, depending on the complexity of the case and whether there is any disagreement among the ICC court members.
+While extensions are possible for complex cases, there is an interesting situation where tribunal members might ask for more time repeatedly due to the complexity of the matter. This extra time is often required to ensure that the award is sufficiently detailed to withstand scrutiny by the ICC court.

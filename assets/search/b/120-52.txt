@@ -1,0 +1,93 @@
+When an arbitration runs for a significant period — say, over a year — and you are preparing for a multi-week hearing, it becomes crucial to clearly articulate the legal costs incurred. At the end of the arbitration, you do not want to simply present a lump sum, such as 1.5 million USD, without being able to explain the breakdown.
+Instead, you must be precise:
+Identify who worked on the arbitration.
+Specify their hourly rates.
+Detail how much time was spent on different aspects of the process.
+If needed, you should be able to convincingly demonstrate to the tribunal why each portion of the amount was necessary for the particular case.
+4. Common Types of Cost Orders in Arbitration
+(1) Cost Orders in Court and Arbitration
+In Hong Kong courts, and similarly in arbitration proceedings, you often encounter short, somewhat “encrypted” cost orders at the end of interlocutory or substantive hearings. To an untrained ear, these orders might sound vague or unclear. However, it is important to understand their implications.
+Typical phrases you may hear include:
+“Costs in any event”
+“Costs reserved”
+“No order as to costs”
+“Costs to [Party B]” (ideally, your client)
+(2) Understanding the Key Terms
+Terms
+Meaning
+Costs in the Cause
+This means that the decision on who bears the costs for the interlocutory stage will be deferred until the conclusion of the case. At that point, the court or tribunal will look back at what happened during the interlocutory phase and determine whether those costs should be included in the final cost allocation.
+Costs in Any Event
+Here, the successful party at the interlocutory stage will recover their costs for that stage, regardless of whether they eventually win or lose the overall arbitration.
+Costs Reserved
+This indicates that the court or tribunal has not made an immediate decision regarding costs and wishes to take more time to consider the matter later.
+No Order as to Costs
+Each party must bear its own legal costs for that stage — no costs are awarded to either side.
+(3) Practical Implications
+If no immediate cost order is made at the interlocutory stage, it is essential for you (on behalf of your client) to:
+Keep detailed records of what occurred during that stage.
+Track any cost implications related to court or tribunal orders.
+Include these costs later in your final cost submissions.
+Do not assume that judges or arbitrators will remember everything — it is your responsibility to document and clearly present the relevant costs when the time comes.
+In some instances, a tribunal or court might order a party to pay costs immediately, for example, within 14 days. If that happens, prompt compliance is required.
+5. Controlling Costs at Different Stages
+(1) Choices Made at the Contract Stage
+Some cost-control decisions are made before the dispute even arises — at the drafting stage of the arbitration clause.
+However, if you are hired after the dispute starts, you may be “stuck” with whatever clause the corporate team drafted years ago.
+Still, here are some considerations that can affect costs when drafting an arbitration clause:
+Number of Arbitrators:
+Do you really need a three-member panel, or would a sole arbitrator suffice?
+Language of Arbitration:
+Do you want a bilingual arbitration?
+Translation costs can be significant, so sticking to one language could save money.
+Governing Law and Seat:
+Choosing a simple and familiar legal system may avoid complexity and reduce legal expenses.
+Venue of Arbitration:
+Specifying a convenient and cost-effective venue can also help manage costs.
+(2) Choices Made During the Arbitration
+Beyond the contract, how you manage the arbitration has a much greater impact on the overall cost:
+Aggressiveness of Strategy:
+If you take every possible opportunity to file interlocutory applications (i.e., procedural fights), your costs will skyrocket and the arbitration will drag on.
+Conversely, a more focused and less aggressive approach — concentrating only on major issues — can significantly reduce time and expenses.
+⚠️ However, sometimes being aggressive is necessary.
+For example, you might need to take early actions like applying to freeze the opponent’s assets, which could end the dispute quickly.
+(3) Role of Arbitrators in Managing Costs
+Finally, case management by arbitrators is crucial:
+Experienced arbitrators tend to have established, practical procedures to control the timetable and costs.
+They can identify and resist delaying tactics by one party, preventing unnecessary escalation of expenses.
+6. Powers of the Arbitrator and Cost Considerations in Arbitration
+(1) Balancing the Interests of Both Parties
+A fundamental responsibility of the arbitrator is to balance the interests of both parties carefully. While the arbitrator holds certain powers to control the proceedings, they must exercise these powers prudently and fairly. In particular, an arbitrator should avoid being excessively strict—for instance, by unduly rejecting requests for document production, additional submissions, or certifications. Overzealous restriction could risk compromising the fairness and integrity of the process.
+Ultimately, the arbitrator’s powers are not absolute; they must act within certain limits, ensuring both parties are given a reasonable opportunity to present their case.
+(2) Costs Related to Arbitration Proceedings
+In institutional arbitration (such as cases administered by the HKIAC), there are standard costs that the parties must bear. As shown on the screen during the lecture, these costs typically include:
+Registration fees
+Administrative fees
+Arbitrators’ fees
+Costs related to hearings and travel expenses
+When filing a request for arbitration, the claimant must be prepared to pay these initial fees, particularly the registration fee, to successfully commence proceedings.
+This can pose a significant challenge for claimants with limited assets, an issue we will discuss further under the topic of security for costs. Nevertheless, it is crucial that any claimant seeking to initiate arbitration ensures they have sufficient financial resources at least to cover the basic initial costs.
+(3) Responsibility for Advance Payments
+The advance on costs is typically shared between both parties. However, if one party refuses or fails to pay their share, the other party must be prepared to cover the defaulting party’s portion temporarily. While this amount can usually be recovered later through a cost award at the end of the proceedings, clients may find it unexpected and burdensome to have to pay not only their own costs but also the other side’s share upfront.
+Thus, it is important to advise clients in advance of this possibility, so they are not caught off guard during the arbitration.
+III. Costs in Arbitration
+How are parties made to pay costs?
+Why does the issue of costs need to be covered in an award?
+Intro: Understanding and Managing Arbitration Costs
+1. Basic Principle: Who Pays the Costs?
+Generally speaking, in arbitration, the losing party pays the costs of the winning party. However, this is not automatic. Tribunals have wide discretion when deciding on costs, and several factors can influence the outcome.
+It is possible, for instance, that a losing party:
+Recovers some of its own costs, or
+Avoids paying the full amount of the winning party’s costs.
+We will examine these factors in more detail later.
+2. What Costs Are Included?
+When we talk about “costs” in arbitration, it is a very broad term that covers multiple categories:
+(1) Costs of the Tribunal
+This includes:
+Fees and expenses of the arbitrators
+Administrative fees charged by the arbitral institution
+(2) Costs of the Arbitration Proceedings
+This is often an extensive list, particularly in complex or large hearings:
+Venue costs: Hotel bookings for participants
+Logistical costs: Catering, interpreters, transcription services
+Transportation of materials: Shipping boxes of documents or printing bundles locally

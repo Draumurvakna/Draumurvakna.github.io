@@ -1,63 +1,49 @@
-Article 28(1) of the ICC Rules
-Article 25.1 of the LCIA Rules
-Article 26(1) of the UNCITRAL Rules
-Appendix II, Article 1 of the DIAC Rules
-B. Are national laws relevant?
-National laws (laws at the seat of arbitration / lex arbitri) also provide for the arbitrator’s powers to grant interim relief:
-Section 35 Arbitration Ordinance (Art. 17 of UNCITRAL Model Law) (Power of arbitral tribunal to order interim measures)
-Unless otherwise agreed by the parties, the arbitral tribunal may, at the request of a party, grant interim measures.
-An interim measure is any temporary measure, whether in the form of an award or in another form, by which, at any time prior to the issuance of the award by which the dispute is finally decided (…).
-C. Relief from the Tribunal or a Court?
-In some scenarios, interim relief granted by the Tribunal might be viewed as insufficient. Examples include:
-The relief does not have sufficient teeth
-The Tribunal’s order is not enforceable in a particular overseas jurisdiction
-The Tribunal cannot provide the relief sought
-The relevant arbitral rules do not allow for the making of ex parte applications
-The Tribunal’s order is not enforceable against third parties
-The Tribunal cannot provide the requested relief sufficiently quickly
-D. Do arbitral rules permit applications to Court?
-Most arbitral rules respect and recognize these concerns by allowing for applications for interim relief to be made to the national courts:
-Article 28(2) of the ICC Rules
-Articles 25.3 to 25.4 of the LCIA Rules
-Article 26(9) of the UNICITRAL Rules
-Appendix II, Article 1.13 of the DIAC Rules
-E. Beware of limiting conditions in Tribunal rules
-1. No Limiting Conditions
-Some arbitration rules do not restrict the ability of parties to approach national courts for interim measures (temporary measures to preserve the status quo or prevent harm) at any stage.
-UNICITRAL: If one party asks a court for interim measures (such as freezing assets), it does not interfere with the agreement to arbitrate the dispute. It also does not mean the party is giving up their right to arbitrate.
-A request for interim measures addressed by any party to a judicial authority shall not be deemed incompatible with the agreement to arbitrate, or as a waiver of that agreement.
-DIAC: Similar to UNICITRAL, this rule says that seeking help from national courts for interim relief, or asking a court to enforce the tribunal’s interim measures, does not violate the arbitration agreement.
-A request for interim measures addressed by any party to a judicial authority or a request to a judicial authority to enforce an interim measure or a preliminary order issued by the Tribunal, shall not be deemed incompatible with the agreement to arbitrate or as a waiver of that agreement.
-1
-💡 Is the right to seek relief from the national courts unlimited?
-The right is not unlimited. While the arbitration rules (like UNICITRAL and DIAC) allow seeking interim relief from national courts without waiving arbitration, there may still be restrictions in other arbitration rules or local laws. For example, some rules might have conditions (like “before the Tribunal is formed”) that restrict when you can go to court for interim relief.
-2. Limiting Conditions
-ICC: The ICC allows parties to go to court for interim measures before the Tribunal is formed. After the Tribunal is set up, they can go to court if the situation is right (“appropriate circumstances”).
-Before the file is transmitted to the arbitral tribunal, and in appropriate circumstances even thereafter, the parties may apply to any competent judicial authority for interim or conservatory measures (emphasis added)
-1
-💡 What constitutes appropriate circumstances?
-“Appropriate circumstances” generally mean urgent situations where the Tribunal cannot act quickly enough, such as if there’s a risk of damage, loss of evidence, or harm that cannot be undone later. This could involve extreme cases of urgency or the inability to reach the Tribunal in time.
-LCIA: Like the ICC, the LCIA allows requests for interim relief from national courts before the Tribunal is set up. However, after the Tribunal is formed, the rule becomes stricter. You can only apply to national courts for interim relief in “exceptional cases,” and you need the Tribunal’s authorization to do so.
-The power of the Arbitral Tribunal under Article 25.1 shall not prejudice any party’s right to apply to a state court or other legal authority from interim or conservatory measures to similar effect: (i) before the formation of the Arbitral Tribunal; and (ii) after the formation of the Arbitral Tribunal in exceptional cases and with the Arbitral Tribunal’s authorisation, until the final award (emphasis added)
-1
-💡 What constitutes an exceptional case? Does the requirement to seek authorization from the Tribunal preclude ex parte application?
-An “exceptional case” could be a situation where immediate action is necessary, but the Tribunal cannot act in time. For example, if there is a serious risk of harm to one party that needs urgent court intervention. It is not common, and would typically require very strong reasons.
-1
-💡 Does the requirement to seek authorization from the Tribunal preclude ex parte application?
-Yes, typically, the requirement to seek the Tribunal’s authorization would mean that you cannot apply to national courts without informing the other party (ex parte). Ex parte applications (where one party goes to court without informing the other) would only be allowed in situations where there is an emergency and it is impossible to get authorization in time.
-F. Should Relief Be Sought from the Court?
-1. Introduction
-When deciding whether to seek relief from the court or from an arbitration tribunal, the answer is not straightforward. It depends on the specific circumstances of each case. Here are some factors to consider when evaluating where to seek relief.
-2. Power to Grant Relief: Arbitration vs. Court
-Most international arbitration rules provide the arbitration tribunal with the power to grant interim measures. For example, under the 2018 Hong Kong Arbitration Rules, Article 23.2 allows either party to request the tribunal to order any measures it deems necessary or appropriate.
-In addition to the arbitration rules, national laws also play a role. The place where the arbitration tribunal is seated (e.g., Hong Kong) will often have its own legal provisions that can impact the availability of relief. The Hong Kong Arbitration Ordinance, under Article 17 of the Model Law, permits the tribunal to grant interim measures unless the parties agree otherwise.
-While the tribunal generally has the power to grant interim measures, there are cases where the court might be the better option.
-3. When Might You Need to Seek Court Relief?
-Here are a few reasons why one might consider seeking relief from the court rather than from the tribunal:
-Lack of Enforcement Power:
-A tribunal’s order may lack the enforcement strength that a court order has. For example, if a tribunal issues an order and the counterparty fails to comply, there are fewer sanctions or legal consequences compared to a court order, which could be backed by penalties.
-Enforceability Issues in Jurisdiction:
-Even if an interim order is issued by the tribunal, it may not be enforceable in the jurisdiction where you need it to take effect. For example, the Hong Kong International Arbitration Centre (HKIAC) may issue an order, but if the counterparty’s assets are in a jurisdiction that does not recognize the tribunal’s order, it may be ineffective.
-Tribunal’s Limitations:
-Some orders simply fall outside the tribunal’s scope. For example, certain types of orders, like a search and seize order (where you are allowed to enter a location and seize evidence), may be beyond the tribunal’s authority. In these cases, you might need to approach the court, which may have the power to issue such orders.
-Party-Application Restrictions:
+Importance of Procedural Conduct : Parties enter into arbitration agreements with the prospect of achieving fair and unbiased procedures that stand apart from the formalities and technicalities inherent to national court systems. The flexibility and efficiency of arbitration are attractive benefits that allow the proceedings to be tailored to the dispute’s particular requirements.
+各方签订仲裁协议的目的是实现公平和公正的程序，有别于国家法院系统固有的手续和技术细节。仲裁的灵活性和效率是极具吸引力的优势，可以根据争议的具体要求定制仲裁程序。
+Means of Achieving Objectives
+Substantial Autonomy 充分的自主权：
+Under international conventions and domestic legislation, parties enjoy significant freedom to determine the arbitral procedure. This autonomy empowers them to create a dispute resolution process aligning with their mutual interests and specific case demands. 根据国际公约和国内立法，当事人在确定仲裁程序方面享有很大的自由。这种自主权使他们能够创建符合共同利益和具体案件需求的争议解决流程。
+Broad Discretion of Arbitrators 仲裁员的广泛自由裁量权：
+Arbitrators possess extensive discretion to manage procedural aspects, enabling them to conduct proceedings in a manner that promotes neutrality, fairness, and efficiency. 仲裁员拥有广泛的自由裁量权来管理程序方面，使他们能够以促进中立、公平和效率的方式进行诉讼。
+Objectives of Parties’ Autonomy in Arbitral Procedure 仲裁程序中当事人自治的目标
+Neutrality 中立性：
+Ensuring that the procedural rules are not biased towards one party’s legal traditions or preferences. This neutrality is fundamental to fostering a level playing field. 确保程序规则不偏向一方的法律传统或偏好。这种中立性对于营造公平竞争环境至关重要。
+Procedural Fairness 程序公正：
+Upholding both parties’ procedural rights throughout the arbitration process. This includes equitable treatment in presenting evidence, making arguments, and other procedural aspects. 在整个仲裁过程中维护双方的程序权利。这包括在提供证据、提出论据和其他程序方面的公平待遇。
+Speedy, Efficient, and Expert Result 快速、高效、专业的结果：
+With minimal judicial interference, arbitration aims for swift resolution by experts familiar with the subject matter, leading to knowledgeable and timely decisions. 在尽量减少司法干预的情况下，仲裁旨在由熟悉主题的专家迅速解决问题，从而做出明智且及时的决定。
+Avoiding Formalities of Domestic Courts 避免国内法院的手续：
+Arbitration steers clear of the rigid procedural formalities of domestic litigation, favoring commercially sensible solutions that are more aligned with the practicalities of business operations. 仲裁避开了国内诉讼严格的程序手续，有利于更符合商业运营实际的商业上合理的解决方案。
+Tailored Procedure 定制程序：
+Parties can customize arbitration procedures to their specific needs, such as opting for document-only proceedings, engaging experts, utilizing the Kaplan Opening, or even implementing “baseball arbitration” techniques. 当事人可以根据自己的具体需求定制仲裁程序，例如选择纯文件程序、聘请专家、利用卡普兰开局，甚至实施“棒球仲裁”技术。
+This flexibility in procedural conduct supports the primary objectives of neutrality, fairness, efficiency, and practicality, making international arbitration a preferred choice for resolving complex, cross-border disputes.
+这种程序行为的灵活性支持中立、公平、高效和实用的主要目标，使国际仲裁成为解决复杂跨境争议的首选。
+Principles of Parties’ Autonomy 当事人意思自治原则
+A cornerstone of arbitration is the principle of parties’ autonomy, which allows parties to tailor the arbitral process to their specific needs and preferences. This principle is widely recognized and safeguarded by international conventions such as the New York Convention, as well as domestic statutes and institutional rules. It grants parties significant freedom, limited primarily by the necessity to maintain fundamental procedural fairness.
+仲裁的基石是当事人意思自治原则，该原则允许当事人根据自己的具体需求和偏好定制仲裁程序。这一原则得到《纽约公约》等国际公约以及国内法规和制度规则的广泛认可和维护。它赋予当事人很大的自由，但主要受到维持基本程序公平的必要性的限制。
+International Conventions & Domestic Statutes on Parties’ Autonomy 关于当事人意思自治的国际公约和国内法规
+The New York Convention, Article V(1)(d) 《纽约公约》第五条（1）（d）：
+The New York Convention stipulates that an arbitral award may not be enforced if the arbitral procedure or the composition of the arbitral authority was not in accordance with the parties’ agreement. In the absence of such an agreement, it must comply with the law of the country where the arbitration took place. 《纽约公约》规定，仲裁程序或者仲裁机构的组成不符合当事人约定的，仲裁裁决不得被执行。如果没有此类协议，则必须遵守仲裁发生地国家的法律。
+UNCITRAL Model Law, Article 19(1) 《贸易法委员会示范法》第 19(1) 条：
+This Model Law, adopted by many jurisdictions, including Hong Kong, asserts that parties are free to agree on procedural aspects of arbitration, subject to the overarching provisions of the law. For instance, in Hong Kong, this is reflected in section 47(1) of the Arbitration Ordinance (Cap 609). 该《示范法》被包括香港在内的许多司法管辖区采用，规定当事人可以在遵守法律总体规定的前提下，自由就仲裁的程序方面达成一致。例如，在香港，《仲裁条例》（第 609 章）第 47(1) 条反映了这一点。
+Hong Kong Arbitration Ordinance, Article 19(1) 香港仲裁条例，第 19(1) 条：
+Emphasizes the autonomy of parties to decide the procedural rules of arbitration, aligning closely with the UNCITRAL Model Law. 强调当事人自主决定仲裁程序规则，与《贸易法委员会示范法》紧密结合。
+Institutional Rules（HKIAC and SIAC）机构规则（HKIAC 和 SIAC）：
+Arbitration institutions like the Hong Kong International Arbitration Centre (HKIAC) and the Singapore International Arbitration Centre (SIAC) also uphold the principle of party autonomy, allowing parties to craft an arbitration process suited to their needs. 香港国际仲裁中心（HKIAC）和新加坡国际仲裁中心（SIAC）等仲裁机构也秉持当事人意思自治原则，允许当事人制定适合自己需求的仲裁程序。
+Conflicting Obligations of the Tribunal 法庭的相互冲突的义务
+A critical issue that can arise is when the tribunal objects to the procedural agreements made by the parties. The tribunal’s obligation is to balance the parties’ autonomy with the need to ensure procedural fairness and adherence to mandatory legal standards. While tribunals are generally respectful of the procedures agreed upon by the parties, they retain the authority to modify such procedures if they contravene fundamental fairness or legal requirements.
+当仲裁庭反对双方达成的程序协议时，可能会出现一个关键问题。仲裁庭的义务是平衡当事人的自主权与确保程序公正和遵守强制性法律标准的需要。虽然仲裁庭通常尊重当事人商定的程序，但如果这些程序违反基本公平或法律要求，他们保留修改这些程序的权力。
+In conclusion, the principle of parties’ autonomy in determining arbitral procedures is fundamental in arbitration, providing flexibility and control to parties over the dispute resolution process. This autonomy is broadly supported and recognized internationally and domestically, enhancing the efficiency and fairness of arbitration as a method of dispute resolution.
+总之，当事人自主决定仲裁程序的原则是仲裁的基础，为当事人提供了对争议解决过程的灵活性和控制力。这种自主权得到了国际和国内的广泛支持和认可，提高了仲裁作为争议解决方式的效率和公平性。
+Arbitral Tribunal’s Discretion in Determining Arbitral Procedure 仲裁庭决定仲裁程序的自由裁量权
+Arbitral tribunals play a critical role in the international arbitration process, largely due to the discretion they hold in determining arbitral procedure. This discretion is vital, especially when there is no agreement between parties on procedural matters not regulated by applicable rules. Below, we explore various legal frameworks and their provisions regarding this discretion and the limits imposed on it.
+仲裁庭在国际仲裁程序中发挥着至关重要的作用，这很大程度上是因为它们在确定仲裁程序方面拥有自由裁量权。这种自由裁量权至关重要，特别是当双方就不受适用规则管辖的程序事项未达成协议时。下面，我们探讨了有关这种自由裁量权及其限制的各种法律框架及其规定。
+Fundamental Discretion 基本自由裁量权
+The international arbitral process fundamentally relies on the arbitrator’s discretion to decide procedural matters when parties do not have an agreement. This discretion ensures that arbitration can proceed smoothly and adapt to the specific needs of the dispute.
+国际仲裁程序从根本上依赖仲裁员在当事人未达成协议时自行决定程序事项。这种自由裁量权确保仲裁能够顺利进行并适应争议的具体需要。
+Legal Frameworks 法律框架
+European Convention, Article IV(4)(d) 欧洲公约，第四条（4）（d）：
+The article allows the tribunal to establish procedural rules directly or by referencing the rules and statutes of a permanent arbitral institution, granting flexibility in procedural determinations. 该条允许仲裁庭直接或参照常设仲裁机构的规则和规约制定程序规则，赋予程序决定的灵活性。
+UNCITRAL Model Law, Article 19(2) 《贸易法委员会示范法》第 19(2) 条：
+If the parties fail to agree, the tribunal may conduct arbitration as it deems appropriate, including deciding the admissibility, relevance, materiality, and weight of any evidence. While notable, this is not applicable in Hong Kong per section 47 of the Arbitration Ordinance. 如果双方未能达成一致，仲裁庭可以在其认为适当的情况下进行仲裁，包括决定任何证据的可采性、相关性、实质性和重要性。值得注意的是，根据《仲裁条例》第 47 条，这不适用于香港。
+Hong Kong Arbitration Ordinance, s47 香港仲裁条例，第 47 条：

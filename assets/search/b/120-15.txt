@@ -1,0 +1,131 @@
+Sometimes, awards may also contain decisions about urgent protective measures or procedural steps, but these decisions are more formal than normal procedural orders.
+B. Requirements
+For an arbitral award to be valid, it must meet certain formal and substantive requirements, based on the Hong Kong Arbitration Ordinance (AO), the UNCITRAL Model Law, and the New York Convention.
+1. Basic Legal Requirements
+Source
+Requirements
+Simple Explanation
+Section 65 AO / Article 29 Model Law
+Decisions must be made by a majority, unless the parties agree otherwise.
+If the tribunal has three arbitrators, at least two must agree unless the parties have chosen a different rule.
+Section 73 AO / Article 31 Model Law
+Award must be in writing.
+It cannot be an oral decision.
+Award must be signed by the arbitrator(s).
+The award must carry valid signatures.
+Award must state reasons for the decision, unless the parties agreed no reasons are needed or it is a settlement award.
+Normally, the tribunal must explain why it reached its decision.
+Award must state the date and place of arbitration.
+Important to prove the arbitration was validly conducted.
+A signed copy must be delivered to all parties.
+Both parties must receive a proper, official copy.
+2. International Requirements (New York Convention - Article V)
+Requirement
+Simple Explanation
+Award must not deal with issues outside the arbitration agreement.
+The tribunal must stick to what the parties agreed to arbitrate — no extra decisions.
+Award must follow any agreed procedural rules or the law.
+If the parties agreed on specific rules (like timelines or procedures), the tribunal must respect them.
+3. Dual Validation Criteria for Binding Effect
+For an arbitral award to have full binding force (meaning it is legally effective and enforceable), it must satisfy two types of requirements:
+Formal Requirements
+Substantive Requirements
+Written instrument containing operative provisions
+Final disposition of defined claims (Res judicata effect)
+Duly executed by tribunal members
+Comprehensive coverage of disputed rights/obligations
+/
+Unambiguous determination of legal relationships
+Contemporary practice witnesses growing adoption of compound decision models combining partial awards with procedural directions, particularly in complex cross-border disputes involving parallel proceedings.
+4. Contemporary Practice
+In complex international cases, especially when there are parallel proceedings happening in different places, tribunals often use compound decision models.
+This means the tribunal may issue partial awards (deciding parts of the case early) along with procedural directions (instructions on how the rest of the arbitration will proceed).
+👉 This flexible approach helps manage large and complicated cases better and ensures smoother enforcement.
+A valid arbitral award must follow formal steps (writing, signing, delivering) and substantively settle the disputes fully, within the scope of what the parties agreed — otherwise, it risks being unenforceable.
+C. Contents
+Contents of a standard award:
+The Parties, their legal representatives, and contact details
+The Tribunal, case management team, and contact details
+Arbitration clause, governing law, place and language of arbitration
+Factual background to the dispute
+Summary of the proceedings to date
+Requests for Relief
+Tribunal’s discussion/decisions
+Costs/interest
+Tribunal’s orders (dispositive section)
+Signature page
+Tribunals are generally required to provide reasoning for their awards. However, parties may agree to an award without detailed reasoning.
+Not all jurisdictions allow for an award to be issued without reasoning, even if the parties agree to it. At the ICC, Article 321 mandates that awards should include reasoning, making this a mandatory requirement in their procedures.
+A similar case occurred in the US under the ICDR rules, where Mimmie Chan J set aside an award in the A v. B case. The arbitrator had refused to provide any reasoning for the decision. Mimi Chan determined that the lack of reasoning made it unfair to the parties, as they could not understand why they had won or lost.
+This highlights the importance of reasoned decisions:
+Parties need to understand why they won or why they lost in order to have grounds to challenge or set aside the award.
+Without reasoning, parties are left in the dark and might find it harder to negotiate or enforce the award.
+D. Formal Requirements & Substantive Reasoning Standards for Arbitral Awards
+1. Core Elements of Valid Arbitral Awards
+(1) Mandatory Formal Requirements
+Finality: Must conclusively resolve defined claims (res judicata effect)
+Written Instrument: Physical/digital document containing operative provisions
+Authentication:
+• Majority arbitrator signatures sufficient under most rules (e.g., UNCITRAL Art. 34)
+• Explicit dating and designation of arbitration seat
+Reasoning Disclosure: Obligation to state essential factual/legal bases for decisions
+(2) Prohibited Content
+Extra-arbitral matters beyond terms of reference
+Unpleaded claims or undecided issues (“infra petita” violations)
+2. Reasoning Adequacy Standards
+Jurisdiction
+Minimum Threshold
+Enforcement Consequences
+Hong Kong SAR
+“Sufficient Chain of Logic” test
+Set aside under AO Sec. 81(2)(c)
+Mainland China
+“Key Dispute Coverage” mandate
+Non-enforcement per Arbitration Art. 63
+ICC Arbitration
+“Reasons Supporting Conclusion”
+Remand to tribunal under Art. 35(3)
+Illustrative Case Example (Hong Kong):
+In a 2022 commercial arbitration enforcement proceeding, the CFI refused recognition of an award where the tribunal:
+Failed to address respondent’s preliminary jurisdictional objection
+Provided only conclusory statement: “Agree with claimant’s contract interpretation”
+Omitted analysis of applicable conflict-of-laws principles
+The Court held this constituted breach of natural justice under Article 34(2)(a)(ii) Model Law, emphasizing that “thin reasoning failing to connect evidence to conclusions” violates public policy.
+3. Practical Compliance Guidelines
+Structural Best Practices
+Explicitly identify and sequentially address each pleaded issue
+Demonstrate evidentiary evaluation process through:
+• Documentary evidence weighting
+• Witness credibility assessments
+• Legal authority reconciliation
+Risk Mitigation Measures
+Include “catch-all” reasoning clause:
+“The Tribunal has considered all submissions and evidence presented, even if not expressly referenced herein.”
+Conduct pre-finalization checklist review for:
+• Date/seat confirmation
+• Signature page completeness
+• Cross-referencing terms of reference
+III. Types of Awards
+Section 71 AO
+Unless otherwise agreed by the parties, an arbitral tribunal may make more than one award at different times on different aspects of the matters to be determined.
+A. Interim Award
+In arbitration, not every decision made by the tribunal is the final decision on the case.
+Sometimes, the tribunal makes temporary decisions to protect the parties’ rights or the arbitration process before the final award is given.
+These are called interim measures or temporary awards.
+Key Points About Interim Decisions:
+They do not finally resolve the claims.
+(The main dispute remains open until the final award.)
+Examples include:
+making a provisional order for the payment of money or the disposition of property as between the parties;
+an order to make an interim payment on account of the costs of the arbitration;
+applications for interim measures
+Source
+What it Allows
+Simple Explanation
+Article 23 HKIAC Rules (Interim Measures of Protection and Emergency Relief)
+Tribunals can give interim protection and emergency relief.
+In urgent cases, parties can get quick help even before the final decision.
+Section 35 AO (Article 17 of UNCITRAL Model Law)
+Tribunals have the power to grant interim measures.
+They can order parties to take or stop actions to protect rights, assets, or evidence.
+22B. Enforcement of emergency relief granted by emergency arbitrator

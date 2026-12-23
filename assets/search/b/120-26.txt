@@ -1,0 +1,98 @@
+This is about “witness sequestration” — keeping witnesses out of the hearing before they testify. Sometimes, tribunals do not allow a witness to sit in the hearing room and listen to other witnesses before giving their own testimony. This is to prevent them from being influenced by what others say.
+✅ Why important:
+Ensures that each witness’s evidence is independent and genuine.
+Avoids “coaching” or “changing stories” based on hearing what others have said.
+Practical approach:
+The tribunal will usually issue directions on this point early.
+In simple cases or where parties agree, witnesses may be allowed to stay.
+1
+💡 Costs of witness?
+Having witnesses can involve significant costs, such as:
+Preparation fees for expert witnesses.
+Travel, accommodation, food for factual witnesses.
+Time away from work (lost income for the witness).
+✅ Key issue:
+Who is responsible for paying these costs?
+Often, each party bears their own witness costs initially. Later, in the final award, the tribunal might order the losing party to pay part of the winning party’s costs (including witness-related expenses).
+Example: If Company A flies 3 witnesses from Europe to Hong Kong for a 3-day hearing, it could cost a lot. If Company A wins, the tribunal might order Company B to reimburse those costs.
+1
+💡 Special Case: No Need for Witnesses?
+Sometimes, in simple cases like:
+Debt claims (e.g., “Party A owes Party B $1 million”),
+the parties might agree that:
+No witnesses are needed.
+The case can be decided purely on documents without any hearings.
+✅ Result:
+Saves time and costs.
+The tribunal decides based on written submissions only.
+J. Expert Evidence
+It’s crucial to appoint experts based on their discipline and the issues at hand.
+Party-appointed experts are controlled by the party but may be seen as biased, while tribunal-appointed experts are neutral but offer less control to the parties.
+Experts are required to provide a statement of instructions and statement of independence to ensure clarity and neutrality.
+Experts should meet and produce joint statements to resolve differences before the hearing.
+The CIArb Protocol provides best practices for using expert witnesses, promoting transparency and independence.
+1. Identifying Expert Disciplines and Issues
+When experts are involved in an arbitration, it’s essential to ensure that evidence is given in the right disciplines for the right issues. For example:
+If the dispute involves construction, an engineering expert might be needed.
+If the issue is related to finance, a financial expert or accountant might be appointed.
+By ensuring that experts are appointed for the specific issue at hand, the tribunal can better assess the relevance and credibility of their testimony.
+2. Party-Appointed vs. Tribunal-Appointed Experts
+There are two main categories of expert witnesses:
+1️⃣ Party-Appointed Experts
+These experts are appointed by one of the parties to the arbitration.
+Pros: The party has more control over the expert’s instructions and selection.
+Cons: There may be concerns about bias, as the expert is hired by one side.
+2️⃣ Tribunal-Appointed Experts
+These experts are appointed by the tribunal itself.
+Pros: The tribunal can appoint an independent expert to ensure fairness and neutrality, particularly in cases where both parties disagree on the expert’s findings.
+Cons: The parties may have less control over the expert’s selection and the instructions they receive.
+3. Requirements for Expert Witnesses
+To ensure that expert testimony is fair and reliable, certain requirements must be met:
+(1) Statement of Instructions
+The expert must provide a statement of instructions that explains what they have been asked to do, and the specific issues they are addressing. This helps ensure transparency in the process.
+(2) Statement of Independence
+Experts must also provide a statement of independence, confirming that they are neutral and not influenced by the party that appointed them. This statement ensures the objectivity of the expert’s testimony.
+(3) Expert Meetings and Joint Statements
+Experts are often encouraged (or required) to meet before the hearing to discuss their differences and agree on areas of common ground.
+After these meetings, experts may be required to produce a joint statement, which summarizes their agreed-upon conclusions and highlights the areas of disagreement. This helps streamline the process and makes it easier for the tribunal to assess the experts’ testimony.
+4. Chartered Institute of Arbitrators Protocol
+The Chartered Institute of Arbitrators (CIArb) has developed the Protocol for the Use of Party-Appointed Expert Witnesses in International Arbitration.
+This protocol sets out best practices for using expert witnesses, ensuring that they are used effectively and ethically in arbitration proceedings. It encourages:
+Clear instructions and transparency in the expert’s role.
+Emphasis on the independence of the expert.
+The use of joint meetings and joint statements to help resolve areas of disagreement before the hearing.
+K. The Hearing
+Document-only arbitration may be possible, but hearings are required when witnesses need to be examined or parties request oral submissions.
+The decision to hold a hearing (physical or virtual) should be made early, with clear timelines for scheduling and addressing logistical issues.
+A chess clock can be used to allocate time during the hearing, ensuring both parties have equal opportunities to present their case.
+Pre-hearing and post-hearing submissions help streamline the process.
+The concept of bifurcation—separating liability and quantum—can save time and costs, but in practice, it may not always be efficient.
+1. Arbitrations Decided on Documents Alone
+Some arbitrations can be decided entirely based on documents, without the need for a hearing. This is often referred to as a documents-only arbitration, where the tribunal reviews the written submissions, evidence, and witness statements to make a decision.
+However, a hearing may be necessary in certain cases, such as when:
+Disputed facts require witness testimony.
+Parties demand oral submissions to present their case in person.
+2. When is a Hearing Necessary?
+A decision on whether an evidential hearing is required should be made early in the process to avoid delays and uncertainty.
+1
+💡 Is an evidential hearing required?
+If the facts are disputed and the parties need to examine witnesses, a hearing may be necessary.
+An evidential hearing is a formal session where:
+Parties present their evidence (e.g., witness testimony, expert reports).
+Parties make oral arguments.
+Witnesses may be cross-examined.
+✅ When is it needed?
+If facts are disputed: When the two sides disagree about important factual issues (for example: “Did the goods arrive on time?” “Was the contract properly signed?”).
+If witnesses need to be questioned: When one party wants to challenge the evidence given by the other party’s witnesses.
+If there is no real dispute about the facts, and the case is mostly about legal interpretation, sometimes the tribunal can decide the case based on written submissions without a hearing.
+👉 Example: If Company A says it delivered goods on January 1, and Company B says they never received them, this factual conflict probably requires a hearing with witness testimony.
+1
+💡 Physical or Virtual?
+In recent years, there has been an increase in virtual hearings, especially for international arbitrations where the parties and tribunal are spread across different locations.
+✅ Physical Hearings: Everyone — parties, witnesses, tribunal — travels to the same physical location (e.g., an arbitration center like HKIAC in Hong Kong, or ICC in Paris).
+Advantages:
+Easier to assess witness credibility (body language, tone).
+More formal atmosphere, which can sometimes make proceedings more organized.
+Disadvantages:
+Expensive: Travel, hotels, venue rental.
+Logistical difficulties, especially with parties from multiple countries.

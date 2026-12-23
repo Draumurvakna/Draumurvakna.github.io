@@ -1,0 +1,67 @@
+The claims made by the respondent as to the sham transactions of supply of materials being loans in disguise are credible, and supported by the evidence of Mr Y from HD. The allegations of such unlawful loans creating false increments in the financial records of HD and MD all raise serious consequences of illegality and possible offences under PRC law. They should be thoroughly considered by the tribunal, and the dismissal of such claims should be adequately explained. The reasons may be short, so long as the factual and legal basis are explained and the reasoning is expressed to enable the parties to understand how, and why, a finding is made on a material issue, and how a conclusion is reached by the tribunal (R v F[2012] 5 HKLRD 278, [2012] HKCU 1912, applied in S Co v B Co 2014] 6 HKC 421, HCCT 12/2013, 24 July 2014). In the context of the issues raised in the Arbitration, I regret that the tribunal failed to give any adequate reason as to why it had concluded that the respondent’s claim of illegality of the underlying Debt had not been established by the respondent. and should be dismissed.
+The Court therefore set aside the Order under section 95(3)(b) of the AO.
+The important issue of whether the underlying HD Contracts and MD Contracts were illegal and unenforceable under PRC law, so as to render the Guarantee void and unenforceable against the respondent, is not in my view addressed in the Award with adequate reasons, and it would offend our Court’s notions of fairness and justice to enforce the Award when it might be tainted by illegality, and when a significant issue brought before the tribunal for determination has not been seen to be properly considered and determined, contrary to the parties’ legitimate and reasonable expectations.
+⚖️ U v A [2017] HKEC 468
+Application to set aside an Order for enforcement of an ICC award rendered in Hong Kong, on three grounds including that it would be contrary to public policy and unjust to enforce the Award. Respondents complained that the arbitrator had unjustifiably refused to admit a PRC Judgment as evidence in the arbitration, such that the Respondents were deprived of a full opportunity to present their case on a key issue.
+Held: Error in (PRC) law is not contrary to Hong Kong public policy, nor is it unjust (Hebei Import & Export Corp v Polytek Engineering Co Ltd (1999) 2 HKCFAR 111).
+To justify refusing enforcement, the violation of public policy must be “contrary to the fundamental conceptions of morality and justice” of the forum – i.e. Hong Kong.
+The Court held that Hong Kong is not the correct forum to decide whether the award would violate PRC public policy, nor can it review the decision of the arbitrator that the agreement did not require approval under PRC law. To the extent that enforcement of the award is sought in the PRC, the Respondents are free to resist enforcement there.
+The Court rejected the application to set aside on each ground and ordered the Respondents to pay costs on the indemnity basis.
+⚖️ JVL Agro Industries Ltd v Agritrade International Pte Ltd [2016] SGHC 126
+One of the Tribunal’s primary findings was based on an argument that (i) only raised briefly in the oral submissions, at the tribunal’s request; (ii) not fully pleaded by Agritrade; and (iii) never responded to by the losing party.
+The court initially set aside the proceedings for six months to give the tribunal an opportunity to reconsider its award and to receive further submissions if necessary. The tribunal declined to do so.
+The court decided that the award itself should be set aside as the Tribunal had “deprived JVL of its right to present evidence and address submissions” by exercising “unreasonable initiative” on the collateral contract question.
+The tribunal must confine itself to the issues selected by the parties for determination, recognising that parties’ ability to mutually determine the scope of the arbitration is considered one of the touchstones of arbitration.
+Equal rights must be afforded to both parties.
+Whether a point comes from another party or the tribunal itself, both sides must have a chance to respond.
+This links to a broader phenomenon called “due process paranoia” — arbitrators are now extremely careful, constantly inviting comments, to avoid having awards set aside.
+⚖️ BZV v BZW and another [2021] SGHC 60
+The Court addressed the issue of whether the requisite elements to set aside an award under section 24(b) of the IAA have been met, specifically:-
+Whether and which rule of natural justice was breached;
+The manner in which the rule of natural justice had been breached;
+Whether there was a connection between the breach and the making of the award; and
+Whether prejudice was caused to the plaintiff’s rights by the breach.
+Court found that Tribunal had breached the fair hearing rule:
+The Tribunal adopted a chain of reasoning which had no nexus to the parties’ cases (in respect of particular claims)
+The Tribunal failed to apply its mind to an essential issue arising from the parties’ arguments
+The Court of Appeal affirmed this decision in [2022] SGCA 1.
+3. Short Key Ideas
+Fair opportunity: Every party must be heard properly.
+Focused tribunal: Tribunal must decide based only on what the parties presented.
+Minimum reasoning: Awards must show the basic how and why of conclusions.
+Natural Justice test (BZV case):
+What rule was breached?
+How was it breached?
+Was there a connection to the award?
+Was prejudice caused?
+E. Novel Situations
+While illegality and fraud are traditional grounds for setting aside awards based on public policy, other modern complexities are emerging.
+1. Due Process as a “Catch-All”
+Due process issues represent a “catch-all” ground for setting aside awards, distinct from classic grounds like:
+Illegality
+Fraud
+While those are clear-cut, due process arguments are often more subjective and involve:
+Procedural fairness.
+Opportunity to be heard.
+Equal treatment of parties.
+2. Examples of Modern Complexities
+The jurisdictions’ consideration of what kinds of disputes may be arbitrable;
+Crypto disputes
+IP disputes
+Competition law?
+Subject matter that is either illegal or immoral to enforce;
+3. Negative Jurisdictional Awards
+In Hong Kong, there is no appeal from a tribunal’s negative jurisdictional ruling (where the tribunal says it lacks jurisdiction).
+Appeal is different from setting aside. Appeals allow de novo (fresh) review for positive jurisdictional findings but not for negative ones.
+However, it’s undecided whether a party can set aside a negative jurisdictional award on public policy or due process grounds. No case law currently answers this question directly. This could be a fertile area for research papers.
+4. Practical Reality for Clients
+Clients often want to set aside awards they are unhappy with. Lawyers must explain that setting aside an award is not a second appeal. Public policy challenges are rarely successful — less than 1% of awards are set aside on these grounds.
+5. Key Cases
+⚖️ Shanghai Fusheng Soya-Food Co Ltd v Pulmuone Holdings Co Ltd [2014] HKEC 825
+Applicants argued the tribunal ignored a favorable PRC court judgment.
+Tribunal had already closed proceedings and refused to accept new evidence.
+Held:
+Only breaches affecting the structural integrity of arbitration (not substantive errors) justify setting aside under Article 34 of the Model Law.
+Finality principle: Errors by arbitrators do not automatically mean the award violates public policy.
+Courts retain a residual discretion to enforce even if a public policy ground is proven.
+The applicants argued that the arbitral award should be set aside because the arbitral tribunal had failed to take into account an earlier PRC court judgment, which was partially in favour of the applicants. The tribunal had taken the position that no further submissions or evidence (including the judgment) could be produced as it had already declared the arbitral proceedings closed.

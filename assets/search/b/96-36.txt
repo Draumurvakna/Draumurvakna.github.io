@@ -1,67 +1,48 @@
-The claims made by the respondent as to the sham transactions of supply of materials being loans in disguise are credible, and supported by the evidence of Mr Y from HD. The allegations of such unlawful loans creating false increments in the financial records of HD and MD all raise serious consequences of illegality and possible offences under PRC law. They should be thoroughly considered by the tribunal, and the dismissal of such claims should be adequately explained. The reasons may be short, so long as the factual and legal basis are explained and the reasoning is expressed to enable the parties to understand how, and why, a finding is made on a material issue, and how a conclusion is reached by the tribunal (R v F[2012] 5 HKLRD 278, [2012] HKCU 1912, applied in S Co v B Co 2014] 6 HKC 421, HCCT 12/2013, 24 July 2014). In the context of the issues raised in the Arbitration, I regret that the tribunal failed to give any adequate reason as to why it had concluded that the respondent’s claim of illegality of the underlying Debt had not been established by the respondent. and should be dismissed.
-The Court therefore set aside the Order under section 95(3)(b) of the AO.
-The important issue of whether the underlying HD Contracts and MD Contracts were illegal and unenforceable under PRC law, so as to render the Guarantee void and unenforceable against the respondent, is not in my view addressed in the Award with adequate reasons, and it would offend our Court’s notions of fairness and justice to enforce the Award when it might be tainted by illegality, and when a significant issue brought before the tribunal for determination has not been seen to be properly considered and determined, contrary to the parties’ legitimate and reasonable expectations.
-⚖️ U v A [2017] HKEC 468
-Application to set aside an Order for enforcement of an ICC award rendered in Hong Kong, on three grounds including that it would be contrary to public policy and unjust to enforce the Award. Respondents complained that the arbitrator had unjustifiably refused to admit a PRC Judgment as evidence in the arbitration, such that the Respondents were deprived of a full opportunity to present their case on a key issue.
-Held: Error in (PRC) law is not contrary to Hong Kong public policy, nor is it unjust (Hebei Import & Export Corp v Polytek Engineering Co Ltd (1999) 2 HKCFAR 111).
-To justify refusing enforcement, the violation of public policy must be “contrary to the fundamental conceptions of morality and justice” of the forum – i.e. Hong Kong.
-The Court held that Hong Kong is not the correct forum to decide whether the award would violate PRC public policy, nor can it review the decision of the arbitrator that the agreement did not require approval under PRC law. To the extent that enforcement of the award is sought in the PRC, the Respondents are free to resist enforcement there.
-The Court rejected the application to set aside on each ground and ordered the Respondents to pay costs on the indemnity basis.
-⚖️ JVL Agro Industries Ltd v Agritrade International Pte Ltd [2016] SGHC 126
-One of the Tribunal’s primary findings was based on an argument that (i) only raised briefly in the oral submissions, at the tribunal’s request; (ii) not fully pleaded by Agritrade; and (iii) never responded to by the losing party.
-The court initially set aside the proceedings for six months to give the tribunal an opportunity to reconsider its award and to receive further submissions if necessary. The tribunal declined to do so.
-The court decided that the award itself should be set aside as the Tribunal had “deprived JVL of its right to present evidence and address submissions” by exercising “unreasonable initiative” on the collateral contract question.
-The tribunal must confine itself to the issues selected by the parties for determination, recognising that parties’ ability to mutually determine the scope of the arbitration is considered one of the touchstones of arbitration.
-Equal rights must be afforded to both parties.
-Whether a point comes from another party or the tribunal itself, both sides must have a chance to respond.
-This links to a broader phenomenon called “due process paranoia” — arbitrators are now extremely careful, constantly inviting comments, to avoid having awards set aside.
-⚖️ BZV v BZW and another [2021] SGHC 60
-The Court addressed the issue of whether the requisite elements to set aside an award under section 24(b) of the IAA have been met, specifically:-
-Whether and which rule of natural justice was breached;
-The manner in which the rule of natural justice had been breached;
-Whether there was a connection between the breach and the making of the award; and
-Whether prejudice was caused to the plaintiff’s rights by the breach.
-Court found that Tribunal had breached the fair hearing rule:
-The Tribunal adopted a chain of reasoning which had no nexus to the parties’ cases (in respect of particular claims)
-The Tribunal failed to apply its mind to an essential issue arising from the parties’ arguments
-The Court of Appeal affirmed this decision in [2022] SGCA 1.
-3. Short Key Ideas
-Fair opportunity: Every party must be heard properly.
-Focused tribunal: Tribunal must decide based only on what the parties presented.
-Minimum reasoning: Awards must show the basic how and why of conclusions.
-Natural Justice test (BZV case):
-What rule was breached?
-How was it breached?
-Was there a connection to the award?
-Was prejudice caused?
-E. Novel Situations
-While illegality and fraud are traditional grounds for setting aside awards based on public policy, other modern complexities are emerging.
-1. Due Process as a “Catch-All”
-Due process issues represent a “catch-all” ground for setting aside awards, distinct from classic grounds like:
-Illegality
-Fraud
-While those are clear-cut, due process arguments are often more subjective and involve:
-Procedural fairness.
-Opportunity to be heard.
-Equal treatment of parties.
-2. Examples of Modern Complexities
-The jurisdictions’ consideration of what kinds of disputes may be arbitrable;
-Crypto disputes
-IP disputes
-Competition law?
-Subject matter that is either illegal or immoral to enforce;
-3. Negative Jurisdictional Awards
-In Hong Kong, there is no appeal from a tribunal’s negative jurisdictional ruling (where the tribunal says it lacks jurisdiction).
-Appeal is different from setting aside. Appeals allow de novo (fresh) review for positive jurisdictional findings but not for negative ones.
-However, it’s undecided whether a party can set aside a negative jurisdictional award on public policy or due process grounds. No case law currently answers this question directly. This could be a fertile area for research papers.
-4. Practical Reality for Clients
-Clients often want to set aside awards they are unhappy with. Lawyers must explain that setting aside an award is not a second appeal. Public policy challenges are rarely successful — less than 1% of awards are set aside on these grounds.
-5. Key Cases
-⚖️ Shanghai Fusheng Soya-Food Co Ltd v Pulmuone Holdings Co Ltd [2014] HKEC 825
-Applicants argued the tribunal ignored a favorable PRC court judgment.
-Tribunal had already closed proceedings and refused to accept new evidence.
-Held:
-Only breaches affecting the structural integrity of arbitration (not substantive errors) justify setting aside under Article 34 of the Model Law.
-Finality principle: Errors by arbitrators do not automatically mean the award violates public policy.
-Courts retain a residual discretion to enforce even if a public policy ground is proven.
-The applicants argued that the arbitral award should be set aside because the arbitral tribunal had failed to take into account an earlier PRC court judgment, which was partially in favour of the applicants. The tribunal had taken the position that no further submissions or evidence (including the judgment) could be produced as it had already declared the arbitral proceedings closed.
+ICC Rules on Termination and Replacement : The 2017 ICC Rules, Art. 15(1), specify that an arbitrator shall be replaced upon death, upon acceptance by the Court of the arbitrator’s resignation, upon acceptance by the Court of a challenge, or upon the Court’s acceptance of a request jointly made by all parties. These provisions outline clear conditions under which an arbitrator’s contract can be terminated and ensure a structured approach to replacing arbitrators. 2017 年国际商会规则，第 1 条第 15(1) 条规定，仲裁员在死亡、法院接受仲裁员辞职、法院接受质疑或法院接受各方共同提出的请求后，应予以替换。这些条款概述了终止仲裁员合同的明确条件，并确保采用结构化方法更换仲裁员。
+Voluntary Resignation and National Regulations : Arbitrators are entitled to resign from their mandate under certain circumstances, which consequently terminates their contract. National jurisdictions may impose specific conditions for such terminations. For instance, the French Code of Civil Procedure, Art. 1457(1), requires that an arbitrator must continue their mission until it is completed unless they can demonstrate incapability or a legitimate reason for abstention or resignation. This regulation prevents arbitrary resignation and maintains consistency in arbitration proceedings.
+自愿辞职和国家规定：在某些情况下，仲裁员有权辞去职务，从而终止其合同。国家司法管辖区可能会对此类终止施加特定条件。例如，法国《民事诉讼法典》第 1 条。第 1457(1) 条要求仲裁员必须继续其任务直至任务完成，除非他们能够证明自己无能力或有正当理由弃权或辞职。该规定防止任意辞职并保持仲裁程序的一致性。
+The termination of an international arbitrator’s contract and resignation rules serve to uphold the arbitration process’s fairness, integrity, and efficiency. From naturally concluding the mandate with the final award to early termination under specified circumstances, these rules balance the needs for flexibility and consistency. Understanding these rules is essential for all parties to an arbitration, ensuring they can navigate the process effectively and maintain the arbitration’s credibility.
+国际仲裁员合同终止和辞职规则有利于维护仲裁程序的公平、诚信和效率。从最终裁决的自然结束到特定情况下的提前终止，这些规则平衡了灵活性和一致性的需求。了解这些规则对于仲裁各方都至关重要，以确保他们能够有效地驾驭整个流程并维护仲裁的可信度。
+与仲裁机构签订的合同
+In the realm of international arbitration, parties often opt to resolve disputes through institutional arbitration, where a designated arbitral institution oversees the process. This choice brings with it a set of institutional rules that become incorporated into the arbitrator’s contract, detailing various aspects of the arbitration process.
+在国际仲裁领域，当事人通常选择通过机构仲裁解决争议，由指定的仲裁机构监督整个过程。这种选择带来了一套制度规则，这些规则被纳入仲裁员合同中，详细说明了仲裁过程的各个方面。
+纳入机构规则 Incorporation of Institutional Rules
+When parties agree to institutional arbitration, they implicitly accept the institution’s rules as part of their arbitration agreement. These rules cover the procedures and frameworks that will govern the arbitration, providing a structured path for dispute resolution.
+当事人同意机构仲裁时，他们默认接受该机构的规则作为其仲裁协议的一部分。这些规则涵盖了仲裁的程序和框架，为争议解决提供了结构化的路径。
+Governance of Arbitrators’ Rights
+The institutional rules define key elements of the arbitrator’s role, including:
+机构规则定义了仲裁员角色的关键要素，包括：
+Remuneration : The fees and payments due to the arbitrator for their services. 报酬：仲裁员因提供服务而应支付的费用和付款。
+Challenges to Appointment : Procedures for disputing an arbitrator’s appointment if impartiality or independence is questioned. 对任命的质疑：如果公正性或独立性受到质疑，则对仲裁员的任命提出争议的程序。
+Form of the Award : Specifications for the award, including institutions like the International Chamber of Commerce (ICC) requiring awards to undergo scrutiny to ensure they meet the standards and requirements. 奖项形式：奖项规范，包括国际商会（ICC）等机构要求奖项经过审查以确保其符合标准和要求。
+Arbitrators’ Imperative Role
+While the contractual relationship with the arbitral institution provides a framework, it does not overshadow the core responsibility of arbitrators—to conduct the arbitration proceedings impartially and independently. Arbitrators are bound by their duty to the parties, ensuring fair and unbiased adjudication of the dispute.
+虽然与仲裁机构的合同关系提供了一个框架，但它并没有掩盖仲裁员的核心职责——公正、独立地进行仲裁程序。仲裁员对当事人负有义务，确保对争议进行公平和公正的裁决。
+仲裁协议至上 Arbitration Agreement Supremacy
+The primary contractual obligation in arbitration remains the arbitration agreement between the disputing parties. The contract between the arbitral institution and the arbitrators is ancillary and does not supersede or displace the terms agreed upon by the parties. Instead, it serves to facilitate the procedural aspects of arbitration while preserving the integrity of the parties’ initial agreement.
+仲裁中的主要合同义务仍然是争议双方之间的仲裁协议。仲裁机构与仲裁员之间的合同是辅助性的，不能取代或取代当事人约定的条款。相反，它有助于促进仲裁的程序方面，同时保持双方最初协议的完整性。
+Contracts with arbitral institutions play a crucial role in defining the procedural framework and ensuring the effective administration of arbitration. They incorporate essential institutional rules that govern the arbitrators’ rights and obligations while maintaining the primacy of the arbitration agreement between the parties. This structure ensures a balanced approach that upholds the principles of impartiality and independence in the arbitration process.
+与仲裁机构签订的合同在确定程序框架和确保仲裁的有效管理方面发挥着至关重要的作用。它们纳入了管理仲裁员权利和义务的基本制度规则，同时保持双方之间仲裁协议的首要地位。这种结构确保了平衡的做法，维护仲裁过程中的公正性和独立性原则。
+国际仲裁员的义务
+以裁决方式解决争议
+Arbitrators play a crucial role in resolving disputes in an adjudicatory manner, ensuring that the process is fair, efficient, and impartial. Various national laws and international rules outline the obligations and standards arbitrators must adhere to during arbitration proceedings.
+仲裁员在以裁决方式解决争议方面发挥着至关重要的作用，确保程序公平、高效和公正。各种国家法律和国际规则概述了仲裁员在仲裁程序中必须遵守的义务和标准。
+仲裁员的核心裁决职责 Core Adjudicatory Duty of Arbitrators
+Arbitrators are required to resolve disputes through an adjudicative process, emphasizing a fair and impartial approach. The core duty involves providing both parties with an equal opportunity to present their cases, thus fostering an environment of equity and justice.
+仲裁员必须通过裁决程序解决争议，强调公平、公正。核心职责是为双方提供平等的陈述机会，从而营造公平正义的环境。
+Domestic Statutes
+English Arbitration Act, 1996 (Section 33) : The English Arbitration Act mandates that the arbitral tribunal act fairly and impartially between parties. This includes giving each party a reasonable opportunity to present their case and adopt procedures appropriate to the case’s circumstances to avoid unnecessary delays and expenses. 1996 年英国仲裁法（第 33 条）：英国仲裁法规定仲裁庭在当事人之间公平、公正地行事。这包括为各方提供合理的机会陈述案件并采取适合案件情况的程序，以避免不必要的延误和费用。
+International Legislative Frameworks
+UNCITRAL Model Law (Article 18) : This law underscores the principle of treating parties with equality and ensuring a full opportunity for each party to present their case, forming a cornerstone of international arbitration practices.
+贸易法委员会示范法（第 18 条）：该法强调了平等对待当事人的原则，确保各方都有充分的机会陈述案情，构成了国际仲裁实践的基石。
+Swiss Law on Private International Law (Article 182(3)) : Swiss law requires that the chosen procedure, whether determined by the parties or the tribunal, ensures equal treatment and the right to be heard in an adversarial manner.
+瑞士国际私法法（第 182(3) 条）：瑞士法律要求所选择的程序，无论是由当事人还是法庭决定，都要确保平等待遇和以对抗性方式听取意见的权利。
+Swedish Arbitration Act (§24(1)) : Swedish law mandates that arbitrators give parties the opportunity to present their cases, either in writing or orally, as necessary.
+瑞典仲裁法 (§24(1))：瑞典法律规定，仲裁员应在必要时给予当事人以书面或口头形式陈述案情的机会。
+Brazilian Arbitration Law (Article 13(6)) : Brazilian law specifies that arbitrators must conduct themselves impartially, independently, competently, diligently, and discreetly.
+巴西仲裁法（第 13(6) 条）：巴西法律规定仲裁员必须公正、独立、称职、勤勉和谨慎地行事。
+Institutional Rules
+2010 UNCITRAL Rules (Article 17(1)) : These rules provide the tribunal with discretion in conducting arbitration, mandating that parties be treated equally and given a reasonable opportunity to present their case. The tribunal must also avoid unnecessary delays and expenses.
+2010 年贸易法委员会规则（第 17(1) 条）：这些规则赋予仲裁庭进行仲裁的自由裁量权，要求各方受到平等对待，并给予合理的机会陈述案情。仲裁庭还必须避免不必要的延误和费用。
+2017 ICC Rules (Article 22(4)) : The ICC rules require the arbitral tribunal to act fairly and impartially, ensuring that each party has a reasonable opportunity to present their case
+2017 年国际商会规则（第 22(4) 条）：国际商会规则要求仲裁庭公平、公正地行事，确保各方都有合理的机会陈述案情。

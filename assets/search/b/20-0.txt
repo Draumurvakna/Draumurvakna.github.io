@@ -1,38 +1,60 @@
-引言
-一些国内游戏公司推出国际服，以寻求新的增长点。然而，由于文化差异、运营策略不当、市场竞争激烈等原因，部分国际服在运营一段时间后不得不面临停服的困境。
-考虑到欧盟严格的个人信息保护政策，一个新的问题浮现：国内游戏公司停止运营国际服可以删除数据吗？若在国际服进行停服维护时，删除了玩家的私人聊天记录、世界聊天记录、世界留言板信息，是否会违反 GDPR？
-一、GDPR 的适用问题
-（一）国内游戏公司需要遵守 GDPR
-根据 GDPR 的规定，该法案不仅适用于在欧盟境内成立的公司，还适用于那些在欧盟境外，但向欧盟居民提供商品或服务（无论是否收费）的公司。因此，向欧盟居民提供游戏服务的国内游戏公司需要遵守 GDPR 的规定。
-Article 3(2) This Regulation applies to the processing of personal data of data subjects who are in the Union by a controller or processor not established in the Union, where the processing activities are related to: (a) the offering of goods or services, irrespective of whether a payment of the data subject is required, to such data subjects in the Union; or (b) the monitoring of their behaviour as far as their behaviour takes place within the Union.
-（二）玩家的历史聊天记录属于个人信息
-根据 GDPR 第 4 条的规定，“个人数据”指与 已识别或可识别的自然人（“数据主体”）有关的任何信息。其中，“可识别”的自然人指可以直接或间接识别的自然人。玩家在进行注册、与国内游戏公司成立网络服务合同关系时，已经提供了自己的个人信息，属于“已识别”的自然人。因此，与他们有关的任何信息都属于受到 GDPR 保护、规制的“个人信息”。
-‘personal data’ means any information relating to an identified or identifiable natural person (‘data subject’); an identifiable natural person is one who can be identified, directly or indirectly, in particular by reference to an identifier such as a name, an identification number, location data, an online identifier or to one or more factors specific to the physical, physiological, genetic, mental, economic, cultural or social identity of that natural person;
-与此同时，国内不少游戏公司的隐私政策中已明确将聊天通讯（音频消息、文本）纳入了个人信息的范畴。从大部分隐私政策的表述来看，这些隐私政策对欧盟玩家同样适用。
-（三）删除行为构成 GDPR 项下的“处理”
-根据 GDPR 的定义，删除行为构成对个人信息数据的“处理”，需要遵守信息处理的相关原则及规定。
-‘processing’ means any operation or set of operations which is performed on personal data or on sets of personal data, whether or not by automated means, such as collection, recording, organisation, structuring, storage, adaptation or alteration, retrieval, consultation, use, disclosure by transmission, dissemination or otherwise making available, alignment or combination, restriction, erasure or destruction;
-二、可能侵犯访问权
-数据主体（即个人、玩家）对数据享有访问权。在未经玩家同意的情况下删除聊天等历史数据，可能构成侵权行为。
-根据 GDPR 第 15 条第 4 点，数据主体有权得知在可能的情况下得知个人数据的预期存储期限，如果不可能，则应当说明用于确定该期限的标准。换言之，国内游戏公司在与玩家达成数据处理的合意时，便应当披露相关个人数据的保留期限，如果在技术上无法确定该期限，也应披露相应标准。
-该条的第 5 点更加直接地指出，数据主体不仅有权请求控制者更正或删除其个人数据，还有权反对或者限制控制者对其个人数据的处理。其中的“限制处理”权利（第 18 条）意味着，在特定情形下，数据主体可以反对删除，转而要求限制处理。
-Art. 15 Right of access by the data subject
-The data subject shall have the right to obtain from the controller confirmation as to whether or not personal data concerning him or her are being processed, and, where that is the case, access to the personal data and the following information:
-the purposes of the processing;
-the categories of personal data concerned;
-the recipients or categories of recipient to whom the personal data have been or will be disclosed, in particular recipients in third countries or international organisations;
-where possible, the envisaged period for which the personal data will be stored, or, if not possible, the criteria used to determine that period;
-the existence of the right to request from the controller rectification or erasure of personal data or restriction of processing of personal data concerning the data subject or to object to such processing;
-the right to lodge a complaint with a supervisory authority;
-where the personal data are not collected from the data subject, any available information as to their source;
-……
-三、可能构成“不当处理”
-根据 GDPR 第 29 条，有权访问数据的任何实体都只能基于联盟、EU 成员国法律的要求，或数据控制者的指令对数据进行处理，否则可能构成不当处理。
-在 GDPR 语境下，控制者是决定个人数据处理目的和手段的实体，处理者是按照控制者的指示处理个人数据的实体。一般而言，控制者和处理者有所不同。某些情况下，一个实体可以同时充当控制者和处理者的角色，数据处理的决策和执行由同一个人或团队负责。
-如果国内游戏公司居于数据的处理者地位，则擅自删除数据的行为将会违反 GDPR 的第 29 条规定。
-Art. 29 Processing under the authority of the controller or processor
-The processor and any person acting under the authority of the controller or of the processor, who has access to personal data, shall not process those data except on instructions from the controller, unless required to do so by Union or Member State law.
-查阅部分国内游戏公司的隐私政策可以发现，部分公司在文件的第一节中自居数据控制者地位，披露将要收集的信息与收集后如何处理。对于这部分公司而言，GDPR 第 29 条值得关注。
-四、结论
-考虑到玩家注册时已提供个人信息，是“已识别”的自然人，与其相关的任何信息都属于 GDPR 项下的个人信息范畴。在未经玩家同意的情况下删除相关记录可能侵犯访问权。另外，若国内游戏公司本身构成欧盟语境下的“数据处理者”，删除行为可能会被认定为“不当处理”。
-如果属于轻微侵权，未必会面临欧盟的高昂处罚。
+一、消费税
+（一）间接税
+消费税是销售产品或提供服务时征收的间接税。
+消费税的承担者：消费者
+税收包含在经营者销售的产品和服务的价格中，逐⼀转嫁，最终由消费产品或接受服务的消费者承担。
+消费税的申报者：企业
+2023 年 10 月引入发票系统后，需要开具并保存合格的发票才能获得进项税额抵扣。
+（二）税率及计算
+国税的消费税金额由国家统一设定，地方消费税额为地方政府设定的消费税金额。
+分类
+标准税率
+降低税率
+销售税率
+7.8%
+6.24%
+当地消费税税率
+2.2%
+1.76%
+合计
+10%
+8%
+1.国税の消费税
+消费税额=与应税销售额相关的消费税额（销售税额）-与应税采购等相关的消费税额（采购税额）
+销售税额=适用标准税率的含税销售额×（7.8/110）+适用减税率的含税销售额×（6.24/108）
+采购税额=适用标准税率的含税采购额×（7.8/110）+适用减税率的含税采购额×（6.24/108）
+2.地方消费税
+地方消费税=消费税额×地方消费税率（22/78）
+二、课税对象
+（一）适用对象
+日本消费税的课税对象需满足如下要件：
+在日本国内发生的交易
+属于商业活动（非个人买卖）
+为了对价而重复、持续、独立地进行活动
+个体二手车经销商出售二手车属于商业交易，但工薪阶层出售私家车则不属于商业交易。
+存在交易对价
+交易形式为资产转让、贷款或者提供服务
+只有符合上述条件的交易才会受到消费税的影响，个人之间的私人交易一般不需要缴纳消费税。
+【注】个人插画师在日本国内以商业活动的形式为他人提供插画并收取对价的，无论其是否是发票登记业者，都需要收取消费税。
+（二）课税事业者
+课税事业者是指企业中符合以下任一情况的个体：
+基准期间的课税销售额超过 1,000 万日元的企业；
+提交了“消费税课税事业者选择申报书”，并选择成为课税事业者的企业；
+符合新设法人或特定新设立法人资格的企业。
+（三）免税事业者
+“免税事业者”和“课税事业者”相对，前者指的是免征消费税的企业，后者则是需要缴纳消费税的企业。
+理论上，所有企业都有义务缴纳消费税。“免税事业者”并不是不再负有缴税义务，只是被法定地免除了。
+如果该纳税期间的基准期间应税销售额在 1000 万日元以下，则无需承担纳税义务。但是，即使基准期间的应税销售额在 1000 万日元以下，如果特定期间内的应税销售额/支付的工资等金额超过 1000 万日元，仍然还是要交税的。
+三、和日本插画师合作时的注意事项
+（一）要求提供收据
+插画师拒绝/不能提供发票或者收据的情况下，我方无法获得采购消费税的凭证，进而不能从销售消费税中扣除采购消费税。
+（二）尽量选择有资格提供发票的插画家
+如果插画家不是合格账单发行经营者，支付给插画师的金额所对应的采购消费税不能直接从销售消费税中扣除，而会在法人税的计算中扣除，最终只能享受大约 23% 的减免。
+假设我方支付给插画家的是 100,000 日元，需要缴纳采购消费税 10,000 日元；我方销售插图所得到的收入是 200,000 日元，需要缴纳销售消费税 20,000 日元。
+由于不能扣除，我方最终支付的消费税是 20,000 日元。
+我方支付的法人税缴纳金额是（销售额 20 万日元-采购费用 11 万日元）✕约 23%（有效法人税率）=20,700 日元
+（三）“合规发票留存制度”（Invoice 制度）缓冲期
+日本制定 Invoice 制度后，不开具合格发票的采购项原则上不得用于扣除进项税额。但在一定期间内，妥善保存记有合格账单相同详细信息（经营者登记号码除外）的账单，且在账簿中写明“该交易涉及之消费税适用发票制度缓和措施”的，可以享受一定比例的进项税额扣除。
+2023 年 10 月 1 日~2026 年 9 月 30 日，可享受进项税额 80% 的扣除；
+2026 年 10 月 1 日~2029 年 9 月 30 日，可享受进项税额 50% 的扣除；
+2029 年 10 月 1 日起，不再享受进项税额扣除。

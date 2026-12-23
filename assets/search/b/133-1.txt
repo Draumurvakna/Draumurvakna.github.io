@@ -1,0 +1,20 @@
+(iv) Each device, or its packaging, imported under this exception must prominently display a visible temporary removable label stating: “This device cannot be delivered to end users, displayed, or operated until the device receives certification from the FCC. Under penalty of law, this label must not be removed prior to receiving an FCC certification grant.”
+(v) Notwithstanding § 2.926, radiofrequency devices imported pursuant to paragraph (a)(11) of this section may include the expected FCC ID if obscured by the temporary label described in paragraph (a)(11)(iv) this section or, in the case of electronic labeling, if it cannot be viewed prior to authorization.
+(vi) The radiofrequency devices must remain under legal ownership of the device manufacturer, developer, importer or ultimate consignee, or their designated customs broker, and only transferring physical possession of the devices for pre-sale activity as defined in paragraph (a)(11) of this section is permitted prior to Grant of Certification under § 2.907. The device manufacturer, developer, importer or ultimate consignee, or their designated customs broker must have processes in place to retrieve the equipment in the event that the equipment is not successfully certified and must complete such retrieval immediately after a determination is made that certification cannot be successfully completed.
+(vii) The device manufacturer, developer, importer or ultimate consignee, or their designated customs broker must maintain, for a period of sixty (60) months, records identifying the recipient of devices imported for pre-sale activities. Such records must identify the device name and product identifier, the quantity shipped, the date on which the device authorization was sought, the expected FCC ID number, and the identity of the recipient, including contact information. The device manufacturer, developer, importer or ultimate consignee, or their designated customs broker must provide records maintained under this provision upon the request of Commission personnel.
+二、各环节合规操作要点
+风险环节
+风险敞口
+合规要点
+物流与清关
+海关扣货、强制退运、罚款
+援引§2.1204(a)(11) 条款，向海关提交完整证明文件（测试报告、TCB 申请回执等），并确保货物贴有合规临时标签。
+销售与市场
+被认定为非法营销，遭遇平台下架、罚款
+在所有消费者接触点（网页、合同）明确披露“交付条件”，避免任何可能被误解为现货销售的行为。
+商业与运营
+记录不全导致在稽查中无法自证，加重处罚
+建立从进口、仓储到分发的全链路追踪系统，确保每台设备可追溯，记录保存 60 个月。
+用户交付
+罚款、强制召回、集体诉讼
+确保 FCC 认证完毕之前不发货

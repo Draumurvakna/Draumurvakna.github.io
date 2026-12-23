@@ -1,0 +1,41 @@
+Peru pointed to Article 42(1) of the UNCITRAL Rules, which establishes a presumption that the costs of an arbitration is to be borne by the unsuccessful party, and argued that Renco should therefore bear its costs. Peru also pointed to the fact that Renco had opposed every attempt Peru made to expeditiously determine the merits of its objection to the waiver.
+Renco argued that Peru’s delay in raising its objection to the waiver caused Renco to incur substantial and unnecessary expense of a full merits filing, and that Peru should therefore bear its costs in this regard.
+(4) The Award
+The tribunal noted that Article 42(1) of the UNCITRAL Rules did establish a presumption that the costs of the arbitration shall in principle be borne by the unsuccessful party
+Renco is to be regarded as the “unsuccessful party”.
+Three circumstances which justified a departure from the presumption that the unsuccessful party must pay the costs
+In particular, the tribunal stated that it was “troubled by the manner in which Peru’s waiver objection had arisen in the context of the arbitration” and that it considered that “the proceedings could have been conducted more efficiently if Peru had raised a clear and specific objection to the reservation of rights in Renco’s written waiver at the very outset of the arbitration”.
+However, the Tribunal did note that Peru’s waiver objection had not been “tainted by any ulterior motive to evade its duty to arbitrate Renco’s claims”. Therefore, the tribunal considered that Peru should not be required to pay Renco’s costs, and an order that each party pays its own costs (and half of the arbitration costs) was appropriate in the circumstances.
+(5) Conclusion
+The way in which a party conducts an arbitration can be taken into account by an arbitral tribunal, and have significant consequences.
+Parties should ensure that arguments that are potentially determinative of the dispute should be raised at the earliest opportunity. Delay in raising such arguments may result in adverse costs decisions.
+See also duty to full and frank disclosure: Leidos Inc v The Hellenic Republic [2019] EWHC 2738 (Comm)
+Case concerning enforcement of an arbitral award. Applicant failed to inform English court that defendant’s challenge of the award in Greece (the seat of the arbitration) might constitute a defence to enforcement in England. While application to enforce award ultimately successful, court held that this “serious” and “material” omission meant it would be unjust for the defendant to pay the claimant’s costs.
+The allocation of costs in arbitration involves a nuanced consideration of various factors, including the conduct of the parties, third-party funding, environmental impact, and the overall fairness of the proceedings. Tribunals must balance these considerations to ensure that costs are allocated in a manner that reflects the actions and resources of the parties involved. The evolving nature of cost-related considerations, such as the growing role of third-party funding and the environmental impact of conduct, further complicates the allocation process, requiring tribunals to adapt to changing circumstances.
+2. Buyer (Utopia) v. Seller (Germany) (Final Award), ICCCase No. ICC-FA-2021-068, 2021
+“In general, both Parties proceeded reasonably and in good faith and had conducted the arbitration in a cost-effective manner. Quite a number of legal and factual issues had to be processed and there is no doubt that a substantial amount of time and effort had to be expended in preparation and presentation of the facts and implications. The Sole Arbitrator is of the opinion that also the costs of both Parties incurred in connection with Claimant’s Submission 3, which was granted to Claimant with the explicit consent of Respondent, are recoverable. The Sole Arbitrator does not share the opinion of Claimant that these costs have been incurred by inadmissible ‘new arguments’ and ‘new evidence’ in Respondent’s Submission 2 and should therefore be borne by Respondent.”
+“The only costs on Respondent’s side, which seem not to be reasonable to the Sole Arbitrator, are the costs for the attendance of Ms. Greene to the hearing. While it is reasonable for the managing director of Respondent (Mr. Charles Grey) as representative of Respondent to attend the hearing despite the fact that he was not giving any testimony, it seems to be neither necessary nor reasonable for Respondent to have another employee attending the hearing.”
+“On the basis of these considerations and regarding that Claimant was successful only with a very small amount of its claims (approximately 0.5 percent of the amount in dispute), the Sole Arbitrator decides that Claimant shall be liable to reimburse Respondent’s total legal and other costs incurred in this arbitration, as well as costs of arbitration […]”
+3. Intel Capital (Cayman) Corp. v. Airway Communications Int’l Holding Co. (Final Award (Corrected)), HKIAC Case No. 13043, 17 November 2014
+S.74(7) of the Ordinance provides that, in the absence of an agreement by the parties to the contrary, the award may include costs incurred in the preparation of the arbitral proceedings prior to commencement of the arbitration. There is no agreement precluding an award of those costs in this case.
+In considering what reasonable sum to award for the Claimants costs, the Tribunal has taken account of a number of factors [specialist arbitration solicitors; years of accounting materials in evidence; large witness statements and voluminous documentation; expert evidence]
+The Tribunal has carefully considered the material on the issue of costs submitted by the Claimants. It consists, without any statement of explanation, of billed and estimated costs and disbursements. The Tribunal is not in a position to judge to what extent the estimated figures are accurate although it notes that at least what is described as “estimated” Counsel’s fees are the subject of fee invoices from Mr Manzoni [well known barrister in HK] and Mr Lam. In the circumstances, it is reasonable to make a deduction to cater for the margin of error in any estimate, but otherwise see no basis for reducing the claim which appears to me to be reasonable in all the circumstances.
+E. Proof of Costs
+Generally no rules provide for what what is required to prove costs
+Tribunal should be satisfied that such costs were incurred
+Whether costs are contested by parties
+Schedules of costs
+Invoices and other supporting documentation
+Allocation of costs per stage of arbitration
+Narratives / detailed statements of work
+Contingency arrangements / unpaid legal fees
+F. Environmental Impact Considerations
+A relatively new development in the 2024 arbitration rules is the consideration of adverse environmental impacts due to party conduct. The tribunal may now account for factors such as unnecessary travel costs, particularly when virtual attendance (e.g., via Zoom) could have been a viable alternative. If a party insists on in-person attendance, leading to unnecessary environmental costs, such as expensive travel and accommodation, this could influence the cost allocation.
+Example of Environmental Impact:
+The unnecessary travel of experts, particularly when virtual attendance is possible
+Excessive travel-related costs, such as flying experts in and booking five-star hotels, may be considered wasteful and taken into account by the tribunal
+V. Security for Costs
+Before moving deeper into the topic, it is helpful to quickly revisit what is crucial when considering a security for costs application.
+Security for costs serves to protect a party from the risk that the other side might not be able to pay an adverse costs award. Thus, early cost forecasting and risk assessment are vital strategic steps.
+A. Section 56(1)(a) and 56(3) of the Arbitration Ordinance.
+General powers exercisable by arbitral tribunal

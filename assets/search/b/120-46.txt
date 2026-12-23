@@ -1,0 +1,90 @@
+If a claimant is based in a jurisdiction where assets are hard to access or enforce against (e.g., a Cayman-based company), the court may require the claimant to provide security for costs. This guarantees that if the defendant wins, they will be able to recover the costs of defending the case.
+In arbitration, the situation is slightly different:
+Arbitration is a consensual process, meaning both parties have voluntarily agreed to arbitrate their dispute. Thus, the location of the opposing party is often less relevant, as arbitration agreements typically specify where proceedings will take place.
+The primary concern in arbitration is ensuring that if a cost award is granted, the successful party can recover those costs, especially when the losing party’s financial capacity is uncertain.
+3. What is the position at common law?
+This concept originates from common law systems, where the general rule is that costs follow the event—the losing party is usually required to pay the legal costs of the winning party.
+In many common law jurisdictions (like England or Hong Kong), if a party wins the case, they can expect not only to have their legal costs covered, but also potentially to be awarded the legal fees of the other party.
+4. Why Does the Security for Costs Rule Exist?
+The rule of security for costs primarily exists to protect respondents from the financial burden of defending against a claim, especially when the claimant is unlikely to be able to cover the costs if the claim is unsuccessful.
+Without this provision, a respondent could face the risk of not only paying their own legal fees but also being required to cover the legal fees of the claimant, should the claimant lose.
+5. Common Law vs. Civil Law
+In common law systems, the concept of costs following the event is generally applied, making the issue of security for costs more relevant.
+Civil law systems, however, may not have the same automatic expectation of costs following the event, but security for costs can still be applied under specific circumstances, depending on the arbitration rules and local laws.
+6. Comparison between Court Proceedings and Arbitration Regarding Security for Costs
+Under Section 95 of the relevant legislation in Hong Kong:
+The court may order security for costs whether the party is a limited company incorporated in Hong Kong or a foreign company incorporated outside Hong Kong.
+Credible testimony (i.e., credible evidence) must show that there is a reason to believe the claimant would be unable to pay the defendant’s costs if ordered to do so.
+Key comparison:
+In court proceedings, the fact that a company is a foreign entity can be a strong reason for ordering security for costs.
+In arbitration, however, the mere fact that a company is foreign should not by itself be sufficient to justify an order for security.
+This reflects a higher threshold for obtaining security for costs in arbitration compared to court litigation.
+7. Application in Arbitration
+In arbitration, a tribunal can order the claimant to provide security for costs at the outset of the case or during the proceedings if there is a concern that the claimant may not be able to pay costs if the case is dismissed.
+This typically happens if there is doubt about the claimant’s ability to cover the financial consequences of an adverse decision, such as in cases where the claimant is not domiciled in the jurisdiction of the arbitration or has limited assets.
+Although the concept of security for costs operates similarly to litigation, but with some key differences:
+Jurisdiction and Location: Unlike in court, where jurisdiction plays a significant role in determining where you can enforce orders, in arbitration, both parties typically know where their assets are located and where the proceedings will occur.
+Defensive Measure: Security for costs is often considered a defensive measure, protecting a defendant from the financial burden of an unmeritorious claim. It’s a way of ensuring that costs are covered upfront, rather than the defendant having to chase the claimant after the arbitration concludes.
+B. Questions for the arbitrator to ask:
+Do I have the power? If yes, is this a discretionary power?
+How should I exercise my discretion?
+What is the quantum of costs that I should order?
+In what form should security be given?
+What are the consequences for non-compliance?
+C. Do I have the power?
+First question: Do I (as the arbitrator) have the power to grant security for costs?
+Legal Basis:
+In Hong Kong, the legal authority arises from Section 56(1)(a) of the Arbitration Ordinance.
+This section provides that, unless otherwise agreed by the parties, the tribunal may make an order requiring:
+A claimant, or
+A respondent (in the context of a counterclaim)
+to give security for costs in the arbitration proceedings.
+s.56(1) Unless otherwise agreed by the parties, when conducting arbitral proceedings, an arbitral tribunal may make an order—
+(a) requiring a claimant to give security for the costs of the arbitration…”
+A negative stipulation under s.56(2)
+“(2) An arbitral tribunal must not make an order under subsection (1)(a) only on the ground that the claimant is—
+(a) a natural person who is ordinarily resident outside Hong Kong;
+(b) a body corporate—
+(i) incorporated under the law of a place outside Hong Kong; or
+(ii) the central management and control of which is exercised outside Hong Kong; or
+(c) an association—
+(i) formed under the law of a place outside Hong Kong; or
+(ii) the central management and control of which is exercised outside Hong Kong.
+Without a statutory or contractual basis, the tribunal cannot grant such an order.
+In Hong Kong, since the Arbitration Ordinance provides for this power, security for costs applications are permissible.
+D. How can I exercise such power?
+1. Discretionary Nature of Security for Costs
+The tribunal’s power to order security for costs under Section 56(1)(a) of the Arbitration Ordinance is discretionary, not mandatory.
+Therefore, in each case, the tribunal must evaluate whether it is appropriate to grant security.
+2. Tribunal’s Thought Process
+When sitting as an arbitrator, consider:
+Whether to exercise discretion to grant security at all.
+If yes, then how to determine the appropriate quantum (i.e., amount) of security.
+3. Exercising Discretion: Statutory Framework
+Section 56(2) of the Arbitration Ordinance provides limitations on how discretion can be exercised:
+It prohibits tribunals from ordering security for costs solely because:
+The claimant is resident outside Hong Kong.
+The claimant is a foreign company.
+Thus, foreign status alone is not sufficient to justify security for costs under Hong Kong law.
+Policy reason:
+To avoid discrimination against foreign parties and to support the neutrality of Hong Kong as an arbitration seat.
+4. Sir Lindsay Parkinson & Co v Triplan Ltd (1973) 2 All ER 273
+Whether the claim is bona fide and not a sham;
+Whether the claimant has a reasonably good prospect of success;
+Whether there is an admission on the pleadings or elsewhere that the money is due;
+Whether there is a substantial payment into court or an open offer of a substantial sum;
+Whether the application was used oppressively;
+Whether the claimant’s want of means has been brought about by any conduct of the respondent such as delay in payment; and
+Whether the application is made at a late stage of the proceeding.
+Applied in KJM Industries Ltd v JPM Resources Ltd [2005] 4 HKC 100 (CA)
+E. Thought Process
+1. Factors Supporting a Grant of Security
+Out of Jurisdiction:
+Not only is the claimant outside Hong Kong, but the difficulty of enforcement in their jurisdiction may also be a factor.
+For example:
+A jurisdiction not a New York Convention party.
+A jurisdiction where enforcement would be very difficult or uncertain.
+Nature of Security:
+Arbitration allows more flexibility compared to court proceedings.
+Traditional court practice: Cash deposit into a controlled account.
+Arbitration options:

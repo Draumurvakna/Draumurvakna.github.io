@@ -1,0 +1,46 @@
+(1) Unless otherwise agreed by the parties, when conducting arbitral proceedings, an arbitral tribunal may make an order-
+(a) requiring a claimant to give security for the costs of the arbitration;
+(3) An arbitral tribunal-
+(a) must, when making an order under subsection (1)(a), specify the period within which the order has to be complied with; and
+(b) may extend that period or an extended period.
+Who brings an application for security for costs?
+When/why/what?
+Factors:
+(1) Prospects of success of the claims, counterclaims and defences;
+(2) Party’s ability to comply with an adverse costs award;
+(3) Whether it is appropriate in all the circumstances of the case to order one party to provide security;
+(4) Any other relevant circumstances.
+Impecuniosity alone is not a ground; concerns of access to justice
+Generally accepted that it is in “exceptional” circumstances
+B. Third party funding’s implication on security for costs
+Applicants have increasingly tried to rely on the use of third party funding by the opposing party to justify security for costs on the basis that (i) the claimant/opposing party is likely to be impecunious, and (ii) the third party funder who is not a party to the arbitration has no obligation to satisfy any costs award and will be able to walk away if unsuccessful.
+Third-party funding has become more prevalent in arbitration, with the funder covering the costs of the arbitration. Although the actual party bringing the claim may not directly bear legal costs, as these are paid by the third-party funder, the tribunal may still consider these costs as part of the overall arbitration expenses and may allow them to be recoverable.
+Impact of Third-Party Funding on Costs:
+The third-party funder incurs their own costs, including strategy development
+The party bringing the claim may not directly pay for legal services, but the costs still contribute to the arbitration process
+These costs may still be recoverable if deemed necessary for the proceedings
+However, there is currently no consensus on whether the mere involvement of third-party funding is sufficient to justify ordering security for costs.
+Examples include:
+RSM v Saint Lucia (2014)
+In this case, security for costs was ordered based on “truly exceptional circumstances,” including a claimant with a history of frivolous proceedings and failure to pay resulting costs awards. The tribunal was concerned that, due to third-party funding, the claimant might not comply with a costs award, as the funder would not be obligated to cover it without security.
+Moreover, the admitted third party funding further supports the Tribunal’s concern that Claimant will not comply with a costs award rendered against it, since, in the absence of security or guarantees being offered, it is doubtful whether the third party will assume responsibility for honouring such an award.
+Hyflux Ltd v Lum Ooi Lin [2023] SGHC 113
+In this case, the plaintiffs, companies in liquidation or receivership, had obtained litigation funding. The court ruled that while the plaintiff was not restricted to any specific form of security, it had the burden to demonstrate that the proposed form of security was “adequate.” The court found that the funder had sufficient assets, and the proposed irrevocable and unconditional undertaking was deemed satisfactory.
+Ps were companies in liquidation or under receivership who had obtained litigation funding. At issue was the form of the security to be given.
+Court held plaintiff (i) is not restricted to any fixed form of security, but (ii) has the burden to demonstrate proposed form of security is “adequate”.
+Undertaking was irrevocable and unconditional, and, based on public financial information, court satisfied the funder had sufficient assets.
+In both cases, third-party funding played a significant role in the tribunal’s or court’s considerations regarding security for costs, although the approach and reasoning varied.
+VI. Cost Deduction and Reduction in Court and Arbitration
+A. General Approach to Cost in Court
+In court proceedings, it is quite common for the court to apply deductions to the costs awarded. A party may be happy if they receive about 70% of their total claimed costs. This is partly due to the relatively low hourly rates used by courts in Hong Kong, which are significantly lower than what law firms may charge for their lawyers’ time. For example, while a law firm partner may charge around $1,500 per hour, the court’s hourly rate is typically in the range of $6,000, which is much lower.
+Because of these lower rates, the court effectively applies a “discount” to the costs. Additionally, the court may review the reasonableness of the claimed hours and potentially deduct some of them. For example, if a party claims five hours for a particular task, the court may consider this excessive and reduce the hours claimed. Ultimately, parties should expect that there will always be some deductions to their claimed costs, even in situations where costs are awarded.
+B. Security for Costs in Arbitration
+In arbitration, the concept of security for costs is more complex and less automatic than in court. In some jurisdictions, such as Hong Kong, a court might be more inclined to grant security for costs if a claimant is from a foreign jurisdiction and has concerns about their ability to pay the costs. However, in arbitration, the granting of security is considered an exceptional order, dependent on the specific facts of the case.
+One situation where security for costs might be considered in arbitration is when a claimant requires third-party funding. This is often seen as an indication that the claimant may lack the financial resources to pay the opposing party’s costs if they lose the arbitration. In such cases, a tribunal might be more likely to grant security for costs to protect the other party’s potential cost award.
+However, there are also situations where a tribunal may not focus on the claimant’s need for third-party funding alone. For example, if the claimant has obtained insurance that covers up to $1 million in costs, this may reduce concerns about their ability to pay the opposing party’s costs, and the tribunal may be less inclined to award security for costs.
+C. Security for Costs – Forms and Approaches
+Typically, security for costs would involve a payment being deposited into a bank account or a similar secured arrangement. However, this is not the only form of security that may be required in arbitration. Tribunals may consider alternative forms of security depending on the circumstances of the case. These alternatives can vary, and the specific form of security will depend on the specifics of the arbitration and the parties involved.
+D. Indemnity Costs in Arbitration
+1. Overview
+In exceptional circumstances, costs may be awarded on an “indemnity” basis, allowing the party claiming costs to recover nearly 100% of their expenses. This is a higher threshold than the typical “party and party” or standard cost award, where reductions are common. Under indemnity costs, the burden shifts to the opposing party to prove that the claimed costs are unreasonable, meaning they must demonstrate that the costs are “beyond reasonable.”
+For example, if an expert claims 20 hours for research in their schedule of costs, and the opposing party believes this research was unnecessary, they might typically contest the hours. However, under an indemnity costs award, the opposing party would need to show that the claimed research hours were entirely unreasonable or irrelevant to the case. If the party claiming costs can justify the research—for instance, by demonstrating that it strengthened their claim—they are more likely to recover the full amount of their claimed costs.

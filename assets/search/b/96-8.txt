@@ -1,76 +1,45 @@
-It is a material issue between the Parties whether Rs complied with its obligations with respect to Project management under the Operating Agreement, which required Dept. B to report to Dept. A.
-At SOD/125 the Rs positively contend that Dept. B as a matter of course “received instructions from the Rs’ Dept. A” as required under the Operating Agreement.
-The requested Documents are relevantto this issue in that they will evidence how Dept. A set up the project management arrangement with Dept. B, and how instructions were given by Dept. A to Dept. B.
-They are material because they are necessary for the Tribunal to determine the issuewhether Dept. A in fact gave instructions and/or directions to Dept. B in compliance with the Operating Agreement, which is in turn required to determine the ultimate issue of whether the Respondents mismanaged the Project.
-Respondents object to this request.
-The Request is unreasonably vagueand burdensomebecause it seeks the “instructions”“between Dept. A and Dept. B.” The term “instructions” is neither defined nor clear in its meaning in this context.
-The Respondents do not contest that the relevant mandate and service agreements exist and can be produced without undue burden. They only take issue with the meaning of the word “instructions”.
-However, the Respondents fail to show ambiguity in this Request in view of the natural meaning of this word. In this case “instructions” would be directions, orders and/or commands given by Dept. A to Dept. B.
-The Request is granted
-insofar as the request
-pertains to the original
-mandate and/or
-service agreement between Dept. A and Dept. B.
-2.
-The studies and reports (and all underlying data relied on) relating to the Respondents’ attempted exploration and development of the gas field.
-SOD/ 450
-It is a material issue between the Parties whether the Respondents failed to appraise the gas field and drill for additional gas.
-The Respondents contend that they did not appraise the gas field because they relied on a research report of XYZ Research Agency. Thus, they have attempted to justify their failure to perform their duty under the development agreement to drill for additional gas. However, the Claimants will contend in the Reply that the data provided in these documents is insufficient to support the Respondents’ contention.
-The requested Documents are relevantto the issue referred to above and are material because they are necessary for the Tribunal to determine whether the Respondents were justified in their decisionnot to drill additional wells for additional gas, which is necessary to determine whether they breached the development agreement.
-Respondents object to this request.
-The Request seeks production of confidential information and state secrets. In accordance with the Law of PRC on Guarding State Secrets and Rules on Confidential Geological Data Management(“the State Secret Law”), any evaluation of exploration activities in or related to these areas shall be regarded as a state secret.
-Respondents only agree to produce any underlying data and studies not considered confidential information protected by confidentiality obligations towards third parties or the “State Secret Law”.
-Response required additional submissions to the tribunal on state secretbut the core points made were:
-Scope of this request is clearly limited to the gas field.
-The Respondents’ technical experts had produced reports that relied on the document requestedand the experts noted that “they have reviewed the [Documents requested”]. Yet, no Documents have been exhibited to show what the experts have reviewed, and the Tribunal and the Claimants only have the experts unsubstantiated opinion.
-No specificity of the Respondents’ objections on state secret.
-Whether, how and when the requested Documents have been classified as state secrets under the applicable PRC law.
-What confidentiality arrangements (if any) the Respondents’ experts have put in place, so as to allow for equality of arms between the Parties.
-The Request is granted.
-The Tribunal notes that the Respondents object to the request on the basis of that some of the documents are state secrets. The Tribunal requests that the Respondents indicate what the nature of the privilege or the confidential information is.
-The Tribunal shall determine, with the Parties, measures to respect the proprietary or confidential
-nature of the information while, to the extent possible, allowing the production
-of such evidence.
-No.
-Documents or Category of Documents Requested
-Relevance and Materiality According to Requesting Party
-Objections to Document Request
-Reply to Objections to Document Request
-Arbitral Tribunal’s Decision
-Ref. to
-Submissions
-Comments
-1.
-Documents generated internally by the Claimants discussing or referring to its decision to purchase Microsoft software licenses in the amount of USD 150,000 including communications, internal studies or surveys, reports and other documents regarding the Claimant’s alleged finding and purchase.
-SOC / 359
-These documents should be in the Claimant’s possession or control as are Claimant’s internal documents.
-The Claimant asserts that the Respondents used unlicensed software, which was not disclosed to the Claimant. Consequently, the Claimant alleges that it had to purchase additional licenses and other professional software and has suffered damages due to the expense of the purchase (SOC ¶¶ 60-61).
-The Respondents denied that it acquired unauthorized Microsoft license (SOD ¶ 112) and stated that they were not aware of the use of the unlicensed software and therefore rejected the Claimant’s claim.
-The requested documents are thus relevant to the question of whether the Respondents properly discharged their project management duties and the question of damages / quantum.
-Claimant will search for and produce non-privileged Documents in its possession, custody or control that are responsive to this request.
-The Claimant’s position is noted, without prejudice to the generality of the Respondents’ Request as originally formulated.
-It is noted that Claimant agrees to search for and produce non-privileged Documents. No further order is made.
-F. HKIAC 2024 Administered Arbitration Rules
-Apart from other changes, the 2024 Rules include two additions which are relevant in terms of the Tribunal’s decision on document production:
-The Rules require the Tribunal to take into account the environmental impact of arbitration at the stage of determining procedures for the arbitration but also when ruling on costs (Articles 13.1 and 34.4(f)).
-The Rules encourage party agreement on, and empower the Tribunal to order, measures for the protection of information security in the arbitration (Articles 13.2 and 45A).
-G. Other considerations for document production
-E-Discovery
-Electronic aspect of identifying, collecting and producing electronically stored information in response to a request for production
-Requests are scoped by:
-Custodians, time period and key words
-Special document review and search platform used for the process
-Potential use of AI in addition to or replacing search algorithms
-Green Pledge
-The Campaign for Greener Arbitrations.
-Electronic exchange of documents, no hard copy required.
-Environmental impact as consideration for procedures to be adopted in arbitration under 2024 HKIAC Rules.
-Data privacy
-Consent for cross-border transfer of private data.
-Pre-approval required by relevant authorities.
-Ability for tribunal to adopt measures for information security under 2024 HKIAC Rules.
-VI. Specific issues
-A. Privilege
-While authority on privilege is limited in international arbitration, it is universally recognized that privilege protection exists in arbitration.
-The IBA Rules protect privilege in the Arts. 9(2)(b) and 9(4). While there are additional types of privilege, the two most relevant types (which are also expressly protected under the IBA Rules) are:
-Legal advice privilege Art. 9(4)(a).
+这些细微差别凸显了全球仲裁法的差异，并强调了在起草仲裁协议或寻求执行裁决时了解具体管辖权限制的重要性。通过认识到这些差异，当事人可以更好地应对国际仲裁的复杂性，并避免与不可仲裁性相关的潜在陷阱。
+Competence-Competence
+The Competence-Competence Principle is a cornerstone of international arbitration, signifying the arbitral tribunal’s authority to determine its own jurisdiction, including adjudicating disputes over the very existence, validity, legality, and scope of the arbitration agreement. This principle is crucial for maintaining the efficiency and autonomy of the arbitration process.
+管辖权原则是国际仲裁的基石，标志着仲裁庭有权确定自己的管辖权，包括对仲裁协议的存在、有效性、合法性和范围等争议进行裁决。这一原则对于维持仲裁程序的效率和自主性至关重要。
+Competence-Competence enjoys near-universal acceptance, enshrined in international arbitration conventions, national legislation, judicial decisions, institutional rules, and international arbitral awards. This widespread endorsement underscores its importance in fostering a consistent and streamlined approach to handling jurisdictional challenges in arbitration.
+管辖权原则几乎得到普遍接受，并被载入国际仲裁公约、国家立法、司法判决、机构规则和国际仲裁裁决中。这种广泛的认可强调了其在促进一致和简化的方法来处理仲裁中的管辖权挑战方面的重要性。
+Key Provision (Art 16(1), UNCITRAL Model Law) : Article 16(1) of the UNCITRAL Model Law explicitly states, “The arbitral tribunal may rule on its own jurisdiction, including any objections with respect to the existence or validity of the arbitration agreement.” This provision emphasizes that the arbitration clause within a contract is to be treated as an agreement independent of the other terms of the contract. Hence, even if the contract itself is declared null and void, the arbitration clause remains inherently valid. This approach prevents parties from attempting to undermine the arbitration process by challenging the validity of the overarching contract.
+主要条款（《贸易法委员会示范法》第 16(1) 条）：《贸易法委员会示范法》第 16 条第（1）款明确规定：“仲裁庭可以就自己的管辖权作出裁决，包括对仲裁协议的存在或有效性提出异议。”该规定强调合同中的仲裁条款应被视为独立于合同其他条款的协议。因此，即使合同本身被宣告无效，仲裁条款仍然有效。这种方法可以防止当事人试图通过质疑总体合同的有效性来破坏仲裁程序。
+The principle of Competence-Competence upholds the integrity and autonomy of the arbitration mechanism, ensuring that disputes, including those about the tribunal’s jurisdiction, are resolved within the arbitration framework rather than through external judicial intervention. This principle is pivotal for the smooth functioning of international arbitration and instills confidence among parties in the arbitral process.
+管辖权原则维护了仲裁机制的完整性和自治性，确保包括仲裁庭管辖权在内的争议在仲裁框架内得到解决，而不是通过外部司法干预。这一原则对于国际仲裁的顺利运作至关重要，并增强了当事人对仲裁程序的信心。
+仲裁公约的影响和执行
+Understanding the effects and enforcement mechanisms of international arbitration conventions is critical for comprehending how these conventions facilitate effective dispute resolution.
+了解国际仲裁公约的影响和执行机制对于理解这些公约如何促进有效的争议解决至关重要。
+Court Obligations
+One significant effect of international arbitration conventions is the requirement for courts to stay any ongoing judicial proceedings and refer disputes to arbitration if there is a pre-existing arbitration agreement between the parties. This mandate helps uphold the integrity and intention of arbitration agreements, ensuring that disputes are resolved through the agreed-upon arbitration process rather than through litigation.
+国际仲裁公约的一项重要影响是，如果双方之间已有仲裁协议，则要求法院中止任何正在进行的司法程序并将争议提交仲裁。这一授权有助于维护仲裁协议的完整性和意图，确保争议通过商定的仲裁程序而不是通过诉讼解决。
+Recognition of Court Judgments
+Courts are generally reluctant to recognize or enforce judgments obtained in breach of an arbitration agreement. Such judgments may not be recognized, reflecting the judiciary’s respect for arbitration agreements and the arbitration process. This principle discourages parties from bypassing arbitration to seek court judgments, thus reinforcing the primacy of arbitration as the chosen method of dispute resolution.
+法院通常不愿意承认或执行违反仲裁协议而作出的判决。此类判决不一定会被承认，体现了司法机关对仲裁协议和仲裁程序的尊重。这一原则阻止当事人绕过仲裁寻求法院判决，从而强化了仲裁作为争议解决方式的首要地位。
+Antisuit Injunctions
+Antisuit injunctions are another enforcement tool used in the context of arbitration. Courts can issue these injunctions to restrain parties from initiating or continuing litigation in violation of an arbitration agreement. By doing so, the courts prevent parties from undermining the arbitration process and ensure that disputes are resolved in the forum agreed upon by the parties.
+禁诉禁令是仲裁中使用的另一种执行工具。法院可以发布这些禁令，以限制当事人违反仲裁协议提起或继续诉讼。通过这样做，法院可以防止当事人破坏仲裁程序，并确保争议在当事人同意的论坛上得到解决。
+Damages for Breach
+If a party breaches the obligation to refer disputes to arbitration as stipulated in an arbitration agreement, the non-breaching party can seek damages. This provision acts as a deterrent against ignoring arbitration agreements and encourages compliance with the commitment to resolve disputes through arbitration.
+如果一方违反仲裁协议约定的将争议提交仲裁的义务，守约方可以要求损害赔偿。该规定对忽视仲裁协议起到了威慑作用，并鼓励遵守通过仲裁解决争议的承诺。
+In summary, the effects and enforcement mechanisms of international arbitration conventions—such as court obligations to stay proceedings, non-recognition of court judgments in breach of arbitration agreements, availability of antisuit injunctions, and the possibility of claiming damages for breach—are instrumental in maintaining the efficacy and reliability of arbitration as a preferred method for resolving international disputes. These measures ensure that arbitration agreements are honored and that the arbitration process remains a robust and effective framework for dispute resolution.
+综上所述，国际仲裁公约的效力和执行机制，例如法院中止诉讼的义务、不承认违反仲裁协议的法院判决、禁诉令的可用性以及因违约而要求损害赔偿的可能性等，在仲裁中发挥着重要作用。保持仲裁作为解决国际争端首选方法的有效性和可靠性。这些措施确保仲裁协议得到遵守，并确保仲裁程序仍然是一个稳健有效的争议解决框架。
+仲裁当事人 Parties in Arbitration
+In the realm of arbitration, the privity of contract principle dictates that arbitration agreements apply solely to the parties involved in the contract. Understanding who qualifies as a party to the arbitration is ultimately determined by the applicable contract law.
+在仲裁领域，合同相对性原则规定仲裁协议仅适用于合同当事人。了解谁有资格成为仲裁当事人最终由适用的合同法决定。
+However, certain situations may allow non-signatories to be bound by arbitration agreements. For instance:
+然而，在某些情况下，非签署方可能会受到仲裁协议的约束。
+When an agent executes a contract on behalf of its principal. 当代理人代表其委托人执行合同时。
+If a signatory has apparent or ostensible authority to bind a non-signatory party. 如果签署方具有明显或表面上的权力来约束非签署方。
+Through implied consent , such as when a non-signatory performs under an unsigned agreement. 通过默示同意，例如当非签署方根据未签署的协议执行时。
+When a signatory is acting as a third-party beneficiary under the contract. 当签字人作为合同项下的第三方受益人时。
+仲裁中的多方交易 Multi-Party Transactions in Arbitration
+The complexity of modern commercial transactions often involves multiple parties and contracts, leading to three primary forms of multi-party arbitration:
+现代商业交易的复杂性往往涉及多个当事人和合同，导致多方仲裁的三种主要形式：
+Consolidation 合并：This process combines separate arbitrations into a single proceeding to avoid inconsistent judgments and streamline the dispute resolution process. For example, two distinct arbitrations, Arbitration 1 and Arbitration 2, could be consolidated into one comprehensive arbitration. 该流程将单独的仲裁合并为一个程序，以避免判决不一致并简化争议解决流程。例如，两个不同的仲裁（仲裁 1 和仲裁 2）可以合并为一个综合仲裁。
+Joinder 加入：Joinder allows additional parties to be included in an ongoing arbitration. For instance, in a dispute involving Party 1 and Party 2, Party 3 can be joined to ensure all relevant parties are involved in the resolution process. 合并允许额外的当事人参与正在进行的仲裁。例如，在涉及第一方和第二方的争议中，第三方可以加入，以确保所有相关方都参与解决过程。
+Multi-Contract Arbitration 多合同仲裁：This involves arbitrating disputes from multiple related contracts in a single arbitration proceeding. For example, disputes arising from Contracts 1, 2, and 3 might be addressed together, enhancing efficiency and consistency. 这涉及在单个仲裁程序中对多个相关合同的争议进行仲裁。例如，合同 1、2 和 3 引起的争议可以一起解决，从而提高效率和一致性。
+Despite these methods, the risk of incompatible arbitration clauses remains a significant concern. Different contracts may have distinct arbitration agreements, leading to procedural conflicts. For instance:
+尽管有这些方法，仲裁条款不兼容的风险仍然是一个重大问题。不同的合同可能有不同的仲裁协议，从而导致程序冲突。例如：
+A Sale and Purchase Agreement (SPA) might stipulate arbitration under ICC Rules with the seat in Paris and proceedings in English. 买卖协议（SPA）可能规定根据国际商会规则进行仲裁，仲裁地点位于巴黎，程序采用英语。

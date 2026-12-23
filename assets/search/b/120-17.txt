@@ -1,0 +1,47 @@
+When the respondent doesn’t engage, the tribunal faces a unique challenge: they don’t know what they don’t know.
+In such cases, the tribunal often ends up with even more questions than usual because it’s aware of the missing party’s absence. This absence means the tribunal is unable to hear the respondent’s side, making the task of decision-making more complex.
+Unlike litigation, arbitral tribunals cannot issue “default judgments” akin to court systems. Even if a respondent fails to engage (e.g., neglects to submit defenses), tribunals must:
+Ensure due process by serving all notices and materials (UNCITRAL Model Law, Article 24).
+Evaluate claims based on evidence provided, per the Kompetenz-Kompetenz principle.
+opportunity should be given to each party to present its case and to reply to the arguments of the other
+set out applicable rules regarding non-participation (HKIAC Rules Article 26)
+keep documentary proof of communications with both parties (record of courier or registered mail delivery / attempted delivery)
+issue of jurisdiction should be examined and dealt with
+decision based on well-founded facts and law
+Example: In ICC Case No. 2321 (2020), the tribunal proceeded ex parte after confirming 11 failed communication attempts with the respondent.
+F. Draft Award
+This is not binding on the parties until it has been confirmed by the tribunal.
+ICC / SIAC procedure
+ICC Article 34
+Before signing any award, the arbitral tribunal shall submit it in draft form to the Court. The Court may lay down modifications as to the form of the award and, without affecting the arbitral tribunal’s liberty of decision, may also draw its attention to points of substance. No award shall be rendered by the arbitral tribunal until it has been approved by the Court as to its form.
+The ICC Court’s mandatory scrutiny of draft awards (Article 34) ensures:
+Compliance with procedural rules.
+Logical consistency in reasoning.
+Mitigation of unenforceability risks, particularly for partial awards addressing complex cross-border issues.
+SIAC Article 32.3
+The Registrar may, as soon as practicable, suggest modifications as to the form of the Award and, without affecting the Tribunal’s liberty to decide the dispute, draw the Tribunal’s attention to points of substance. No Award shall be made by the Tribunal until it has been approved by the Registrar as to its form.
+G. Additional Award
+Usually, once the final award is made, the tribunal has no further authority (functus officio).
+Section 69 AO: within 30 days of the Award, parties can apply for:
+Correction of an award (computational, clerical, typographical or similar) (HKIAC Art. 38)
+Interpretation of a specific point or part of an award (HKIAC Art. 39)
+Additional award as to claims omitted from the award (HKIAC Art. 40)
+IV. Post - Award Processes
+Once an award is issued, especially under the ICC rules, both parties generally have an obligation to honor the award promptly. However, in practice:
+It is rare for the parties to immediately pay the full amount.
+Often, the parties will negotiate after the award is issued.
+Sufficient reasoning in the award strengthens the position of the winning party in these negotiations.
+A. The Complexities of Award Interpretation
+The interpretation of the award is an area that presents a plethora of possibilities. A common example is related to costs and interest. Often, claimants will include a claim for costs and interest in their submissions. When the tribunal issues the award, it may state that it will award the costs as per the claimant’s success in the case. However, the determination of interest can be more complex. There may be uncertainty as to whether the claimant is entitled to interest and, if so, how much. In such situations, parties may attempt to get the tribunal to clarify these issues. This can be a delicate process, as it is not always easy to obtain a clear answer. If a party requests an interpretation or clarification, they may face challenges. For instance, the opposing party may raise objections, and in some institutions like those in China, there is an additional process before a correction can be made. During this time, the party may be wasting valuable time that could be used for enforcing the award. This is a significant concern, considering that there are time limits for the enforcement of awards. Thus, while the process of interpretation and correction offers possibilities for resolving uncertainties, it is not a straightforward one.
+B. Time Frames for Award Delivery
+Unless otherwise agreed by the parties, the tribunal is not subject to a time limit for delivery of the award (in HK).
+If the arbitration agreement imposes a time limit to render an award, Section 72 of the Arbitration Ordinance (Cap 609) provides that the court may extend that time limit, regardless of whether it has expired.
+ICC Article 31
+The time limit within which the arbitral tribunal must render its final award is six months. Such time limit shall start to run from the date of the last signature by the arbitral tribunal or by the parties of the Terms of Reference or, in the case of application of Article 23(3), the date of the notification to the arbitral tribunal by the Secretariat of the approval of the Terms of Reference by the Court. The Court may fix a different time limit based upon the procedural timetable established pursuant to Article 24(2).
+HKIAC Articles 31.1 and 31.2
+When it is satisfied that the parties have had a reasonable opportunity to present their case, whether in relation to the entire proceedings or a discrete phase of the proceedings, and no later than 45 days from the last directed substantive oral or written submissions in respect of the entire proceedings or the discrete phase of the proceedings (excluding submissions on costs under Article 34), the arbitral tribunal shall declare the proceedings or the relevant phase of the proceedings closed.
+Once the proceedings are declared closed, the arbitral tribunal shall inform HKIAC and the parties of the anticipated date by which an award will be communicated to the parties. The date of rendering the award shall be no later than three months from the date when the arbitral tribunal declares the entire proceedings or the relevant phase of the proceedings closed, as applicable. This time limit may be extended by agreement of the parties or, in appropriate circumstances, by HKIAC.
+For comparison, in a court setting, such as in Hong Kong, if there is a 5 - day trial, it is not always easy to predict how long it will take for the court to issue a judgment. Estimates suggest that for medium to large cases, it could take around three months, and in some complex cases, it may even take up to a year and a half.
+In the context of arbitration, people generally expect the award to be issued around three months after the relevant proceedings, although this can vary significantly.
+In practice, the time it takes to receive an award depends on various factors, including the complexity of the case, the efficiency of the arbitration institution, and the actions of the parties involved. Some parties may want to delay the process, while others may be eager to receive the award promptly. There have been cases in other institutions (not in Hong Kong) where the process has taken more than a year, highlighting the variability in the time frames for arbitration awards.
+C. Transformative Changes in HKIAC Rules

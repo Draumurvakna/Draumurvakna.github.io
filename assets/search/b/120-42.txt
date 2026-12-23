@@ -1,0 +1,63 @@
+Article 28(1) of the ICC Rules
+Article 25.1 of the LCIA Rules
+Article 26(1) of the UNCITRAL Rules
+Appendix II, Article 1 of the DIAC Rules
+B. Are national laws relevant?
+National laws (laws at the seat of arbitration / lex arbitri) also provide for the arbitrator’s powers to grant interim relief:
+Section 35 Arbitration Ordinance (Art. 17 of UNCITRAL Model Law) (Power of arbitral tribunal to order interim measures)
+Unless otherwise agreed by the parties, the arbitral tribunal may, at the request of a party, grant interim measures.
+An interim measure is any temporary measure, whether in the form of an award or in another form, by which, at any time prior to the issuance of the award by which the dispute is finally decided (…).
+C. Relief from the Tribunal or a Court?
+In some scenarios, interim relief granted by the Tribunal might be viewed as insufficient. Examples include:
+The relief does not have sufficient teeth
+The Tribunal’s order is not enforceable in a particular overseas jurisdiction
+The Tribunal cannot provide the relief sought
+The relevant arbitral rules do not allow for the making of ex parte applications
+The Tribunal’s order is not enforceable against third parties
+The Tribunal cannot provide the requested relief sufficiently quickly
+D. Do arbitral rules permit applications to Court?
+Most arbitral rules respect and recognize these concerns by allowing for applications for interim relief to be made to the national courts:
+Article 28(2) of the ICC Rules
+Articles 25.3 to 25.4 of the LCIA Rules
+Article 26(9) of the UNICITRAL Rules
+Appendix II, Article 1.13 of the DIAC Rules
+E. Beware of limiting conditions in Tribunal rules
+1. No Limiting Conditions
+Some arbitration rules do not restrict the ability of parties to approach national courts for interim measures (temporary measures to preserve the status quo or prevent harm) at any stage.
+UNICITRAL: If one party asks a court for interim measures (such as freezing assets), it does not interfere with the agreement to arbitrate the dispute. It also does not mean the party is giving up their right to arbitrate.
+A request for interim measures addressed by any party to a judicial authority shall not be deemed incompatible with the agreement to arbitrate, or as a waiver of that agreement.
+DIAC: Similar to UNICITRAL, this rule says that seeking help from national courts for interim relief, or asking a court to enforce the tribunal’s interim measures, does not violate the arbitration agreement.
+A request for interim measures addressed by any party to a judicial authority or a request to a judicial authority to enforce an interim measure or a preliminary order issued by the Tribunal, shall not be deemed incompatible with the agreement to arbitrate or as a waiver of that agreement.
+1
+💡 Is the right to seek relief from the national courts unlimited?
+The right is not unlimited. While the arbitration rules (like UNICITRAL and DIAC) allow seeking interim relief from national courts without waiving arbitration, there may still be restrictions in other arbitration rules or local laws. For example, some rules might have conditions (like “before the Tribunal is formed”) that restrict when you can go to court for interim relief.
+2. Limiting Conditions
+ICC: The ICC allows parties to go to court for interim measures before the Tribunal is formed. After the Tribunal is set up, they can go to court if the situation is right (“appropriate circumstances”).
+Before the file is transmitted to the arbitral tribunal, and in appropriate circumstances even thereafter, the parties may apply to any competent judicial authority for interim or conservatory measures (emphasis added)
+1
+💡 What constitutes appropriate circumstances?
+“Appropriate circumstances” generally mean urgent situations where the Tribunal cannot act quickly enough, such as if there’s a risk of damage, loss of evidence, or harm that cannot be undone later. This could involve extreme cases of urgency or the inability to reach the Tribunal in time.
+LCIA: Like the ICC, the LCIA allows requests for interim relief from national courts before the Tribunal is set up. However, after the Tribunal is formed, the rule becomes stricter. You can only apply to national courts for interim relief in “exceptional cases,” and you need the Tribunal’s authorization to do so.
+The power of the Arbitral Tribunal under Article 25.1 shall not prejudice any party’s right to apply to a state court or other legal authority from interim or conservatory measures to similar effect: (i) before the formation of the Arbitral Tribunal; and (ii) after the formation of the Arbitral Tribunal in exceptional cases and with the Arbitral Tribunal’s authorisation, until the final award (emphasis added)
+1
+💡 What constitutes an exceptional case? Does the requirement to seek authorization from the Tribunal preclude ex parte application?
+An “exceptional case” could be a situation where immediate action is necessary, but the Tribunal cannot act in time. For example, if there is a serious risk of harm to one party that needs urgent court intervention. It is not common, and would typically require very strong reasons.
+1
+💡 Does the requirement to seek authorization from the Tribunal preclude ex parte application?
+Yes, typically, the requirement to seek the Tribunal’s authorization would mean that you cannot apply to national courts without informing the other party (ex parte). Ex parte applications (where one party goes to court without informing the other) would only be allowed in situations where there is an emergency and it is impossible to get authorization in time.
+F. Should Relief Be Sought from the Court?
+1. Introduction
+When deciding whether to seek relief from the court or from an arbitration tribunal, the answer is not straightforward. It depends on the specific circumstances of each case. Here are some factors to consider when evaluating where to seek relief.
+2. Power to Grant Relief: Arbitration vs. Court
+Most international arbitration rules provide the arbitration tribunal with the power to grant interim measures. For example, under the 2018 Hong Kong Arbitration Rules, Article 23.2 allows either party to request the tribunal to order any measures it deems necessary or appropriate.
+In addition to the arbitration rules, national laws also play a role. The place where the arbitration tribunal is seated (e.g., Hong Kong) will often have its own legal provisions that can impact the availability of relief. The Hong Kong Arbitration Ordinance, under Article 17 of the Model Law, permits the tribunal to grant interim measures unless the parties agree otherwise.
+While the tribunal generally has the power to grant interim measures, there are cases where the court might be the better option.
+3. When Might You Need to Seek Court Relief?
+Here are a few reasons why one might consider seeking relief from the court rather than from the tribunal:
+Lack of Enforcement Power:
+A tribunal’s order may lack the enforcement strength that a court order has. For example, if a tribunal issues an order and the counterparty fails to comply, there are fewer sanctions or legal consequences compared to a court order, which could be backed by penalties.
+Enforceability Issues in Jurisdiction:
+Even if an interim order is issued by the tribunal, it may not be enforceable in the jurisdiction where you need it to take effect. For example, the Hong Kong International Arbitration Centre (HKIAC) may issue an order, but if the counterparty’s assets are in a jurisdiction that does not recognize the tribunal’s order, it may be ineffective.
+Tribunal’s Limitations:
+Some orders simply fall outside the tribunal’s scope. For example, certain types of orders, like a search and seize order (where you are allowed to enter a location and seize evidence), may be beyond the tribunal’s authority. In these cases, you might need to approach the court, which may have the power to issue such orders.
+Party-Application Restrictions:

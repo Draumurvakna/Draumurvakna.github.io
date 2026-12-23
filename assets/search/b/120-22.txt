@@ -1,0 +1,74 @@
+A significant benefit of using institutional arbitration (e.g., ICC, SIAC, CAC) is that the institution often scrutinizes the award before it is issued. This helps minimize the need for corrections or interpretations of the award after it’s been rendered. The institutional oversight serves as a safeguard to ensure the award is legally sound and properly written.
+On the other hand, ad hoc arbitrations, where there is no overseeing body, often see more applications for correction or interpretation of the award. This is because there is no institution to review the award before it is issued, and parties may feel the need to clarify certain points or challenge errors in the decision-making process.
+D. Opting Into Additional Grounds for Challenge
+In a fascinating aspect of Hong Kong law, parties can opt into Schedule 2 of the Arbitration Ordinance when they enter into their arbitration agreement or even during the arbitration process itself. Opting into this schedule can give parties more recourse to challenge the award. Under Schedule 2, parties can challenge an award on the following grounds:
+Serious irregularity in the process.
+The ability to appeal the award based on a question of law.
+This offers more opportunities for a party to seek a review or correction of an award, especially in cases where they believe there were significant errors in the legal reasoning or procedural fairness.
+Class 5 - Preliminary Meeting
+One of the tribunal’s first tasks after constitution is to set the procedural framework for the arbitration. This often begins with a procedural meeting or case management conference, where the tribunal and parties agree on the structure and timeline of the proceedings.
+I. Purpose of the Preliminary Meeting
+The legal basis for procedural matters in Hong Kong arbitration includes Section 47 of the Arbitration Ordinance, which emphasizes two key principles:
+Equal treatment of parties
+Fair and efficient process, avoid unnecessary delay and expense
+Arbitration Ordinance (Cap 609)
+Section 47: Article 19 of UNCITRAL Model Law (Determination of rules of procedure)
+(1) Subject to the provisions of this Law, the parties are free to agree on the procedure to be followed by the arbitral tribunal in conducting the proceedings.
+(2) If or to the extent that there is no such agreement of the parties, the arbitral tribunal may, subject to the provisions of this Ordinance, conduct the arbitration in the manner that it considers appropriate.
+A. Upholding Equality, Fairness & Efficiency in Arbitration
+The principles mentioned above are echoed in Section 46, which further requires that tribunals act independently and impartially, ensuring that each party has a reasonable opportunity to present its case.
+Arbitration Ordinance, Section 46: Article 18 of UNCITRAL Model Law (Equal treatment of parties)
+(2) The parties must be treated with equality
+(3) When conducting arbitral proceedings… the arbitral tribunal is required-
+(a) to be independent;
+(b) to act fairly and impartially as between the parties, giving them a reasonable opportunity to present their cases and to deal with the cases of their opponents; and
+(c) to use procedures that are appropriate to the particular case, avoiding unnecessary delay or expense, so as to provide a fair means for resolving the dispute to which the arbitral proceedings relate.
+The tribunal has wide discretion in shaping the procedural framework. This includes decisions on:
+The admissibility and relevance of evidence
+The format and timetable of submissions
+Whether hearings are necessary or matters can be resolved on paper
+This discretion is supported by commonly used institutional rules, such as:
+HKIAC Rules: Article 13 allows broad powers to manage proceedings.
+ICC and UNCITRAL Rules: Both confirm the tribunal’s authority over procedure.
+Articles 22 and 24 of the 2021 ICC Rules and ICC Note to Parties and Arbitral Tribunals on the Conduct of the Arbitration under the ICC Rules of Arbitration (January 2021)
+Article 17 of the UNCITRAL Arbitration Rules
+However, with great discretion comes responsibility. Tribunals must:
+Avoid any appearance of bias or procedural unfairness
+Ensure their conduct does not provide grounds for challenge of the final award
+B. Establishing a Clear Roadmap
+Parties need a road-map to resolve the dispute. The procedural conference essentially serves as the roadmap for the arbitration. It sets out:
+The timeline for submissions and hearings
+Mode of communication between parties and with the tribunal
+Document production protocols
+Any initial applications (e.g. challenges to jurisdiction or interim relief)
+The road-map should be:
+Understood by the Parties (and stakeholders)
+Focused on the ultimate objective of the Parties
+Strategic and effective
+Time and cost efficient
+Before the meeting, tribunals usually require parties to consult with each other to:
+Narrow down areas of disagreement
+Prepare a joint draft agenda or procedural proposal
+Parties may be invited to submit brief written statements outlining their positions in advance, allowing the tribunal to prepare and engage meaningfully during the hearing. A draft agenda is often prepared before the meeting, outlining points of agreement and dispute. This allows parties to be well-prepared and enables the tribunal to consider the issues in advance, asking relevant questions during the meeting.
+Capture agreed common procedural ground between Parties Tribunal needs to resolve disagreements.
+Decisions need to be discussed and captured for all Parties.
+C. Practicalities
+Needs to be done shortly after tribunal constituted.
+Procedural meetings, which set the tone for the arbitration, should be scheduled as soon as the tribunal is constituted. Such meetings help keep the process moving forward without delays, addressing procedural issues early to avoid disputes later on.
+Parties can engage directly to agree issues reduce costs draft a PO1.
+Following the procedural meeting, the tribunal typically issues Procedural Order No. 1, which:
+Records all procedural decisions made
+Includes a detailed arbitration timetable
+This order forms the backbone of the arbitration and is critical for managing expectations and ensuring a smooth process.
+Tribunals usually request short submissions to get input for common disputed issues.
+In-person hearing often dispensed with to save costs Frequently conducted by telephone or video conference Agreed procedure and steps agreed usually set out in Procedural Order No. 1.
+Most procedural meetings are conducted virtually (via videoconference or telephone), especially in international arbitration where participants span multiple jurisdictions and time zones. Video conferencing is often preferred as it facilitates better communication and allows parties to observe the tribunal’s reactions.
+In-person meetings may still occur, particularly when substantive preliminary issues arise (e.g. jurisdictional challenges).
+Clients can attend these meetings alongside their legal counsel, but it is critical that seasoned arbitration practitioners advocate clearly to avoid any misunderstanding, especially due to:
+Language barriers
+Cultural differences in communication style, which may influence perceptions of strength or credibility
+D. Practical Problems
+While the procedural meeting is intended to establish certainty, several issues can arise:
+Requires the parties and tribunal at outset to have a vision of what a fair and effective process looks like for them
+The tribunal may not know enough about the dispute to have a strong view on effective conduct of the proceedings.
+Preliminary documents in arbitration (e.g. NoA/RFA, Answer) may not capture all claims/arguments. Claims, counterclaims, and challenges may be raised at later stages, which may require the timetable to be revised.

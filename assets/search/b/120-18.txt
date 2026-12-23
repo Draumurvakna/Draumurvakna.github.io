@@ -1,0 +1,54 @@
+The Hong Kong International Arbitration Centre (HKIAC) has witnessed a significant transition in its rules, which is a matter of great importance in the arbitration landscape. In the past, the HKIAC rules had a guidance suggesting that the tribunal should issue an award within approximately three months after the conclusion of the proceedings. In theory, once all the necessary steps of the arbitration process were completed, and there were no further outstanding matters, the parties could expect to receive the award within this three - month timeframe. However, this led to several issues.
+There were instances where, despite the parties having submitted all required materials, the tribunal did not issue the award within the stipulated three months. This delay could be due to various reasons, some of which might not be malicious but rather genuine difficulties faced by the tribunal. Nevertheless, it caused problems for the parties, who had to endure additional waiting times and potential uncertainties. To address this, the HKIAC has now made a change. The new rule aims to accelerate the process, requiring the tribunal to close the proceedings and issue an award within 45 days from the date when all substantial submissions have been made. This is a significant step forward in ensuring more timely resolutions in arbitration cases, and the HKIAC is among the first institutions to take such a proactive approach in dealing with this common issue in the arbitration world.
+V. Remedies
+In a typical arbitration process, once an award is issued, the hope is that all parties are satisfied. However, in reality, this is not always the case. Sometimes, unforeseen circumstances arise that may require further action. There is a process known as the request for various actions related to the award, such as correction or interpretation of specific points. For example, if the decision base in the award is unclear, parties may try to rely on this process to seek clarification. This could be crucial in cases where the outcome of the award has significant implications for the parties involved.
+Tribunals have wide discretion in determining the appropriate measures, but their authority is constrained by the scope of the arbitration agreement or the parties’ agreement.
+If you are an arbitrator, it helps if legal counsel presents clear and specific relief requests. This makes the tribunal’s job easier and ensures the requested relief is precisely what is required.
+A. Interim measures
+The topic of budgets and the types of remedies allowed in arbitration, especially in the context of requests for interim measures, is crucial. Arbitral tribunals generally possess a wide range of discretion when determining the appropriate measures to take. However, it is essential to note that the tribunal’s power is derived from the scope of the parties’ agreement. In other words, the tribunal cannot issue an order or award that goes beyond what the parties have consented to, unless it falls within the specific parameters of the arbitration agreement.
+1. Various Types of Interim Measures
+Tribunals generally have a wide discretion in determining the appropriate measures.
+The various types of interim measures can be categorised as follows:
+Orders preserving the status quo
+Orders requiring specific performance
+Orders requiring security for underlying claims
+Orders requiring security for legal costs
+Orders for preservation or inspection of property
+Enforcement of confidentiality obligations
+Orders for interim payment
+Anti-suit orders - order issued by the arbitral tribunal that prevents an opposing party from commencing or continuing a proceeding in another jurisdiction or forum
+There are numerous types of interim measures available in arbitration. For example, in situations where a party wants to prevent the other party from dissipating their assets, an order can be sought to maintain the status quo. This ensures that the assets are preserved, and the financial position of the parties remains stable until the final resolution of the arbitration.
+Orders for specific performance are also common. Instead of allowing a party to simply ignore their contractual obligations, the tribunal can require them to perform a particular action as specified in the contract. This is useful when the non - performance of a specific task has a significant impact on the other party’s interests.
+Another type of interim measure involves requests for security related to underlying claims. This could be in the form of requiring a party to provide collateral or a guarantee to cover potential damages or losses. Additionally, orders for the preservation or inspection of property can be crucial, especially in cases where the condition or existence of the property is in dispute.
+Enforcement of confidentiality obligations is another important aspect. In some arbitration cases, especially those involving sensitive business information or personal matters, maintaining confidentiality is of utmost importance. The tribunal can issue orders to ensure that the parties and any involved third parties adhere to strict confidentiality requirements.
+Orders for payment are also among the available interim measures. In cases where there is an urgent need for funds, such as to cover ongoing expenses related to the arbitration or to compensate for losses suffered immediately, a tribunal can order one party to make a payment to the other.
+2. Importance of Clear Specification by Parties
+For a party seeking interim measures in arbitration, it is of the essence to clearly specify what they are requesting. As an arbitrator, having a precise understanding of the party’s needs and expectations is crucial for making a well - informed decision. Vague or ambiguous requests can lead to misunderstandings and potentially result in the tribunal issuing an order that does not fully address the party’s concerns.
+Therefore, parties should take the time to clearly define the nature, scope, and purpose of the interim measures they are seeking, ensuring that their requests align with the overall goals of the arbitration and the terms of the parties’ agreement.
+B. Relief Granted in Award
+International arbitrators are bound by the prayers for relief set forth by the parties.
+What are the remedies an award can order?
+Monetary compensation;
+Damages
+Punitive: exceeding simple compensation and awarded to punish the Respondent;
+Compensatory/Actual: compensation to injured party for loss/injury;
+Liquidated: contractual
+Specific performance and restitution [recompense for injury or loss];
+Injunctions;
+Declaratory relief;
+Rectification (offering an improvement to replace a mistake);
+Adaptation of contracts and filling gaps;
+Interest;
+Costs.
+C. Is all relief granted in an arbitration proceeding recognisable and enforceable?
+Laws to consider
+Substantive law governing the dispute
+Power of the arbitrator to grant the remedy under the arbitration agreement, arbitration rules and/or applicable arbitration law
+The law of the place of enforcing courts
+S70 AO
+Arbitral tribunal may award any remedy or relief that could have been ordered by Hong Kong court, and
+unless otherwise agreed by the parties, it has the same power as the court to order specific performance of any contract, other than a contract relating to land or any interest in land
+Differences between different legal systems mean remedy or relief obtainable in one jurisdiction may be unenforceable in the other
+D. Decision Making Process
+1. Should the award contain reasoning?
+Article 32(1) of the ICC Rules stipulates that it is almost a universal principle that arbitral awards should state the reasons for the tribunal’s decision and the relief ordered by the tribunal (dispositive section). Specifically, the article states, “The award shall state the reasons upon which it is based.”

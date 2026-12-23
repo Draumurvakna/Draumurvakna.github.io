@@ -1,0 +1,52 @@
+Arbitration tribunals might not allow certain types of applications. For instance, some tribunals may not allow an application to surprise the other side with an order before they can react. In such cases, seeking court intervention may be necessary to gain an advantage in the proceedings.
+Lack of Jurisdiction:
+Arbitration is a consensual process. The tribunal can only issue orders related to the parties that are bound by the arbitration agreement. If the subject of the dispute involves third parties not bound by the arbitration agreement, the tribunal may not have the jurisdiction to issue an order regarding those parties.
+For example, in a recent matter involving battery units in the United States, our client had sold these units to customers. The dispute concerned whether the batteries were faulty. The opponent wanted to apply to the tribunal for jurisdiction over these units in the hands of the customers. However, the tribunal had no jurisdiction over the customers because they were not parties to the arbitration agreement.
+Urgency and Speed:
+Emergency situations may require faster action than the arbitration process can provide. For example, an emergency arbitrator under the ICC, CAC, or HKIAC rules might take 14 to 15 days to render an order. In urgent cases, this delay could be too long, especially if you need immediate relief.
+In contrast, the court can often act much faster. For example, if there is an emergency, the court might be able to issue an order on the same day, whereas the arbitration process might take significantly longer.
+4. Conclusion: When to Go to Court
+The decision to seek relief from the court or the tribunal depends on various factors:
+Urgency: If immediate relief is necessary, the court may be the better option.
+Enforceability: If the tribunal’s order may not be enforceable in the relevant jurisdiction, the court could provide stronger support.
+Scope and Limitations: If the tribunal cannot grant the necessary order due to jurisdictional or procedural limitations, the court may be the only option.
+Ultimately, the choice should be made based on the specific needs and context of your case.
+G. Why Choose Court Relief Over Tribunal Relief?
+1. Introduction
+While courts offer many advantages when seeking interim measures, there are important considerations that may make arbitration preferable in certain situations. Let’s explore why, despite the benefits of court orders, you might still choose to go before an arbitration tribunal.
+2. Arbitration vs. Court: The Rules You Operate Under
+In most international arbitration frameworks, there are provisions that allow for interim relief through national courts. These rules generally recognize the possibility of seeking interim relief from courts in appropriate circumstances.
+For example:
+ICC Rules allow for court applications before arbitration begins, but the circumstances under which you can do so are subject to interpretation. What constitutes “appropriate circumstances” may vary, and disagreements can arise between the parties.
+LCIA Rules similarly provide for court applications, but only in exceptional cases and with the tribunal’s permission. This adds an extra layer of complexity, as the tribunal’s authorization is required, which might lead to challenges in maintaining surprise or urgency.
+3. Why Not Always Go to Court?
+If there are clear advantages to going to court, why would one still seek relief from the tribunal? Here are some factors to consider:
+Surprise Factor and Speed:
+Going to court can sometimes alert the other party prematurely, which may undermine the strategic advantage of surprise. In contrast, tribunals can be more flexible and, in some cases, less formal, which may be crucial for urgent matters.
+Tribunal’s Familiarity and Procedural Flexibility:
+Tribunals are familiar with the arbitration process and may offer more streamlined, specialized relief tailored to the needs of the case, compared to the sometimes rigid approach of national courts.
+Jurisdictional Considerations:
+When seeking relief from the court, you must also consider the jurisdiction in which the court is located. This can create complications if the assets or parties involved are not within that jurisdiction. For example, a Hong Kong court order may not be effective against assets in Saudi Arabia. In this case, seeking relief from a Saudi Arabian court might be more effective.
+4. Key Rules to Be Aware Of
+ICC Rules:
+According to the ICC rules, before the arbitration is transmitted to the tribunal, parties may apply for interim measures to any competent judicial authority. However, the interpretation of “appropriate circumstances” can vary and is not always clearly defined. Caution is needed when making a court application in such circumstances.
+LCIA Rules:
+The LCIA rules provide that the tribunal’s power to issue interim measures does not prejudice a party’s right to approach a state court. However, this right is contingent on exceptional circumstances and tribunal authorization. This means that after the tribunal is formed, parties generally need to seek permission from the tribunal to apply to the court.
+National Court Jurisdiction:
+Different jurisdictions have different attitudes towards enforcement. In Hong Kong, the law permits courts to provide interim measures alongside arbitration proceedings, without conflicting with the arbitration agreement. However, if the order is made in Hong Kong, its enforcement may be limited to Hong Kong’s jurisdiction. In cases involving cross-border issues (e.g., freezing orders on bank accounts in Saudi Arabia), the efficacy of the Hong Kong court order may be limited without cooperation from local authorities.
+5. Strategic Considerations: Tribunal vs. Court
+The decision to go to court or to the tribunal isn’t always clear-cut:
+Court vs. Court: If assets or parties are located in multiple jurisdictions, the decision could involve multiple courts, making the process more complex. The choice may not be simply between the tribunal and one court, but between different national courts based on the enforcement and jurisdictional rules in each.
+Practical Considerations: If urgent relief is needed and a tribunal cannot act quickly enough, seeking interim measures from the court may be necessary. However, if the tribunal is already engaged, it may be more efficient to work within its framework to avoid complications or delays.
+6. Conclusion
+Choosing whether to go to the tribunal or the court for interim relief depends on various factors, including jurisdiction, urgency, and the specific rules governing the arbitration process. While courts offer powerful enforcement, tribunals may offer quicker, more specialized relief, especially if you can keep the proceedings confidential or surprise the opposing party. It’s essential to balance these considerations based on the specific circumstances of your case.
+II. If a court, which court?
+A. Hong Kong
+Interim measures are also available from the Hong Kong courts in support of arbitration.
+The Arbitration Ordinance (Cap. 609) makes it clear that the jurisdiction of the courts to grant interim measures exists in addition to the jurisdiction of the Tribunal and requesting such measures from court does not invalidate the arbitration agreement.
+Section 21 of the Arbitration Ordinance (Art. 9 UNCITRAL Model Law) (Arbitration agreement and interim measures by court):
+It is not incompatible with an arbitration agreement for a party to request, before or during arbitral proceedings, from a court an interim measure of protection and for a court to grant such measure.
+B. Overseas arbitrations
+The availability of interim measures before the Hong Kong courts extends to arbitrations taking place outside of Hong Kong.
+Section 45(2) of the Arbitration Ordinance:
+On the application of any party, the Court may, in relation to any arbitral proceedings which have been or are to be commenced in or outside Hong Kong, grant an interim measure.

@@ -1,89 +1,43 @@
-(Example: Stopping the sale of a disputed building.)
-Sale of Goods: Order the sale of goods that might spoil or lose value if they wait too long.
-(Example: Selling perishable goods like fresh fruits before they rot.)
-Interim Injunction: Temporarily stopping a party from doing something harmful.
-(Example: Stopping a company from using a secret formula during the arbitration.)
-Appointment of Receiver: Appointing someone (a “receiver”) to manage property or a business during the dispute.
-(Example: Appointing a receiver to run a hotel while two business partners are fighting over ownership.)
-III. Injunctions
-A. Introduction
-1. What is an injunction?
-At a high level, an injunction is:
-An order from a court or a tribunal
-That requires or prevents a person or company from doing or not doing something.
-An order restraining a person from beginning or continuing an action threatening or invading the legal right of another, or compelling a person to carry out a certain act.
-There are two main types:
-A prohibitory injunction prevents the doing or continuation of an act that allegedly interferes with another’s legal rights.
-A mandatory injunction requires someone to take positive action.
-Note: When granted by the Tribunal, an injunction only binds the parties to the arbitration agreement but not third parties. A court can hold a party that fails to follow an injunction in contempt of court. The Tribunal cannot do that.
-Other types of injunctions include: freezing orders, “quia timet” injunctions (to stop threats before harm happens), and others.
-In arbitration, everything is consensual—parties have agreed to be bound by the arbitration process. Therefore, a tribunal-ordered injunction can only bind the parties to the arbitration agreement, not third parties.
-If you need to bind a third party (someone not bound by the arbitration agreement), you would likely need to seek relief from a court directly, rather than through the tribunal.
-2. Court vs. Tribunal
-A key distinction between court injunctions and tribunal injunctions lies in enforcement.
-If a party disobeys a tribunal injunction, the tribunal has no power to hold the party in contempt.
-In contrast, a court order, even though civil in nature, can be enforced through contempt proceedings, potentially resulting in imprisonment.
-Thus, a court-issued injunction generally has more “bite” than one issued by a tribunal.
-B. Requirements for Granting an Injunction
-1. Discretionary Jurisdiction
-The power to grant an injunction is discretionary.
-The court or tribunal will weigh the elements and determine whether the applicant has justified the need for an injunction on the balance of probabilities.
-Standard: “On the balance of probabilities” (i.e., more likely than not).
-2. Purpose: Preserving the Status Quo
-The primary purpose of an injunction is generally to preserve the status quo until the final resolution of the dispute.
-However, sometimes granting an injunction can actually decide the whole case early on.
-Example: Preventing the convening of a directors’ or shareholders’ meeting could determine the final outcome (e.g., the PCCW saga years ago).
-According to s. 36 Arbitration Ordinance – Art. 17A of UNCITRAL Model Law, the party applying for interim measures has to satisfy the Tribunal that:
-Harm caused by counterparty:
-not adequately reparable by an award of damages;
-substantially outweighs the harm that is likely to result to the party against whom the measure is directed.
-Reasonable possibility that applicant succeeds on merits of claim (however, the Tribunal retains full discretion).
-3. Interim vs. Final Effect
-Some injunctions are clearly interim (e.g., freezing orders over assets pending litigation).
-Others, though formally interim, may effectively provide a final remedy.
-C. Legal Test for Court-Granted Injunctions
-Requirements for an interlocutory injunction are set out in the seminal case American Cyanamid Co v Ethicon Ltd (1975) AC 396 – three essential conditions must be satisfied:
-Three Conditions to Satisfy
-Serious Issue to be Tried
-This is a low threshold. The court only examines if there is a serious question to be tried — not a detailed investigation of prospects of success. Courts cannot resolve factual conflicts at this stage, as there is no cross-examination.
-Consequently, it is usually very difficult to oppose an injunction by arguing there is no serious issue.
-Adequacy of Damages
-Injunctions will not be granted if damages would be an adequate remedy.
-Example:
-If someone seeks an injunction to stop the sale of 2,000 HSBC shares, the court may refuse because:
-HSBC shares are readily available on the market.
-Damages could easily compensate for any loss.
-In contrast:
-If a party breaches a contract to sell a unique item, such as a Ming dynasty vase, damages may not be adequate.
-The unique nature of the asset makes an injunction more appropriate.
-Balance of Convenience
-The harm caused to the applicant if the injunction is not granted must substantially outweigh the harm to the respondent if the injunction is granted.
-This consideration often tips the balance in deciding whether or not to award the injunction.
-In addition, the applicant usually has to provide an undertaking to pay damages if the injunction is found to have been improperly obtained.
-1
-💡 Contrast with final injunction – different tests – why? Consider sections 16-18 of the Arbitration Ordinance.
-D. Statutory Framework: Arbitration Ordinance
-1. Section 36: Conditions for Tribunal-Ordered Interim Measures
-Under Section 36 of the Arbitration Ordinance: There must be a reasonable possibility that the applicant will succeed on the merits.
-It is crucial to understand that:
-This is merely a provisional view at the application stage.
-It does not bind the tribunal’s final adjudication on the substantive dispute.
-⚡ Important:
-Section 36 criteria do not apply when interim measures are sought from the court under Section 5.
-Different legal tests govern court applications and tribunal applications — care must be taken to apply the correct standard.
-2. Court-Ordered Interim Measures (Section 45)
-Section 45 governs the Hong Kong Court’s ability to grant interim measures in support of arbitration proceedings.
-These measures can be granted whether the arbitration is commenced or yet to be commenced, and whether inside or outside Hong Kong.
-However, there are limits: The arbitral award must be one that can be enforced in Hong Kong—whether under the Arbitration Ordinance or other laws.
-Section 45(5) of the Arbitration Ordinance
-In relation to arbitral proceedings which have been or are to be commenced outside Hong Kong, the Court may grant an interim measure under subsection (2) only if—
-(a) the arbitral proceedings are capable of giving rise to an arbitral award (whether interim or final) that may be enforced in Hong Kong under this Ordinance or any other Ordinance; and
-(b) the interim measure sought belongs to a type or description of interim measure that may be granted in Hong Kong in relation to arbitral proceedings by the Court.
-To seek assistance from the Hong Kong courts in aid of arbitration, two conditions must be satisfied:
-The arbitral proceedings must be capable of giving rise to an award that may be enforced under the Arbitration Ordinance or any other ordinance.
-The type of interim measure sought must be one that the court itself has jurisdiction to grant.
-In simple terms:
-You can only ask the Hong Kong courts for help in arbitration matters if the courts already have the power to grant that type of order. It must be a remedy recognized under Hong Kong law.
-For example, if your arbitration is seated in a foreign jurisdiction that recognizes a very unusual type of property transfer, you cannot expect the Hong Kong courts to enforce that kind of order if it’s unfamiliar to Hong Kong law.
-This is a jurisdictional limitation.
-See: Onwel Sales Limited v Sketchers SARL [2021] HKCFI 790 at §16
+In international arbitration, arbitrators hold a significant responsibility to fulfill their mandate by rendering an award. This obligation underscores the importance of continuity and reliability in the arbitration process while also addressing the potential situations that may lead to an arbitrator’s resignation.
+在国际仲裁中，仲裁员承担着通过作出裁决来履行其职责的重大责任。这一义务强调了仲裁过程中连续性和可靠性的重要性，同时也解决了可能导致仲裁员辞职的潜在情况。
+Arbitrators are expected to commit to their roles and see their tasks through to completion. According to the AAA/ABA Code of Ethics, Canon I(H), once an arbitrator has accepted an appointment, they should not withdraw or abandon their post unless forced by unforeseen circumstances that make it impossible or impracticable to continue. This principle ensures that arbitrators remain dedicated to their role, thereby upholding the integrity and consistency of the arbitration process.
+仲裁员应致力于履行自己的职责并完成其任务。根据 AAA/ABA 道德准则 Canon I(H)，仲裁员一旦接受任命，就不得撤回或放弃其职位，除非由于不可预见的情况而导致无法或不切实际地继续担任仲裁员。这一原则确保仲裁员始终尽职尽责，从而维护仲裁过程的完整性和一致性。
+Resignation Permitted by National Laws and Institutional Rules
+Although arbitrators are generally expected to complete their mandate, national laws and institutional rules do permit resignation. Such resignation may require the consent of national courts or the arbitral institution. This flexibility allows arbitrators to step down when necessary while still maintaining proper oversight and procedural fairness.
+尽管仲裁员通常应该完成其职责，但国家法律和机构规则确实允许辞职。此类辞职可能需要得到国家法院或仲裁机构的同意。这种灵活性允许仲裁员在必要时下台，同时仍保持适当的监督和程序公平。
+个人情况发生重大变化
+There are instances where an arbitrator may need to resign due to significant changes in personal circumstances, such as illness, incapacity, or the emergence of a conflict of interest. Under the UNCITRAL Model Law, Article 14(1) , an arbitrator’s mandate terminates if they become de jure or de facto unable to perform their functions or fail to act without undue delay. This provision ensures that the arbitration process remains fair and efficient, even if an arbitrator cannot continue.
+在某些情况下，仲裁员可能因个人情况发生重大变化（例如生病、丧失行为能力或出现利益冲突）而需要辞职。根据《贸易法委员会示范法》第 14(1) 条，如果仲裁员在法律上或事实上无法履行其职责或未能无不当拖延地行事，则其授权终止。该规定确保即使仲裁员无法继续仲裁，仲裁程序仍保持公平和高效。
+Challenges to Arbitrator Appointments
+Arbitrators sometimes face challenges to their appointments. Some choose to resign in response to these challenges, while others defend their position. It is crucial to strike a delicate balance in these situations to avoid antagonizing the tribunal, thus ensuring that the arbitrator’s duties are executed without bias or disruption. This balance helps maintain the tribunal’s credibility and the arbitration’s overall effectiveness.
+仲裁员的任命有时会面临挑战。一些人选择辞职来应对这些挑战，而另一些人则捍卫自己的立场。在这些情况下保持微妙的平衡至关重要，以避免与仲裁庭对抗，从而确保仲裁员在不带偏见或干扰的情况下履行职责。这种平衡有助于维持仲裁庭的公信力和仲裁的整体有效性。
+The obligation of international arbitrators to complete their mandate encompasses a commitment to seeing their role through to the end while allowing for resignation under specific, justifiable circumstances. This balance between dedication and flexibility is essential for maintaining the fairness, integrity, and efficiency of the international arbitration process. Understanding these aspects helps all parties involved in arbitration appreciate the responsibilities and challenges faced by arbitrators, contributing to a more robust and trustworthy dispute resolution mechanism.
+国际仲裁员完成其任务的义务包括承诺将其角色发挥到底，同时允许在特定、合理的情况下辞职。这种奉献精神和灵活性之间的平衡对于维持国际仲裁程序的公平、诚信和效率至关重要。了解这些方面有助于参与仲裁的各方认识到仲裁员所面临的责任和挑战，有助于建立更加健全和值得信赖的争议解决机制。
+国际仲裁员不遵守规定的补救措施和处罚概述
+In the field of international arbitration, arbitrators are expected to adhere strictly to their duties and obligations. Various jurisdictions have established remedies and penalties for arbitrators who fail to meet these expectations, ensuring accountability and maintaining the integrity of the arbitration process.
+在国际仲裁领域，仲裁员应当严格履行自己的职责和义务。各个司法管辖区对未能满足这些期望的仲裁员制定了补救措施和处罚措施，以确保问责制并维护仲裁程序的完整性。
+国际仲裁员不遵守义务的补救措施
+民事责任
+In Serious Cases : Arbitrators can face civil liability when their non-compliance significantly affects the arbitration process. For example, the Austrian ZPO (§594(4)) holds arbitrators accountable for damages caused by a failure or delay in fulfilling their obligations. 严重情况下：当仲裁员不遵守规定严重影响仲裁程序时，可能会面临民事责任。例如，奥地利 ZPO（第 594(4) 条）要求仲裁员对因未能或延迟履行其义务而造成的损害承担责任。
+Specific Jurisdictions : 具体管辖范围：
+The Italian Code of Civil Procedure (Art. 813(2)) makes arbitrators liable for damages if they miss deadlines or abandon their roles without just cause. 《意大利民事诉讼法》（第 813(2) 条）规定，如果仲裁员错过最后期限或无正当理由放弃其职责，则须承担损害赔偿责任。
+The Portuguese Law on Voluntary Arbitration (Art. 12(3)) and Argentine National Code of Civil and Commercial Procedure (Arts. 745, 756) emphasize the arbitrator’s responsibility for damages due to non-performance. 葡萄牙自愿仲裁法（第 12(3) 条）和阿根廷国家民事和商事程序法典（第 745、756 条）强调仲裁员对因不履行职责而造成的损害承担责任。
+According to the Lebanese New Code of Civil Procedure (Art. 769(3)), arbitrators can be held liable if they resign without serious grounds. 根据黎巴嫩新民事诉讼法（第 769（3）条），仲裁员如果无正当理由辞职，可能要承担责任。
+丧失国际仲裁员获得报酬的权利 Loss of International Arbitrator’s Right to Remuneration
+Forfeiture of Fees : 没收费用：
+Failure to carry out responsibilities can result in the forfeiture of fees, a remedy which serves as a potent deterrent against negligence or misconduct. 不履行责任可能会导致费用被没收，这是一种对疏忽或不当行为起到有效威慑作用的补救措施。
+Counterbalancing Immunities : This forfeiture can balance any immunities that arbitrators may have. For instance, under the English Arbitration Act, 1996 (§24(4)), and the Singapore Arbitration Act (§16(4)), courts have the discretion to order the repayment of fees if an arbitrator is removed. 平衡豁免权：这种没收可以平衡仲裁员可能拥有的任何豁免权。例如，根据《1996 年英国仲裁法》(§24(4)) 和《新加坡仲裁法》(§16(4))，如果仲裁员被免职，法院有权酌情下令偿还费用。
+Global Examples : 全球示例：
+The Indian Arbitration and Conciliation Act (Art. 13(6)) allows the court to decide an arbitrator’s fee entitlement if an arbitral award is set aside. 《印度仲裁与调解法》（第 13(6) 条）允许法院在仲裁裁决被撤销的情况下决定仲裁员的费用权利。
+The Israeli Arbitration Law (Art. 34) provides that courts can determine whether arbitrators are entitled to remuneration or require repayment upon their removal. 《以色列仲裁法》（第 34 条）规定，法院可以决定仲裁员是否有权获得报酬或在被解职后要求偿还。
+These remedies and penalties ensure that arbitrators remain accountable and that the arbitration process remains fair and efficient, protecting the interests of all parties involved.
+这些补救措施和处罚确保仲裁员继续承担责任，并确保仲裁过程保持公平和高效，保护所有相关方的利益。
+国际仲裁员的终止和罢免
+The effectiveness of international arbitration can be greatly influenced by the performance and conduct of the arbitrator(s). Both termination and removal mechanisms are essential to maintaining the integrity and fairness of the arbitration process. Here, we explore the key points regarding the termination of an arbitrator’s contract and the removal of an arbitrator from their role.
+国际仲裁的有效性很大程度上取决于仲裁员的表现和行为。终止和移除机制对于维护仲裁过程的完整性和公平性至关重要。在此，我们探讨有关终止仲裁员合同和解除仲裁员职务的要点。
+Termination of International Arbitrator’s Contract
+Arbitrators can face termination if they fail to meet their contractual or other obligations. Unlike removal by a national court or arbitral institution, termination by consent of both parties does not necessitate an external decision. For instance, in Hong Kong under Section 27 of the Arbitration Ordinance, any party may request the termination of an arbitrator’s mandate via the court or HKIAC. The immediate effect of such termination is the invalidation of the arbitrator’s contract and the cessation of future monetary remuneration.
+如果仲裁员未能履行合同或其他义务，他们可能会面临终止。与国家法院或仲裁机构的解除不同，经双方同意的终止不需要外部决定。例如，在香港，根据《仲裁条例》第 27 条，任何一方均可通过法院或香港国际仲裁中心请求终止仲裁员的委任。此类终止的直接后果是仲裁员合同无效并停止未来的货币报酬。
+Removal of International Arbitrator 罢免国际仲裁员
+An arbitrator’s inability to fulfill their mandate can result in their removal by a national court or the appointing arbitration institution. Relevant provisions include:
+仲裁员无法履行其职责可能会导致其被国家法院或指定仲裁机构免职。相关规定包括：

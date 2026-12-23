@@ -1,43 +1,66 @@
-最后，虽然保密性是许多争议方最关心的问题，但仲裁通常比法庭诉讼提供更多的隐私。然而，值得注意的是，这种保密性并不是绝对的，特别是在执行阶段，如果败诉方未能履行裁决，可能需要诉诸当地法院。
-In summary, international arbitration serves as a vital and effective alternative to litigation, providing a range of advantages that cater to the needs of parties engaged in cross-border disputes.
-综上所述，国际仲裁是诉讼的重要而有效的替代方案，具有一系列优势，可以满足跨境争议当事人的需求。
-仲裁的劣势 Disadvantages of International Arbitration
-International arbitration, while often preferred for its various advantages, does have significant disadvantages that parties must consider. One primary concern is the competence of arbitrators. In some cases, arbitrators may lack the necessary expertise in the specific legal or technical areas pertinent to the dispute, which can adversely affect the quality of the decision made.
-国际仲裁虽然因其各种优点而常常受到青睐，但也有当事人必须考虑的重大缺点。其中一个主要问题是仲裁员的能力。在某些情况下，仲裁员可能缺乏与争议相关的特定法律或技术领域的必要专业知识，这可能会对决策的质量产生不利影响。
-Another issue is the availability of qualified arbitrators. A limited pool can create delays and prolong the resolution process, potentially leading to dissatisfaction among the parties involved. This ties into broader concern regarding the legal experience of arbitrators. While many arbitrators are well-versed in general arbitration practice, some may not have adequate training or experience in specialized fields, potentially impacting the arbitration’s outcome.
-另一个问题是合格仲裁员的可用性。有限的资源池可能会造成延误并延长解决过程，可能会导致有关各方的不满。这与对仲裁员法律经验的更广泛关注有关。虽然许多仲裁员精通一般仲裁实践，但有些仲裁员可能在专业领域没有足够的培训或经验，这可能会影响仲裁结果。
-The process can also become overly formal , resulting in a procedural atmosphere that resembles traditional litigation instead of being the more flexible alternative many parties seek. As a result, the arbitration can become time-consuming , leading to prolonged disputes that drain resources.
-该过程也可能变得过于正式，导致类似于传统诉讼的程序氛围，而不是许多当事方寻求的更灵活的替代方案。因此，仲裁可能会变得耗时，导致纠纷旷日持久，耗尽资源。
-Moreover, the costs associated with arbitration can be substantial. Expensive arbitrators’ fees, combined with administrative costs and potential delays, can lead to an overall financial burden for the parties involved.
-此外，与仲裁相关的费用可能很高。昂贵的仲裁员费用，加上行政成本和潜在的延误，可能会给相关各方带来整体经济负担。
-Variability in procedure is another significant drawback, as differing arbitration rules can create unpredictability. The facilities used for arbitration may not always meet the necessary standards, which can hinder the effectiveness and comfort of the proceedings.
-程序的可变性是另一个重大缺点，因为不同的仲裁规则可能会产生不可预测性。用于仲裁的设施可能并不总是符合必要的标准，这可能会影响仲裁程序的有效性和舒适性。
-Arbitrators also possess limited powers compared to judges, which can restrict their ability to enforce decisions or implement remedies effectively. Finally, the lack of precedent in arbitration means that decisions typically do not create binding guidelines for future disputes, resulting in uncertainty for parties involved in similar issues down the line.
-与法官相比，仲裁员的权力也有限，这可能会限制他们有效执行裁决或实施补救措施的能力。最后，仲裁缺乏先例意味着裁决通常不会为未来的争议制定具有约束力的指导方针，从而导致参与类似问题的各方产生不确定性。
-Overall, while international arbitration serves as a viable option for dispute resolution, these disadvantages warrant careful consideration by parties before proceeding with arbitration as a preferred method.
-总体而言，虽然国际仲裁是解决争议的可行选择，但各方在将仲裁作为首选方法之前需要仔细考虑这些缺点。
-国际商事仲裁法律框架 Legal Framework for International Commercial Arbitration
-International commercial arbitration operates within a complex, multi-tier legal framework designed to provide a comprehensive and effective dispute resolution mechanism. This framework ensures that arbitration is conducted consistently across various jurisdictions while allowing flexibility to cater to specific needs of international commercial transactions.
-国际商事仲裁在复杂的多层法律框架内运作，旨在提供全面有效的争议解决机制。该框架确保仲裁在不同司法管辖区一致进行，同时允许灵活地满足国际商业交易的特定需求。
-The framework is composed of three main components:
-该框架由三个主要组件组成：
-International Arbitration Conventions 国际仲裁公约 :
-The cornerstone of international arbitration, these conventions facilitate the enforcement of arbitration agreements and arbitral awards across borders. The most prominent example is the New York Convention , which has been ratified by 157 states and plays a pivotal role in promoting the recognition and enforcement of international arbitral awards. 这些公约是国际仲裁的基石，促进仲裁协议和仲裁裁决的跨境执行。最突出的例子是《纽约公约》，该公约已得到 157 个国家的批准，在促进国际仲裁裁决的承认和执行方面发挥着举足轻重的作用。
-National Arbitration Legislation 国家仲裁立法：
-Individual countries enact their own arbitration laws, which govern how arbitration is conducted within their jurisdiction. Key examples include the UNCITRAL Model Law and the Federal Arbitration Act (FAA) in the United States. These laws provide a legal framework for arbitration proceedings, ensuring that they adhere to international standards while addressing local legal specifics. 各个国家/地区制定自己的仲裁法，规定仲裁在其管辖范围内的进行方式。主要例子包括《贸易法委员会示范法》和美国的《联邦仲裁法》（FAA）。这些法律为仲裁程序提供了法律框架，确保仲裁程序遵守国际标准，同时解决当地法律细节。
-Institutional Arbitration Rules 机构仲裁规则：
-Various arbitration institutions (e.g., the International Chamber of Commerce (ICC), Singapore International Arbitration Centre (SIAC), American Arbitration Association (AAA/ICDR), Permanent Court of Arbitration (PCA), and United Nations Commission on International Trade Law (UNCITRAL)) have developed their own set of procedural rules. These rules outline how arbitration proceedings should be managed, providing parties with a structured and reliable approach to resolving disputes. 各仲裁机构（如国际商会（ICC）、新加坡国际仲裁中心（SIAC）、美国仲裁协会（AAA/ICDR）、常设仲裁法院（PCA）、联合国国际贸易法委员会（UNCITRAL）））制定了自己的一套程序规则。这些规则概述了仲裁程序应如何管理，为当事人提供结构化且可靠的解决争议的方法。
-The arbitration agreement, which incorporates specific institutional arbitration rules, forms the foundation of the arbitration process. This agreement allows parties to predetermine various aspects of the arbitration, such as the choice of applicable laws, the arbitration forum, and the selection of arbitrators.
-仲裁协议包含具体的机构仲裁规则，构成仲裁程序的基础。该协议允许双方预先确定仲裁的各个方面，例如适用法律的选择、仲裁地和仲裁员的选择。
-By combining these elements, the contemporary legal framework for international commercial arbitration ensures that disputes are resolved in a fair, efficient, and enforceable manner, reflecting the needs of global commerce.
-通过结合这些要素，当代国际商事仲裁的法律框架确保以公平、高效和可执行的方式解决争议，反映了全球商业的需求。
-国际仲裁条约
-International arbitration conventions form the backbone of the international dispute resolution framework, each offering unique provisions that enhance the efficiency, neutrality, and enforceability of arbitration decisions.
-国际仲裁公约构成了国际争议解决框架的支柱，每个公约都提供了独特的条款，以提高仲裁决定的效率、中立性和可执行性。
-1958 年纽约公约 New York Convention of 1958
-The New York Convention is recognized as the first comprehensive legal framework for international arbitration. It replaced the Geneva protocol and convention, abolishing the double exequatur requirement, which mandated that an award be first enforced where it was made before being enforced elsewhere. This innovation significantly reduced costs and procedural burdens. Furthermore, the New York Convention shifts the burden of proof to the party resisting enforcement, promoting fairness and efficiency. It is the anchor law for the UNICTRAL Model Law and is vital for the recognition and enforcement of international arbitration agreements and awards.
-《纽约公约》被公认为第一个全面的国际仲裁法律框架。它取代了《日内瓦议定书》和《日内瓦公约》，废除了双重执行令要求，该要求规定裁决必须首先在作出的地方执行，然后再在其他地方执行。这项创新显着降低了成本和程序负担。此外，《纽约公约》将举证责任转移给了抵制执行的一方，促进了公平和效率。它是《联合国国际贸易法委员会示范法》的基础法，对于国际仲裁协议和裁决的承认和执行至关重要。
-1975 年美洲公约（巴拿马公约）Inter-American Convention (Panama Convention) 1975
-The Panama Convention, ratified by the United States and most South and Central American nations, mirrors the New York Convention with some differences. Notably, if parties do not specify any arbitration rules, the Inter-American Commercial Arbitration Commission rules will govern the proceedings, ensuring a structured framework for dispute resolution in the Americas.
-美国和大多数南美洲和中美洲国家批准的《巴拿马公约》与《纽约公约》相似，但存在一些差异。值得注意的是，如果当事人未指定任何仲裁规则，则美洲商事仲裁委员会的规则将管辖诉讼程序，从而确保美洲争议解决的结构化框架。
-1961 年欧洲国际商事仲裁公约 European Convention on International Commercial Arbitration 1961
+3.3. 服务和内容许可。我们授予您有限的、可撤销的、非独占的、不可再许可且不可转让的许可，以仅按照本协议中的规定使用我们向您提供的服务。除非本协议明确允许，否则未经我们或适用权利持有人事先明确的书面许可，您不得出于任何目的复制、分发、改编、修改、翻译、创建衍生作品、发布或以其他方式使用服务或 Sketchfab 内容的任何部分。未经我们或适用权利持有人事先明确书面许可，严禁对服务或 Sketchfab 内容进行任何商业利用。
+3.4 软件。与服务相关的所有软件和软件即服务（SAAS）（“软件”）均为我们或第三方专有，除非行使前述许可授予可能需要，否则任何使用、再分发，禁止销售、反编译、逆向工程、反汇编、翻译或将此类软件还原为人类可读的形式。您同意我们可以随时自行决定更新软件，恕不另行通知，并且本协议将适用于任何更新版本。
+（三）用户限制和义务
+对我们来说，重要的是必须安全地、合法地使用服务，以便所有用户都能享受服务。您同意您不会使用服务来：
+反编译、反汇编、逆向工程、复制、转移或以其他方式使用服务、Sketchfab 内容和用户内容，本协议允许的情况除外；
+宣扬任何非法活动，或主张、宣扬或协助任何非法行为；
+侵犯他人的合法权利（包括公开权和隐私权）或包含任何可能导致适用法律或法规规定的民事或刑事责任或可能与本协议和我们的隐私政策相冲突的材料；
+传播任何色情、非人性、威胁、骚扰、诽谤、仇恨、有害、诽谤、种族主义、仇外或非法的材料或内容；
+传输任何不适合家庭或仅适合 13 岁以上受众的材料或内容，除非此类内容被适当标记为“受限”并符合 Sketchfab 受限内容政策；
+传输任何试图虚假陈述或以其他方式歪曲您的身份或与个人或实体的关系的材料或内容；
+传输宣扬、提供或涉及有关非法活动的指导信息或宣扬针对任何个人或团体的人身伤害或伤害的材料或内容；
+传输或以其他方式提供任何未经请求或未经授权的广告、促销材料、“垃圾邮件”、“垃圾邮件”、“连锁信”、“传销”或任何其他形式的招揽；
+传播或鼓励传播任何可能侵犯第三方知识产权或其他权利（包括商标、版权、专利或形象权）的材料，或者以其他方式构成或宣传假冒材料或商品的材料；
+以以下方式使用服务：（a）可能中断、暂停、减慢或阻碍服务的连续性，（b）构成入侵或试图闯入服务或 Sketchfab 的计算机或网络系统，（c）将转移服务的系统资源，（d）可能对服务的基础设施造成不成比例的负载，并且（e）构成对服务或 Sketchfab 计算机或网络系统的安全和身份验证措施的攻击；
+侵入第三方的计算机系统，从事任何可能损坏、控制、干扰或拦截第三方计算机系统的全部或部分并侵犯其完整性或安全性的活动，或以其他方式向第三方的信息系统传输有害的材料或内容（包括但不限于病毒、蠕虫、木马）；
+以其他方式将服务用于其设计目的之外的目的；
+除非本协议明确允许，否则收集、聚合、挖掘、抓取或以其他方式使用任何 Sketchfab 内容或用户内容，用于发布、销售、分发或以其他方式将内容提供给他人使用、下载或复制；或者
+收集、聚合、挖掘、抓取或以其他方式使用 NoAI 内容（i）在生成 AI 程序使用的数据集中；（ii）开发生成式人工智能程序；（iii）作为生成人工智能程序的输入。
+用户不得修改 Sketchfab 查看器的设计或外观（例如，在嵌入或屏幕截图中），除非使用 Sketchfab 提供的可用嵌入自定义选项和“查看器 API”方法，并根据用户计划（基本、专业、高级、企业）。除高级版和企业版外，所有计划均禁止所有用户删除、隐藏或更改 Sketchfab 徽标水印。
+一般情况下，我们不会限制自助账户（免费、专业版、高级）的流量消耗，也不收取额外费用。但是，本政策须遵守合理使用原则：如果您的总流量使用量（所有型号）在任何日历月内高于我们平台上自助服务用户的 99%，我们可能会酌情对超额流量收取费用。要求您升级到更合适的计划，或在提前书面通知后终止您的账户。如果您的帐户出现这种情况，我们团队的人员将与您联系以了解后续步骤。大多数账户从未达到此阈值。
+您同意立即通知 Sketchfab 与您使用服务上传的用户内容相关的任何法律投诉、索赔或诉讼。
+四、UE
+1
+2
+📌 网站链接：https://www.unrealengine.com/marketplace/zh-CN/store
+用户协议：https://dev.epicgames.com/zh-CN/services/terms/agreements
+（一）所获得的授权
+不可再许可、可终止、非排他性、免特许权使用费的许可
+允许的使用范围：
+（a）在内部使用 Epic 材料评估与您的视频游戏相关的服务；
+（b）使用 Epic 材料将服务整合到与您的视频游戏相关的应用程序中，包括通过将可分发代码整合到您的视频游戏中；
+以及（c）向受最终用户许可协议约束的最终用户分发可分发代码（以目标代码格式并入，且仅作为您的视频游戏不可分割的一部分），该最终用户许可协议明确否认与 Epic 材料相关的任何陈述、保证、条件和责任。
+许可后，知识产权依旧属于 Epic
+集成在您的视频游戏中的可分发代码中的所有知识产权仍归 Epic 所有
+（二）限制
+您不得、也不得允许任何第三方：
+（a）访问服务或 Epic 材料，除非通过 SDK、开发者门户，或经 Epic 明确授权；
+（b）将 SDK 用于与您的视频游戏无关的任何应用程序或软件；
+（c）将 SDK 与受许可约束的任何代码或其他内容组合、分发或以其他方式使用，从而直接或间接要求全部或部分 SDK 受本协议条款以外的任何条款的管辖。
+不能删除任何版权声明
+6.3.1. 您同意不删除或销毁附在任何 Epic 材料上的或其中或其上包含的任何版权声明、商标或其他专有或机密图例或标记，包括但不限于在与 SDK 相关的任何文件或材料上的任何版权声明、商标或其他专有或机密图例或标记。
+五、CGModel 模型网
+（一）获得授权
+游戏用途需要获得企业扩展授权，为非排他性的、非独家的、不可转让的、全球性的作品使用权利。
+权利包括：复制权、修改权、展览权、信息网络传播权。其他权利需进一步联系作者获得。
+下图为可直接选择的类型，选择“企业扩展授权”，然后直接拍下。
+无显示，不可直接选择的类型
+如图，上面无选项，则需要联系客服，由客服联系作者更改信息后再购买。
+六、TurboSquid
+（一）免版税
+除非另有说明，否则 TurboSquid 3D 模型是免版税的。这意味着，在购买 3D 模型后，您无需支付任何未来的付款（或支付进一步的版税），并且您可以永远在多个项目中使用 3D 模型。3D 模型许可证是关于您使用 TurboSquid 3D 模型的最终权威协议。为方便起见，我们提供了有用的摘要，但许可证本身始终是最终决定。
+如果您以公司实体的员工身份购买，则允许与公司实体的其他员工共享购买的 3D 模型。
+（二）游戏创作注意事项：
+仅在游戏中提供
+防止逆向工程
+七、3DCADBrowser
+所有下载资源都可以商用
+不得转售
+30 日全额退款
+八、3DExport
+存在基本许可证与扩展许可证
+商业游戏需要扩展许可证，费用为基本许可证费用的 4 倍
+免版税许可
+若模型存在免版税许可，则可用于商业目的
+九、3Dmodels
+可以在任何项目中使用

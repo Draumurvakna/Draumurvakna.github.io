@@ -1,0 +1,65 @@
+In Appellate Courts? Inconsistent outcomes?
+National laws approach jurisdictional issues:
+e.g. Qatari law views all jurisdictional challenges (if successful) as permanently removing the Tribunal’s jurisdiction – i.e. claim can never be resubmitted to arbitration
+III. Restrictions on Challenges
+A. Waiver
+May waive by failing to raise objections during the arbitration
+s11 AO / Art 4 Model Law
+A party who knows that any provision of this Law from which the parties may derogate or any requirement under the arbitration agreement has not been complied with and yet proceeds with the arbitration without stating his objection to such non-compliance without undue delay or, if a time-limit is provided therefor, within such period of time, shall be deemed to have waived his right to object.
+Non-compliance; actual knowledge; continued participation in the proceedings; and no objection was raised within a given time or with due diligence
+Gao Hai Yan - Not allowed to keep the point up one’s sleeve for later use
+B. Res judicata or issue estoppel
+Not allowed to re-litigate or re-arbitrate the same cause of action or issue between the same parties which has already been finally and conclusively determined by a court or tribunal of competent jurisdiction
+Yukos Capital S.A.R.L v OJSC Rosneft Oil Company , CA England, 2012➡️Different standards of public policy between The Netherlands and England
+C. Additional Challenges
+1. Question of Law
+AO Schedule 2, s 5 & 6
+Appeal can be made to Court in respect of a question of law
+Matters because: “The construction or interpretation of contract is traditionally classified as a point of law. As Lord Diplock pointed out in Pioneer Shipping Ltd v. BTP Tioxide Ltd. (The Nema) [1982] AC 724 at page 736, this classification is too well entrenched to be disturbed.” [Cheung JA in Chun Wo & Ors v Housing Authority]
+Leave is required under AO Sch 2 s.6. Leave is given where inter alia:
+The decision of the arbitral tribunal on the question is obviously wrong; or
+The question is one of general importance and the decision of the arbitral tribunal is at least open to serious doubt.
+If leave is given, the Court will decide under AO Sch 2 s. 5 the point of law again. If wrongly decided by Tribunal, it will remit the award to the Tribunal.
+2. Serious Irregularity
+AO Schedule 2, s. 4
+(2) Serious irregularity means an irregularity of one or more of the following kinds which the Court considers has caused or will cause substantial injustice to the applicant-
+(a) failure by the arbitral tribunal to comply with section 46;
+(b) the arbitral tribunal exceeding its powers (otherwise than by exceeding its jurisdiction);
+(c) failure by the arbitral tribunal to conduct the arbitral proceedings in accordance with the procedure agreed by the parties;
+(d) failure by the arbitral tribunal to deal with all the issues that were put to it;
+(e) any arbitral or other institution or person vested by the parties with powers in relation to the arbitral proceedings or the award exceeding its powers;
+(f) failure by the arbitral tribunal to give, under section 69, an interpretation of the award the effect of which is uncertain or ambiguous;
+(g) the award being obtained by fraud, or the award or the way in which it was procured being contrary to public policy;
+(h) failure to comply with the requirements as to the form of the award; or
+(i) any irregularity in the conduct of arbitral proceedings, or in the award which is admitted by the arbitral tribunal or by any arbitral or other institution or person vested by the parties with powers in relation to the arbitral proceedings or the award.
+Class 4 - Nuts and Bolts of Awards
+When dealing with a legal or arbitration case, the first question is: what exactly is in dispute?
+Is the issue procedural, or is it substantive?
+Even within a single claim, there can be multiple sub-issues that require separate analysis.
+Arbitrators often work with a list of issues that they must consider carefully when reaching a decision.
+I. Arbitrator’s Role
+A. Introduction
+1. What is an arbitrator’s main function?
+Render decisions to resolve disputes between the parties
+e.g. decisions on procedure, jurisdiction, interim applications and substance of the dispute
+The arbitrator is central to the arbitration process, not only as the ultimate decision-maker who delivers the final award, but also as a guardian of fairness throughout the proceedings. The arbitration process involves multiple intermediate decisions, such as procedural orders and interim applications. Key responsibilities of an arbitrator include:
+Managing the Arbitration Process: The arbitrator (or tribunal) must oversee the arbitration proceedings and ensure they unfold in a controlled and efficient manner.
+Addressing Jurisdictional Challenges: If there are disputes regarding the tribunal’s jurisdiction, the arbitrator has the responsibility to rule on such challenges.
+Handling Substantive and Procedural Matters: Throughout the arbitration, arbitrators address substantive issues raised by the parties as well as procedural issues, such as setting timelines and organizing hearings. For instance, in ICC arbitration the “reference for the first case” sets the procedural framework for the entire process.
+Deciding on Interim Applications: Interim measures might include decisions on asset preservation or other temporary orders intended to maintain the status quo while the arbitration progresses.
+Interim applications represent a vital category of non-final decisions within arbitration. Common Types of Interim Applications may include asset preservation orders (e.g., freezing shares) or other measures that “hold the ring” while the process unfolds. Such measures are not permanent but are nonetheless binding, often serving as a precursor to the final award. These applications are instrumental in maintaining fairness and preventing irreparable harm before a final ruling is issued.
+Occasionally, some decisions might blur the lines between full and interim resolutions, requiring the arbitrator to carefully discern whether an application is strictly temporary or part of a broader decision-making framework.
+2. Fundamental Duties of the Arbitrator
+AO s. 46, Model Law Art 18
+Arbitrators owe the following due process duties to the parties:
+To treat the parties with equality;
+To be independent;
+To act fairly and impartially, giving them a reasonable opportunity to present their case and to address the case of their opponent;
+To use procedures appropriate for the particular case, avoiding unnecessary delays and expenses, and providing fair means for resolving the dispute.
+Ensuring Fair Party Participation
+A fundamental principle in arbitration is that parties must be afforded a reasonable opportunity to submit their evidence and arguments. Even in cases where one party, such as a respondent, may fail to engage—as illustrated by a scenario where the respondent did not address key payment issues—the arbitrator cannot simply disregard the matter. Instead, a fair process requires setting up clear procedures that allow both sides to make submissions. This ensures that non-engagement by one party does not automatically simplify or prejudice the decision-making process.
+Establishing Procedural Timetables
+To guarantee fairness, it is common practice to establish uniform time frames for submissions. For example, both parties may be given an identical period—such as four weeks—to present their evidence. Some arbitration tribunals further enhance efficiency by employing a consolidated timetable, where all parties adhere to a single, clearly defined schedule. This method supports orderly governance of the arbitration process and ensures that all decisions are made in accordance with the rules chosen by the parties, strictly following the agreed procedural framework without arbitrary timing adjustments.
+​
+3. On what do arbitrators base their decisions?
+The relevant contracts

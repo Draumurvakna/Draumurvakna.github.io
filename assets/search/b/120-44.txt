@@ -1,0 +1,95 @@
+Article 17J of Model Law
+A court shall have the same power of issuing an interim measure in relation to arbitration proceedings, irrespective of whether their place is in the territory of this State, as it has in relation to proceedings in courts. The court shall exercise such power in accordance with its own procedures in consideration of the specific features of international arbitration
+Jurisdictions based on the model law: Australia, New Zealand, Germany, Greece, Norway, Singapore and Hong Kong.
+Care required A jurisdiction may only enact parts of the model law. See section 45(1) of the Arbitration Ordinance.
+C. Jurisdiction by jurisdiction approach required
+Jurisdiction
+Court Support for Interim Measures
+Conditions
+Hong Kong
+Strong, permissive environment for interim measures.
+Hong Kong courts can issue interim measures even if the arbitration is seated elsewhere.
+Ireland
+Unclear.
+Uncertainty over whether Irish courts will support foreign arbitration.
+PRC
+Limited.
+Only allows interim measures if the arbitration is seated in Hong Kong.
+Australia/New Zealand
+Supportive (Model Law applies).
+Courts generally uphold interim measures under the Model Law.
+Germany
+Supportive (Model Law applies).
+Same as Australia/New Zealand; favorable to international arbitration.
+England and Wales
+Restricted.
+Requires urgency or tribunal permission for court intervention.
+1. Challenges in Seeking Court Orders in Different Jurisdictions
+The choice of jurisdiction is crucial when seeking interim measures, especially in cases where the arbitration is seated in one country, but you need to seek relief in another jurisdiction. The relationship between the arbitration and the location of the relief needed can create complications.
+Hong Kong Example:
+Hong Kong law provides permissive language (Section 452 of the Arbitration Ordinance) that allows the Hong Kong courts to issue interim measures for arbitrations seated elsewhere, like in LCIA arbitration.
+This is beneficial if you want to obtain relief in Hong Kong, even though the arbitration itself is seated elsewhere. However, this permissive language is not universally available in all jurisdictions.
+Irish Example:
+In a case involving Ireland, the question arose whether Irish courts would grant interim measures in support of a seat of arbitration located elsewhere.
+The situation was unclear, and whether relief could be granted before the arbitration was even initiated remained ambiguous. This highlights the importance of understanding the specific legal environment of the jurisdiction involved.
+PRC Example:
+The People’s Republic of China (PRC) provides another challenge. The PRC will only entertain an application for interim relief if the arbitration is seated in Hong Kong. This illustrates how certain jurisdictions may only support measures when the arbitration is conducted under specific conditions (such as Hong Kong’s status as the seat of arbitration).
+2. Global Support for Interim Measures: The Model Law
+The UNCITRAL Model Law (Article 17J) plays a significant role in jurisdictions that have adopted it. It grants courts the same powers to issue interim measures as they would in domestic proceedings.
+Countries that support interim measures under the Model Law:
+Jurisdictions such as Australia, New Zealand, Germany, and others that have adopted the Model Law are generally more permissive about granting interim relief in support of international arbitration.
+However, the effectiveness of interim relief is still jurisdiction-specific. Even within Model Law jurisdictions, local legal advice is essential to understand the full scope of what is possible.
+3. Jurisdictions with Ambiguities or Restrictions
+Some jurisdictions, such as England and Wales, have more restrictive conditions regarding interim measures.
+England and Wales:
+Section 43(3) of the Arbitration Act allows the court to issue orders to preserve evidence in arbitration-related matters, but this is not the same as the Model Law’s broad approach.
+Section 44 Arbitration Act 1996 (England & Wales)
+s. 44(3)
+If the case is one of urgency, the court may, on the application of a party or proposed party to the arbitral proceedings, make such orders as it thinks necessary for the purpose of preserving evidence or assets.
+Section 44(4) further restricts the circumstances under which court orders can be sought. If the matter is not urgent, permission from the tribunal is required, or the consent of the other parties is needed.
+s. 44(4)
+If the case is not one of urgency, the court shall act only on the application of a party to the arbitral proceedings (upon notice to the other parties and to the tribunal) made with the permission of the tribunal or the agreement in writing of the other parties.
+In practice, obtaining the consent of the opposing party can be nearly impossible, as they are typically the target of the relief. Hence, permission from the tribunal becomes crucial.
+Courts may be reluctant to grant relief without urgency, which is often subjective. What one party considers urgent, the court might not.
+4. Practical Considerations for Seeking Court Orders
+Urgency:
+Urgency plays a key role in determining whether a court will issue interim measures. However, urgency is often subjective, and it may be compared to how quickly a tribunal could act.
+If the tribunal can act more quickly than the court, the party seeking relief may need to reconsider whether court intervention is necessary.
+Perception by the Tribunal:
+Seeking interim relief from a court instead of the tribunal may negatively affect the tribunal’s view of the party’s commitment to arbitration. This could be perceived as bypassing the tribunal and could potentially harm the party’s position.
+Jurisdiction
+Usually law of the seat
+Arbitration agreement
+Governing laws
+Arbitration laws;
+Civil procedure laws
+Arbitration agreement;
+Rules of arbitral institutions;
+Arbitration laws
+Binding Power
+Parties + 3(rd) parties
+Only parties to arbitration agreement
+Advantages
+Ex parte“emergency” relief
+available;
+Specific interim measures such as Mareva injunctions, Anton Piller orders only available from Court.
+Ex parte“emergency relief available under most institutional rules;
+Confidentiality;
+After commencement of arbitral proceedings, the Tribunal arguably best placed to decide whether interim measure justified or simply tactical.
+III. Considerations for Choosing Court vs. Tribunal Relief
+A. Key Considerations for Seeking Relief in Court
+When considering whether to seek relief from a tribunal or a court, several factors must be considered, including:
+Jurisdiction of the Court:
+You must consider the relevant law of the jurisdiction where the court is located. This could be the law of the country where the arbitration is happening, or it could be the law of a third-party country.
+The court must accept jurisdiction based on the arbitration agreement, and you’ll need to follow the civil procedure rules in that jurisdiction for how applications are made.
+Binding Power:
+One significant advantage of seeking relief from a court is its binding power, which extends not just to the parties involved in the arbitration, but potentially to third parties as well.
+Courts can also issue injunctions, and other specific interim measures that may be difficult to obtain from a tribunal.
+Emergency Relief:
+Courts can often provide emergency relief more quickly than tribunals. Examples of this include freezing orders or injunctions.
+B. Tribunal Relief: A Different Approach
+While tribunals can provide relief, especially under institutional rules, there are some limitations:
+Speed of Relief:
+Tribunals may not always be able to act as quickly as courts, particularly in emergency situations.
+Confidentiality:
+One key advantage of going before a tribunal is that arbitration proceedings are typically confidential. If confidentiality is a critical factor, the tribunal may be the preferred venue for interim relief.

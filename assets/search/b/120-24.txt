@@ -1,0 +1,94 @@
+How disputes about the appointment itself will be resolved (e.g. court or arbitration).
+3. Fee Structure
+HKIAC: Offers both hourly rates (Schedule 2) and ad valorem rates (Schedule 3).
+ICC: Typically uses a scale based on the amount in dispute.
+E. Mode of Service
+“Mode of Service” refers to how legal documents (like claims, responses, evidence, etc.) are delivered between the parties and the tribunal during arbitration. This is important to ensure that everyone receives documents on time and can respond appropriately.
+Setting the “mode of service” means deciding how documents will be exchanged during arbitration—whether it’s through emails, secure portals, or even physical copies. Clear contact details and labelling systems help keep everything organized and ensure no party misses important information.
+1. Document Delivery Methods
+How documents will be served can be agreed upon at the start of the arbitration. Common methods include:
+Email: Fast, easy, and often the default method for communication.
+Document Portal: A secure, online place where parties can upload and access documents.
+It’s essential that all parties agree on the method(s) for document delivery to avoid delays or misunderstandings.
+2. Submission Format
+When it comes to how documents should be submitted, there are two main options:
+Hard Copies: Traditional physical copies of documents.
+Electronic-only Filings: More common nowadays, especially in institutional arbitrations, where all documents are submitted electronically (via email or a portal).
+3. Contact Details & Communication Methods
+It’s important to specify the contact details of the parties and their lawyers, so communication is clear and direct. Key things to include are:
+Non-participating parties: Even if a party isn’t actively participating in the arbitration, they should still receive notices and updates.
+Updating contact details: There should be a clear process for notifying other parties and the tribunal if contact details change.
+4. Methods of Service for Submissions
+Common methods for sending documents include:
+Secure File Transfer Sites: Specialized, secure websites for transferring large documents.
+USB or Hard Copy: Sometimes parties still use physical media to exchange documents, especially for sensitive or large files.
+Case Management Platforms: Platforms like the HKIAC Case Management System or others that allow all documents to be submitted and tracked in one place.
+5. Document Labelling
+Documents must be properly labelled to keep everything organized. Labels help identify what each document is and where it fits in the case. Common labels include:
+Correspondence: Letters or communications between parties.
+Exhibits: Evidence presented during the arbitration.
+Statements: Parties’ written arguments or witness statements.
+F. Arbitral Rules
+The arbitration procedure is often outlined directly in the arbitration agreement. If not agreed at the start, it might be useful to agree to a set of rules or a framework to ensure clarity on how the arbitration will proceed.
+Administered Arbitration offers structure, clear rules, and support in managing finances and procedures, but it comes with institutional fees.
+Ad Hoc Arbitration gives more flexibility and potential savings, but it also requires the parties to handle everything themselves.
+1. Types of Arbitration Procedures
+Administered Institutional Arbitration
+This type of arbitration is handled by a designated institution (like HKIAC, ICC, LCIA, etc.).
+The institution has a set of detailed rules that govern the procedure and the management of the case.
+Ad Hoc Arbitration (e.g., UNCITRAL Rules)
+This means arbitration is managed by the parties themselves without an institution’s involvement.
+The parties can agree on the procedural rules (like the UNCITRAL Arbitration Rules) or develop their own set of rules.
+2. Benefits of Administered (Institutional) Arbitration
+Comprehensive Rules for Proceeding
+Institutions like HKIAC provide clear, pre-established rules that govern every step of the process. This can be useful to avoid disputes over procedure.
+Administration of Financial Aspects
+The institution takes care of deposits, payments, and other financial matters, ensuring things run smoothly.
+Challenge Procedures: If there are any issues with the appointment of an arbitrator or disputes on procedures, the institution often has mechanisms in place to address them.
+Scrutiny of Decisions/Orders/Awards
+Many institutions have a scrutiny process to ensure the quality and fairness of the decisions, orders, and awards made by the arbitrators (though the level of scrutiny varies depending on the institution).
+3. Benefits of Ad Hoc Arbitration
+Full Flexibility to Agree on the Procedure
+In ad hoc arbitration, the parties have the freedom to design their own rules and set the procedures as they wish, without being tied to an institution’s set rules.
+Cost Savings (Questionable)
+In theory, ad hoc arbitration can be cheaper because there are no administrative fees charged by institutions.
+However, the lack of structure and the need for parties to manage everything themselves could lead to higher costs in terms of time and effort.
+G. Written Submissions
+The tribunal decides the form (Memorial-style vs. Pleadings-style) and timeline for written submissions to ensure the arbitration process is efficient.
+Clear deadlines are essential to avoid delays.
+Practical issues include whether submissions are electronic or paper, and specific formatting rules.
+Environmental concerns, like the Green Pledge, are becoming important in ensuring arbitrations are more sustainable.
+1. Forms of Written Submissions
+The tribunal needs to decide what type of written submissions are required from the parties, and this usually falls into two styles:
+1️⃣ Memorial-style
+This is a detailed statement of the case that includes:
+All evidence and arguments (fact and law).
+Supporting documents.
+Witness statements and expert reports that will be relied upon.
+A “Memorial” is like a comprehensive book of everything the party wants to present in their case.
+2️⃣ Pleadings-style
+A more brief and focused statement, which typically includes:
+Essential facts for the claim or defence.
+Later, documentary evidence will be exchanged, as well as witness statements and expert reports.
+A “Pleading” is like a short summary that presents the core facts, and then parties can submit more details over time.
+2. Firm Deadlines for Written Submissions
+A detailed schedule is set, including:
+Number and timing of submissions.
+Length and structure of written pleadings.
+Timelines for disclosure/discovery.
+Disclosure Practices:
+Common law systems often allow broader document discovery.
+Civil law systems are typically more limited.
+The tribunal must balance these differences.
+At the preliminary hearing, the tribunal should set clear deadlines for the submission of written materials to avoid delays and uncertainty.
+Why this is important: Clear deadlines help keep the process moving smoothly and ensure that all parties have enough time to prepare their submissions. It also prevents one side from dragging out the process unnecessarily.
+3. Practical Considerations for Submissions
+(1) Electronic or Paper Submissions?
+Will submissions be made electronically, via email or a case management platform?
+Or will physical copies be required (e.g., printed and delivered)?
+Many arbitrations now favor electronic submissions for efficiency, but some cases still require hard copies.
+(2) Formatting Requirements
+The tribunal may set specific rules on formatting:
+Font size, font type, page count, paper size, and paragraph numbering may all be regulated.
+These rules ensure that all submissions are consistent and easy to read. It also helps the tribunal quickly find important sections in the documents.
+(3) Green Pledge and Greener Arbitrations

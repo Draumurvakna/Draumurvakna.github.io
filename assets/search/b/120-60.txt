@@ -1,0 +1,78 @@
+The tribunal can award either simple or compound interest, based on what they think is fair.
+This interest can be awarded on:
+Money that’s awarded by the tribunal.
+Money claimed before the arbitration starts but paid before the award is made.
+Costs awarded during arbitration.
+Section 79 - Arbitral tribunal may award interest
+(1) Unless otherwise agreed by the parties, an arbitral tribunal may, in the arbitral proceedings before it, award simple or compound interest from the dates, at the rates, and with the rests that the tribunal considers appropriate, subject to section 80, for any period ending not later than the date of payment—
+(a) on money awarded by the tribunal in the arbitral proceedings;
+(b) on money claimed in, and outstanding at the commencement of, the arbitral proceedings but paid before the award is made; or
+(c) on costs awarded or ordered by the tribunal in the arbitral proceedings.
+(2) Subsection (1) does not affect any other power of an arbitral tribunal to award interest.
+(3) A reference in subsection (1)(a) to money awarded by the tribunal includes an amount payable in consequence of a declaratory award by the tribunal.
+Section 80: Interest on money or costs awarded or ordered
+After the award is made, interest on the money owed is typically calculated at the judgment rate, unless the award says otherwise.
+Costs (like legal fees) can also attract interest.
+Section 80- Interest on money or costs awarded or ordered in arbitral proceedings
+(1) Interest is payable on money awarded by an arbitral tribunal from the date of the award at the judgment rate, except when the award otherwise provides.
+(2) Interest is payable on costs awarded or ordered by an arbitral tribunal from—
+(a) the date of the award or order on costs; or
+(b) the date on which costs ordered are directed to be paid forthwith, at the judgment rate, except when the award or order on costs otherwise provides.
+(3) In this section, “judgment rate”（判定利率）means the rate of interest determined by the Chief Justice under section 49(1)(b) (Interest on judgments) of the High Court Ordinance (Cap 4).
+Under Section 80, except where the award provides otherwise, interest is payable at the judgment rate.
+C. Judgment Rate
+The judgment rate is the interest rate that applies to money owed after a judgment or award.
+Under Section 49 of the High Court Ordinance (Cap 4), this rate is decided by the Chief Justice.
+High Court Ordinance Cap 4
+Section 49 – Interest on judgments
+Judgment debts shall carry simple interest-
+(a) at such rate as the Court of First Instance may order; or
+(b) in the absence of such order, at such rate as may be determined from time to time by the Chief Justice by order, on the aggregate amount thereof, or on such part thereof as for the time being remains unsatisfied from the date of the judgment until satisfaction.
+(2) Interest under this section may be calculated at different rates in respect of different periods.
+1
+💡 What is the current judgment rate?
+The Chief Justice has ordered that the rate of interest on judgment debts from 1 April 2025 in the High Court and District Court shall remain at 8.276% per annum until further order.
+The rate of interest on judgment debts can also be found at the Judiciary’s website through the following link:- https://www.judiciary.hk/en/court_services_facilities/interest_rate.html
+II. National Housing Trust v YP Seaton & Associates Co Ltd ([2015] UKPC 43)
+A. Summary
+The Privy Council ruled that the arbitrator’s award of compound interest was incorrect because the arbitrator didn’t have the authority to do so under the law of the seat (Jamaica).
+The case was sent back to the arbitrator for reconsideration.
+The Dispute: There was a joint venture project in Jamaica between the National Housing Trust (Trust) and YP Seaton & Associates Co Ltd (YPSA). It involved constructing housing units and related facilities.
+The Issue: The dispute was over project accounts, and some of the matters were settled through a compromise agreement.
+Arbitration: In 2004, the Trust and YPSA referred two unresolved issues to arbitration:
+The interest owed to the Trust.
+The contractor’s profit owed to YPSA (14.8% of the value of the works).
+First Award:
+The arbitrator didn’t award interest because YPSA hadn’t formally claimed it.
+The arbitrator ordered the Trust to pay YPSA the agreed profit (J$24,325,000).
+YPSA then applied to the Jamaican court to have the arbitrator reconsider the interest issue, claiming that it had already asked for 12% interest (compounded monthly) in its original claim.
+The court agreed, and the issue was sent back to the arbitrator to reconsider the interest.
+Supplementary Award:
+The arbitrator, after receiving further submissions, awarded compound interest of J$214,512,232.76 for the period from 1997 to 2007.
+The Trust asked the Jamaican Supreme Court to set aside this award, arguing the arbitrator had no power to award compound interest under Jamaican law.
+The Supreme Court agreed with the Trust and set aside the award, saying the arbitrator couldn’t award compound interest.
+YPSA’s Appeal to the Court of Appeal of Jamaica:
+YPSA appealed, and the Court of Appeal ruled in its favor, arguing the arbitrator had the discretion to award compound interest based on general law.
+The Court of Appeal said the arbitrator’s decision was based on fairness and equity.
+Trust’s Appeal to the Privy Council:
+The Trust then took the case to the Privy Council, which allowed the appeal and set aside the compound interest award, sending it back to the arbitrator.
+The Privy Council disagreed with the Court of Appeal, saying that the arbitrator couldn’t just award compound interest based on general fairness. The arbitrator had to follow Jamaican law.
+The law in Jamaica (The Law Reform (Miscellaneous Provisions) Act 1955) only allows simple interest to be awarded.
+The Privy Council ruled that the arbitrator had exceeded his jurisdiction by awarding compound interest.
+Lord Toulson’s Dissent: Lord Toulson disagreed with the majority of the Privy Council. He argued that the arbitrator should have the discretion to award compound interest, as it was necessary to put YPSA in the same position as it would have been if the dispute hadn’t happened.
+B. Background
+The dispute arose out of a joint venture between the National Housing Trust (“Trust”) –– and YP Seaton & Associates Co Ltd (“YPSA”)
+Re-construction and development of housing units and related facilities in Jamaica.
+The dispute concerned the joint venture’s project accounts, and was settled in part by a compromise agreement (the “Compromise Agreement”).
+In April 2004, the parties referred two outstanding items to arbitration before a sole arbitrator to determine:
+(i) the interest portion owed to Trust in respect of an 18 January 1999 statement (which had a value of J$27,255,919.92), and
+(ii) the contractor’s profit owed to YPSA, which the parties agreed should be 14.8% of the value of the works.
+C. The Arbitration
+1. The First Award
+Arbitrator awarded no interest because he said none had been claimed or pleaded by YPSA.
+Arbitrator ordered that Trust pay YPSA J$24,325,000 as contractor’s profit, 14.8% of the total value of the works (the “First Award”).
+Within six months of the First Award, the Trust made the payment of J$24,325,000 to YPSA, as agreed in the Compromise Agreement.
+YPSA later applied to the Supreme Court of Jamaica to have the matter remitted to the arbitrator so that he could re-consider the question of interest.
+YPSA’s position was that the arbitrator had been wrong to say that YPSA had not claimed interest because YPSA’s points of claim claimed interest at 12% annually compounded monthly from completion until payment.
+On 22 January 2007, the Court remitted the matter to the arbitrator for him “to consider and arbitrate on the issue of interest on the profit awarded.”
+2. The Supplementary Award

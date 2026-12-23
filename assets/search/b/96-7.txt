@@ -1,112 +1,44 @@
-The Prague Rules came into effect on 14 December 2018. The working group creating the Prague Rules comprises mostly of civil law practitioners and the civil law influence is reflected in the Prague Rules.
-The Prague Rules are aimed at increasing efficiency of arbitration by encouraging a more active role for arbitral tribunals in managing proceedings (as with courts in civil law countries).
-Document production is discouraged and the Prague Rules require the tribunal to decide at the outset whether document production is necessary. In case the tribunal allows for production, requests have to pertain to specific document relevant and material to the outcome of the case.
-IV. Comparison of litigation and arbitration
-International Arbitration
-Court / Litigation
-Discovery automatic
-No automatic right to request disclosure – depending on discretion of tribunal
-Automatic process for actions commenced by writ [HK – common vs civil law]
-Counterparties for
-disclosure request
-Limited to parties in arbitration
-[court order needed for third parties]
-Parties to dispute / third parties
-Scope
-No common standard but generally less broad - relevant and material to a party’s case (IBA Rules)
-Wide scope: relevant document under Peruvian Guano[HK – common vs civil law]
-Privilege protection
-Yes
-Yes [HK – common vs civil law]
-Confidentiality
-Yes
-Implied but otherwise specific court order required
-Characteristics
-Flexible, based on party Agreement
-Normally less extensive scope / possibility for parties to limit scope
-Governed by rules / precedents
-Wide scope
-Possibility to compel third parties to produce documents
-V. Practical application in international arbitration
-A. Guidelines for Legal Representatives Regarding Document Production
-At the outset of the dispute, inform the client about the importance of preserving potentially relevant documents (continuing duty).
-Also, at the outset, clients should locate / search for relevant / material documents as soon as possible (at the direction or with the assistance of the legal representative).
-At an early stage of the arbitration, consider and agree applicable rules and scope of documents disclosure – whether to exclude or limit the scope of document requests, providing time for document requests and disclosure in the timetable.
-During dispute, document requests (or objections to such request) should only be made for a proper purpose (and not for procedural advantage e.g. to create delay).
-If production of documents is agreed by the parties or ordered by the tribunal, parties are required to abide by such agreement or orders (and do not unreasonably withhold relevant documents).
-During dispute, advise client on issues such as privilege, data privacy, state secrets etc. which may affect document production.
-B. Disclosure and Inspection of Documents in Arbitration Proceedings
-Each party would normally produce with its submissions, witness statements and expert reports, documents in support of its propositions and facts presented therein.
-Additional / specific production of documents would then only be required to obtain documents going beyond what was already produced by each party with submissions – i.e. if more documents exist that are relevant / material to the issues in the dispute.
-As discussed, unless specifically provided for in the parties’ arbitration agreement, the tribunal would usually make orders at the outset of the arbitration how such document requests should be formulated and the process and timing for the same.
-Here is an example from a Procedural Order given by a tribunal:
-Disclosure of documents
-Disclosure or discovery of documents shall be carried out with the IBA Rules serving as a guideline.
-Any requests for disclosure of documents shall be in accordance with the procedural timetable and in the form of a Redfern schedule.
-[…]
-No new evidence may be submitted in the agreed hearing bundle unless agreed between the parties or permitted by the Tribunal.
-C. Reasons for Objecting to Document Requests
-Failure to identify document/category of document with sufficient detail.
-Documents identified lack sufficient relevance or materiality.
-Documents cannot be produced due to:
-Privilege.
-Confidentiality.
-State secret / data privacy, other legal grounds.
-Contractual or other grounds.
-Production of documents would be an unreasonable burden.
-Loss or destruction.
-Considerations of procedural economy, proportionality, fairness or equality.
-D. Redfern Schedule
-1. Introduction
-If parties cannot agree document requests, the tribunal will usually ask for the preparation of a joint document with requests from both sides, which allows the tribunal to rule on each request.
-An example of such a document is the so-called Redfern Schedule – a schedule for document production popularized by Alan Redfern.
-2. Basic Checklist for Redfern Schedule
-Check which rules apply, and the procedural order for Tribunal’s directions on document disclosure.
-CATEGORISE the different claims, counterclaims, or defence.
-DESCRIBE requested category of document with SPECIFICITY (sufficient details to identify it) [IBA, Art. 3(a)(i) and (ii)] E.g.: “[Document category, e-mails, reports, agreements] in relation to, or pertaining to [specific topic] involving [specific entities or persons] from [date]”
-3.1.
-Name or nature of the document (e.g. mandate, e-mail, agreement)
-3.2.
-Identify specific date range for requested document(s)
-3.3.
-Set out individuals or entities who created, are mentioned, or somehow related to, involved with the document.
-3.4.
-For e-mails, provide search keywords (e.g. “operating agreement negotiation”)
-3.5.
-“Documents reasonably believed to exist” – be prepared to justify this (by inference, implication).
-EXPLAIN document’s MATERIALITY and RELEVANCE [IBA, Art. 3(b)]
-4.1.
-Identify the material (sub) issue between the parties that the documents are responsive to.
-4.2.
-Explain the relevance of the document to the material (sub) issue between the Parties.
-4.3.
-Explain how the documents are relevant to the case and material to its outcome
-4.4.
-Provide SPECIFIC REFERENCES and quotes in the pleadings to guide the Tribunal.
-EXPLAIN why the documents requested are in the CUSTODY, POSSESSION, or CONTROL of the other party, and it is NOT UNREASONABLY BURDENSOME TO PRODUCE [IBA, Art.3(c)(i)(ii)].
-e.g.: “The document exists and is reasonably believed to be in the custody, possession, or control of the [party]. It is a material issue between the Parties that [name the issue] [provide context of this issue by ref. to pleadings and arguments therein]. The Request is relevant to this issue because [explain]. This Request is therefore material (and necessary) for the Tribunal’s determination of [name the ultimate issue to be decided]. It is not unreasonably burdensome for the [party] to produce because [explain]”.
-[For Opposing Party] OBJECT to document based on:
-a) Vagueness
-b) Irrelevance
-c) Not material to issue in dispute
-d) Burdensome to produce (loss or destruction) – quantify the burden (e.g. 10,000 e-mails only relevant to minor sub-issue that can be determined by looking at other evidence; to produce documents would require company to hire additional 5 staff for a cost ofXX)
-6.1.
-Or, other grounds including:
-e) Privilege
-f) Confidentiality
-g) State secrets
-h)Data privacy, or other legal grounds.
-3. Real example of Redfern Schedule (anonymized)
-Oil & gas dispute in relation to a gas field development project
-No.
-Documents or Category of Documents Requested
-Relevance and Materiality According to Requesting Party
-Objections to Document Request
-Reply to Objections to Document Request
-Arbitral Tribunal’s Decision
-Ref. to
-Submissions
-Comments
-1.
-The original mandate and/or instructions and/or service agreement agreed between Dept. A and Dept. B, including a description of scope of work and responsibilities, budget, and schedule between 2010 and 2020.
-Statement of Defence (SOD) / para. 125
+Non-Mandatory Arbitration Agreements : Clauses allowing parties to submit disputes to arbitration without mandating it (e.g., Anzen Limited v Hermes One Limited [2016] UKPC 1). 非强制仲裁协议：允许当事人将争议提交仲裁而不强制仲裁的条款（例如，Anzen Limited v Hermes One Limited [2016] UKPC 1）。
+Despite these potential issues, courts often try to uphold such agreements if the parties’ intent to arbitrate can be discerned. For instance:
+In Lucky-Goldstar , the clause stipulated arbitration in a third country under its rules and the International Commercial Arbitration Association, which was upheld as valid. Lucky-Goldstar 案中，该条款规定根据其规则和国际商事仲裁协会在第三国进行仲裁，维持有效。
+In Insigma v Alstom , arbitration was to be conducted before the Singapore International Arbitration Centre, following International Chamber of Commerce rules; this too was held valid. 在 Insigma 诉 Alstom 案中，仲裁应根据国际商会规则在新加坡国际仲裁中心进行；这也被认为是有效的。
+Similarly, Chinalight International v Tata International directed disputes to the Singapore International Economic and Trade Arbitration Commission under US arbitration rules, and was deemed valid. 同样，中轻国际诉塔塔国际一案根据美国仲裁规则将争议提交新加坡国际经济贸易仲裁委员会，并被视为有效。
+Several factors can render arbitration agreements invalid:
+Lack of Consent : Agreements entered into under duress, mistake, or fraud. 未经同意：在胁迫、错误或欺诈下签订的协议。
+Invalidity Under Specific National Laws : Certain national legal frameworks, like PRC law, may invalidate agreements. 特定国家法律下的无效：某些国家法律框架（例如中华人民共和国法律）可能会使协议无效。
+Unconscionability : Clauses that limit a weaker party’s access to legal representation or provide disproportionate rights to one party regarding the selection of tribunal members. 不合理性：限制弱势一方获得法律代表的机会或在选择仲裁庭成员方面向一方提供不成比例的权利的条款。
+Asymmetric Arbitration Agreements : Certain jurisdictions do not recognize agreements that impose imbalanced obligations on the parties. 不对称仲裁协议：某些司法管辖区不承认对当事人施加不平衡义务的协议。
+Waiver : Parties may waive their right to arbitrate, thus invalidating the agreement. 放弃：当事人可以放弃仲裁权，从而使协议无效。
+Ultimately, the courts’ emphasis on upholding arbitration agreements signifies a strong commitment to respecting the autonomy of contractual parties and minimizing judicial intervention, except where fairness and public policy demand otherwise.
+最终，法院对维护仲裁协议的重视表明了对尊重合同当事人的自主权和尽量减少司法干预的坚定承诺，除非公平和公共政策另有要求。
+BNA v BNB
+In the case of BNA v BNB , the arbitration agreement contained specific clauses regarding governing law and dispute resolution. Clause 14.1 designated the laws of the People’s Republic of China (PRC) as the governing law, while clause 14.2 specified that disputes would be resolved by the Singapore International Arbitration Centre (SIAC) in Shanghai.
+在 BNA v BNB 案中，仲裁协议包含有关适用法律和争议解决的具体条款。第 14.1 条指定中华人民共和国（PRC）法律为管辖法律，而第 14.2 条则规定争议将由位于上海的新加坡国际仲裁中心（SIAC）解决。
+PRC law posed significant constraints, as it does not permit foreign arbitral institutions like SIAC to administer arbitration with a PRC seat or without foreign elements. This legal backdrop set the stage for judicial analysis when determining the seat of arbitration.
+中国法律构成了重大限制，因为它不允许像新加坡国际仲裁中心这样的外国仲裁机构在中国仲裁地或没有外国因素的情况下进行仲裁。这一法律背景为确定仲裁地时的司法分析奠定了基础。
+The High Court identified Singapore as the seat of arbitration, with Shanghai serving simply as the venue. According to the SIAC Rules, Singapore was explicitly designated as the seat. The phrase “in Shanghai” was interpreted not to indicate PRC as the seat. The Court emphasized the distinction between a “law district” like Singapore and Shanghai, reinforcing their decision.
+高等法院将新加坡指定为仲裁地，上海仅作为仲裁的实际地点。根据 SIAC 规则，新加坡被明确指定为仲裁地。“在上海”一词被解释为不表明所在地为中华人民共和国。法院强调了新加坡和上海等“法律区域”之间的区别，强化了他们的裁决。
+Conversely, the Court of Appeal ruled that Shanghai was indeed the seat of arbitration. The Respondent’s counsel conceded that “arbitration in Shanghai” typically meant Shanghai as the seat but argued that contextual indicators suggested otherwise. Two main arguments were presented:
+相反，上诉法院裁定上海确实是仲裁地。被申请人的律师承认，“在上海仲裁”通常意味着上海作为仲裁地，但辩称上下文指标表明并非如此。提出了两个主要论点：
+Neutral Seat Argument
+Counsel pointed out that the parties intended a neutral seat; PRC was not neutral whereas Singapore was. 律师指出，双方意图获得中立席位；中国不是中立的，而新加坡是中立的。
+The Court ruled that the parole evidence rule barred the admission of pre-contractual negotiations for determining context. 法院裁定，假释证据规则禁止接受合同前谈判以确定背景。
+Validity Argument
+It made little sense for parties to choose an arbitration seat in PRC, knowing it would invalidate their agreement. 当事人选择在中国仲裁是没有意义的，因为他们知道这会使他们的协议无效。
+However, the Court declared there was no proof that the parties were aware of PRC’s legal impact on the arbitration agreement’s validity. 然而，法院宣称，没有证据表明双方当事人了解中国对仲裁协议有效性的法律影响。
+The case illustrated the complexities involved in international arbitration agreements, particularly regarding the interpretation of terms and the importance of jurisdictional legal frameworks. The differing decisions underscored the nuanced judicial approaches to resolving ambiguities in arbitration agreements, where procedural rules, contextual understanding, and legal consequences significantly influence outcomes.
+该案说明了国际仲裁协议的复杂性，特别是在条款解释和管辖法律框架的重要性方面。不同的判决强调了解决仲裁协议中的模糊性的微妙司法方法，其中程序规则、上下文理解和法律后果对结果产生重大影响。
+国际仲裁框架下的不可仲裁性 Non-Arbitrability under International Arbitration Frameworks
+Non-Arbitrability under the New York Convention
+The New York Convention stipulates conditions under which arbitration agreements and awards may be recognized and enforced. A fundamental aspect of this is the concept of non-arbitrability, where certain disputes are deemed incapable of settlement through arbitration. The Convention specifies that an arbitration agreement will be recognized if it pertains to a subject matter “capable of settlement by arbitration.” Conversely, an award need not be recognized or enforced if the dispute’s subject matter is deemed non-arbitrable under the law of the enforcing jurisdiction. Non-arbitrability typically includes matters involving public rights, state interests, or third-party concerns that necessitate state control. Examples include criminal matters, matrimonial and succession disputes, antitrust issues, and bankruptcy.
+《纽约公约》规定了仲裁协议和裁决得到承认和执行的条件。其中一个基本方面是不可仲裁性的概念，即某些争议被认为无法通过仲裁解决。该公约规定，如果仲裁协议涉及“能够通过仲裁解决”的标的物，则该仲裁协议将得到承认。相反，如果根据执行管辖区的法律，争议主题被视为不可仲裁，则无需承认或执行裁决。不可仲裁性通常包括涉及公共权利、国家利益或需要国家控制的第三方关注的事项。例子包括刑事事务、婚姻和继承纠纷、反垄断问题和破产。
+Jurisdictional Variations in Non-Arbitrability
+Different jurisdictions have their specific laws defining non-arbitrable subject matters:
+Swiss Law : Article 177(1) of the Swiss Law on Private International Law allows arbitration for any dispute involving an economic interest, indicating a broad scope of arbitrability. 瑞士法律：《瑞士国际私法》第 177(1) 条允许对涉及经济利益的任何争议进行仲裁，表明可仲裁范围广泛。
+Germany : The 1998 German version of the UNCITRAL Model Law states that any claim involving an economic interest is arbitrable in arbitrations seated in Germany. 德国：1998 年德国版《联合国国际贸易法委员会示范法》规定，任何涉及经济利益的索赔均可在德国进行仲裁。
+Intellectual Property (IP) Rights : The arbitrability of intellectual property disputes varies globally.
+United States : Historically, patent disputes were considered non-arbitrable. 美国：从历史上看，专利纠纷被认为是不可仲裁的。
+European Union : EU law does not allow arbitration for disputes concerning the validity or existence of registered IP rights. 欧盟：欧盟法律不允许对有关注册知识产权的有效性或存在性的争议进行仲裁。
+Hong Kong : Since 2017, Hong Kong law has allowed arbitration for all disputes involving IP rights, including registered rights (Part 11A, Arbitration Ordinance). 香港：自 2017 年起，香港法律允许对所有涉及知识产权的争议进行仲裁，包括注册权利（《仲裁条例》第 11A 部分）。
+Singapore : Followed a similar approach to Hong Kong in 2019, allowing broader arbitrability for IP disputes. 新加坡：2019 年采取了与香港类似的做法，允许更广泛的知识产权纠纷仲裁。
+These nuances highlight the variations in arbitration laws globally and underscore the importance of understanding specific jurisdictional constraints when drafting arbitration agreements or seeking enforcement of awards. By recognizing these differences, parties can better navigate the complexities of international arbitration and avoid potential pitfalls related to non-arbitrability.

@@ -1,0 +1,96 @@
+Requirement for summary of claims in the Terms of Reference in ICC cases and limited ability to introduce new claims (Art. 23 of the ICC Rules) Tribunal may not appreciate cultural preferences, individual preferences, personalities and style at an early stage
+The parties and tribunal may be focused on creating a ‘positive’first impression
+Parties may miss deadlines or request extensions due to unforeseen developments
+While the tribunal strives to set a clear and firm timetable, adjustments may be necessary as the arbitration progresses. Unexpected developments, like new claims or interim applications, can require modifications to the timetable. The tribunal must retain some flexibility to address these changes, but delays without good cause may result in the tribunal enforcing stricter timelines.
+II. Agenda for the Preliminary Meeting
+During the preliminary meeting, several key issues are typically addressed to establish the procedural framework of the arbitration. Below are the most common agenda items:
+At the first preliminary meeting, the tribunal typically circulates a draft agenda to the parties for feedback. The goal is to streamline the process and resolve non-disputed issues first, such as the overall adoption of arbitration rules and procedural matters. In this case, the tribunal suggested the adoption of IBA Rules of Evidence as a guideline for handling evidential issues, although this was not mandatory for the parties.
+Once the procedural framework was settled, the tribunal moved on to address more substantive matters that had been flagged in the Notice of Arbitration.
+A. Arbitration Agreement
+The tribunal must confirm the existence and validity of the arbitration agreement. If there is any dispute between the parties on this point, it directly affects the tribunal’s jurisdiction.
+Important points may have to be agreed (or argued) at the preliminary hearing:
+Place of the arbitration (seat of the arbitration place for the hearing)
+Language and Seat of Arbitration
+Usually stipulated in the arbitration agreement. If not, parties must agree or the tribunal will decide.
+Language choice affects submissions, hearings, and translations, and can have strategic implications, especially in cross-border disputes.
+Arbitration Rules to be applied
+Governing Law
+This may differ from the law governing the substantive contract. If not specified, parties must address this, as it influences how procedural issues are resolved.
+B. Jurisdiction of the Tribunal
+If a party disputes the tribunal’s jurisdiction, this must be raised before the statement of defense under the Arbitration Ordinance. This is where the principle of kompetenz-kompetenz applies: the tribunal has the authority to rule on its own jurisdiction without the need for court intervention. Efficiency is enhanced by this principle, keeping the arbitration self-contained and avoiding delays caused by parallel court proceedings.
+1. Legal Position
+Section
+Key Points
+Legal Reference
+Practical Implications
+1. Kompetenz-Kompetenz
+- The tribunal has authority to rule on its own jurisdiction (even if the underlying contract is disputed).
+AO Art 34(1)
+Prevents delaying tactics – tribunal can proceed without court intervention.
+2. Jurisdictional Objection Deadline
+- Any objection to jurisdiction must be raised before submitting the Statement of Defence. Late objections may be barred.
+AO Art 34(2)
+Parties must analyze jurisdictional issues early in the process.
+3. How to Handle Objections
+- The tribunal may: • Decide jurisdiction as a preliminary issue (separate hearing), OR • Combine it with the merits phase.
+AO Art 34(3)
+Affects procedural efficiency – bifurcation may save costs if jurisdiction is disputed.
+2. Practicalities: Bifurcation?
+Section
+Key Points
+Legal Reference
+Practical Implications
+1. Submission Methods
+- Parties can request bifurcation through: • Written submissions • Oral arguments • Both
+(Procedural discretion)
+Tribunal may set deadlines for bifurcation requests.
+2. Consequences of Decision
+- If bifurcated: • Jurisdiction/priority issues resolved first • Potentially faster resolution but longer overall case - If not bifurcated: • All issues heard together (efficiency but complexity)
+(Tribunal’s procedural power)
+Strategic choice: Bifurcation may benefit parties challenging jurisdiction.
+C. Interim Measures
+Statutory basis – AO Art. 35
+Any temporary measure .. by which, at any time prior to the issuance of the award by which the dispute is finally decided, the arbitral tribunal orders a party to:
+Maintain or restore the status quo
+Take action that would prevent, or refrain from taking any action that is likely to cause, harm or prejudice to the arbitral process itself
+Provide a means of preserving assets out of which a subsequent award may be satisfied
+Preserve evidence
+An interim measure is a temporary decision made by the arbitral tribunal before the final award. It helps to protect the parties’ rights or the arbitration process while the dispute is still ongoing.
+Parties often seek to maintain the status quo pending the outcome of arbitration.
+Asset Freezing Orders: To prevent a respondent from dissipating assets, especially if enforcement is anticipated.
+Preservation of Evidence: To ensure crucial documents or materials are not destroyed or tampered with.
+Injunctions: To prevent specific actions that may harm the other party’s interests (e.g., reducing company value).
+Timing: Requests should be raised at or before the preliminary meeting. The tribunal (once constituted) or an emergency arbitrator (in some institutions) may issue such orders.
+…at any time prior to the issuance of the award by which the dispute is finally decided…
+✅ This means the tribunal can order these measures at any stage before the final award is issued.
+Before the final award (so, anytime during the arbitration).
+Can be urgent—sometimes even requested before the tribunal is fully formed (through the courts or emergency arbitrator).
+D. Arbitrator’s Terms of Appointment
+Terms of Appointment are the written terms that explain the responsibilities, rights, and expectations of the arbitrator and the parties.
+1. Do They Always Need to Be Signed?
+May vary due to applicable law, terms of the arbitration agreement.
+Generally unnecessary for institutional matters.
+Whether these terms are needed depends on:
+The law that applies to the arbitration;
+The arbitration agreement between the parties;
+Whether it is an institutional arbitration (e.g. under HKIAC).
+➡️ If it’s under institutions like HKIAC, Schedules 2 and 3 of the HKIAC Administered Arbitration Rules already cover many of these issues, so parties may not need a separate appointment agreement.
+2. What Do These Terms Usually Include?
+1️⃣ Basic details of the dispute & procedural rules
+What the dispute is about (just a short description).
+What procedural rules apply (if not already agreed in the arbitration clause).
+Example: “This is a dispute over a commercial lease contract. The UNCITRAL Arbitration Rules will apply.”
+2️⃣ Remuneration, deposits, expenses, cancellation
+Remuneration = How much the arbitrator gets paid.
+Deposits = Advance payments by the parties to cover expected costs.
+Expenses = Things like travel, hotel, or courier fees.
+Cancellation = What happens if arbitration is cancelled—who pays for what.
+🧾 Joint and several liability:
+Means each party is individually and collectively responsible for the arbitrator’s fees.
+If one party doesn’t pay, the other may have to cover it.
+3️⃣ Conflicts of Interest
+The arbitrator must disclose anything that might make them look biased.
+Parties must trust that the arbitrator is independent and impartial.
+Immunity from suit: The arbitrator is usually protected from being sued for anything they do while acting in their role—unless there’s bad faith or dishonesty.
+4️⃣ Governing law and dispute resolution clause
+What law governs the arbitrator’s appointment agreement (e.g. Hong Kong law).

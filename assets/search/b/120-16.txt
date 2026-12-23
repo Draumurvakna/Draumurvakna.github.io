@@ -1,0 +1,71 @@
+(1) Any emergency relief granted, whether in or outside Hong Kong, by an emergency arbitrator under the relevant arbitration rules is enforceable in the same manner as an order or direction of the Court that has the same effect, but only with the leave of the Court.
+(2) The Court may not grant leave to enforce any emergency relief granted outside Hong Kong unless the party seeking to enforce it can demonstrate that it consists only of one or more temporary measures (including an injunction) by which the emergency arbitrator orders a party to do one or more of the following—
+(a) maintain or restore the status quo pending the determination of the dispute concerned;
+(b) take action that would prevent, or refrain from taking action that is likely to cause, current or imminent harm or prejudice to the arbitral process itself;
+(c) provide a means of preserving assets out of which a subsequent award made by an arbitral tribunal may be satisfied;
+(d) preserve evidence that may be relevant and material to resolving the dispute;
+(e) give security in connection with anything to be done under paragraph (a), (b). (c)or (d):
+(f) give security for the costs of arbitration.
+(3) If leave is granted under subsection (1), the Court may enter judgment in terms of emergency relief.
+(4) A decision of the Court to grant or refuse to grant leave under subsection(1) is not subject to appeal.
+35.Article 17 of UNCITRAL Model Law (Power of arbitral tribunal to order interim measures)
+(1) Article 17 of the UNCITRAL Model Law, the text of which is set out below, has effect–
+“ Article 17. Power of arbitral tribumal to order interim measures
+(1) Unless otherwise agreed by the parties, the arbitral tribunal may, at the request of a party, grant interim measures.
+(2) An interim measure is any temporary measure, whether in the form of an award or in another form, by which, at any time prior to the issuance of the award by which the dispute is finally decided, the arbitral tribunal orders a party to:
+(a) Maintain or restore the status quo pending determination of the dispute;
+(b) Take action that would prevent, or refrain from taking action that is likely to cause, current or imminent harm or prejudice to the arbitral process itself:
+(c) Provide a means of preserving assets out of which a subsequent award may be satisfied: or
+(d) Preserve evidence that may be relevant and material to the resolution of the dispute.”.
+(2) An interim measure referred to in article 17 of the UNCITRAL Model Law, given effect to by subsection (1), is to be construed as including an injunction but not including an order under section 56.
+(3) If an arbitral tribunal has granted an interim measure, the tribunal may, on the application of any party, make an award to the same effect as the interim measure.
+B. Partial Award
+1. Overview
+In some arbitrations, the tribunal decides some parts of the dispute first, while other parts are left open to be decided later.
+✅ Example: The tribunal may first decide that one party breached a contract (deciding liability) but will decide how much money is owed (damages) later.
+After a partial award is made:The parties can continue the arbitration to deal with the remaining issues.
+2. Position in Mainland China (PRC)
+Type of Decision
+Enforceable in PRC?
+Simple Explanation
+Emergency arbitrator decisions (preliminary/provisional)
+❌ No
+Not seen as “awards” because they are not final and conclusive. Cannot be enforced in PRC courts (but this has not yet been officially tested by the Supreme People’s Court).
+Partial or Interim Awards (that resolve some substantive issues)
+✅ Yes
+If the decision finally settles a part of the dispute (like confirming liability), it can be recognized and enforced.
+PRC:
+Decisions in preliminary/provisional proceedings (such as decisions by emergency arbitrators) are not enforceable because they are not considered as awards, which must be final and conclusive. However, to date this issue has not been tested before the SPC.
+Cf. Partial or interim awards that dispose of some (but not all) of the substantive issues in the arbitration are capable of recognition and enforcement.
+In Hong Kong SAR v. China Co. (2023), a partial award determining breach of contract was challenged on grounds of non-finality. The enforcing court emphasized:
+The award’s language must confirm its finality on specific issues (citing New York Convention, Article III).
+Unresolved quantum calculations do not negate finality if liability is conclusively decided.
+✅ Key takeaway:
+➔ If a partial award finally resolves a specific issue (like “Party A breached the contract”), it is considered final on that point and can be enforced, even if other parts (like calculating damages) are still pending.
+3. Partial Awards vs. Interim Awards
+Partial Awards
+Interim Awards
+Final and binding determinations on specific substantive issues (e.g., liability or contractual interpretation), resolving discrete claims within a broader dispute. For example, in a construction arbitration, a partial award may conclusively decide delay penalties while leaving quantum for later resolution.
+Procedural or temporary measures (e.g., preservation of assets or injunctive relief) that lack finality. Notably, under the ICC Rules, tribunals may issue partial awards under Article 2(v) but must ensure clarity to avoid enforceability risks under Article V(1)(e) of the New York Convention.
+C. Consent Award
+A consent award is a special type of arbitral award. It happens when the parties reach a settlement during the arbitration. Instead of the tribunal deciding who wins or loses, the parties agree on how to end the dispute. The tribunal then records their settlement in an official document called a consent award.
+Tribunal’s ruling that incorporates the settlement reached by the parties in arbitration.
+A consent award officially records the settlement between parties during arbitration, making it enforceable like any other arbitral award, and must clearly separate settled and unsettled issues if not everything is resolved.
+Usually, the parties have reached a settlement and agreed terms which are then incorporated into an award which can be enforced. (similar to a Judgment by consent).
+Decisions recording the parties’ agreement to end the arbitration without a decision from the arbitral tribunal.
+Tribunals may convert settlements into consent awards (e.g., ICC Article 36), enhancing enforceability. However, challenges arise when parties seek partial termination of claims without resolving the entire dispute, requiring tribunals to delineate settled vs. outstanding issues explicitly.
+Recognised by many arbitration rules or arbitration laws
+S66(1) AO / Art 30 Model Law and s66(2) AO
+Art 37(2) HKIAC
+Art 45(5) CIETAC Rules, Art 49 PRC Arbitration Law
+D. Draft Award
+This is not binding on the parties until it has been confirmed by the tribunal.
+ICC / SIAC procedure:
+ICC Article 34
+Before signing any award, the arbitral tribunal shall submit it in draft form to the Court. The Court may lay down modifications as to the form of the award and, without affecting the arbitral tribunal’s liberty of decision, may also draw its attention to points of substance. No award shall be rendered by the arbitral tribunal until it has been approved by the Court as to its form.
+SIAC Article 32.3
+The Registrar may, as soon as practicable, suggest modifications as to the form of the Award and, without affecting the Tribunal’s liberty to decide the dispute, draw the Tribunal’s attention to points of substance. No Award shall be made by the Tribunal until it has been approved by the Registrar as to its form.
+E. “Default” Award
+Decision where one party failed to participate in the proceedings.
+In arbitration, it’s critical to identify the issues, understand the disputes, and recognize any potential defenses.
+The tribunal relies heavily on the information provided by the parties involved.

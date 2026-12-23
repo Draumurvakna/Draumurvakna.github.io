@@ -1,0 +1,68 @@
+Tribunal vs. Court After the Tribunal is Established:
+Once the tribunal is up and running, seeking relief from the tribunal might be more straightforward. However, obtaining relief from a court might become more difficult, especially if the tribunal is already in the process of handling the case.
+Court reluctance may also arise if the arbitration has already commenced, and the matter could be handled by the tribunal.
+IV. Interim Measures of Protection
+A. Interim Measures of Protection
+Under the Arbitration Ordinance, the following interim measures of protection are available:
+the preservation, custody or sale of “relevant” property subject to the arbitration: ss.56(1)(d)(i), 56(6), 60(1)(a) and 60(2) AO;
+the inspection, photographing, preservation or detention of “relevant” property subject to the arbitration: ss.56(1)(d)(i), 56(6), 60(1)(a) and 60(2) AO;
+directing samples to be taken from, observations to be made of, or experiments to be conducted on “relevant” property: ss.56(1)(d)(ii), 56(6), 60(1)(b) and 60(2) AO; and
+interim injunctions or other interim measures of protection (ss.35 and 45 AO).
+These powers are vested in the arbitral tribunal. However, for some of these measures there is concurrent power of the courts (ss. 45, 60(1), (3), (4)).
+Where a party’s claim is for the enforcement of rights to property, the Tribunal can make an order under ss.56(1)(d) or 60(1)(a) AO.
+To make an order under s.56(1)(d) the “relevant” property must be owned by or be in the possession of a party to the arbitral proceedings and not in the possession or custody of a third party.
+If the property is in the custody of a third party, application should be made to the court under s.60(1).
+When a court makes an order under s.60(1)(a), it is the Tribunal, party or expert that executes the order (at the court’s “direction”).
+An order under ss.56(1)(d) or 60(1)(a) may be made together with an interlocutory injunction ordered under ss.35 or 45 AO.
+B. Tribunal Powers in Arbitration: Preservation of Property
+1. Objective of Arbitration: Empowering the Tribunal
+One of the primary objectives of arbitration is to vest as much authority as possible in the arbitral tribunal, while limiting the need for recourse to the courts. This underlying principle is reflected in various sections of arbitration legislation.
+Under Section 56(1), the tribunal’s powers are defined, but they remain subject to any contrary agreement made between the parties through their arbitration agreement. In contrast, the powers of the courts are not subject to such restrictions, meaning there is no equivalent limitation on court jurisdiction.
+When considering the powers available, it is important to understand which powers are concurrent between the tribunal and the court, and which are not.
+2. Preservation Measures: Tribunal vs. Court
+Moving forward, we discuss measures available to preserve property in arbitration.
+Section 56 outlines the powers of the tribunal.
+Section 6 defines the powers of the court.
+Under Section 56, the tribunal’s powers to preserve property are limited to situations where the relevant property is either owned by, or in the possession of, a party to the arbitration.
+In contrast, the court’s jurisdiction under Section 6 is broader: it allows the court to grant injunctions even over assets held by third parties who are not directly involved in the arbitration.
+Thus, when a court orders the preservation of property, it is still the tribunal that ultimately executes the order.
+📌 Key Difference:
+A court order requires execution through the tribunal.
+A tribunal order does not require separate execution.
+3. Concurrent Jurisdiction and Conditions
+The powers to preserve property can be exercised concurrently under Sections 56 and 164. However, two conditions must be satisfied for the tribunal to exercise such powers:
+The property must be in the possession of a party to the arbitration.
+The property must have a connection with the subject matter of the arbitration proceedings.
+Merely having some relationship with the proceedings is not sufficient to trigger these preservation powers.
+C. Measures to Preserve Evidence
+1. Introduction
+The Tribunal may make orders for the inspection, photographing, preservation or detention of “relevant” property (s.56(1)(d)(i) AO). It may also make orders directing samples to be taken from, observations to be made of, or experiments to be conducted on “relevant” property (s.56(1)(d)(ii) AO).
+These powers of the Tribunal are aimed at preserving property as evidence or facilitating the process of obtaining evidence.
+Orders made under s.56(1)(d) may be enforced in court (s.61 AO).
+Where an order has to be enforceable against a third party, applications have to be made to court under s.60(1).
+Example of the wide reaching powers of court: Anton Piller orders (O.29 / PD 11.2 with PD 11.1 (ex parte application)):
+An Anton Piller order is a court order that provides the right to search premises and seize evidence (without warning to the counterparty) in order to prevent destruction of relevant evidence. Court’s powers are developed out of trademark, copyright or patent infringements cases but are now applied more widely.
+2. Taking Evidence and Search Orders
+An important tool related to the preservation of evidence is the search order, available under both Section 56 and Section 6.
+Recall from last week: a search order allows one party (usually through solicitors) to enter the premises of the opposing party—commercial or domestic—to search for and secure relevant documents or property.
+Such an order may be necessary if there is reason to believe that:
+The respondent holds documents or property relevant to the arbitration.
+There is a risk that the respondent may destroy or conceal such documents.
+This remedy is particularly powerful: it allows one party in civil proceedings to search the other party’s computers, premises, and documents to preserve vital evidence.
+3. Rationale Behind Search Orders
+The very nature of a search order is that prior notice would defeat its purpose. If the opposing party is alerted to the order, they might immediately destroy or hide the evidence.
+For example:
+You might suspect that a warehouse contains counterfeit goods infringing your intellectual property rights.
+If you warned the opponent, they might quickly destroy the goods before you can collect evidence.
+Search orders are therefore especially critical in cases involving intellectual property infringement but are not limited to IP cases.
+They can also be used in commercial disputes, for instance where:
+A party is withholding sensitive trade information.
+A party refuses to return important documents belonging to you.
+V. Security for Costs
+A. What is Security for costs?
+1. Overview
+Security for costs refers to the power of the arbitral tribunal to order that the claimant (or counterclaiming respondent) shall provide adequate security for any costs which may be awarded against him in the event of a dismissal of his claim or counterclaim.
+It is intended to ensure that the respondent (usually the party defending the arbitration) does not face financial loss in case the claimant’s case is unsuccessful.
+In litigation or arbitration, a defendant who successfully defends against an unmeritorious claim may be awarded legal costs. However, there’s a risk that the claimant may not have the assets to pay these costs, even if they lose. The concept of security for costs helps mitigate this risk by requiring the claimant to provide a form of financial guarantee to cover potential legal costs. This ensures that if the defendant wins, they are more likely to recover their costs without having to chase after the claimant for payment.
+2. Why Security for Costs Is Important?
+In a litigation context, security for costs is often necessary when the claimant’s ability to pay is uncertain. For example:

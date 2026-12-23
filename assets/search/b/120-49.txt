@@ -1,0 +1,86 @@
+Key Takeaway: Seeking security for costs is something that should always be considered, but it is not necessarily appropriate or advantageous in every case.
+6. Evaluating Whether to Seek Security
+The decision to seek security should be framed by asking:
+Does this action move the client closer to the best possible outcome?
+Is this something necessary, or is it merely a tactical move?
+If tactical, does it provide a meaningful, material advantage? There are many possible applications and strategies available in arbitration, but being strategic — not just tactical — is crucial.
+This becomes particularly important when dealing with companies that raise arguments (e.g., through judicial reviews or other delaying tactics) but may not ultimately have the financial strength to meet an adverse award. Lawyers must critically assess whether the effort spent seeking security is justified in view of the broader strategic objectives.
+7. Importance of Keeping Security for Costs on the Radar
+From a professional perspective, particularly as a practicing lawyer:
+It is critical to keep security for costs in mind throughout the lifespan of a dispute.
+Failure to consider it early on can lead to serious professional and client management issues.
+If, at the conclusion of the arbitration or litigation, a client is unable to recover costs because the opposing party is insolvent, and if security was never considered or pursued, the client may justifiably ask why no action was taken.
+This can result in difficult conversations and potentially even financial exposure for the lawyer or law firm if the client refuses to pay legal fees.
+Even though there may be situations where:
+It was not reasonably foreseeable that the opposing party would be unable to pay, or
+It would not have been appropriate or strategic to pursue security,
+it is still essential to demonstrate that security for costs was at least considered as part of sound case management.
+8. Timing and Ongoing Assessment
+Early assessment is key: Consider applications for security at the earliest appropriate opportunity.
+Delay can be detrimental: If too much time passes, there may be no good basis left to justify a security application.
+Dynamic reassessment: Even if security was obtained earlier in the proceedings, it may later become inadequate or inappropriate. Security for costs is not an automatic or static process — it must be reassessed as the case evolves.
+9. Parallel with Enforcement Planning
+Security for costs parallels broader concerns about enforcement:
+Just as enforcement strategies must be considered from the outset (to avoid winning an award that cannot be enforced), security for costs is about ensuring the arbitration’s success is not hollow.
+Protection measures (whether through interim relief, security for costs, or enforcement planning) must be an integral part of the case strategy.
+This perspective ties back to earlier discussions regarding relief measures available in the PRC, where interim orders (such as asset preservation orders) are more accessible than in many other jurisdictions:
+These remedies provide valuable certainty that assets will be available for enforcement at the end of the arbitration process if successful.
+VI. HK/PRC Arrangement for Interim Relief in Support of Arbitration
+A. Overview of the Arrangement
+On October 1, 2019, the Arrangement Concerning Mutual Assistance in Court-ordered Interim Measures in Aid of Arbitral Proceedings between the courts of Mainland China and Hong Kong came into effect. This arrangement allows the courts of each jurisdiction to award interim measures in support of arbitrations seated in the other territory.
+This was a groundbreaking development, as no other jurisdiction had a similar framework until March 2022, when Macau implemented its own version of the arrangement. The unique mutual assistance between Mainland China and Hong Kong grants Hong Kong a distinct advantage as a seat for arbitration, providing protections not available in other jurisdictions.
+The arrangement is applicable only to Hong Kong-seated arbitrations administered by certain recognized institutions, which include:
+Hong Kong International Arbitration Centre (HKIAC)
+China International Economic and Trade Arbitration Commission (CIETAC) Hong Kong Arbitration Center (HKAC)
+International Court of Arbitration of the International Chamber of Commerce – Asia Office
+The Hong Kong Maritime Arbitration Group
+South China International Arbitration Center (Hong Kong)
+eBRAM International Online Dispute Resolution Centre
+Parties wishing to benefit from this arrangement must clearly identify Hong Kong as the seat of arbitration and specify that the proceedings are administered by one of the recognized institutions. It is important to note that PRC courts are generally cautious about granting relief beyond preservation measures related to assets or property.
+The first application under this arrangement was granted on October 8, 2019, by the Shanghai Maritime Court, marking the successful implementation of these interim measures.
+B. Practical Operation of the Arrangement
+Under this Arrangement:
+Parties can apply directly to the courts of either Mainland China or Hong Kong for relief to support arbitration proceedings seated in the other jurisdiction.
+In Mainland China, applications are limited to three types of preservation measures:
+Evidence Preservation
+Conduct Preservation
+Property Preservation
+These measures are grounded in Article 100 of the PRC Civil Procedure Law.
+C. Understanding the Types of Preservation
+1. Property Preservation
+This is very similar to a proprietary injunction. It involves freezing assets that are either the subject matter of the dispute or are at risk of dissipation before the arbitration is concluded.
+2. Conduct Preservation
+Conduct preservation orders are comparable to mandatory injunctions. They can compel a party to:
+Do something (positive obligation), or
+Refrain from doing something (negative obligation).
+3. Evidence Preservation
+These orders aim to secure evidence for use in proceedings, especially when there is a risk that the evidence might otherwise be destroyed or lost.
+D. Preservation Measures in Hong Kong
+In Hong Kong, interim measures include:
+Injunctions
+Other orders aimed at preserving the status quo pending the resolution of arbitration proceedings.
+The goal is either to prevent imminent harm or avoid prejudice to the arbitration process.
+As discussed, these concepts — injunctions, preservation of assets, maintaining the status quo — all fit within the broader scope of interim measures available in arbitration.
+E. Requirements Under the Arrangement
+1. Application Timing
+Applications for interim measures can be made before the commencement of arbitration or during arbitration proceedings.
+2. Institutional Requirement
+Important:
+For an arbitration to qualify under the Arrangement, it must be administered by a recognized Hong Kong institution.
+This requirement is found in Article 2 of the Arrangement.
+As of last week, the list of qualifying institutions was expanded:
+Originally, a few institutions were recognized.
+Now, there are nine institutions included, with three new additions recently announced.
+Examples include:
+The South China International Arbitration Center (Hong Kong) — a branch of the Shenzhen Court of International Arbitration.
+The Shanghai Arbitration Commission Hong Kong Center, which opened just last year.
+F. Practical Insights: Usage and Impact
+Since the Arrangement’s implementation:
+Around 150 applications for interim measures have been made.
+The majority have involved asset preservation.
+In terms of scale:
+Over US$3.5 billion worth of assets have been frozen through applications under this Arrangement.
+This underscores the significant practical impact of the Arrangement in real-world disputes.
+G. Practicalities for Applicants
+When applying for interim measures in Mainland China:
+You must specify clearly the proceedings and the relief sought.

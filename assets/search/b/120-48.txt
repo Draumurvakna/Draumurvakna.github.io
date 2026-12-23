@@ -1,0 +1,69 @@
+(4) An arbitral tribunal may make an award dismissing a claim or stay a claim if it has made an order under subsection (1)(a) but the order has not been complied with within the period specified under subsection (3)(a) or extended under subsection (3)(b).
+Golden Sand Marble Ltd v Hsin Chong Construction Co Ltd (2005) 1 HKLRD 598.
+In some cases, even where parties reach an agreement on security for costs, courts may modify the agreed terms when approving the order.
+Practical difficulty:
+If the proceedings are merely stayed, there is the problem of how long the stay should last.
+Prolonged stays could leave matters in limbo, complicating case management.
+Determining at what point a matter should be dismissed after an extended stay can also be challenging.
+I. Timing of Security for Costs Application
+1. Timing of the Application
+Security for costs is not an emergency application.
+It is not necessary to take the opponent by surprise.
+It can be made on an inter partes basis (i.e., with notice to the other side).
+When seeking security for costs in arbitration, timing is crucial. The earlier you make the application, the better:
+Early Application: It’s advisable to apply for security for costs at the very start of the arbitration. This is because costs are incurred from the outset, and early application minimizes exposure to those costs. Late applications could be perceived as tactical (e.g., to disrupt or delay the proceedings).
+Tactical Advantage: Making an application early can also put pressure on the claimant. If successful, the claimant may be required to provide security before proceeding with the case. This can disrupt their strategy, as they might be forced to pause their preparations while dealing with the security request.
+2. Strategic Considerations
+Deterrent to Claimants: A well-timed application for security can act as a deterrent, particularly if the defendant’s arguments are persuasive. The tribunal may rule that the claimant must provide security before advancing their claim. This shifts the focus from the merits of the claim to the financial capacity of the claimant, which can be an effective strategy to challenge the claim’s viability.
+Preserving Financial Integrity: Security for costs ensures that the defendant does not bear the financial burden of defending against a claim if there’s a high risk that the claimant cannot pay any costs awarded to the defendant after a successful defense.
+J. Practical Issues
+1. Steps Before Making an Application
+(1) Initial Step: Request Voluntary Security
+It is considered normal practice to first request the other party to provide security voluntarily.
+Engaging in correspondence may also help build supporting evidence for a formal application later.
+(2) Evidence Gathering During Correspondence
+You might:
+Seek evidence of assets within the jurisdiction.
+Request confirmation if the other party does not have assets in the jurisdiction.
+Such information can be used to strengthen your application if the other side refuses to provide security voluntarily.
+(3) Justification for the Application
+If voluntary provision is refused, you can proceed with a formal application.
+The process of earlier correspondence helps lay the groundwork and justify why security is necessary.
+2. Agreement Between Parties on Security
+1
+💡 Is it possible for the parties to arbitration to reach an agreement regarding the amount or form of security for costs?
+Answer: Yes, it is entirely possible for both parties to reach an agreement on the issue of security.
+Parties have complete freedom to agree on the amount, form, and terms of security.
+However, if the parties wish for their agreement to have binding force within the arbitration proceedings, it is generally advisable to place the agreement before the tribunal.
+If an agreement is presented, the tribunal would normally review it to ensure it is operable — meaning it is sensible, sound, and capable of being implemented.
+Provided the agreement is practical and appropriate, the tribunal would typically endorse it without issue.
+It should be further noted that:
+Sometimes a respondent may admit that some security should be provided but may dispute the quantum (amount) of the security required.
+In such cases, the parties might negotiate and agree on the appropriate quantum without requiring a contested hearing before the tribunal.
+Reaching such an agreement can be efficient and cost-effective.
+3. Considerations for the Resisting Party
+Another important question was raised: From the perspective of the party resisting an application for security, what should be considered?
+The key factors for the resisting party include:
+Ability to Pay: If the resisting party can easily afford the security (e.g., a wealthy individual like Elon Musk with no assets in Hong Kong), it may not be worth the time and expense to resist the application. The focus would then be on progressing the case as efficiently as possible.
+Impact of Cash Flow: If paying security would tie up funds needed for other purposes, resisting may be more important.
+Existence of Assets: If the resisting party has tangible, readily enforceable assets in the jurisdiction (e.g., a local bank account, real estate), they could argue that security is unnecessary because enforcement risks are minimal.
+Strength of the Claim: A party may argue that its claim is strong and that the application for security is merely a tactic to stifle a genuine claim.
+Status Quo: If at the time the arbitration was initiated the parties were aware of the resisting party’s financial situation, and the claimant proceeded regardless, this could be a ground to resist a subsequent application for security.
+Importantly, when deciding whether to resist, parties must ask themselves: Is resisting security truly necessary, or is it merely a tactical move with limited practical benefit?
+4. Costs Covered by Security
+1
+💡 Does security for costs cover only legal costs, or also arbitrators' fees and other expenses?
+In principle, security can be structured to cover broader costs, including tribunal costs.
+In arbitration, the tribunal typically allocates costs between the parties at the end of proceedings.
+Thus, any reallocation of costs at the conclusion can factor in what security was provided earlier.
+5. Strategic and Practical Considerations
+When advising clients about security for costs applications, lawyers must carefully weigh strategic considerations:
+Materiality: Will the security truly protect the client’s interests in a meaningful way?
+Timing: If an application for security is delayed too long, the tribunal may be less inclined to grant it.
+Enforcement Planning: The logic underlying an application for security is closely tied to concerns about ultimate enforcement of the award. Clients must be advised early about the risk of proceeding through arbitration only to find the other side has no assets at the end.
+Client Communication: It is essential to keep security for costs on the radar throughout the arbitration. Failing to raise the issue early could lead to uncomfortable discussions with clients later, especially if costs cannot be recovered.
+The overall message is: Always think carefully and early about security for costs, but apply judgment as to whether an application is necessary and advantageous in each particular case.
+In practice, even after a hard-fought application for security for costs, the actual outcome may not always be materially significant:
+In a recent case, although the opposing party was ultimately ordered to pay security into court, the amount secured was relatively small.
+Some funds were obtained, providing a degree of protection for the client, but it was not a substantial sum.
+The case is continuing despite the security, and pursuing security required additional time and cost investment from the client’s legal team.

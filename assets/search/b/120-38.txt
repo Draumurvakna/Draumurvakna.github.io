@@ -1,0 +1,60 @@
+Sometimes, procedural steps must be taken even before formally initiating a case:
+Injunctions: For example, to restrain an opponent from taking certain actions that might harm your position before the case starts. (Elizabeth will discuss injunctions in more detail later.)
+Evidence Gathering: If you believe you have a strong claim but lack necessary evidence (held by a third party), you may need to apply to obtain that information to get your case off the ground.
+2. Interlocutory Applications Can Be Outcome-Determinative
+Although interlocutory applications are often considered intermediate steps, some can effectively determine the outcome of the case.
+For example, in cases involving fraud:
+You might seek an injunction to freeze assets held by a suspected fraudster.
+If successful, even though you must still formally pursue the case, capturing the asset leaves the defendant with little room to maneuver, making the application practically determinative.
+D. Examples of procedural matters to be dealt with by way of Interlocutory Proceedings
+Examples of procedural matters to be dealt with by way of Interlocutory Proceedings include:
+Applications for extension of time to serve pleadings, witness statements or expert report;
+Applications to adduce additional witness or expert evidence;
+Applications to change experts;
+Applications for amendment of pleadings;
+Applications for discovery of specific documents;
+Requests for further and better particulars;
+Requests for interrogatories; and
+Applications for security for costs.
+E. Tactical Applications in Litigation: Discovery and Interim Measures
+1. Discovery Applications
+Tactic: Apply to get important documents the other side hasn’t shared.
+In certain disputes, one tactical application that can be deployed is a request for discovery of documents. This involves identifying specific categories of documents that are relevant to the dispute but have not yet been disclosed. Alongside this request, you must provide reasons why these documents should be produced.
+The goal is twofold:
+Obtain Key Information: You hope to uncover crucial evidence that could tip the balance of the case in favor of your client, increasing the likelihood of success.
+Exert Tactical Pressure: Discovery applications also compel your opponent to invest time, effort, and financial resources into responding. In litigation, it can be tactically advantageous to force the other side to expend costs, particularly if your client has greater financial resources.
+💬 Imagine a scenario where you represent a major corporation or a high-net-worth individual with virtually unlimited litigation funds, while the opposing party struggles financially. By initiating multiple interlocutory proceedings like discovery applications, you can increase pressure on the opponent, potentially driving them toward a more favorable negotiated settlement.
+2. Applications for Security for Costs
+Goal: Protect your client from not getting back legal costs.
+When used: If the party suing you is from a place where it’s hard to collect money (like offshore companies).
+Tactical Advantage:
+Forces the claimant to pay money upfront.
+Creates financial pressure immediately.
+Another strategic tool is the application for security for costs. We will explore this in greater detail next week, but in essence, this application asks the court or tribunal to require the opposing party to provide security—usually by paying funds into court or into a secured bank account.
+Security for costs aims to protect your client from the risk of being unable to recover legal costs if they ultimately win the case.
+For instance, suppose a company incorporated in an offshore jurisdiction, such as the British Virgin Islands (BVI), brings a claim against your Hong Kong-based client. Even if you successfully defend the claim and obtain a costs award, collecting that money from the BVI company could be difficult and expensive. A security for costs order helps to short-circuit this problem by ensuring funds are available upfront.
+Moreover, requesting security places significant pressure on the claimant, as they are forced to allocate resources immediately—resources they would likely prefer to use elsewhere. Thus, a defendant who succeeds in obtaining security for costs can gain a powerful tactical advantage early in the proceedings.
+3. Interim Measures
+(1) Purpose and Nature of Interim Measures
+Interim measures are a subset of interlocutory proceedings. They are primarily intended to preserve the status quo until final adjudication of the dispute.
+It is important to note that while interim measures preserve the “status quo,” in practice, they can favor one party over the other, depending on the circumstances. Their fundamental role is to prevent one party from suffering significant or irreparable harm before the final decision is rendered.
+(2) Examples of Interim Measures
+Safeguarding Fraudulently Obtained Funds: A classic interim measure would involve freezing funds sitting in a bank account following a fraud. At this stage, the court or tribunal does not determine whether fraud has indeed occurred but takes steps to ensure that the funds remain available pending final resolution.
+Preserving Perishable Goods: Consider a situation involving perishable goods, such as sweet corn. Party A has delivered the goods, but Party B refuses to accept them. Since sweet corn cannot be stored indefinitely, an interim measure may be necessary to determine how the goods should be handled or sold, with the proceeds held pending the dispute’s resolution.
+Preserving Evidence: If there is a legitimate concern that an opponent might destroy or hide evidence, a party can seek an interim order requiring the preservation of that evidence—such as by making and securing copies. While most legal systems require parties to preserve evidence, an interim application may be necessary if you have reason to doubt the opponent’s reliability.
+Appointment of a Receiver: In cases where a company is being mismanaged—perhaps its directors are disregarding court orders—a court may appoint a receiver to take over the company’s operations. This ensures the company acts properly and complies with legal obligations.
+💬 Real Story: One real-world example involved a case in Hong Kong, where the directors of a company refused to comply with court orders. The court was persuaded to appoint a receiver over the company to ensure that the orders were properly addressed.
+II. What are Interim Measures?
+A. Interim measures
+Interim measures are applications for remedies or relief targeted at safeguarding the “status quo” i.e. the rights of the parties pending final resolution of the dispute by final award.
+Imagine: Two parties are fighting over a valuable painting. If we wait until the final judgment, the painting might be damaged or disappear. So the tribunal (or court) can order a temporary measure to keep the painting safe.
+Interim Measures are orders aimed at safeguarding a party’s right which is otherwise damaged or affected irreparably due to acts or omissions of the other party before or during the adjudication.
+Purpose:
+To keep the “status quo”— meaning, things stay the way they are now, so neither side is unfairly hurt while waiting for the final decision.
+To protect rights that might otherwise be seriously damaged or lost forever if nothing is done.
+Sometimes called “provisional/conservatory measures”, “preliminary measures/injunctions” or “emergency/interim relief”. All these terms basically mean the same thing: a temporary solution to protect the parties’ rights.
+B. Different Types of Interim Measures
+Interim measures can be used in different ways, depending on what is needed. Here are some examples:
+Evidence: Protect or collect important documents, witnesses, or proof, so they are not lost or destroyed.
+(Example: Freezing emails or company records before someone deletes them.)
+Property: Protect or control property that is part of the dispute.

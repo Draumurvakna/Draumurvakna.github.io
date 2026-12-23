@@ -1,0 +1,64 @@
+Hong Kong has adopted the Model Law verbatim through Section 81 of its Arbitration Ordinance. Thus, Hong Kong courts apply the same language and standards as the Model Law.
+Other national arbitration regimes
+The public policy ground is a recognized concept worldwide, including:
+PRC Arbitration Law (Section 58): Courts may set aside awards violating public policy.
+PRC Arbitration Law, Section 58
+人民法院认定该裁决违背社会公共利益的，应当裁定撤销。（If People’s Court determines that the award is against public policy, such award shall be set aside.）
+UK Arbitration Act (1996 and upcoming revision): Both recognize public policy as a ground for refusing enforcement or setting aside an award.
+While “public policy” seems like a simple phrase, its actual scope and application are far more complex.
+B. Catch-All Provision — But Narrowly Interpreted
+Public policy often appears at the end of statutory lists of grounds for challenging awards. This positioning tempts parties to treat it as a catch-all argument, claiming any dissatisfaction as a “public policy” issue.
+However, courts in pro-arbitration jurisdictions like Hong Kong, Singapore, and England, have firmly resisted such expansive interpretations. Instead, courts emphasize:
+Public policy challenges are permitted only in highly exceptional circumstances.
+Mere disagreement with the tribunal’s findings of fact or law is insufficient.
+Public policy is not an avenue for substantive review of the merits of the case.
+In other words, Public policy is often used as a very narrow exception where a court can interfere with an arbitration award (for example, to set it aside or refuse to enforce it). Most national courts have annulled international awards on the basis of public policy only in limited, exceptional circumstances.
+In most jurisdictions, the public policy doctrine is not a basis for reviewing the substance of the arbitrators’ award in an annulment action, and has generally been invoked only in cases of clear violations of fundamental, mandatory legal rules, not in cases of judicial disagreement with a tribunal’s substantive decisions or procedural rulings.
+👉 Courts do not use public policy as an excuse to:
+Re-evaluate the merits of the tribunal’s decision (whether the tribunal made the “right” or “wrong” decision).
+Disagree with the tribunal’s legal interpretations or procedural rulings.
+Instead, public policy challenges are usually accepted only when:
+There is a clear violation of fundamental, mandatory legal principles.
+The breach is so serious that it shocks the conscience of the legal system.
+e.g. Under French law, the bar for public policy violation is very high: the violation must “manifestly affect an essential rule of law or a principle of fundamental importance.” In other words, the breach must be obvious and involve a core legal principle (like fundamental human rights, due process, or rules against corruption or fraud).
+Public policy is a shield, not a sword — courts use it to protect their fundamental values, not to re-argue cases. Annulments based on public policy are extremely rare in international arbitration. Most mistakes or disagreements with the tribunal’s reasoning are not enough to invoke public policy.
+Successful invocation of public policy typically requires showing a fundamental defect in the arbitration, such as:
+Serious procedural irregularities
+Breach of basic notions of morality or justice
+Violations of rules essential to the state’s legal order (e.g., anti-money laundering, anti-bribery laws)
+Simple mistakes by the tribunal — even if they involve errors of law — do not amount to public policy violations.
+C. Refuse Enforcement
+1. Article V, New York Convention
+Under Article V of the New York Convention (1958), courts can refuse to enforce an arbitral award in specific situations. These are exceptions, not the rule — enforcement is the default.
+This means that each country decides what its own public policy is — this is called national public policy.
+Article V
+Recognition and enforcement of the award may be refused, at the request of the party against whom it is invoked, only if that party furnishes to the competent authority where the recognition and enforcement is sought, proof that:
+(a) The parties to the agreement referred to in article II were, under the law applicable to them, under some incapacity, or the said agreement is not valid under the law to which the parties have subjected it or, failing any indication thereon, under the law of the country where the award was made; or
+(b) The party against whom the award is invoked was not given proper notice of the appointment of the arbitrator or of the arbitration proceedings or was otherwise unable to present his case; or
+(c) The award deals with a difference not contemplated by or not falling within the terms of the submission to arbitration, or it contains decisions on matters beyond the scope of the submission to arbitration, provided that, if the decisions on matters submitted to arbitration can be separated from those not so submitted, that part of the award which contains decisions on matters submitted to arbitration may be recognized and enforced; or
+(d) The composition of the arbitral authority or the arbitral procedure was not in accordance with the agreement of the parties, or, failing such agreement, was not in accordance with the law of the country where the arbitration took place; or
+(e) The award has not yet become binding on the parties, or has been set aside or suspended by a competent authority of the country in which, or under the law of which, that award was made.
+Recognition and enforcement of an arbitral award may also be refused if the competent authority in the country where recognition and enforcement is sought finds that:
+(a) The subject matter of the difference is not capable of settlement by arbitration under the law of that country; or
+(b) The recognition or enforcement of the award would be contrary to the public policy of that country.
+Interestingly, this provision states that recognition “may be refused”, giving rise to a discussion about judicial discretion, which varies between jurisdictions.
+The use of “may” in Article V of the New York Convention has sparked debate:
+In Germany, courts interpret “may” as shall — they must refuse enforcement if public policy is violated.
+In England, courts retain discretion — even with a violation, they may still enforce if justice so requires.
+This seemingly minor linguistic difference can have major consequences.
+Example: Deutsche Telekom Case (Singapore, 2023)
+Although not a public policy case, this dispute illustrates how the interpretation of “may” has practical significance. The Singapore Court of Appeal had to determine whether it had discretion to enforce an award that had been refused enforcement by an English court.
+It shows how fine-grained differences in treaty language can lead to real-world legal divergence.
+2. General Principles
+Paralleling the NY Convention, national arbitration legislation uniformly permits the non-recognition of awards because they violate public policy.
+One of the most frequently invoked bases for refusing to recognise an award is the public policy exception.
+UNCITRAL Model Law (Article 36(1)(b)(ii)): Allows courts to set aside awards in conflict with public policy
+Enforcement may be refused if it would be contrary to the public policy of the enforcing state.
+Hong Kong Arbitration Ordinance (Section 89(3)(b)): For refusing enforcement (if award was made abroad)
+Courts may refuse enforcement if doing so would be contrary to public policy.
+So, most legal systems align with the NY Convention, but they interpret “public policy” in their own way.
+3. NZ Standards & Divergent Approaches under NYC
+An award is contrary to the public policy of New Zealand if:
+(a) the making of the award was induced or affected by fraud or corruption; or
+(b) a breach of the rules of natural justice occurred –
+(i) during the arbitral proceedings; or

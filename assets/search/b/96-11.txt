@@ -1,54 +1,39 @@
-The timing of a challenge to an arbitrator and the status of awards or orders made before the challenge are important aspects of arbitration proceedings.
-1. Challenge During Ongoing Arbitration Proceedings
-Section 26 of the Arbitration Ordinance (AO) and Article 13(2) & (3) of the UNCITRAL Model Law provide that even if an arbitrator has been challenged, they may continue with the arbitral proceedings and issue an award, despite the pending challenge.
-This helps to avoid delays, particularly when a challenge is seen as frivolous or lacking merit.
-The use of the word “may” gives the challenged arbitrator discretion whether to proceed with the arbitration or suspend their involvement until the challenge is resolved.
-This provision is crucial for ensuring efficiency in the arbitration process and minimizing interruptions to the arbitration timeline.
-2. Court’s Role in Relation to the Challenge
-If a party challenges an arbitrator, they may request that the court decide on the validity of the challenge (depending on the jurisdiction). However, this brings some nuances about enforcement:
-Court May Not Enforce the Award: While the arbitration can continue, the court may not enforce an award made by a challenged arbitrator if a challenge is pending and the court is asked to decide the matter.
-Court May Set Aside the Award: If the court ultimately upholds the challenge, it may set aside the award made by the challenged arbitrator. This reinforces the principle that the integrity of the tribunal is paramount, and if the challenge to the arbitrator is successful, the resulting award can be invalidated.
-3. Timing Considerations for Awards or Orders Made Before the Challenge
-Awards or orders made before the challenge are generally considered valid and enforceable, provided that they were issued in good faith and under the assumption that the arbitrator was impartial and independent at the time of their decision.
-However, if a party challenges an arbitrator after an award has been rendered, the court may revisit the validity of that award during the challenge process.
-Potential for Setting Aside: If the court finds that the arbitrator should have been removed from the proceedings (for instance, if they were not impartial or independent), the court may set aside the award, even if it was issued before the challenge was formally made.
-4. Practical Considerations
-Pre-challenge Orders or Awards: While the challenged arbitrator may continue issuing awards or procedural orders, parties must consider the risks of relying on an award made by an arbitrator who may later be removed due to a successful challenge.
-If a party is concerned about the possibility of a challenge, they may opt to suspend the process temporarily until the challenge is resolved to avoid investing in potentially invalid awards.
-Delay Due to Challenge: Even though a challenge does not automatically halt the arbitration proceedings, it may cause delays in the enforcement of the award or the arbitration process as a whole. Parties involved should be prepared for possible procedural complications.
-In summary, timing is crucial in arbitrator challenges. While an arbitrator may continue with proceedings and issue awards despite a challenge, the court’s power to set aside an award upon upholding the challenge could render earlier decisions void if the challenge is successful. Therefore, both parties and the tribunal must carefully consider the timing of challenges and their potential impact on the arbitration process.
-E. The Respondent to the Challenge
-1. Gong Benhai v HKIAC [2015] 2 HKLRD 537
-Three-arbitrator Tribunal ordered only partial disclosure of certain documents – Plaintiff brought challenge against two arbitrators on the grounds they were not impartial and unfair, incompetent or unqualified.
-HKIAC dismissed challenge (HKIAC Challenge Rules applied)
-Plaintiff then applied to court naming the HKIAC as sole defendant to set aside HKIAC decision.
-HKIAC applied for striking out claim which was granted by the court:
-The court should interfere in the arbitration of a dispute only as expressly provided for in the Arbitration Ordinance (Cap. 609) (the “Ordinance”) and the Model Law.
-Art. 12 of the Model Law specified the only grounds for a challenge to an arbitrator, namely there were justifiable doubts as to the arbitrator’s impartiality or independence, or he lacked any of the qualifications agreed to by the parties. Errors of fact or law were not a ground of challenge. There was no evidence of any justifiable doubt as stipulated in Art. 12 or any error in the Partial Disclosure Decision.
-Section 105 of the Ordinance, any person who appointed an arbitral tribunal or performed any administrative function connected to such proceedings was liable in law only if it was proved that his act or omission was dishonest. There was no basis to suggest that HKIAC was acting dishonestly in its determination of the Challenge.
-The HKIAC was not the proper defendant to the Court Proceeding. The proper defendant should have been respondent in the arbitration.
-The court also confirmed that pursuant to Art. 13(3) of the Model Law, an arbitration should continue pending a Court’s decision on a challenge to an arbitrator – there is no reason to stay proceedings.
-2. Haliburton v Chubb
-1
-💡 What gives rise to justifiable doubts?
-The test for apparent bias is central to determining whether there are justifiable doubts regarding an arbitrator’s impartiality. The key question is:
-…whether the fair-minded and informed observer, having considered the facts, would conclude that there was a real possibility that the tribunal was biased.
-This standard examines whether a reasonable person, fully informed of the facts and circumstances, would perceive a real possibility of bias in the arbitrator’s conduct. The focus is on the appearance of bias, not necessarily actual bias.
-1
-💡 What’s a fair minded observer to do?
-A fair-minded observer should:
-Take a balanced approach to any information provided about the arbitrator’s situation.
-Consider the context of arbitration, including:
-The difficulty of appealing arbitration awards, which means that ensuring impartiality is crucial from the start.
-Arbitrators often have multiple appointments, and involvement in several cases is common.
-Confidentiality of arbitration proceedings, meaning that the existence of other arbitrations involving the same arbitrator may not be immediately apparent to parties or the public.
-Arbitrators come from diverse jurisdictions and professions, and this diversity can influence how they handle conflicts.
-Parties may expect some degree of favour from the arbitrator they nominate, which could influence how the fair-minded observer interprets potential conflicts of interest.
-In short, the observer must weigh the reputation of the arbitrator and their experience in the field while considering the particular circumstances of the arbitration.
-1
-💡 What’s a fair minded arbitrator to disclose?
-An arbitrator has a duty to disclose facts or circumstances that may give rise to the appearance of bias. This includes:
-Disclosure obligation: The arbitrator must inform the parties of any situation that could potentially be perceived as a conflict of interest.
-IBA Guidelines on Conflict of Interest in Arbitration: These guidelines assist arbitrators in identifying situations that require disclosure. They establish what might constitute an unacceptable conflict of interest and what should be disclosed to the parties.
-Extent of disclosure: The extent of the disclosure depends on the customs and practices in the particular arbitration framework, as well as the jurisdiction-specific rules.
-Failure to disclose a relevant conflict doesn’t automatically mean the arbitrator is partial or lacks independence. However, it can indicate that the arbitrator did not show sufficient regard for the interests of the non-common party.
+Negotiation is defined as an interactive communication process in which two or more parties attempt to coordinate behavior or allocate resources to their mutual benefit. According to Russell Korobkin in Negotiation Theory and Practice , negotiation is particularly valuable because it allows parties to maintain full control over both the process and outcome of their dispute resolution efforts. 谈判被定义为一种交互式沟通过程，其中两方或多方试图协调行为或分配资源以实现互惠互利。根据 Russell Korobkin 在《谈判理论与实践》中的观点，谈判特别有价值，因为它允许各方保持对其争议解决努力的过程和结果的完全控制。
+In negotiation:
+Control : Parties retain complete autonomy over how discussions unfold and what resolution they reach. 控制：各方对讨论如何展开以及达成什么解决方案保留完全的自主权。
+Procedural Framework : There is no mandatory procedural framework, providing flexibility in how negotiations are conducted. 程序框架：没有强制性的程序框架，为谈判的进行方式提供了灵活性。
+Regulations : No statutory requirements or regulations dictate the negotiation process. 法规：没有法定要求或法规规定谈判过程。
+Decision-Maker : No third-party decision-maker is involved, keeping the resolution entirely within the hands of the disputants. 决策者：没有第三方决策者参与，决议完全掌握在争议者手中。
+Binding Nature : The settlement reached through negotiation is binding as a matter of contract law if it is formally recorded as a contract. 约束力：通过谈判达成的和解如果正式记录为合同，则具有合同法约束力。
+Arbitration 仲裁
+Arbitration, on the other hand, is a more formal dispute resolution process where an impartial third party (the arbitrator or tribunal) hears the arguments from both sides and renders a binding decision. This method is governed by a well-defined legal and procedural framework which ensures a structured process.
+另一方面，仲裁是一种更正式的争议解决程序，公正的第三方（仲裁员或仲裁庭）听取双方的论点并做出具有约束力的决定。该方法受明确定义的法律和程序框架管辖，确保流程结构化。
+In arbitration:
+Control : Parties relinquish control over the outcome, although they may still influence the process by selecting arbitrators and procedural rules. 控制：当事人放弃对结果的控制，尽管他们仍然可以通过选择仲裁员和程序规则来影响过程。
+Procedural Framework : Arbitration operates within an established procedural framework, often outlined by domestic arbitration laws and international treaties or conventions. 程序框架：仲裁在既定的程序框架内进行，通常由国内仲裁法和国际条约或公约概述。
+Legal Framework : The process is governed by specific legal standards both domestically and internationally, ensuring a consistent approach across jurisdictions. 法律框架：该流程受国内和国际特定法律标准管辖，确保跨司法管辖区采取一致的方法。
+Decision-Maker : A neutral decision-maker (tribunal) is appointed to manage the proceedings and render a final decision. 决策者：任命一名中立的决策者（仲裁庭）来管理诉讼程序并做出最终决定。
+Binding Nature : Arbitral awards are final and binding, providing certainty and enforceability akin to a court judgment. 约束力：仲裁裁决是终局的且具有约束力，提供类似于法院判决的确定性和可执行性。
+By comparing these two methods, it is evident that negotiation offers greater flexibility and control to the parties, making it ideal for situations where both parties seek to reach a mutually agreeable solution without third-party interference. On the other hand, arbitration provides a structured and binding resolution, which is often necessary when negotiations fail to resolve the dispute. The choice between arbitration and negotiation depends on the specific circumstances of the dispute and the preferences of the parties involved.
+通过比较这两种方法可以看出，谈判为双方提供了更大的灵活性和控制力，非常适合双方寻求在没有第三方干预的情况下达成双方都同意的解决方案的情况。另一方面，仲裁提供了结构化且具有约束力的解决方案，当谈判未能解决争议时，仲裁通常是必要的。选择仲裁还是谈判取决于争议的具体情况和当事人的偏好。
+仲裁协议和调解协议
+Arbitration and mediation/conciliation are two prominent forms of Alternative Dispute Resolution (ADR), each offering distinct mechanisms and outcomes. Understanding their fundamental differences is crucial for effective dispute resolution strategy.
+仲裁和调停/和解是替代性争议解决（ADR）的两种主要形式，每种形式都提供不同的机制和结果。了解它们的根本差异对于有效的争议解决策略至关重要。
+Arbitration agreements are designed to produce a binding decision imposed on the parties by the arbitrator. This final third-party decision resolves the dispute definitively, making arbitration a binding process. Institutions like the ICC, AAA, ICDR, ICSID, and WIPO follow strict procedures to ensure that arbitration leads to a conclusive outcome.
+仲裁协议旨在产生仲裁员对双方具有约束力的决定。第三方的最终决定最终解决了争议，使仲裁成为一个具有约束力的程序。国际商会（ICC）、美国仲裁协会（AAA）、ICDR、解决投资争端中心（ICSID）和世界知识产权组织（WIPO）等机构遵循严格的程序以确保仲裁得出结论性结果。
+In contrast, conciliation and mediation agreements focus on facilitating a consensual settlement without imposing a binding decision. Mediators or conciliators engage with the parties to help them negotiate and reach a mutual agreement, but they do not have the authority to resolve the dispute decisively. These non-binding processes are valuable in creating dialogue and fostering mutual understanding, but they do not provide the finality that arbitration offers.
+相比之下，和解和调解协议的重点是促进协商一致解决，而不强加具有约束力的决定。调解员或调解员与各方接触，帮助他们进行谈判并达成共同协议，但他们无权果断解决争端。这些不具约束力的程序对于建立对话和促进相互理解很有价值，但它们并不能提供仲裁所提供的终局性。
+Leading arbitral institutions have adopted rules for conciliation or mediation to complement their arbitration frameworks. However, the legislative regimes governing mediation and conciliation differ significantly from those overseeing international arbitration agreements and awards. Notably, these ADR forms lack provisions for enforcing third-party decisions, highlighting their consensual nature.
+领先的仲裁机构已采用调解或调停规则来补充其仲裁框架。然而，管辖调解和调解的立法制度与监督国际仲裁协议和裁决的立法制度有很大不同。值得注意的是，这些 ADR 表格缺乏执行第三方决定的条款，凸显了其协商一致的性质。
+大陆和香港的调解
+Mediation in China and Hong Kong exemplifies the cultural and procedural significance of non-binding ADR mechanisms. In China, mediation has thrived from antiquity to modern times, not due to institutional efficiency or legal stipulations, but because it emphasizes harmony, a core value meaningful to every individual. This cultural approach underscores the societal acceptance and effectiveness of mediation in China.
+中国和香港的调解体现了非约束性 ADR 机制的文化和程序意义。在中国，调解从古至今蓬勃发展，并不是因为制度效率或法律规定，而是因为它强调和谐，这是对每个人都有意义的核心价值观。这种文化方式强调了调解在中国的社会接受度和有效性。
+In Hong Kong, the Mediation Ordinance addresses the time, costs, acrimony, and uncertainty associated with traditional litigation, promoting mediation as a preferred alternative. By reducing litigation burdens and enhancing efficiency, mediation plays a vital role in maintaining Hong Kong’s status as a leading financial and business center. It also contributes to building a harmonious community, aligning with the broader goals of justice and societal cohesion. Mediation’s importance is underscored by its inclusion in official discussions in jurisdictions like the United Kingdom, Australia, Canada, and Mainland China.
+在香港，《调解条例》解决了与传统诉讼相关的时间、费用、激烈和不确定性，推动调解成为首选替代方案。通过减轻诉讼负担和提高效率，调解对于维持香港作为主要金融和商业中心的地位发挥着至关重要的作用。它还有助于建设和谐社区，与正义和社会凝聚力的更广泛目标保持一致。在英国、澳大利亚、加拿大和中国大陆等司法管辖区，调解被纳入官方讨论，凸显了其重要性。
+In summary, while arbitration provides a binding and final resolution to disputes, mediation and conciliation emphasize consensual agreement and dialogue. Both forms of ADR play essential roles in the global legal landscape, offering parties flexible and culturally sensitive options for resolving conflicts.
+总之，仲裁为争议提供了具有约束力的最终解决方案，而调解和调解则强调协商一致和对话。这两种形式的 ADR 在全球法律格局中都发挥着重要作用，为各方提供灵活且具有文化敏感性的解决冲突的选择。
+香港的调解
+Mediation in Hong Kong is recognized as a voluntary, confidential, and private dispute resolution process where a neutral mediator helps parties to negotiate and reach their own settlement agreements. Importantly, the mediator cannot impose a settlement but is tasked with overcoming any impasse and encouraging the parties to reach an amicable resolution.
+香港的调解被认为是一种自愿、保密和私人的争议解决程序，中立的调解员帮助各方进行谈判并达成自己的和解协议。重要的是，调解员不能强行达成和解，但其任务是克服任何僵局并鼓励各方达成友好解决方案。
+The framework for mediation in Hong Kong is provided by the Hong Kong Mediation Ordinance, which was last amended in 2013. This legislative framework is complemented by the Hong Kong Mediation Accreditation Association, responsible for regulating and accrediting mediators.
+香港的调解框架由《香港调解条例》规定，该条例最后一次修订于 2013 年。香港调解评审协会负责监管和评审调解员，对这一立法框架进行了补充。
