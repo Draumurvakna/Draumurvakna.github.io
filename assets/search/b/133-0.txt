@@ -1,81 +1,44 @@
-1
-2
-3
-📌 背景：FCC要求所有射频设备在进口和销售前必须获得 FCC 认证。产品已经完成所有 FCC 测试，但没有正式发证。原因是 FCC 系统因美国政府停摆而关闭，无法获得正式证书。手机厂商希望评估是否能在不持有FCC证书的情况下进行预售（接单不发货）、进口清关以及后续正式销售，以应对市场时间压力。
-问题：评估这种操作的风险以及合规要点。
-行为分级
-内容
-允许且建议
-预售
-所有预售渠道（官网、电商平台、线下门店宣传等）需在商品标题下方、订单确认页等位置标注告知语：“此设备正在等待 FCC 认证，发货将以获得认证为前提，您的订单受此条件约束。”
-客服
-话术：“当前设备已完成 FCC 测试，待政府系统恢复后即可获证，届时将立即发货。”
-限量进口
-高配+低配进口不超过 12,000 台设备，仅用于包装、仓储、运至分销中心
-若需分批次进口，需确保累计量不超过单次豁免上限
-标签与记录
-为每一台进口设备贴上规定的临时标签，建立全流程追踪记录，保存至少 60 个月。
-严格禁止
-任何形式的提前发货
-在获得正式的 FCC ID 前，绝对禁止将设备以任何形式交付给最终用户
-误导性营销
-禁止任何暗示或承诺“即将发货”或“有现货”的宣传。
-违规清关
-不得尝试以“自用”“样品”等非预售名义申报进口
-禁止篡改设备用途或隐瞒“待认证状态”
-转移所有权
-未获证前经销商无销售权
-一、法律框架
-美国联邦通信委员会（FCC）通过《联邦法规汇编》第 47 编（47 CFR）对各类射频电子设备的进口、销售、市场流通等环节实施了严格的强制性合规要求，尤其是对可能产生射频干扰（RF）的产品（如手机、IoT 设备、网络终端设备等）提出了设备授权、标识、报告、追溯等一系列要求。
-（一）原则上需要授权
-原则上，射频设备在未取得规定设备授权前不得作为商品进入美国市场，除非法规明确列出特定例外情形。
-§ 2.1203 General requirement for entry into the U.S.A.
-(a) No radio frequency device may be imported into the Customs territory of the United States unless the importer or ultimate consignee, or their designated customs broker, determines that the device meets one of the conditions for entry set out in § 2.1204.
-未满足（§2.1204）任一条件而进口，可能导致被拒绝入境、强制退货，并面临行政、民事乃至刑事责任。
-(b) Failure to satisfy at least one of the entry conditions for importation of radio frequency devices may result in refused entry, refused withdrawal for consumption, required redelivery to the Customs port, and other administrative, civil and criminal remedies provided by law.
-（二）“营销”的定义
-47 CFR §2.803 对“营销”的定义非常宽泛，包括销售、要约、广告、进口等。因此，预售和进口行为也受到 FCC 法规的管控。
-Marketing, as used in this section, includes sale or lease, or offering for sale or lease, including advertising for sale or lease, or importation, shipment, or distribution for the purpose of selling or leasing or offering for sale or lease.
-（三）授权前营销
-47 CFR §2.803 对设备获取授权之前的 marketing 做了一定的豁免，允许签订附条件的销售合同，前提是要向潜在买家明确告知“设备交付以获取 FCC 认证为唯一条件”，且交付行为不得早于认证获取时间。
-(i) Conditional sales contracts (including agreements to produce new devices manufactured in accordance with designated specifications), and advertisements for such sales, are permitted under the following conditions:
-(A) The initiating party must provide to the prospective buyer at the time of marketing, through a prominent disclosure:
-(1) Notification that the equipment is subject to the FCC rules and delivery to the end user is conditional upon successful completion of the applicable equipment authorization process;
-(2) Notification that FCC rules do not address the applicability of consumer protection, contractual, or other provisions under federal or state law; and
-(3) Notification of any responsibility of the initiating party to the buyer in the event that the applicable equipment authorization process is not successfully completed, including information regarding any applicable refund policy.
-(B) For devices subject to Supplier Declaration of Conformity procedures under subpart J of this chapter, physical transfer of equipment from the initiating party to other entities, including delivery to the end user, prior to successful completion of the equipment authorization process is prohibited
-(C) For devices subject to Certification procedures under subpart J of this chapter, delivery to the end user prior to successful completion of the equipment authorization process is prohibited; transfer of physical possession of devices to other entities for the sole purpose of pre-sale activity is permitted only after compliance testing by an FCC-recognized accredited testing laboratory is completed and an application for Certification is submitted to an FCC-recognized Telecommunication Certification Body pursuant to § 2.911. Pre-sale activity includes packaging and transferring physical possession of devices to distribution centers and retailers. Pre-sale activity does not include display or demonstration of devices.
-(1) Each device, or its packaging, physically transferred for the purpose of pre-sale activity must prominently display a visible temporary removable label stating: “This device cannot be delivered to end users, displayed, or operated until the device receives certification from the FCC. Under penalty of law, this label must not be removed prior to receiving an FCC certification grant.”
-(2) The first party to initiate a conditional sales contract under paragraph (c)(2)(i) of this section or to physically transfer devices must have processes in place to retrieve the equipment in the event that the equipment is not successfully certified and must complete such retrieval immediately after a determination is made that the equipment certification cannot be successfully completed.
-(D) Notwithstanding § 2.926, radiofrequency devices marketed pursuant to paragraph (c)(2)(i) of this section may include the expected FCC ID if obscured by the temporary label described in paragraph (c)(2)(i)(C)(1) of this section or, in the case of electronic labeling, if the expected FCC ID cannot be viewed prior to authorization.
-(E) All radiofrequency devices marketed under paragraph (c)(2)(i) of this section must remain under legal ownership of the first party to initiate a conditional sales contract.
-(F) The first party to initiate a conditional sales contract or any party that physically transfers devices under paragraph (c)(2)(i) of this section must maintain, for a period of sixty (60) months, records of each conditional sale contract. Such records must identify the device name and product identifier, the quantity conditionally sold, the date on which the device authorization was sought, the expected FCC ID number, and the identity of the conditional buyer, including contact information. The first party to initiate a conditional sales contract or any party that physically transfers devices under paragraph (c)(2)(i) of this section must provide these records upon the request of Commission personnel.
-（四）进口相关规定
-47 CFR §2.1204(a)(11) 针对需按 §2.907 进行 FCC 认证的设备设置的预销售活动进口条件如下：
-条件
-内容
-落实
-数量限制
-同一 FCC ID 型号每次进口不得超过 12,000 台。
-超 12000 台需 FCC 工程技术办公室主任根据具体申请批准。
-总数量 ≤ 12,000
-前提条件
-需完成 FCC 认可的认证测试实验室的合规测试，并向 FCC 认可的电信认证机构提交认证申请。
-留存测试报告原件、TCB 申请回执（含申请编号与提交时间）
-用途限制
-设备仅可用于“预售活动”，包括包装、转移至分销中心和零售商仓库。
-未获 FCC 认证前，不得交付终端用户、展示、使用或销售。
-需与物流 / 仓储方约定“仅存储不启用”，禁止任何线下体验或样机展示
-标签要求
-每台设备必须贴有清晰、可移除的临时标签，写明：“This device cannot be delivered to end users, displayed, or operated until the device receives certification from the FCC. Under penalty of law, this label must not be removed prior to receiving an FCC certification grant.”
-标签需张贴于设备机身显眼处（如背面底部）及包装外侧，确保海关、仓储方可直接识别
-所有权与记录
-设备在法律上的所有权必须始终由制造商/进口商等持有，直至获证。仅可转移物理占有用于预销售活动；未通过认证时需立即召回，要预先建立召回流程。
-最好能与分销中心、零售商签订所有权保留协议，或通过其他书面方式明确，未获证前不得销售 / 处置设备
-记录留存
-需为所有预售设备的流转建立完整可追溯档案，含设备名称 / 产品标识、数量、申请授权日期、预期 FCC ID、接收方信息（含联系方式），至少保存 60 个月，FCC 稽查时需提供
-对每台设备的进口、仓储、转移记录
-(11) The radio frequency device is subject to Certification under § 2.907 and is being imported in quantities of 12,000 or fewer units for pre-sale activity. For purposes of this paragraph, quantities are determined by the number of devices with the same FCC ID.
-(i) The Chief, Office of Engineering and Technology, may approve importation of a greater number of units in a manner otherwise consistent with paragraph (a)(11) of this section in response to a specific request.
-(ii) Pre-sale activity includes packaging and transferring physical possession of devices to distribution centers and retailers. Pre-sale activity does not include display or demonstration of devices. Except as provided in § 2.803(c)(2)(i), the devices must not be delivered to end users, displayed, operated, or sold until equipment Certification under § 2.907 has been obtained.
-(iii) Radiofrequency devices can only be imported under the exception of paragraph (a)(11) of this section after compliance testing by an FCC-recognized accredited testing laboratory is completed and an application for certification is submitted to an FCC-recognized Telecommunication Certification Body pursuant to § 2.911 of this part;
+关于 UNCITRAL 调解条款说明的反思
+目录
+引言
+1. UNCITRAL 的说法太过绝对
+2. 调解条款的解释、执行和拟定
+引言
+《UNCITRAL Notes on Mediation（2021）》（“《调解安排说明》”）中提到：
+It is advisable for the parties to include in their contract a mediation clause. Such a clause usually provides that the parties will seek to solve any dispute under the contract through mediation. Parties usually tailor the mediation clause to their needs. They may choose to refer to a set of mediation rules. Further, they may indicate the language of mediation and the place of any mediation.
+UNCITRAL 指出，调解条款通常规定，当事人将寻求通过调解解决合同下的任何争议。当事人可以根据自身需要调整调解条款，包括选择希望参照的调解规则、指明调解语言、调解地点等。
+调解条款的底色和调解本身一样，都是当事人的意思自治和自主决策。因此，对于《调解安排说明》中凸显调解条款灵活性的部分，没有什么可反对的。但是，对于调解条款是否意味着当事人要寻求通过调解解决合同下的任何争议，尚值得商榷。
+1. UNCITRAL 的说法太过绝对
+我认为，UNCITRAL 所使用的“solve”以及“any”等措辞不合适。这种绝对的说法似乎意味着任何争议都需要通过调解终局性地被解决，有悖于调解的自愿性。
+对于这一问题，可以首先从另一个角度切入——当事人订立调解条款之后，负有何种义务？
+2005 年，大卫·约瑟夫（David Joseph）认为，调解协议只会带来保密以及保护隐私的义务。不久之后，Jarrosson 指出，当事人所负有的义务和他们签订的条款有关。他将条款分成了四类：
+类型
+当事人义务范围
+不产生义务的条款
+当事方有意在争议出现时考虑调解，但不具法律约束力。
+有限义务的条款
+要求当事方考虑调解，但并不是强制的。
+产生短期内义务的条款
+设定了调解的时间限制，如果一方未响应调解请求，则另一方不再负有继续的义务。
+产生真正义务的条款
+要求在进行仲裁或诉讼之前，必须首先进行调解。
+对于前两类，普通法司法管辖区已有大量裁决表明，当事人订立条款后不通过调解解决，不会带来任何法律后果。对于第三和第四类，Jarrosson 认为，如果一方表现出明显的消极态度，可能构成违约行为，导致法律责任。但是，当事人并不被强制要求通过调解达成和解，他们只要指定一名中立者，一起参加至少一次调解会议，便可以算是履行了义务。
+在这一基础上，德国的研究者细化了履行义务的标准。Tochtermann 认为，当事方在调解过程中不仅要任命调解员启动调解、出席第一次调解会议，还要参与私密会谈（caucus session）。Bach 和 Gruber 将当事方的义务分成了积极和消极两个层面——调解条款要求当事方进行调解，以解决其全部或部分争议，并且在调解结束之前不得发起诉讼或仲裁程序。
+随着研究的深入，更多学者开始进一步强调调解意愿以及调解过程的重要性，其中一个代表性的观点来自 Hopt 和 Steffek。他们认为，调解条款的实质性要素有四——为调解做好准备，参与调解过程，带着诚意（good faith）谈判，调解失败之前不得启动诉讼。其中，第三项明显是对结果导向的否定。随后，他们直截了当地指出，双方并不必须同意和解。这种分析方法并不局限于某个司法管辖区。以澳大利亚为例，Piers 采用类似的手法，将当事人的义务切分为三类——启动程序、寻找解决方案，以及不提前行动。
+虽然有异见者如 Berger 认为，调解条款要求当事方通过调解来解决争议，而不得在国内法庭或国际仲裁法庭进行诉讼。但是，包括 Born 在内的大部分学者认为，调解条款不含有当事方必须找到解决方案的义务——这也是我的看法。
+我认为，调解的自愿性是调解机制的核心，不能被动摇。
+第一，当事人订立调解条款的时候，无法预见之后会出现什么样的争议，强行要求他们用调解达成和解是不现实的。例如，金融领域瞬息万变，每一秒钟都无比宝贵，当事方需要的是一份公开的文件，为投资者注入信心，而非在封闭的调解室内浪费时间。
+第二，承诺与自愿之间的平衡需要更微妙地维持。调解开始后，任何一方都有资格随时退出，对这一行为的唯一约束是“诚意”（good faith）。退出的自由是调解机制的应有之义，启动调解则是签订合同之后的应尽义务。
+UNCITRAL 的看法太过绝对，要求当事人通过调解终局地解决所有纠纷的调解条款不是常态，也不应当是。为了守护调解机制的灵活性和自愿性，当事人势必要拥有更多自主决策的空间——调解条款提供的是向上的牵引力，而非向下的强迫机制。
+2. 调解条款的解释、执行和拟定
+实践中，大部分调解条款被包含在多层争议解决条款中，很少单独出现。这类条款一般要求当事方在提起诉讼或仲裁请求前，先进行调解。仲裁对双方当事人的自愿性有较高的要求，而法院则不得不面临一个困局——如果当事方没有进行调解就提起诉讼请求，是否应受理？
+可惜的是，UNCITRAL 在《调解安排说明》中，没有针对调解条款的可执行性进行说明。或者说，它忽略了这个层面，因而无法帮助当事人写出可执行的调解条款。
+首先，可以明确的是，只有当合同中各方的义务得到明确规定时，合同才能被视为有效并在法律上可执行。因此，可执行性的问题再次回到了调解条款所规定的义务层面，只不过这次关注的重点是约定的确定性，而这又与调解条款的解释有关。
+约定的不确定性通常来自要素缺失、意思模糊，或者性质不明确。大部分国家的法院面对不确定的合同条款时，都会基于行业习惯和合理性进行推断。如前文所言，调解条款不仅包括了积极义务，还暗含了消极义务，因而有赖于各方的解释，不是 100% 确定。但是，这不意味着调解条款不可执行。
+以英国为例，在过去，英国法院对调解条款的可执行性持怀疑态度，这些条款被视为“谈判协议”，而谈判协议通常被认为是不可执行的。例如，在 Courtney & Fairbairn Ltd v. Tolaini Brothers (Hotels) Ltd [1975] 案中，英国上诉法院（the English Court of Appeal）认为，约定建筑工程价格需要进行谈判的协议“过于不确定，缺乏约束力（too uncertain to have any binding force）”。
+但是，这种对调解条款的消极看法逐渐发生了变化。1993 年，Channel Tunnel Group Ltd v. Balfour Beatty Construction Ltd [1993] 案中，上议院（the House of Lords）间接承认了调解条款足够明确进而可执行的可能性。案涉的特许权合同中包含了一条争议解决条款，规定了在特定情况下首先进行专家裁决，其后进行仲裁。当事方之间就价格产生争议后，原告本应请求专家裁决，却选择直接提起了诉讼。因此，被告基于合同约定申请暂停诉讼。上议院（House of Lords）驳回了原告的论点，认为可以根据《1975 年仲裁法》第 1 条（Section 1 of the Arbitration Act 1975）裁决暂停诉讼。这一决定涉及的虽然不是调解，但至少表明，诉讼之外的争议解决方式可以通过暂停司法程序的方式来强制执行。
+既然调解条款不必然缺乏确定性，那么应当如何保证可执行性呢？答案很简单——尽量精确，避免被法院错误地解释，或被认为无法通过解释明确双方意图。
+精确的约定有两个作用。第一，更好地体现双方当事人调解的决心。第二，保证双方义务的确定性。Cable & Wireless Plc v. IBM United Kingdom Ltd 案中，法院分析了案涉的争议解决条款，认为引用“有效争议解决中心”（CEDR）作为管理机构以及适用 CEDR 的程序规则保证了该条款下义务的确定性。双方约定适用 CEDR 的规则这一事实很重要，因为这意味着他们通过既定的规则约定了调解员的职责、参与者的义务、保密要求、调解可以终止的情况等多个细节，大大提升了调解条款的规范性。
+对于确定性的要求，英国法院在 Neil Holloway, Samantha Holloway v. Chancery Mead Limited [2007]案中进行了更明确的阐释。该案中，法院审查了相关先例（Courtney & Fairbairn [1975], Halifax Financial Services Ltd v. Intuitive Systems Ltd [2000], 和 Cable & Wireless [2002]），提出调解条款需满足的三项确定性要求：1）过程必须充分明确，不应在任一阶段需达成协议才能继续（the process must be sufficiently certain in that there should not be the need for an agreement at any stage before matters can proceed）。2）解决争议的主体及其支付程序应得到明确约定（the administrative processes for selecting a party to resolve the dispute and to pay that person should… be defined）。3）过程或过程的步骤应足够清晰（the process or at least a model of the process should be set out so that the detail of the process is sufficiently certain）。对于其中的第三点，法院在 Tang Chung Wah (Aka Alan Tang) v. Grant Thornton International Limited 案中进一步指出，明确性和可执行性的严格要求适用于调解条款中的积极义务。针对消极义务，任一方在经历了一定的时间后便可以启动下一步。
+由此可见，UNCITRAL 的后半部分建议很重要，当事人最好能选定要适用的调解的规则，指明调解语言、调解地点等。之所以要进行该等约定，是为了一步到位地保证调解条款的可执行性，以免节外生枝——选择由特定规则管理的机构调解能够提供清晰的程序框架。如果当事人不希望通过机构完成调解，调解条款中应包含有关调解启动和进行的详细约定，以确保程序的顺利进行。
+另外，非常建议当事人在调解条款中写明在特定情况下方可提起诉讼（例如在某一时间限制过后），因为该等约定框定了双方消极义务的界限，让约定变得更加明确。如果选择调解终止作为诉讼或仲裁的权利的触发事件，条款应明确调解何种情况下可以被视为已终止。而且，制定调解条款的时候，最好能事先考虑到一方不愿参与调解的情况并作出应对。

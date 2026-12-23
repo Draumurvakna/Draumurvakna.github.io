@@ -1,38 +1,48 @@
-引言
-一些国内游戏公司推出国际服，以寻求新的增长点。然而，由于文化差异、运营策略不当、市场竞争激烈等原因，部分国际服在运营一段时间后不得不面临停服的困境。
-考虑到欧盟严格的个人信息保护政策，一个新的问题浮现：国内游戏公司停止运营国际服可以删除数据吗？若在国际服进行停服维护时，删除了玩家的私人聊天记录、世界聊天记录、世界留言板信息，是否会违反 GDPR？
-一、GDPR 的适用问题
-（一）国内游戏公司需要遵守 GDPR
-根据 GDPR 的规定，该法案不仅适用于在欧盟境内成立的公司，还适用于那些在欧盟境外，但向欧盟居民提供商品或服务（无论是否收费）的公司。因此，向欧盟居民提供游戏服务的国内游戏公司需要遵守 GDPR 的规定。
-Article 3(2) This Regulation applies to the processing of personal data of data subjects who are in the Union by a controller or processor not established in the Union, where the processing activities are related to: (a) the offering of goods or services, irrespective of whether a payment of the data subject is required, to such data subjects in the Union; or (b) the monitoring of their behaviour as far as their behaviour takes place within the Union.
-（二）玩家的历史聊天记录属于个人信息
-根据 GDPR 第 4 条的规定，“个人数据”指与 已识别或可识别的自然人（“数据主体”）有关的任何信息。其中，“可识别”的自然人指可以直接或间接识别的自然人。玩家在进行注册、与国内游戏公司成立网络服务合同关系时，已经提供了自己的个人信息，属于“已识别”的自然人。因此，与他们有关的任何信息都属于受到 GDPR 保护、规制的“个人信息”。
-‘personal data’ means any information relating to an identified or identifiable natural person (‘data subject’); an identifiable natural person is one who can be identified, directly or indirectly, in particular by reference to an identifier such as a name, an identification number, location data, an online identifier or to one or more factors specific to the physical, physiological, genetic, mental, economic, cultural or social identity of that natural person;
-与此同时，国内不少游戏公司的隐私政策中已明确将聊天通讯（音频消息、文本）纳入了个人信息的范畴。从大部分隐私政策的表述来看，这些隐私政策对欧盟玩家同样适用。
-（三）删除行为构成 GDPR 项下的“处理”
-根据 GDPR 的定义，删除行为构成对个人信息数据的“处理”，需要遵守信息处理的相关原则及规定。
-‘processing’ means any operation or set of operations which is performed on personal data or on sets of personal data, whether or not by automated means, such as collection, recording, organisation, structuring, storage, adaptation or alteration, retrieval, consultation, use, disclosure by transmission, dissemination or otherwise making available, alignment or combination, restriction, erasure or destruction;
-二、可能侵犯访问权
-数据主体（即个人、玩家）对数据享有访问权。在未经玩家同意的情况下删除聊天等历史数据，可能构成侵权行为。
-根据 GDPR 第 15 条第 4 点，数据主体有权得知在可能的情况下得知个人数据的预期存储期限，如果不可能，则应当说明用于确定该期限的标准。换言之，国内游戏公司在与玩家达成数据处理的合意时，便应当披露相关个人数据的保留期限，如果在技术上无法确定该期限，也应披露相应标准。
-该条的第 5 点更加直接地指出，数据主体不仅有权请求控制者更正或删除其个人数据，还有权反对或者限制控制者对其个人数据的处理。其中的“限制处理”权利（第 18 条）意味着，在特定情形下，数据主体可以反对删除，转而要求限制处理。
-Art. 15 Right of access by the data subject
-The data subject shall have the right to obtain from the controller confirmation as to whether or not personal data concerning him or her are being processed, and, where that is the case, access to the personal data and the following information:
-the purposes of the processing;
-the categories of personal data concerned;
-the recipients or categories of recipient to whom the personal data have been or will be disclosed, in particular recipients in third countries or international organisations;
-where possible, the envisaged period for which the personal data will be stored, or, if not possible, the criteria used to determine that period;
-the existence of the right to request from the controller rectification or erasure of personal data or restriction of processing of personal data concerning the data subject or to object to such processing;
-the right to lodge a complaint with a supervisory authority;
-where the personal data are not collected from the data subject, any available information as to their source;
-……
-三、可能构成“不当处理”
-根据 GDPR 第 29 条，有权访问数据的任何实体都只能基于联盟、EU 成员国法律的要求，或数据控制者的指令对数据进行处理，否则可能构成不当处理。
-在 GDPR 语境下，控制者是决定个人数据处理目的和手段的实体，处理者是按照控制者的指示处理个人数据的实体。一般而言，控制者和处理者有所不同。某些情况下，一个实体可以同时充当控制者和处理者的角色，数据处理的决策和执行由同一个人或团队负责。
-如果国内游戏公司居于数据的处理者地位，则擅自删除数据的行为将会违反 GDPR 的第 29 条规定。
-Art. 29 Processing under the authority of the controller or processor
-The processor and any person acting under the authority of the controller or of the processor, who has access to personal data, shall not process those data except on instructions from the controller, unless required to do so by Union or Member State law.
-查阅部分国内游戏公司的隐私政策可以发现，部分公司在文件的第一节中自居数据控制者地位，披露将要收集的信息与收集后如何处理。对于这部分公司而言，GDPR 第 29 条值得关注。
-四、结论
-考虑到玩家注册时已提供个人信息，是“已识别”的自然人，与其相关的任何信息都属于 GDPR 项下的个人信息范畴。在未经玩家同意的情况下删除相关记录可能侵犯访问权。另外，若国内游戏公司本身构成欧盟语境下的“数据处理者”，删除行为可能会被认定为“不当处理”。
-如果属于轻微侵权，未必会面临欧盟的高昂处罚。
+《通往奴役之路》
+读书笔记
+2023年9月
+读书会的书目越来越难以写出好书评，这篇就权当保持习惯罢……前人精深的思想，只读一本终究是无法领会其奥义的。
+上面这张图应该算是读书会系列我最爱的个人影像之一。哈耶克的眼神平静悲悯，带有一点哀伤。和他对视的瞬间，灵魂得到洗涤，心神回归宁静。
+历史上，哈耶克之后出现了如此之多的自由主义经济学家，提出了许许多多的新见解。光是从结果来看，就可以知道他的论述自然有自己的问题。但是，不自由毋宁死，不能让人们失去自己的经济自由、政治自由的呼吁，今天看来依旧是如此振聋发聩。
+1
+一百多年前的八月，哈耶克在维也纳出生，成年后又在维也纳大学攻读法律和经济学。期间，他表现出了非凡的才华。在学术领域，他受到了奥地利学派经济学家路德维希·冯·米塞斯（Ludwig von Mises）的影响，而米塞斯是自由市场经济理论的重要先驱之一。
+即使是没有学过经济学的学生，也听过“政府干预”和“自由市场”两大派系，或者接触过凯恩斯和哈耶克的名字。站在今天回望，他们都是名动天下的经济学家，上个世纪二三十年代时却不是这样。凯恩斯比哈耶克年长十六岁，他写出《货币论》的时候，哈耶克才刚刚逃离处于政治动荡的奥地利，来到英国寻求庇护。那时候，他所学习的奥地利学派名声不广，他本人的英语也算不上流利。和凯恩斯相比，哈耶克只是一个执着于对抗凯恩斯的默默无闻的后辈。
+1936年，凯恩斯推出自己的巨著——《就业、利息与货币通论》。这本书虽晦涩，却引发了声势浩大的“凯恩斯革命”，凯恩斯的思想像“病毒一样，入侵到了太平洋的任何一个孤岛”。许多原本支持哈耶克的经济学家也倒向了凯恩斯，其中最著名的一位便是发明了IS-LM框架的希克斯。这一年，凯恩斯才华横溢、气质挺拔、杰作在手；哈耶克身材高大、口音浓重，没有引人称道的作品。
+当然，结果现在大家也都知道了。八年后，哈耶克写出《通往奴役之路》，声名大噪。
+哈耶克在伦敦任教
+2
+“通往奴役之路”所喻指的是20世纪西方资本主义国家政策的“左转”，即积极干预经济、加大调控力度等做法。与其说本书是一本严谨的经济学学术著作，不如说它是哈耶克试图力挽人类社会于狂澜之巅的呼吁。
+打开这本书时会发现，哈耶克的许多段落在用词上颇为尖锐，这需要结合当时的背景来看待。彼时，整个世界陷入了惨烈的战争和剧烈的经济动荡。许多知识分子认为资本主义已经失败，只有通过经济计划，西方民主国家才能避免极权主义。“为自由而规划”是当时西欧精英最流行的口号之一。
+某种意义上来说，资本主义的弊端的确被摆在了明面上。1929年爆发了席卷西方国家的资本主义经济危机，因失业、贫困带来的暴动和骚乱迅速增加。动荡不安的社会状况和风云变幻的国际环境让“社会正义”“收入平等”“就业保障”成为了最受推崇的理想目标。相对地，与市场经济紧密相连的私有制度则被呼吁铲除，推行计划经济成为看似可行的方案。或者说，尽管还不知道未来社会的发展方向，人们已经对市场经济深恶痛绝——贫困的人们眼睁睁地看着银行家打着“个人主义”的旗号赚的盆满钵满却无能为力。
+不可否认的是，哈耶克写下一行行痛斥计划经济的文字时，整个西方世界已经在朝着中央集权、计划、政府控制的方向发展。这一发展道路缘起于19世纪末的费边社——萧伯纳、韦伯斯等等，又在世界大战中得到了加强。正如先前在《置身事内》读书笔记中所总结的那样，危机时刻所需要的是一个作为“指挥棒”的中央机构。
+当市场经济被批驳，替代方案（如法西斯主义、苏联革命）又值得商榷，一条“中间的路”便会更容易得到支持。这条路便是社会主义计划经济。
+3
+《通往奴役之路》共15章，另有一篇序言、一篇引言和一篇结论。其中，正文部分又可以分为四个大部分。
+• 第一章到第四章：何为社会主义？人们为什么普遍接受这种思想？
+• 第五章到第十一章：为什么集体主义是危险的？
+• 第十二章到第十四章：目前面临的可能导致极权主义的危险有哪些？
+• 第十五章：呼吁建立一种国际秩序，即有限区域内的多国联邦。
+平心而论，哈耶克的观点并不复杂。要了解他的思想或许只需看看旁人的读书笔记，甚至翻翻译者的话就能知道个大概。但是，从某种意义来说，读原文终究是一种享受。
+“If in the long run we are the makers of our own fate, in the short run we are the captives of the ideas we have created. Only if we recognise the danger in time can we hope to avoid it.”
+哈耶克素来是一个主观主义者，在序言中便开门见山地强调了思想的力量。从序言中可以发现，哈耶克明确地将自己的底层思想同决定论、心身二分法相区隔，转而承认思想之于人类生活的作用。相对应地，“左派”的政策主要基于对自由意志的怀疑。他们认为，由于人类的思想往往是不可靠的，故而理想的社会需要实行系统的国家主义。
+在第一章中，哈耶克延续了序言中的说法：“the leading ideas which during the last generation have become common to most people of goodwill and have determined the major changes in our social life”，并认为基本意识形态视为纳粹主义兴起的原因，拒绝个人主义而支持集体主义是国家社会主义革命的先决条件。进一步而言，也是“摧毁现代人从文艺复兴时代建立的文明的决定性一步”。
+“How sharp a break not only with the recent past but with the whole evolution of Western civilization the modern trend towards socialism means, becomes clear if we consider it not merely against the background of the nineteenth century, but in a longer historical perspective. We are rapidly abandoning not the views merely of Cobden and Bright, of Adam Smith and Hume, or even of Locke and Milton… Not merely the nineteenth- and eighteenth-century liberalism, but the basic individualism inherited by us from Erasmus and Montaigne, from Cicero and Tacitus, Pericles and Thucydides is progressively relinquished”
+在上面这段话中，可以看出《通往奴役之路》的一个重大问题。此处所罗列的名字——科布登、布莱特、亚当斯密、休谟、洛克、弥尔顿、伊拉斯谟、蒙田、西塞罗和塔西佗、伯里克利、修昔底德，无一不是人类文明史上的重要思想家。但是，首先要指出的是，他们之所以是大思想家，并不是因为他们是当时的“常态”，而恰恰是因为他们是“例外”。其次，这些思想家的璀璨成就有多少系于资本主义文明，似乎值得商榷。在之后的章节中，哈耶克也常常站在资本主义立场上，将人类文明和自由自发社会秩序与资本主义相等同，并以此为前提展开讨论。
+如果说序言展现出的是充满力量的希望，那么第一章可能很难承载起前文的重量。一方面，哈耶克随意地将社会主义的起源归于野心，将自由主义等同于西方文明的结晶。另一方面，他强调资本主义在促进科学进步和生活水平进步方面的作用的同时，未加论证地声称十九世纪和二十世纪初发展速度的放缓与是西方接受社会主义有关。
+相较之下，第二章的说理精彩得多。哈耶克敏锐地指出，社会主义者引入的所谓“新自由”只是“财富平等分配的旧要求的另一个名称”。另外，尽管法西斯主义者和共产主义者（注：此处的共产主义具有时代背景性）宣称彼此对立，但本质上并无不同。从这一章的说理中，人们将对当时流行的社会主义的认识错误恍然大悟。
+随着写作的深入，哈耶克的主要观点逐渐变得明朗。他所主张的“自由”属于消极自由，本质上存在于社会关系中。判断一个人是否自由的标准是看ta能否按照自己的意志采取行动，仅受来自法律的约束。他同时指出，财产私有制是自由最重要的保障，当生产资料掌握在独立行为的个人手中时，他们才能真正拥有属于自己的权利和身份。
+哈耶克的说理虽然流畅，读者的体感却难免在叫好与困惑之间摇摆。例如，他坚定地认为，民主是一种“个人主义”的制度，并据此认为民主天然地与社会主义相斥。这一点是值得商榷的。民主并不具有主义的色彩，而更像是附于主义之上的政治手段。
+在某些地方，他巧妙地混淆了概念。哈耶克认为，在竞争激烈的社会中，我们的选择是自由的，因为我们可以随时转向别人。如果我们面临着一个垄断者，便只能任由ta摆布——一个集权政府无疑就是最强大的垄断者。此处，他未能区分行政垄断和市场垄断，选择自由的含义在私人市场的背景下会完全不同。换言之，私人市场的垄断放在这里作为例子是不严谨的。
+哈耶克还指出，社会主义是集体主义一个子集，并由此将说理的重心转向集体主义的特征。从归属来看，社会主义的确归在集体主义项下，但集体主义本身应当不算方法，而是一套政治理想框架。哈耶克虽试图将个人主义和集体主义区分开，但由于他拒绝对集体主义、社会主义所追求的价值目标进行评价，而在行文上显得支支吾吾。事实上，当时的社会主义者论述的问题在于将个人利益和社会利益完全对立起来。糟糕的是，哈耶克也以此作为了自己讨论的前提。更何况，哈耶克在此处出现了自相矛盾——书的开篇，他谨小慎微地表示自己不会反对社会主义所追求的价值目标；书的中途，他着手论证社会主义者的目的和手段紧密相连。两相结合，有些幽默。
+批评哈耶克是容易的。从理论的视角来看，哈耶克之后有如此之多的经济学家继续在他打下的框架内继续进行研究、完善观点，已经可以说明哈耶克的论证有待完善——更不要说中国人从小接触的是批判阶级社会的马克思。当哈耶克还在主张资本主义框架下的自由时，马克思已经基于此指出了利益和物质对人们的奴役。当哈耶克还在畅想友好的国际秩序时，马克思已经在写全人类的解放。可以说，哈耶克的《通往奴役之路》所批评的对象是非常窄的，他所指的苏联模式的社会主义体制与马克思社会主义完全不同，所批判的中央计划经济也并不是马克思视野中的社会主义经济制度。（补充：更加和中国没有关系）
+从实践来看，在这本书出版后的三十五年里，英国继续沿着哈耶克所说的这条“通往奴役之路”前进，推行中央集权，延续战时经济计划。这些政策的确不怎么值得称道，它们导致了一段时期的衰退，但事实证明，英国并没有因此彻底地无法回头，走向法西斯主义或变成苏联。另一个值得拿出来的例子是拉美国家的经济泡沫。在美国的强权保障下，不少拉美国家推行了自由主义的政策，减少关税、放开外汇、实行私有化改革，迎来的却是“失去的十年”。
+于是一个问题慢慢浮现：我们为什么还要读哈耶克？
+4
+2008年金融危机发生后的两年内，哈耶克的《通往奴役之路》销量节节攀升。2010年，它登上了亚马逊网最受欢迎书籍的榜首。
+社会动荡时，更多人开始读哈耶克。这背后的道理很明显：我们想要的是更多的个人福祉。
+《通往奴役之路》在某种意义上和《共产主义宣言》有类似之处，这两本书的方法论部分也是受批判最厉害的。哈耶克设想存在超越各大经济利益集团的组织，马克思寻求生产力的绝对解放。与其说这是他们提出的一条可行路径，不如说只是在描述一种愿景。愿景恰恰是受贫困、失业之苦的人们所需要的。
+从最简单的愿望来说，每个人都不想被捆绑、被异化。哈耶克的说法虽然有矫枉过正之嫌，但不失为一剂猛药。打开书的那一刻，读者所想研读的或许真的不是什么主义，也不想探究太多德国、苏联、英国的历史。一切都很明朗了，人们所爱的是自由，所想要的是一个有选择的社会、一个尊重个人意志的时代。极端的极权主义必定会通往地狱，这是不必辩驳的。反过来，通往天堂的路似乎还处于混沌中。
+现如今，全球经济的形式越发混沌，论争再次开始。有人认为，经济低迷的根源在于社会总需求不足，进而影响就业，主张超前消费、扩大赤字，以货币和财政刺激经济。也有人主张，让人工智能代替政府，作为全知全能的计划者，在新时代重新尝试计划经济。还有人针锋相对，反对用货币、财政扭曲真实的消费需求，防止出现恶性循环的通货膨胀。糟糕的制度将会卷土重来，亦或是好的制度将带来新一轮的繁荣？这些观点一个世纪前已经存在，今日依旧争论不休，足可见前人的智慧。哈耶克尽管无法给出明确的答案，但可以指明一个为大部分人所赞同的方向——我们要的是法治不是任意管制，要的是自由公正不是束缚奴役。
+尽管本文的开头对于《通往奴役之路》是否应当定性为经济学的学术著作表示犹疑，但不可否认的是，哈耶克本人首先是一个经济学家，其次才是社会思想家。他首先有对于货币、资本与商业周期的体系化见解，其次才围绕这一见解展开了对于自由、法治的论述。在大部分人信奉其他方向时，哈耶克坚定地捍卫着自由主义。这种孤独随后伴随了他大半生，直到苏东剧变才算告一段落。1972年，哈耶克还饱受边缘化的折磨：“没人在乎我写了什么！”据说，他虽长期患有抑郁，但依旧坚信思想能帮助世界脱离苦难。当读者意识到这一点时，将不可避免地对他产生敬仰之情。
+最后，还是不能不补充一句。哈耶克的思想绝不会与我国的制度水火不容——尽管他误以为资本主义框架已足够完善。事实上，我国的许多制度文件中都可以窥见哈耶克主张的影子。这或许就是伟大的思想家的力量。
+致敬哈耶克！
