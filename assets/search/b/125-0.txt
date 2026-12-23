@@ -1,37 +1,139 @@
-第一节 仲裁基础
-为什么人们选择仲裁？
-In today’s globalized world, businesses frequently engage in international transactions, leading to an inevitable rise in disputes. The international nature of this work means that parties from different jurisdictions often find themselves embroiled in disagreements, necessitating a resolution mechanism that is efficient and effective. Arbitration emerges as a favored choice for many in this context for several compelling reasons.
-Firstly, the costs associated with litigating in a foreign jurisdiction can be prohibitively high. Legal systems vary significantly from one country to another, and navigating these complexities can lead to substantial expenses. Arbitration, on the other hand, often provides a more cost-effective solution, as it typically involves fewer procedural delays and streamlined processes.
-Moreover, litigation introduces a significant degree of uncertainty. Businesses entering foreign courts face unpredictable legal environments, leading to potential delays and unfavorable outcomes. This unpredictability fuels a sense of inherent distrust in the judicial systems of foreign countries. By opting for arbitration, parties can mitigate these risks. Arbitration is generally perceived as a more neutral ground, and the choice of arbitrators can align with the specific expertise relevant to the dispute, fostering greater confidence in the outcome.
-Additionally, the concept of “home town justice” can further complicate matters in litigation. Parties may fear that a local court will favor the domestic party, creating an imbalance in the resolution process. Arbitration promotes a more impartial atmosphere, helping to level the playing field and ensuring that both parties are treated fairly, regardless of their geographical origins.
-仲裁的历史 History of International Arbitration
-International arbitration has a rich and evolving history, tracing back to the early formation of societies where mechanisms for resolving conflicts were essential. Most early civilizations developed systems of arbitration for settling disputes, which primarily utilized domestic laws and procedures, signifying that dispute resolution was mostly confined within national boundaries.
-国际仲裁有着丰富且不断发展的历史，可以追溯到社会的早期形成，在这些社会中，解决冲突的机制至关重要。大多数早期文明都发展了解决争端的仲裁制度，主要利用国内法律和程序，这意味着争端解决大多局限于国界内。
-However, in the 1920s, many European countries faced significant challenges regarding arbitration agreements, particularly failing to recognize agreements that submitted parties to arbitration for future disputes. Consequently, there was uncertainty, as these agreements did not adequately prevent domestic courts from assuming jurisdiction over cases.
-然而，在 20 世纪 20 年代，许多欧洲国家在仲裁协议方面面临重大挑战，特别是未能承认将当事人未来争议提交仲裁的协议。因此，存在不确定性，因为这些协议没有充分阻止国内法院对案件行使管辖权。
-To address these issues, significant international efforts culminated in the establishment of the 1923 Geneva Protocol on Arbitration Clauses and the 1927 Geneva Convention on the Execution of Foreign Arbitral Awards , both adopted by the League of Nations. These frameworks offered much-needed clarity and legitimacy to arbitration agreements, facilitating smoother arbitration processes.
-为了解决这些问题，国际社会做出了重大努力，最终制定了 1923 年《日内瓦仲裁条款议定书》和 1927 年《执行外国仲裁裁决日内瓦公约》，两者均由国际联盟通过。这些框架为仲裁协议提供了急需的明确性和合法性，促进了仲裁过程的顺利进行。
-The establishment of the International Chamber of Commerce (ICC) in 1923 marked another pivotal moment, as it adopted its first rules of arbitration and formed the Court of Arbitration, promoting the use of arbitration for international disputes.
-1923 年国际商会（ICC）的成立标志着另一个关键时刻，它通过了第一条仲裁规则并组建了仲裁法院，促进了国际争端的仲裁。
-Throughout the mid-20th century, multiple international organizations influenced the push for uniform procedural rules in arbitration. A landmark achievement was the adoption of the 1958 New York Convention by the United Nations, which laid the foundational principles for modern international commercial arbitration, enhancing enforceability across jurisdictions.
-整个 20 世纪中叶，多个国际组织影响了仲裁统一程序规则的推动。一项里程碑式的成就是联合国通过了 1958 年《纽约公约》，该公约奠定了现代国际商事仲裁的基本原则，增强了跨司法管辖区的可执行性。
-Furthermore, the development of the UNCITRAL Arbitration Rules provided comprehensive guidelines for arbitral procedures, and the adoption of the UNCITRAL Model Law by various jurisdictions aimed to harmonize arbitration laws worldwide, further solidifying the role of international arbitration in the global legal landscape.
-此外，《联合国国际贸易法委员会仲裁规则》的制定为仲裁程序提供了全面的指引，各司法管辖区采用《联合国国际贸易法委员会示范法》旨在协调全球仲裁法，进一步巩固国际仲裁在全球法律格局中的作用。
-In summary, the history of international arbitration reflects a gradual shift from domestic-centric dispute resolution systems to frameworks that facilitate fair and effective international arbitration, responding to the needs of an increasingly interconnected world.
-综上所述，国际仲裁的历史反映了从以国内为中心的争议解决体系逐渐转向促进公平有效的国际仲裁的框架，以满足日益互联的世界的需求。
-仲裁的优势 Advantages of International Arbitration
-International arbitration presents a compelling mechanism for dispute resolution in an increasingly globalized world, offering numerous advantages that distinguish it from traditional litigation in local courts.
-国际仲裁在日益全球化的世界中提供了一种引人注目的争议解决机制，具有与当地法院传统诉讼不同的众多优势。
-One significant benefit of international arbitration is the neutral dispute forum it provides. This neutrality removes the perceived biases associated with local courts, ensuring that disputes are resolved in an impartial setting. Furthermore, parties in arbitration have the ability to choose applicable laws and arbitrators, which helps guard against parochial prejudices that could influence court-based resolutions.
-国际仲裁的一大好处是它提供中立的争议论坛。这种中立性消除了与当地法院相关的明显偏见，确保纠纷在公正的环境中得到解决。此外，仲裁当事人可以选择适用的法律和仲裁员，这有助于防止可能影响法院解决方案的狭隘偏见。
-Another advantage is the ability to avoid multiplicity in lawsuits. In international contexts, disputes may arise across different jurisdictions, leading to potential litigious complexities. Arbitration streamlines this process, allowing for a singular resolution without the need for multiple lawsuits in various jurisdictions.
-另一个优点是能够避免诉讼的重复性。在国际背景下，不同司法管辖区可能会出现争议，从而导致潜在的诉讼复杂性。仲裁简化了这一过程，允许单一解决方案，而无需在不同司法管辖区提起多项诉讼。
-The enforceability of arbitral awards is also a significant advantage, as they are readily enforceable in many jurisdictions. This is greatly facilitated by the widespread acceptance of the New York Convention , which has been ratified by 157 states, thereby enhancing the credibility of arbitration outcomes.
-仲裁裁决的可执行性也是一个显着的优势，因为它们在许多司法管辖区都很容易执行。《纽约公约》得到了 157 个国家的广泛接受，这极大地促进了这一点，从而提高了仲裁结果的可信度。
-The expertise of arbitrators represents another critical benefit. Unlike local courts, which may not always have specialized knowledge regarding complex subjects, arbitrators in international arbitration are often highly qualified professionals with extensive experience in the relevant fields.
-仲裁员的专业知识是另一个重要优势。与当地法院可能并不总是具备复杂主题的专业知识不同，国际仲裁中的仲裁员往往是在相关领域拥有丰富经验的高素质专业人士。
-Moreover, arbitration awards generally enjoy a sense of finality ; they are not subject to appeal except under limited circumstances. This finality provides parties with closure and reduces the likelihood of prolonged disputes.
-而且，仲裁裁决一般具有终局性；除有限情况外，不得对他们提出上诉。这种最终确定性为各方提供了终结，并减少了长期争议的可能性。
-Party autonomy in the arbitration process allows parties to customize procedural frameworks, effectively removing bottlenecks that could otherwise cause unnecessary delays. This flexibility, combined with the potential for cost and time savings, makes arbitration an attractive option despite its initial expenses, such as hiring legal counsel and paying arbitration fees to administering institutions.
-仲裁过程中的当事人自主权允许当事人定制程序框架，有效消除可能导致不必要延误的瓶颈。这种灵活性，再加上节省成本和时间的潜力，使仲裁成为一种有吸引力的选择，尽管其初始费用包括聘请法律顾问和向管理机构支付仲裁费。
-Lastly, while confidentiality is a paramount concern for many disputing parties, arbitration typically offers greater privacy than court proceedings. However, it is important to note that this confidentiality is not absolute, especially during enforcement stages where recourse to local courts may be necessary if a losing party fails to honor the award.
+目录
+关于本书
+引入
+三条线索
+第一条线索：MP3 技术的发明与挫折
+第二条线索：盗版音乐的亚文化兴起
+第三条线索：唱片行业的失败与嘲讽
+本书中一些让我触动的地方
+极客改变世界
+黑与白交织的真实世界
+亚文化的背后是深刻的羁绊
+每个人都会老
+法律是最重要/正确的吗？
+知识产权必须存在吗？
+关于音乐产业的一些基础知识
+现在的音乐产业
+之前提过，这本是今年最喜欢的之一。
+篇幅不算长，一个下午就看完了，并被这本书的美丽所深深折服——写音乐的浪漫反叛，也写一个产业的起起落落、极客对技术的坚持守望。写商业利益也写法律战争、知识产权，写互联网暗处的亚文化，也写一代人的老去。
+这本书中的大部分人最终都得到了公允的 ending，或是享受过了荣华富贵、大起大落，再走向温和无波澜的余下人生。但在那之前，作者将他们的痛苦、失望、野心、反叛、逆风翻盘、永不言弃的野性写了个干净。我不懂摇滚，但是这里面的每个人都很摇滚。
+Our piracy could be your life.
+关于本书
+老样子，先讲讲书本身。
+作者 Stephen Witt 1979 年出生于美国新罕布什尔州，毕业于芝加哥大学与哥伦比亚大学新闻研究所。他曾在芝加哥、纽约的基金公司工作，也曾到东非从事经济发展事业，现居洛杉矶。
+他还有个人网页（http://stephenwitt.info/）：
+《How Music Got Free》2015 年 6 月在美国出版，当年就获得了《华盛顿邮报》《金融时报》《时代》《福布斯》等媒体评选的年度最佳图书奖，欧美唱片行业从业人员几乎是人手一本。
+这本数字音乐盗版史不光“叫座”，而且广受好评。
+Stephen Witt 本就是新闻科班出身，专业知识储备足够，又为这本书付出了艰苦卓绝的努力——2010 年起，他进行了长达 5 年、横跨美欧亚三大洲的调查采访，访谈对象接近 100 人，翻阅档案几万份，甚至为了写这本书抛弃了华尔街金饭碗。从德国、纽约、苏格兰、美国 FBI，一路追查到北卡罗莱纳州西部的一个小镇，Witt 以近乎悬疑小说家的素材组织能力、记叙技巧，像破获一个惊天大案一样破获了这个人人知晓、人人经历、人人一无所知的全球迷案。
+对于非中文的著作，一般都要考虑翻译过程中是否会打个折扣。对于这一点，《音乐是如何变成免费午餐的》完全不必担心。
+这本书的翻译者蔡哲轩，aka 墨墨，是著名音乐产业从业者，二十世纪九十年代开始醉心于实体唱片收藏和音乐唱片产业研究，目前是自由撰稿人和项目策划人。
+他既研究翻译，也钻研音乐。在中译本中，你不会感觉到不通顺或生硬的地方，墨墨作为老上海的一点沪语腔调还会增加几分特殊的魅力——特别是在 Witt 想要嘲讽上位者的愚钝可笑的那些部分中。
+墨墨对待音乐是非常认真的，这一点从他不厌其烦的译注中就可以看出。甚至，原文作者犯的一些错误也会被墨墨“无情”地指出。
+另外，这本书已经被改编成了纪录片，今年刚上映。
+引入
+某种意义上而言，这本书所说的事情并不新鲜——无非是“老行当遇上新科技”。
+这一戏码在唱片业历史上已经不是第一次出现了。
+二战结束后，美国的哥伦比亚唱片公司和 RCA 唱片公司发明了使用赛璐璐材质的密纹黑胶唱片。这种唱片有更好的音质和更长的播放时间，能让听众体验到更清晰、更丰富的音乐。
+与之相对的是，英国的老牌唱片公司 EMI（百代唱片）在这场技术革新中采取了较为保守的态度。等到 EMI 意识到市场变化、决心追逐这一技术潮流的时候，其他竞争对手已经建立了相对稳固的市场份额。
+21 世纪初，P2P 音乐“分享”冲击传统唱片行业时，基本的剧情是一样的。区别在于，这一次的变革来自于外部。
+而且，它让音乐可以被免费获得。
+三条线索
+技术的创新没法直接让原本刻制在实体唱片中的音乐变成唾手可得的“资源”，这就是为什么 Witt 的这本书需要埋三条互相交织的主线。
+前面提到，这本书简直可以当做悬疑小说来阅读，Witt 本人也展现出了超常的讲故事的能力。这三条主线在书中是交错进行的，可能上一章读者还和作者呆在德国，下一章就到了环球唱片宽敞、明亮、豪华的办公大楼中。
+因此，对于书的内容和逻辑，我打算只作简单的引入，花更多篇幅写我读书时受到触动的一些地方。
+相信我，这本书很好看。
+第一条线索：MP3 技术的发明与挫折
+Witt 的旅程从德国开始，造访了发明 MP3 音频格式的声音工程师们。
+德国弗劳恩霍夫音频研究小组的科学家们经过十几年的“苦行僧”生活，终于研究成功了音频压缩技术 MP3。
+MP3，全称为 Moving Picture Experts Group Audio Layer III，是一种音频压缩技术。它通过应用心理声学原理，大幅度地降低音频数据量，将音乐以 1:10 甚至 1:12 的压缩率压缩成容量较小的文件，使得人耳听不到或不容易听到的音频信息得以去除。MP3 和 MP2，MP4 没有任何关系，不是几个升级的版本，而是相互独立的压缩技术。
+由 Karlheinz Brandenburg 及其团队发明的这一技术，本可以改变录音行业的版图。然而，要商用就要打赢“格式战争”，成为业界标准，科学家们吃了不谙商战潜规则的亏。
+1995 年，面对推广困境，勃兰登堡没有其他选择，只好将 MP3 的编码软件免费发布到网上，让人们自由下载，并选择通过打赏形式接受捐助——这也是最早的开源软件之一。
+当然，科学家们的努力并未全然白费。MP3 技术使得录音文件的大小极大地缩小，不仅使音乐成为流媒体，还使其人人可复制、人人可传。这一突破为未来的数字音乐传播奠定了基础，改变了音乐的本质属性。
+第二条线索：盗版音乐的亚文化兴起
+互联网的野蛮生长期为不少带有文化乌托邦思想的人提供了活动场地，他们视 MP3 为法宝，组成了数字音乐盗版小组。
+这些小组认为音乐出版商已赚得盘满钵满，应该让大众免费享受音乐。其中，最厉害的小组之一招募了环球音乐集团 CD 制造厂的包装工 Dell Glover，由他偷出未经发行的 CD 专辑，压制成 MP3 发布到网上供人免费下载。小组成员甚至自掏腰包购买大量 CD，然后压缩成 MP3 格式发布到网上。
+由此，数千张 CD 变成了网上的免费 MP3。
+第三条线索：唱片行业的失败与嘲讽
+面对 MP3 和互联网科技的冲击，唱片业未选择拥抱新技术，而是采取了对抗策略。以 Doug Morris 为领导者的环球音乐等唱片集团，漠视、抗拒着新科技。
+唱片行业在 MP3 威胁来袭时已经是一个高度垄断的行业，企业“体量大、尾大不掉”。科学家们向包括环球在内的各大唱片公司介绍 MP3 时，唱片大亨们偏执地拒绝了他们，认为 MP3 音质不行。然而，大多数顾客实际上根本听不出 128K 的 MP3 和 CD 的区别。
+作者在书中详细描绘了唱片业在这一段断代史中的荒唐表现。例如，嘻哈歌手 Lil Wayne 通过刻录碟销售大赚特赚时，唱片公司的高层反而阻止了他，断了公司的一大财路。
+本书中一些让我触动的地方
+极客改变世界
+《音乐是如何变成免费午餐的》这本书上来就呈现了血淋淋的现实。
+第一章写的就是满怀期望的人一次又一次落败的故事。不论是 19 世纪末交流电对直流电的“电路战争”，还是 20 世纪 80 年代 VHS 和 Betamax 的视频格式大战，历史一再证明，胜利未必一定属于最好的一方，而是属于最恶毒的一方。从爱迪生到索尼都表明，赢得最后胜利的人不光要会推销自己的标准，更要有在竞争中背地里使坏的手段——这就是有那么多“格式战争”存在的原因。
+为了避免这种失望的痛苦，很多人选择了消弭心中的执念和期望。但是，以 Brandenburg 为首的技术小组没有。
+极客改变世界的故事从挫折开始，而这种挫折的出现，让技术和商业的交集更直观地体现在读者面前。
+具体的挫折是什么，最终又是如何凭借着韧性、对技术的忠诚，以及时代的东风获得成功的，就留给书本去讲述。好在音乐产业的现状已经用事实说明，极客们的坚持真的带来了世界性的变革。
+在这里再次放上本书中我最爱的两段：
+黑与白交织的真实世界
+这本书的有意思之处在于，它在各种问题上都没有明确的站位。
+比较主流的写法是将技术和商业对立起来——特别是 Brandenburg 团队又遇到了来自老牌商业公司的打压。将科学家们塑造成潜心研究的形象无疑是最简单，也最顺畅的。
+不过，你会发现作者很明确地点出——Brandenburg 希望成为一个精明的企业家。事实上，在书的后半程中，他也做到了。
+针对环球唱片的领导者 Morris，作者毫不掩饰嘲讽之意，但却又不忘花费大量笔墨呈现他曾经展露出的商业才华。是因为 Morris 的魄力、胆识、过人的谈判技巧，以及敏锐的商业直觉，环球音乐才创造了后来的辉煌。
+一个前几十年都顺风顺水、几乎永远正确的人，也会犯错，会冥顽不化，将财路拱手让人。这就是这本书想说的。
+唱片业的“零号病人”，形象同样很丰满。
+Glover 是数亿首翻录 MP3 的主要源头，甚至数量有可能达数十亿。他是地下世界的无名英雄，是“软破社区”的王者，冒着被 FBI 逮捕的风险为全世界送上美妙的音乐。
+作者并没有展现出对于 Glover 的明显态度。
+他并不无辜——RNS 本身是一个非功利的地下小组，而 Glover 却始终在运用盗版的事业赚钱。他不光泄露音乐，还售卖因为盗版活动而获得的盗版电影资源。在按月订阅尚未流行起来的时候，他已经在自己家中建立了类似于 Netflix 的包月服务。
+什么都无法改变他是音乐产业的祸害，是史上最大的音乐盗版者的事实。
+亚文化的背后是深刻的羁绊
+这本书中提到了不少亚文化群体。
+从最开始从事盗版音乐泄露的地下小组，到后来的海盗湾、猪哼哼，你会惊讶于真的有如此之多的人为了毫无世俗意义上回报的目标相聚在一起。
+他们的网名经常变动，除了几个核心成员外，没有人知道对方的真实信息。他们中的一些人已功成名就，另外一些挣扎着生存，捏着微薄的收入精打细算地过日子。
+亚文化的背后是一些深刻的羁绊，身在其中的人也很难说清楚自己究竟是为什么无法放下。Glover“金盆洗手”之后，如果就此永远不再上传盗版音乐，将会永远逍遥法外。他不图钱了，也不图名声，原本的小组也解散了。
+我或多或少可以理解这种难以割舍的感觉。
+你只是一个很普通的人，突然有一天，你发现越过某一条线，就可以真正地为世界创造最直观的价值——哪怕没有人知道你的名字，哪怕没有人感谢你，这种深刻的满足也让人欲罢不能。
+除此之外，格罗夫觉得他们都大赚了一票。“五十美分”有一对硬币大小的钻石耳钉，还有“维他命水”（Vitamin Water）的创始股份；坎耶则和时装模特儿约会，戴着一条据说价值 30 万美元、大得吓人的黄金法老项链；道格·莫里斯两个月前花了 1000 万美元买了一套可以俯瞰中央公园的公寓。相形之下，戴尔·格罗夫为了抚养小孩却要在厂里一年干 3000 个小时。不过，在那帮阔佬自己内部的比赛中，格罗夫这个外人却用一副橡胶手套和一个皮带扣打败了他们。
+猪哼哼的创始人也是个很好的例子。警察逮捕他的时候，惊讶地发现，网站用户给他的打赏没有一分被花在他自己的身上。甚至，他本人过着一种分外节俭的生活，从不花多余的钱。
+看到这里的时候，我深深地感慨，他一定度过了非常幸福的几年。
+每个人都会老
+文章的最开始提过，这本书不光写了一个产业的起起落落，还写了整整一代人的老去。
+这么大规模的泄露工作对小组成员压力不小，而他们中的很多人随着年龄增长也开始慢慢失去兴趣。1996 年“软破社区”刚刚成立的时候大多数成员都是十几岁的小孩，如今这些前辈们都已经年近三十，魅力渐渐消退。加之，泄露者的年龄越大，价值便越小，因为他们不再热衷校园电台的工作，或者找到了比音乐记者更赚钱的职业。年纪大了，这些人的法律风险意识变得更强，社会生活方面也越来越多令人烦恼的包袱和顾虑。
+一年要听数百张的新专辑会导致审美疲劳，企业化运作生产的口水歌千篇一律让人提不起兴趣。所有歌手都在用自动调音软件给自己的歌修音，所有音乐创作人都在复制以前的热门金曲，所有的歌都是同一帮制作人制作。格罗夫已经不像从前那样热衷说唱乐；重生的托尼·道克瑞现在只听福音歌曲；西蒙·戴虽然还混在聊天频道里，但他已经多年没有泄露任何专辑。就连卡利都显得有些倦息——已经没有世界需要他们去征服了。
+看到这里的时候无比感慨。永远有人在年轻，但每一个人都会慢慢变老。
+法律是最重要/正确的吗？
+除了三条历史线索之外，这本书其实还有两条隐秘的主线——法律和商业。
+书的核心问题是盗版，而盗版这一概念的正式存在，完全是因为知识产权法的规定。
+法律很重要，这件事无需多言。违反法律的人需要付出相应的代价，利用好法律的人可以获得相应的回报。
+但是，法律一定是最重要/正确的吗？
+这本书同样没有给出明确的回答，但是我想举两个例子。
+第一个例子是美国唱片业协会（RIAA）。
+2003 年开始，RIAA 针对大量 P2P 用户提起了诉讼。在第一轮 RIAA 诉讼中起诉的 261 名被告中，有一些是只有几岁的孩子，或者不擅使用电脑，只是想单纯下载一些音乐的老人。20 个月内，RIAA 又陆续起诉了 11,195 人，与 2,484 人达成了和解。
+从法律的角度而言，他们只是在捍卫属于自己的权益。然而，在社会层面，RIAA 的做法引起了愤怒，许多艺人公开表示反对，黑客连夜黑了 RIAA 的官网。并且，随后的很长一段时间内，RIAA 的网站都遭到了不间断的网络攻击——人们在用各种方式表达不满。
+第二个例子是被判定无罪的 RNS 小组。
+RNS 小组在十几年的时间里极力渗透音乐产业的供应链。他们在“电子港湾”上搜寻早期版本 CD，贿赂电台主持人和唱片店员工，在仓库、电视台和录音室里安插内应，甚至想法直接进入唱片制造厂内部。他们每年泄露 3000 张专辑，涵盖所有音乐风格。他们架设了一张遍布全球的渗透和传播网络，在互联网的阴暗处藏匿起盗版资料的秘密宝藏，并用无法破解的密码加锁。一队联邦调查局精英探员和一支私人侦探精锐部队花了超过五年的时间想要打入这个小组的内部，却最终失败。这个小组对唱片业造成的损失无可估量且货真价实，金额高达数兆美元。
+然而，在 2010 年 3 月 19 日，一个经过原告的特别挑选、由一群科技盲组成的得克萨斯州陪审团判定，人们无须遵守禁止以上行为的法律——他们承认被告所做的事是违法的，但是不认可被告按照法律所需承担的严重后果，因此行使了否决权。
+知识产权必须存在吗？
+这本书的核心议题其实是知识产权，但是读完之后，你同样不会察觉到作者有什么明显的倾向。
+这本书中，有人花超过十年以一己之力对抗知识产权，原因只是他们发自内心地觉得，我们应当共享这一切。
+但你也不会因此就觉得知识产权不重要，毕竟 Brandenburg 直白地承认，如果不是考虑到未来可能得到的收益，他们不会坚持这么久。
+天下熙熙皆为利来，也许有一天我们会找到新的平衡。
+关于音乐产业的一些基础知识
+什么是“record”/“recording”？
+这本书讲了一个关于产业的故事，不过有些最基本的问题并没有事先进行介绍。
+例如：什么是唱片？
+先从常见的合同定义开始。
+在音乐行业的合同中，“record”这一定义一般包含两个层面的意思：1）纯音频；以及 2）视听录音（带有声音和视觉图像的录音，如音乐视频）。从流媒体时代尚未到来、音乐 MV 大行其道的上世纪，一直到现在，很多合同都会这样约定。
+随着网络的发展，现在的唱片合同中往往还会将“record”涵盖的范围扩展到“任何形式的表演”（any kind of delivery of performances），确保唱片公司的绝对权利。
+跳脱出合同的语境，“recording”所指的范围会更广，不仅可以涵盖多轨和最终立体声的制作过程，还包括了每首单曲的具体录音。
+原始录音：在录音室制作的原始录音，现在基本都在计算机硬盘上完成。
+录音是多轨的，每种乐器和声音部分都记录在单独的轨道上（如鼓、吉他、声乐等）。完成后，进行编辑、混音和均衡，然后压缩成双轨立体声录音，准备分发。
+其中，每种乐器和声乐的单独轨道录音被称为“stem”，通常用于制作最终双轨立体声录音。这些单轨道录音在重新混音和现场表演时非常有用。
+特定歌曲的录音：专辑中的每首歌曲录音。
+如果一个音乐行业的人说：“We need ten recordings.” Ta 的意思通常可以被理解为十首歌曲——当然，这些单独的录音也被称为轨道或曲目。
+版税和分成
+随着互联网的普及和技术的进步，音乐从黑胶唱片、磁带和 CD 等有形形式慢慢转向了在线可用的数字文件。
+2001 年 iTunes 等热门平台的出现，为听众提供了购买单曲的便利。随后，Pandora 和 Spotify 等平台迅速流行起来，用户只需要订阅即可访问大量音乐。流媒体平台引入了一种不同的模式——版税基于歌曲的播放次数进行计算。艺术家不再依赖专辑销售获取收入，单曲的流行度和播放列表的收录变得更加重要。
+艺人和唱片公司之间的收益分配计算曾经很复杂，流媒体时代之后，“每次播放付费”模式兴起。换言之，每当用户在流媒体平台上播放一首歌曲，权利持有人都会获得一笔固定费用。不同平台的每次播放费率差别很大。例如，Napster 的每次播放费率明显高于 YouTube。
+一种新兴的版税模式是“用户中心支付系统”（UCPS）。这一模式提议根据每个听众的行为分配版税，而非根据平台上的总播放次数。在这种模式下，听众支付的月费也会直接惠及他们喜欢的艺术家。
+当然，目前的支付方式更多还是与播放量有关，UCPS 尚在推广中。
+以 Spotify 为例，其支付的版税类型分为两种：1）支付给录音的权利持有者（如唱片公司或发行商）的录音版税；2）通过出版商、版权协会和机械版权代理机构支付给歌曲的词曲作者或作品所有者的出版版税。
+大部分情况下，Spotify 每个月会对播放量进行一次统计，并计算某特定权利持有者的音乐占总播放量的比例（流媒体份额）。随后，根据流媒体份额，将净收入分配给各权利持有者。
+不过，净收入并不是和播放量直接相关的。Spotify 总收入包括 Premium 订阅费和广告收入。从总收入中扣除税金、信用卡处理费、账单费用和销售佣金等费用后，才得到净收入。
+Spotify 将净收入按流媒体份额支付给权利持有者，权利持有者再根据与艺术家和词曲作者的具体协议，支付相应的版税。
+实体或者数字唱片的版税计算相对复杂一些。
+对于下载和实体产品，艺术家的版税是 wholesale price 的一个百分比。这一价格在业内也被称为“发布给经销商的价格”（PPD），或“经销商基价”（BPD）。
+例如，如果一张专辑的下载 PPD 为 7 元，而你的版税比例是 10%，那么你每卖出一张专辑就能获得 0.7 元。
+实体唱片推广的过程中，唱片公司会按照惯例赠送一些给零售商。这一部分被称为 Free Goods，不计入版税收入，占比可以达到全部发行数量的 10% 甚至更多。用于电台和促销品的唱片也是免费商品，不支付版税。
+另外，由于实体唱片可能被退货，唱片公司会保留部分版税作为“退货保证金”。例如，公司实际发行一万张唱片，支付时会先支付其中 7000 张的版税分成，其余待零售商确定不退货之后再支付。
+变革前后的预付款

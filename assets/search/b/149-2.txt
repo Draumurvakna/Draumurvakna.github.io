@@ -1,122 +1,36 @@
-(d) reach an agreement regarding the resolution of the whole, or part, of the dispute.
-(2) Advantages
-Flexibility: Parties choose their mediator and decide how the mediation is conducted.
-Time / Cost saving: Mediation is usually shorter and cheaper than litigation or arbitration.
-Private: Mediation and any settlement reached are confidential to the Parties.
-Relationship: Mediation delivers mutually acceptable outcomes.
-4. Adjudication
-(1) Elements
-(2) Advantages
-Time / Cost saving: Adjudication is usually much shorter and therefore cheaper than litigation / arbitration & the other side may not be able to claim its costs.
-Cash Flow: Quick decisions allow parties to get paid now to fund their business.
-Mandatory: If imposed by statute, no agreement needed and no ability to contract out.
-Early Communication: Avoids stalling behaviour or ignoring entitlements.
-Confidentiality: Decisions are not published and hearings are not open to the public.
-Impartiality: Wide range of competent adjudicators available with different qualifications (including foreign nationals and industry professionals).
-(3) HK’s Construction Adjudication Scheme: Construction Industry Security of Payment Bill
-Enacted 18 Dec 2024
-Payment Scheme
-Payment Claim by the contractor (s. 18)
-Payment Response in 30 days (s. 20)
-Adjudication starts within 28 days (s. 24)
-Determination within 55 days (unless extended by agreement) (s. 42(5))
-Determinations
-Cover payment claim and costs of adjudication (not representation costs) (s. 42(1))
-Be in writing and contain reasons (s. 42 (6))
-Given by adjudicator to ANB and by ANB on the parties (s. 42(5) & (7))
-Binding unless set aside by the Court, settlement or court / arbitration decision (s. 44)
-B. Different ways of dispute resolution and how they compare
-Litigation
-Arbitration
-Mediation
-Adjudication
-Jurisdiction
-Local law & civil procedure / Conflicts of Law Rules
-Party Agreement
-Party Agreement
-(HK: Court-mandated mediation)
-Contract and/or statutory procedure
-Governing Procedure / Rules of Evidence
-Local civil procedure laws
-Flexible
-Flexible
-Prescribed by contract / statutory procedure
-Governing Law
-Default: Local law
-(foreign law based on expert evidence)
-Flexible
-Flexible (decision making not necessarily based on legal principles)
-Flexible
-Confidentiality
-No
-Yes
-Yes
-Yes
-Appeal
-Yes
-No
-(Court setting aside procedure if irregularity)
-No
-Maybe
-Enforceability
-Yes
-(but potential difficulties enforcing abroad)
-Yes
-(NY Convention)
-Yes
-(as a binding contract / Singapore Convention)
-Maybe
-Interim Relief
-Yes
-[But limits for interim relief in support of proceedings abroad]
-Yes
-[HK / PRC advantage of Arrangement for interim relief]
-No
-No
-II. Arbitral Institutions: Drivers of Change?
-A. Basic Questions
-1. Institutional Arbitration v. ad hoc Arbitration
-Institutional Arbitration: Proceedings conducted under administration of an arbitral institution with its pre-formulated arbitration rules.
-Ad Hoc Arbitration: Proceedings of which the parties select the arbitrator(s), the rules and procedures, and organize the process.
-2. What is an arbitral institution?
-…a permanent organization to which parties to a dispute reserve some decisional authority in order to facilitate an arbitration conducted in accordance with a set of arbitration rules. —— The Functions of Arbitral Institutions, Rémy Gerbay (2016)
-B. The role of Arbitral Institutions
-Arbitral institutions play an important role in organizing and overseeing arbitration proceedings. They provide a set of rules and administrative support to ensure the process runs smoothly. Here’s a brief breakdown:
-Administering Arbitrations: Arbitral institutions help by managing the logistical aspects of the arbitration process, including appointing arbitrators, coordinating hearings, and managing documentation.
-Providing Rules and Procedures: Institutions offer standardized rules (like the ICC Rules or SIAC Rules) that guide the arbitration process, helping parties to understand the procedure and expectations from the outset.
-Offering Expertise: They can provide a pool of experienced arbitrators who are experts in specific fields, which is crucial for complex disputes.
-Ensuring Neutrality and Fairness: The institution’s role is to ensure the process is fair and neutral, especially in cross-border disputes where there might be concerns over bias or lack of familiarity with the local legal system.
-C. The Rise of the Arbitral Institution
-Arbitral institutions began forming in the late 19(th) Century as a means of facilitating and administering arbitral proceedings.
-Alphabet soup: ICC, SIAC, HKIAC, CIETAC, MCIA, KCAB, LCIA, SCC, ICSID, PCA etc. These institutions are known collectively as the “alphabet soup” of arbitration because of their wide range of acronyms.
-Initially, arbitration was primarily used for resolving commercial disputes between businesses. However, over time, it expanded to include investor-State and State-to-State arbitration, especially with the rise of international trade and investment.
-Growth and rise of institutions: As international trade and investment increased, the need for reliable and neutral dispute resolution mechanisms led to the rise of arbitral institutions. The institutions have become increasingly important in the global legal landscape.
-1
-💡 Are all institutions the same? Are they all independent and neutral?
-No, they are not identical.
-Different Rules: Each institution has its own set of arbitration rules, timing, and costs.
-Different Services: Some provide more intensive case-management support; others are more “hands-off.”
-Costs Vary: Filing fees and arbitrator hourly rates differ from one institution to another.
-Independence and Neutrality
-Designed to Be Neutral: Institutions are meant to be impartial administrators, not favoring either party.
-Institutional Governance: Most have independent councils or boards made up of arbitrators and lawyers from many countries.
-Potential Concerns:
-An institution based in one country may have more local users, leading some to worry about “home-court bias.”
-Funding sources (e.g. member contributions or government ties) can raise questions about true independence.
-Practical Neutrality: In practice, parties pick the institution whose rules, seat, and reputation they trust most. If they doubt neutrality, they can choose a different institution or an ad hoc procedure.
-D. Institution’s Power
-1. An Institution’s Hard Power
-Hard power refers to an institution’s decisive authority in arbitration. This means that the institution has the formal power to make decisions that directly impact the arbitration process. These decisions are typically outlined in the arbitration rules or statutes.
-… some decisional authority in order to facilitate an arbitration conducted in accordance with a set of arbitration rules
-1
-💡 What decisional authority?
-Appointment of Arbitrators: The institution can decide who will act as the arbitrators, either based on the rules or laws (statutory).
-Procedural Decisions: The institution may make decisions on certain procedural matters like whether a claim is valid (prima facie), whether parties can join a case together (joinder), or whether cases can be consolidated (consolidation).
-Scrutiny of Awards: Some institutions review or scrutinize the arbitral awards to ensure they meet certain standards.
-Time and Cost Controls: The institution can set procedures to make the arbitration process faster (expedited procedures), or impose caps on the arbitrators’ fees, making the process more efficient and cost-effective.
-1
-💡 What about statutory authority?
-Statutory authority refers to the legal power granted by statutes. For example, in Hong Kong:
-Cap. 609, Sections 23 and 24
-Section 23 (Article 10 of UNCITRAL Model Law – Number of Arbitrators)
-This section allows the parties to determine the number of arbitrators (usually 1 or 3).
+但是，我们需要非常清醒地认识到，这种保护是不稳定的，与企业性质、时代观念都有关系。现在和未来都在无限的变动中。十年之前，2015 年的时候，法院是支持国企因为超生问题解雇公交司机的。涉案的国企根据计划生育政策制定了内部的规章制度，这一规章制度有溯及力，严重违反即可终止劳动合同。
+案号
+雇员行为
+案情
+结果
+（2015）穗中法民一终字第465号
+隐瞒超生
+黄志荣于 2008 年 12 月入职公司任司机，入职时，其在《员工入职登记表》“家庭成员”栏仅填写配偶及第一孩信息，隐瞒了 2007 年计划外生育第二孩的事实。2014 年 6 月，公司收到南沙区黄阁镇计生部门出具的《证明》，显示黄志荣未足额缴纳社会抚养费且尚未处理完毕。公司依据 2013 年《员工奖惩制度》及 2014 年《计划生育管理制度》，以“违反计划生育政策、隐瞒超生事实”为由解除劳动合同。
+法院认为，黄志荣入职时及后续多次隐瞒超生事实，违反《劳动合同法实施条例》第 19 条，构成欺诈，导致公司违背真实意思订立合同，解除合法。公司虽事后制定计生管理制度，但黄志荣持续隐瞒行为贯穿整个劳动关系，视为对制度生效后义务的违反。计划生育为基本国策，国有控股企业负有管理责任，劳动者诚信义务优先于隐私权。据此，一审、二审均驳回黄志荣诉请，确认公司解除合法，无需支付赔偿金。
+中国不是判例法国家，说谎的权利没有落到纸面上，那就不能说是有——“可以拒绝回答”与“可以说谎”之间差别很大。
+时代的车轮滚滚向前，谁也不知道下一个国家级的婚育政策会是什么内容、何时颁布。曾经的判例能给我们以信心，但工作毕竟代表着与人的长期合作。经济学意义上，单次博弈和多次博弈有质的不同。如果说谎的权利能得到法律的背书，雇员面临的说谎成本/惩罚便可以大幅下降。但是，没有法律背书的情况下，说谎、隐瞒在长期博弈中，便很可能不再是优势策略。
+作为劳动者的我们，必须小心翼翼、如履薄冰。
+其他
+与德国不同，年龄在我国被认为是“与劳动合同直接相关”的信息，虚报年龄有被认定为欺诈的风险。
+类似地，犯罪记录在我国更敏感。雇主主动询问的，雇员不能隐瞒。
+案号
+雇员行为
+案情
+结果
+（2021）津02民终4972号
+隐瞒犯罪记录
+郝锦新于 2019 年 10 月入职任环境主管，2020 年 7 月公司以其隐瞒犯罪记录为由解除合同。
+公司提交的《应聘登记表》《员工信息登记表》显示郝锦新承诺无犯罪记录，但其实际存在犯罪记录未如实告知。法院认定其行为违反《劳动合同法》第 8 条诚信义务，公司依据《员工手册》解除合同合法，无需支付赔偿金。
+（2024）内02民终2731号
+隐瞒犯罪记录
+李某一于 2022 年 4 月入职担任安保人员，后晋升至安消科副科长。2024 年 1 月，公司以其入职时隐瞒犯罪记录、补填职位申请表时虚假陈述为由解除劳动合同。
+公司提交的《职位申请书》显示其在“是否有犯罪记录”栏填写“无”，结合《刑事裁定书》证明其曾受刑事处罚，法院认定其行为构成欺诈。根据《劳动合同法》第 8 条及双方合同约定，公司解除合同合法。
+写在最后
+文章的末尾，总结一下。
+诚信是最好的。
+简历上的小错误，不影响履职能力的，一般影响不大。
+进入新公司的时候，提交的所有表格、承诺书、合同，都要仔细阅读，注意其中是否有关于信息准确性的约定/承诺。
+不要轻视公司的规章制度，尤其是公司规章制度的修订。
+不要为了提升自己的竞争力说谎，因为法律保护的只是每个人的正当、基础权益。
+好消息：因为正当权益被侵害而产生冲突的，留好证据去仲裁、上法院，不见得会输。
+坏消息：就算打赢了也不见得能赔多少钱。

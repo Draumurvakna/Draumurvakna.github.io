@@ -1,53 +1,19 @@
-在日本，宠物收集与养成类游戏拥有庞大的玩家群体，其中《宝可梦》系列更是家喻户晓，其经典台词“ポケモン、ゲットだぜ！（宝可梦，拿到手了！）”深入人心，成为一代玩家的共同记忆。
-那么，这句台词是否受到日本法律保护呢？
-一、IP 方面
-（一）单句台词是否受保护取决于其创意性
-电影、动画、游戏的剧本/台词整体受版权保护，但非常短或经常出现在日常对话中的单句台词不涉及著作权问题。此处的关键在于是否有创意性的表达，与句子长短无关。例如，俳句虽然一般较精简，但仍受日本著作权法的保护。
-侵犯著作权的法律责任规定在《著作权法》第 119 条第 1 项。处罚为 10 年以下有期徒刑、1000 万日元以下罚款，或两者并罚。如果是公司等法人侵权，将处以 3 亿日元以下的罚款。
-（二）“ゲットだぜ”不是日常表达
-ゲットだぜ是日语中“ゲットする”的口语表达，意思是“得到”“抓住”。“だぜ”是语气助词，表示强调。
-这个表达不常用。
-ゲット=get
-daze：尾缀
-但是，“ゲットだぜ”这一整句应当是动漫或游戏专门设计的表达。
-检索谷歌也可以发现，搜索“ゲットだぜ”的结果几乎全部是任天堂的宝可梦（ゲットだぜ）。
-（三）不涉及商标问题
-任天堂未在“ゲットだぜ”这一短语上注册商标。
-唯一近似的文字商标是“メダルぜったいゲットだぜ！”，但已经在 2021 年失去保护。
-二、不正当竞争方面
-同为游戏公司，借用或化用《宝可梦》的经典台词快速吸引目标用户，会有不正当竞争方面的风险。
-（一）触发风险高
-使用“ゲットだぜ”可能会违反日本《反不正当竞争法》的规定。
-第二条
-本法所称“不正当竞争”，是指下列情形之一：
-使用与他人消费者熟知的属于该人的商品或业务的商品或业务的指示相同或相似的商品或业务（指属于该人业务的货物的名称、商号、商标、标记、容器或包装，或该人的货物或业务的任何其他标志，下文同样适用）与他人的商品或业务产生混淆的行为，或通过电信线路转让、交付、展示、出口、进口或提供使用此类指示的货物；
-此处所说的“标志”并不局限于商标或原产地标识等，日本法院曾经指出，游戏图像在一定条件下也可以构成“表示标志”。
-《火焰之纹章》案（东京高等法院 2004 年 11 月 24 日判决）
-游戏影像本身并非旨在作为商品来源的表示，要将游戏影像及其变化形式视为商品标识，必须具备与游戏标题等真正的商品标识相当的功能，并且必须被需求方认可为商品标识。
-一般认为，要构成“标志”，具备如下要件即可：
-具有产品展示的作用，和某种产品具有固定的联系
-前述联系已经得到了消费者的广泛认可（可以用互联网搜索结果作为佐证）
-侵权人产品上展示的标志与权利人的标志“相同或近似”
-有可能导致消费者产生混淆（无需达到实际发生混淆的地步）
-从上述要件来看，构成不正当竞争的风险很高。
-如果实际宣发并触发任天堂方面的维权，他们可以：（1）请求禁令；（2）请求损害赔偿；（3）请求采取信用恢复措施。
-（二）“标识”的认定先例
-1.iMac（东京地方法院，1999 年 9 月 20 日）
-原告的产品（右）PC 的外观被接受为产品标识。
-2.“尼龙眼镜框”（东京地方法院 1972 年 3 月 9 日判决）
-原告的产品（左）是一种尼龙眼镜框，因其具有独特的形状而获得了保护。
-3.电子蛋（东京地方法院 1998 年 2 月 25 日判决）
-原告产品的形态（左）被认定为“产品展示”。
-三、国内头部产品做法
-米哈游在《崩坏：星穹铁道》的游戏内成就中，使用了这句台词。
-但是，该台词在整体游戏内占比很小，且不隶属于游戏的核心玩法，也并未以此作为对外的宣传语，不会有玩家因为这句话而下载游戏。
-在此前提下，米哈游的做法与其说是“蹭”，不如说是一种彩蛋致敬，与商业利益联系不大。
-国内游戏公司中，只有米哈游以上述方式使用过这句话。
-另外，任天堂的法务部向来对游戏玩法的保护态度较宽松，而对泛 IP 相关保护得 很严格（尤其是涉及对宝可梦系列 IP 的扭曲的侵权行为）。
-例如：
-《temtem》是一款类宝可梦游戏，在众筹之初打出“致敬宝可梦”的名头，但任天堂后续允许《temtem》上架自己的平台，而并未对其类宝可梦的形式进行打击。
-又例如，《原神》PV 发布之初曾因镜头语言相似陷入抄袭风波。相比画面，文字的相似更直观、也更容易判定，因此不能轻易认为使用“ゲットだぜ”没有风险或风险较小。
-四、结论
-不建议游戏公司在自己的活动中使用。
-“ ゲットだぜ”不是日语的常用表达，含有动漫、游戏化设计后的尾缀，谷歌搜索亦可知其与《宝可梦》具有极为紧密的联系。从著作权法角度看，这句台词可能会被认定为“具有创意性”，而受到法律保护。即使不违反著作权法，也有很大概率违反日本《反不正当竞争法》，因为该台词很可能会被认定为是“商品标识”。
-从已有的案例来看，国内厂商基本避开了“ゲットだぜ”；唯一使用的米哈游并未将其作为宣传语，仅在游戏内成就名称中作为彩蛋致敬。
+一、打样
+主要从以下几个方面考虑：参会者人身与财产风险，制品风险（色情、对第三方知识产权侵权……）
+（一）Anime Expo 漫展免责条款
+来源：https://www.anime-expo.org/anime-expo-chibi/legal/
+1.LIABILITY RELEASE & WAIVER. 责任免除和弃权。
+(a) GENERAL ASSUMPTION OF RISK. You agree that your participation in the SPJA Event, whether as an attendee, panelist, exhibitor, sponsor, or other participant, is voluntary. YOU UNDERSTAND THAT THE SPJA EVENT AND SOME ACTIVITIES AT THE SPJA EVENT, SUCH AS BUT NOT LIMITED TO DANCING, ROLE PLAYING, COSPLAY, PARTICIPATING IN A DEMONSTRATION, BEING ON A STAGE, STANDING IN LINES, AND BEING IN LARGE CROWDS, HAVE INHERENT RISKS AND DANGERS, INCLUDING, BUT NOT LIMITED TO, ACTS OF TERRORISM, DEATH, INJURY AND SERIOUS BODILY HARM TO YOUR PERSON AND/OR PROPERTY. YOU AGREE THAT AS A CONDITION OF YOUR ATTENDANCE AT THE SPJA EVENT AND/OR PARTICIPATION IN ANY ACTIVITY AT THE SPJA EVENT, YOU ASSUME AND ACCEPT ALL RISKS OF HARM, LOSS, OR INJURY TO YOUR PERSON OR PROPERTY THAT MAY ARISE FROM OR BE RELATED TO YOUR ATTENDANCE AND/OR PARTICIPATION IN SUCH ACTIVITY.
+（a）一般风险承担。您同意，您参与 SPJA 活动，无论是作为与会者、小组成员、参展商、赞助商还是其他参与者，都是自愿的。您了解 SPJA 活动以及 SPJA 活动中的一些活动，例如但不限于跳舞、角色扮演、Cosplay、参加演示、登上舞台、排队以及人群众多，具有固有风险和危险，包括但不限于恐怖主义行为、对您的人身和/或财产造成的死亡、伤害和严重身体伤害。您同意，作为您出席 SPJA 活动和/或参加 SPJA 活动中的任何活动的条件，您承担并接受可能因您出席和/或参与此类活动而产生或与之相关的、对您的人身或财产造成损害、损失或伤害的所有风险。
+(b) ASSUMPTION OF RISK RELATED TO COVID-19 AND/OR COMMUNICABLE DISEASES. You acknowledge that an inherent risk of exposure to COVID-19 and/or communicable diseases exists in any public place where people are present. By participating in the SPJA Event, you and any guests agree that you voluntarily assume all risks related to exposure to COVID-19 and/or communicable diseases. You agree to comply with SPJA Event Policies and rules, including but not limited to all social distancing policies, guidelines, signage, and instructions related to COVID-19 and/or communicable diseases.
+（b）承担与 COVID-19 和/或传染病相关的风险。您承认，任何有人在的公共场所都存在接触 COVID-19 和/或传染病的固有风险。参加 SPJA 活动，即表示您和任何客人同意自愿承担与接触 COVID-19 和/或传染病相关的所有风险。您同意遵守 SPJA 活动政策和规则，包括但不限于与 COVID-19 和/或传染病相关的所有社交距离政策、指南、标牌和说明。
+(c) IN EXCHANGE FOR YOUR ATTENDANCE AT THE SPJA EVENT WHETHER AS AN ATTENDEE, PANELIST, EXHIBITOR, SPONSOR, OR OTHER PARTICIPANT, YOU HEREBY WAIVE AND RELEASE, indemnify, and hold harmless SPJA, the City, the Venue, the Official Hotels, and their respective officers, directors, members, employees, agents, affiliates, contractors, volunteers, managers, sponsors, funders, attendees, public officials, vendors, successors and assigns (“Released Parties”), from any and all demands, damages, losses, liabilities, causes of action, lawsuits, attorneys’ fees, costs, and/or claims of every kind and nature, whether known or unknown, in law or equity, that you ever had or may have, arising from or in any way related to your participation in the SPJA Event (including any harm, loss, or injury to your person or property resulting from such participation as described in paragraph 4(a) above and any exposure or potential exposure resulting from such participation as described in paragraph 4(b) above) or your use of an SPJA Event Site, including acts or omissions by third parties such as emergency or medical providers and vendors of food, drink, or alcohol. You understand and agree that the foregoing specifically waives your right to sue the Released Parties for negligence arising from or related to your attendance at the SPJA Event. SPJA reserves the right, at your expense, to assume the defense and control of any matter for which you are required to indemnify SPJA, and you agree to cooperate with SPJA’s defense of these claims. SPJA will use reasonable efforts to notify you of any such claim, action, or proceeding upon SPJA learning of any such claim, action, or proceeding. You agree that you will participate only in SPJA Event activities that you are qualified to participate in. You are aware that SPJA Events will be conducted in facilities open to the public. You agree and warrant that if at any time you believe conditions of any SPJA Event activity to be unsafe, you will immediately discontinue further participation in any such activity. You intend and desire for this Liability Release and Waiver to be interpreted as broadly as permitted under California law, or if California law is inapplicable, under such other applicable law. This Liability Release and Waiver does NOT apply to any acts of gross negligence or intentional, willful, or wanton misconduct on the part of any Released Party. If you become ill or are injured during your participation of the SPJA Event, you authorize SPJA, the Venue, or any Official Hotel to seek and obtain such emergency or medical services as may be deemed necessary or appropriate at the time, but understand and agree that they shall not be obligated to do so, and that the liability release and waiver above applies to the provision of such emergency or medical care or services. You may be billed and agree to pay for any such services, including ambulance transport.
+（c）为了换取您参加 SPJA 活动，无论是作为与会者、小组成员、参展商、赞助商还是其他参与者，您特此放弃并免除 SPJA、城市、场馆、官方酒店的责任，并对其进行赔偿并使其免受损害，及其各自的高级职员、董事、会员、雇员、代理人、附属机构、承包商、志愿者、经理、赞助商、资助者、与会者、公职人员、供应商、继任者和受让人（“被免责方”）免受任何和所有要求、损害、您曾经拥有或可能拥有的、因任何方式产生的任何种类和性质的损失、责任、诉讼理由、诉讼、律师费、成本和/或索赔，无论已知或未知、法律或衡平法与您参与 SPJA 活动相关的信息（包括因上述第 4(a) 段所述的参与而对您的人身或财产造成的任何损害、损失或伤害，以及因上述第 4(b) 段所述的参与而导致的任何暴露或潜在暴露）或您对 SPJA 活动网站的使用，包括第三方（例如紧急或医疗提供者以及食品、饮料或酒类供应商）的作为或不作为。您理解并同意，上述规定明确放弃您因您参加 SPJA 活动而产生或与之相关的疏忽而起诉免责方的权利。SPJA 保留对您需要赔偿 SPJA 的任何事项进行辩护和控制的权利，费用由您承担，并且您同意配合 SPJA 对这些索赔的辩护。SPJA 在得知任何此类索赔、诉讼或程序后，将尽合理努力通知您任何此类索赔、诉讼或程序。您同意仅参加您有资格参加的 SPJA 活动。您知道 SPJA 活动将在向公众开放的设施中进行。您同意并保证，如果您在任何时候认为任何 SPJA 活动的条件不安全，您将立即停止进一步参与任何此类活动。您打算并希望本责任免除和弃权得到加利福尼亚州法律允许的广泛解释，或者如果加利福尼亚州法律不适用，则根据此类其他适用法律进行解释。本责任免除和豁免不适用于任何被免除方的任何重大过失或故意、故意或肆意的不当行为。如果您在参加 SPJA 活动期间生病或受伤，您授权 SPJA、场馆或任何官方酒店寻求并获得当时认为必要或适当的紧急或医疗服务，但您理解并同意他们没有义务这样做，并且上述责任免除和放弃适用于提供此类紧急或医疗护理或服务。您可能会被收取费用并同意支付任何此类服务的费用，包括救护车运输。
+2.DAMAGE YOU CAUSE.
+You agree that if you break, deface, damage, or destroy any real or personal property or software, or hurt or injure another person, in connection with your participation in the SPJA Event, including but not limited to the property of SPJA, the Venue, any Official Hotel, or the City, you shall be solely and personally liable and responsible for paying any and all costs to repair or replace such property, injury and care of such persons, and incidental or consequential damages relating to the damaged property or personal injury.
+您造成的损害。您同意，如果您因参加 SPJA 活动而破坏、污损、损坏或毁坏任何不动产或动产或软件，或者伤害他人，包括但不限于 SPJA、场地、任何官方酒店或城市的财产，您应单独承担个人责任，并负责支付修理或更换此类财产、此类人员的伤害和护理的任何及所有费用，以及与财产损坏或人身伤害相关的附带或间接损失。
+（二）SUMMERFEST
+来源：https://www.summerfest.com/disclaimer/
+PLEASE BE ADVISED OF THE FOLLOWING:
+Entrance to the festival grounds is at your own risk. Milwaukee World Festival, Inc. (MWF), a not-forprofit corporation, is immune from liability for injuries to persons or property at or on the Henry Maier Festival Park (the “Site”) pursuant to Wisconsin Statute 895.52.
+Admission tickets are valid for one day only. Not for sale or resale. No Refunds. Tickets obtained from unauthorized sources may be lost, stolen, or counterfeit tickets and if so are void. MWF reserves the right to deny admission or eject any person violating MWF’s rules, local, state, or federal laws or whose conduct is deemed illegal, disorderly or offensive by management.

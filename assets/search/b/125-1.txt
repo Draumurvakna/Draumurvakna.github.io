@@ -1,43 +1,31 @@
-最后，虽然保密性是许多争议方最关心的问题，但仲裁通常比法庭诉讼提供更多的隐私。然而，值得注意的是，这种保密性并不是绝对的，特别是在执行阶段，如果败诉方未能履行裁决，可能需要诉诸当地法院。
-In summary, international arbitration serves as a vital and effective alternative to litigation, providing a range of advantages that cater to the needs of parties engaged in cross-border disputes.
-综上所述，国际仲裁是诉讼的重要而有效的替代方案，具有一系列优势，可以满足跨境争议当事人的需求。
-仲裁的劣势 Disadvantages of International Arbitration
-International arbitration, while often preferred for its various advantages, does have significant disadvantages that parties must consider. One primary concern is the competence of arbitrators. In some cases, arbitrators may lack the necessary expertise in the specific legal or technical areas pertinent to the dispute, which can adversely affect the quality of the decision made.
-国际仲裁虽然因其各种优点而常常受到青睐，但也有当事人必须考虑的重大缺点。其中一个主要问题是仲裁员的能力。在某些情况下，仲裁员可能缺乏与争议相关的特定法律或技术领域的必要专业知识，这可能会对决策的质量产生不利影响。
-Another issue is the availability of qualified arbitrators. A limited pool can create delays and prolong the resolution process, potentially leading to dissatisfaction among the parties involved. This ties into broader concern regarding the legal experience of arbitrators. While many arbitrators are well-versed in general arbitration practice, some may not have adequate training or experience in specialized fields, potentially impacting the arbitration’s outcome.
-另一个问题是合格仲裁员的可用性。有限的资源池可能会造成延误并延长解决过程，可能会导致有关各方的不满。这与对仲裁员法律经验的更广泛关注有关。虽然许多仲裁员精通一般仲裁实践，但有些仲裁员可能在专业领域没有足够的培训或经验，这可能会影响仲裁结果。
-The process can also become overly formal , resulting in a procedural atmosphere that resembles traditional litigation instead of being the more flexible alternative many parties seek. As a result, the arbitration can become time-consuming , leading to prolonged disputes that drain resources.
-该过程也可能变得过于正式，导致类似于传统诉讼的程序氛围，而不是许多当事方寻求的更灵活的替代方案。因此，仲裁可能会变得耗时，导致纠纷旷日持久，耗尽资源。
-Moreover, the costs associated with arbitration can be substantial. Expensive arbitrators’ fees, combined with administrative costs and potential delays, can lead to an overall financial burden for the parties involved.
-此外，与仲裁相关的费用可能很高。昂贵的仲裁员费用，加上行政成本和潜在的延误，可能会给相关各方带来整体经济负担。
-Variability in procedure is another significant drawback, as differing arbitration rules can create unpredictability. The facilities used for arbitration may not always meet the necessary standards, which can hinder the effectiveness and comfort of the proceedings.
-程序的可变性是另一个重大缺点，因为不同的仲裁规则可能会产生不可预测性。用于仲裁的设施可能并不总是符合必要的标准，这可能会影响仲裁程序的有效性和舒适性。
-Arbitrators also possess limited powers compared to judges, which can restrict their ability to enforce decisions or implement remedies effectively. Finally, the lack of precedent in arbitration means that decisions typically do not create binding guidelines for future disputes, resulting in uncertainty for parties involved in similar issues down the line.
-与法官相比，仲裁员的权力也有限，这可能会限制他们有效执行裁决或实施补救措施的能力。最后，仲裁缺乏先例意味着裁决通常不会为未来的争议制定具有约束力的指导方针，从而导致参与类似问题的各方产生不确定性。
-Overall, while international arbitration serves as a viable option for dispute resolution, these disadvantages warrant careful consideration by parties before proceeding with arbitration as a preferred method.
-总体而言，虽然国际仲裁是解决争议的可行选择，但各方在将仲裁作为首选方法之前需要仔细考虑这些缺点。
-国际商事仲裁法律框架 Legal Framework for International Commercial Arbitration
-International commercial arbitration operates within a complex, multi-tier legal framework designed to provide a comprehensive and effective dispute resolution mechanism. This framework ensures that arbitration is conducted consistently across various jurisdictions while allowing flexibility to cater to specific needs of international commercial transactions.
-国际商事仲裁在复杂的多层法律框架内运作，旨在提供全面有效的争议解决机制。该框架确保仲裁在不同司法管辖区一致进行，同时允许灵活地满足国际商业交易的特定需求。
-The framework is composed of three main components:
-该框架由三个主要组件组成：
-International Arbitration Conventions 国际仲裁公约 :
-The cornerstone of international arbitration, these conventions facilitate the enforcement of arbitration agreements and arbitral awards across borders. The most prominent example is the New York Convention , which has been ratified by 157 states and plays a pivotal role in promoting the recognition and enforcement of international arbitral awards. 这些公约是国际仲裁的基石，促进仲裁协议和仲裁裁决的跨境执行。最突出的例子是《纽约公约》，该公约已得到 157 个国家的批准，在促进国际仲裁裁决的承认和执行方面发挥着举足轻重的作用。
-National Arbitration Legislation 国家仲裁立法：
-Individual countries enact their own arbitration laws, which govern how arbitration is conducted within their jurisdiction. Key examples include the UNCITRAL Model Law and the Federal Arbitration Act (FAA) in the United States. These laws provide a legal framework for arbitration proceedings, ensuring that they adhere to international standards while addressing local legal specifics. 各个国家/地区制定自己的仲裁法，规定仲裁在其管辖范围内的进行方式。主要例子包括《贸易法委员会示范法》和美国的《联邦仲裁法》（FAA）。这些法律为仲裁程序提供了法律框架，确保仲裁程序遵守国际标准，同时解决当地法律细节。
-Institutional Arbitration Rules 机构仲裁规则：
-Various arbitration institutions (e.g., the International Chamber of Commerce (ICC), Singapore International Arbitration Centre (SIAC), American Arbitration Association (AAA/ICDR), Permanent Court of Arbitration (PCA), and United Nations Commission on International Trade Law (UNCITRAL)) have developed their own set of procedural rules. These rules outline how arbitration proceedings should be managed, providing parties with a structured and reliable approach to resolving disputes. 各仲裁机构（如国际商会（ICC）、新加坡国际仲裁中心（SIAC）、美国仲裁协会（AAA/ICDR）、常设仲裁法院（PCA）、联合国国际贸易法委员会（UNCITRAL）））制定了自己的一套程序规则。这些规则概述了仲裁程序应如何管理，为当事人提供结构化且可靠的解决争议的方法。
-The arbitration agreement, which incorporates specific institutional arbitration rules, forms the foundation of the arbitration process. This agreement allows parties to predetermine various aspects of the arbitration, such as the choice of applicable laws, the arbitration forum, and the selection of arbitrators.
-仲裁协议包含具体的机构仲裁规则，构成仲裁程序的基础。该协议允许双方预先确定仲裁的各个方面，例如适用法律的选择、仲裁地和仲裁员的选择。
-By combining these elements, the contemporary legal framework for international commercial arbitration ensures that disputes are resolved in a fair, efficient, and enforceable manner, reflecting the needs of global commerce.
-通过结合这些要素，当代国际商事仲裁的法律框架确保以公平、高效和可执行的方式解决争议，反映了全球商业的需求。
-国际仲裁条约
-International arbitration conventions form the backbone of the international dispute resolution framework, each offering unique provisions that enhance the efficiency, neutrality, and enforceability of arbitration decisions.
-国际仲裁公约构成了国际争议解决框架的支柱，每个公约都提供了独特的条款，以提高仲裁决定的效率、中立性和可执行性。
-1958 年纽约公约 New York Convention of 1958
-The New York Convention is recognized as the first comprehensive legal framework for international arbitration. It replaced the Geneva protocol and convention, abolishing the double exequatur requirement, which mandated that an award be first enforced where it was made before being enforced elsewhere. This innovation significantly reduced costs and procedural burdens. Furthermore, the New York Convention shifts the burden of proof to the party resisting enforcement, promoting fairness and efficiency. It is the anchor law for the UNICTRAL Model Law and is vital for the recognition and enforcement of international arbitration agreements and awards.
-《纽约公约》被公认为第一个全面的国际仲裁法律框架。它取代了《日内瓦议定书》和《日内瓦公约》，废除了双重执行令要求，该要求规定裁决必须首先在作出的地方执行，然后再在其他地方执行。这项创新显着降低了成本和程序负担。此外，《纽约公约》将举证责任转移给了抵制执行的一方，促进了公平和效率。它是《联合国国际贸易法委员会示范法》的基础法，对于国际仲裁协议和裁决的承认和执行至关重要。
-1975 年美洲公约（巴拿马公约）Inter-American Convention (Panama Convention) 1975
-The Panama Convention, ratified by the United States and most South and Central American nations, mirrors the New York Convention with some differences. Notably, if parties do not specify any arbitration rules, the Inter-American Commercial Arbitration Commission rules will govern the proceedings, ensuring a structured framework for dispute resolution in the Americas.
-美国和大多数南美洲和中美洲国家批准的《巴拿马公约》与《纽约公约》相似，但存在一些差异。值得注意的是，如果当事人未指定任何仲裁规则，则美洲商事仲裁委员会的规则将管辖诉讼程序，从而确保美洲争议解决的结构化框架。
-1961 年欧洲国际商事仲裁公约 European Convention on International Commercial Arbitration 1961
+看书的时候会注意到，书中提到了 Morris 与艺人讨论预付款分成的一些情节——没展开说，算是一笔带过。
+预付款（Advance）是唱片公司在与艺人签约时预先支付的一笔款项，用于资助录音成本、宣传费用等相关开支。预付款类似于一笔无息贷款，唱片公司预付给艺人，随后从艺人的版税收入中逐步收回，这一过程被称为预付款的收回（Recoupment）。在预付款完全收回之前，艺人的版税收入会先用于抵扣预付款。未被收回的部分称为“未收回余额”（Unrecouped Balance）。
+不过，由于不能确保每一张专辑的收益都超过预付款，因而在唱片合同中发展出了交叉抵押（Cross-Collateralization）的概念，意思是不同专辑的预付款、收益可以互相抵扣。
+假设某个艺人基于第一张专辑获得了 10 万元的预付款，基于第二张专辑也获得了 10 万元的预付款。第一张专辑的版税收入是 1 万元，第二张专辑的版税收入是 15 万元。如果在合同安排中没有交叉抵押，则第一张专辑亏损 9 万元，第二张盈余 5 万元。如果有交叉抵押的安排，则总预付款是 20 万元，总版税收入是 16 万元，亏损为 4 万元。
+唱片业发展到后期，公司变得愈发强势，于是进一步发展出了合同交叉抵押（Cross-Collateralization of Deals）。这一类交叉抵押不仅适用于同一合同下的多张专辑，还可以应用于不同协议之间——不限时间，不限类型。因此，它对艺人而言很不利。不过，大部分大型唱片公司会在自己的合同中想方设法包含自动交叉抵押，例如将表述写成“预付款和费用可以从本协议或任何其他协议的收入中扣除”。
+当然，随着流媒体时代的到来，预付款的存在意义减弱，艺人签约时一般也不会再约定此类款项，谈判的焦点集中在版权以及分成比例方面。
+现在的音乐产业
+体感上 2015 年不算遥远，不过，成书之日距今已经将近十年，世界发生了天翻地覆的变化。
+环球内鬼 Dell Glover 最终还是被 FBI 抓获了，音乐的“免费午餐”换了一种形式。在《How Music Got Free》出版的 2015 年，全球唱片业跌到谷底开始触底反弹。
+2020 年 4 月，《How Music Got Free》的简体中文版《音乐是怎么变成免费午餐的》在国内正式上市。此时，“霉霉”泰勒·斯威夫特的新专辑《Lover》在 QQ 音乐上的销量已超过 1500 万首，网易云音乐也卖出了 68.7 万张专辑，粗略计算其销售额接近 3000 万元人民币——取得如此成绩的正是书中那家曾经因为数字音乐的免费下载而几近崩溃、差点倒塌的唱片帝国。
+书中记录的是音乐行业改革前的最后一段历史。今天，包括作者在内的很多人已经投向了 Spotify 的怀抱。正版与盗版已不是音乐市场上的最主要的争议焦点，数字音乐版权方与数字音乐平台越来越多地开始签订数字音乐版权独家授权协议。
+流媒体时代的到来不仅改变了人们听音乐的方式，也改变了整个音乐产业。
+以美国为例，RIAA 2024 年中期统计的收入报告（https://www.riaa.com/wp-content/uploads/2024/08/RIAA-Mid-Year-2024-Revenue-Report.pdf）显示，数字下载所创造的收益已经连续第 14 年下降，2024 年数字下载仅占美国录制音乐收入的 2%。数字专辑销售下降至 8800 万美元，单曲销售下降至 8200 万美元。相对应地，流媒体订阅量增长了 3%，达到 9900 万份（2023 年为 9650 万份）。出人意料的是，实体音乐表现强劲，总收入为 9.94 亿美元，同比增长 13%。其中，黑胶唱片收入增长 17%，达到 7.4 亿美元。CD 收入相对持平，为 2.37 亿美元。
+因此，音乐行业并没有因为数字时代的冲击而死亡（也不可能死亡），只是换了一种方式重生。
+当前世界上有三大主要唱片公司，每家公司旗下又有一系列子公司。它们分别是环球（旗下有 Interscope、Republic、Capitol、Def Jam、Motown 等），索尼（旗下有 Columbia、RCA、Epic 等）和华纳（旗下有 Atlantic、Warner、Elektra 等）。
+除了这些主流厂牌，每家主要公司还拥有各自的发行公司。
+过去的销售部门（负责让零售店购买实体唱片）和市场部门（负责吸引消费者进店购买唱片）之间的界限在数字世界中变得模糊不清。例如，在网易云音乐首页投放的最新电子唱片的广告，一方面需要与平台接洽，另一方面也直接面向消费者，兼具销售和市场工作的特质。
+当然，除了上面这三大唱片公司外，还有许多独立唱片公司（Independent），如 XL、Merge、Epitaph 和 Victory，它们一般通过独立发行商发行唱片。
+不过，就像游戏行业一样，主流的发行渠道被牢牢掌握在大企业手中。所谓的“独立发行商”往往和三巨头存在千丝万缕的联系——Orchard 和 AWAL 属于索尼，Virgin Music Label 和 Artist Services 属于环球，ADA 则属于华纳。
+除了 Independent 之外，还有一种被称为 Major-Distributed Independent 的公司。这类公司的自有员工很少，主要的运作都是通过与大型唱片公司合作完成，它们自己专注于发掘新人才、进行基础的音乐制作。
+换句话说，Major-Distributed Independent 负责签约和制作音乐，大型唱片公司负责除了录制唱片之外的几乎所有工作，包括市场营销、销售、宣传、发行等。
+从这样的产业构成来看，可以发现：制作、发行音乐都变简单了。
+Dell Glover 偷唱片的年代，唱片公司掌握着行业的所有关键资源，这一点从书中就可以看出来：
+The compact disc manufacturing process started with a digital master tape, transported from the studio under heavy security. This tape was cloned in a clean room using a glass production mold, then locked away in a secure room. Next, the replication process began, as virgin discs were stamped with the production mold into bit-perfect copies. After replication, the discs were lacquered and sent to packaging, where they were “married” to the jewel cases, then combined with liner notes, inlays, booklets, and any other promotional materials. Certain discs contained explicit lyrics, and required a “Parental Advisory” warning sticker, and this was often applied by hand. Once finished, the packaged discs were fed into a shrink-wrapper, stacked into a cardboard box, and taken to inventory to await distribution to the music-purchasing public. New albums were released in record stores every Tuesday, but they needed to be finished—pressed, packaged, and shrink-wrapped—at the PolyGram plant weeks in advance.
+制造、运输唱片到商店所需要的不仅是一个严密的组织，还包括大量资金——用于支付制造工厂、仓库、销售人员、运输费用、财务管理等。另外，要真正销售唱片还需要保证音乐在电台播出，没有宣传团队、行业关系以及各类用于“打点”的费用支撑是无法落实的。
+事实上，本书中的 Doug Morris 所具有的敏锐商业嗅觉，就来自于他对这一套逻辑的熟稔。Morris 始终相信，金曲的热度是可以通过商业运作打造出来的——这一点和流量时代不谋而合。区别在于，当其他主流唱片公司还在依赖于音乐品味挑选热推曲目时，Morris 已经先人一步开始不遗余力地运用市场逻辑。这也是他能站在传统音乐行业的顶端的原因。
+另外，当时的唱片零售商规模庞大，对小公司不屑一顾。大型唱片公司会为唱片推广支付大量费用，确保它们位于店内的显眼位置——类似于今天抢 banner 页面。相比之下，一家小唱片公司甚至很难让自己的产品进入货架。即使走运打造了一张热卖的唱片，零售商也可能会延迟付款（甚至可能不付），因为他们完全不在意失去与小公司合作的机会——小公司基本也不可能在日后成长为需要讨好的巨头。
+而且，唱片毕竟是具有物理实体的，乐队需要自己出钱制造唱片。如果唱片最后没有卖出去会被退回，最终的损失不仅包括制造成本，还包括了来回两次运费。
+今天，实体产品可能依旧面临着上述问题。不过，唱片店以及线下零售的作用已经近乎于零，通过数字手段完成分发变得很容易。Spotify、Apple Music、网易云、QQ 音乐等平台的播放列表事实上取代了原本的电台的位置，抖音、b 站等平台的营销作用远超预期。
+一个有音乐梦的人可以轻松将自己的作品上传到各大平台，无需与任何公司签约。
+当然，独立音乐人有自己的困境，那是另一个话题。
