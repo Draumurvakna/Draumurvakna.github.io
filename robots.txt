@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /assets/search/
+
+Sitemap: https://draumurvakna.github.io/sitemap.xml
